@@ -60,7 +60,7 @@ Also given to the AI: [Theorem 3.1.1.1.3.3 · The lifting lemma](../3.1.1.1.3.3_
 
 新颖度：**新想法**
 
-**陈述：**For a term γ of level j (whose reduction s agrees and satisfies the fixing condition with norm at least x) and any rational element γ′, link γ splits as a basis M of link γ ∩ link γ′ plus i complementary vectors y, with k ≤ dim T° + i + (j−ϱ)₊, and the transverse lattice spanned by y has integral lifts with (P(γ,γ′)·x′)²·d(y,v) ≤ G_j(γ)².
+**陈述：**给定一个层级为 j 的项 γ（其约化 s 一致，且满足范数至少为 x 的固定条件）和任意有理元素 γ′，link γ 可分解为 link γ ∩ link γ′ 的一组基 M 与 i 个补向量 y 所张成部分的直和，其中 k ≤ dim T° + i + (j−ϱ)₊，且由 y 张成的横截格具有整提升，并满足 (P(γ,γ′)·x′)²·d(y,v) ≤ G_j(γ)²。
 
 **为什么需要：**这一步有助于控制主要计算之外余下的贡献。在定理 3.1.1.1.3 的证明中，先在断言 3.1.1.1.3b 的证明第 (a) 步对每个余下的配对按两个次序各应用一次这个估计，再对横向向量之间的配对应用刘维尔不等式。要用配对权重控制类大小的乘积，两个次序的判别式上界都不可少。
 

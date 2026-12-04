@@ -69,7 +69,7 @@
 
 新颖度：**新想法**
 
-**陈述：**For a rank-one pair p, a twist ϑ with ℓ ∤ Nm(Q_ϑ), and flat pairs q, q₂, q₃ on blocks of ranks 2z − 20, 4, 4, this section builds an ℓ-integral form Ξ on U(2z), orthogonal to the false lifts, with S³·κ₀^{2z−12}·⟨Ξ, K_X(g)⟩ = C_α·A_q(1)·A_{q₃}(1)·A_{q₂}(ϑ)·θ_{1,b}[δ_{x₀}, x^α]\(g, 1) for every g ∈ U(1)(𝔸_f).
+**陈述：**给定秩一对 p、满足 ℓ ∤ Nm(Q_ϑ) 的扭曲 ϑ，以及分别对应秩为 2z − 20、4、4 的块的平坦对 q、q₂、q₃，本节在 U(2z) 上构造一个与伪提升正交的 ℓ 整形式 Ξ，使得对每个 g ∈ U(1)(𝔸_f) 都有 S³·κ₀^{2z−12}·⟨Ξ, K_X(g)⟩ = C_α·A_q(1)·A_{q₃}(1)·A_{q₂}(ϑ)·θ_{1,b}[δ_{x₀}, x^α]\(g, 1)。
 
 **为什么需要：**这一步把单个系数的下界转化为证明所需的下界。为了估计扭曲后的分母，引理 4.3.2b 用特征标正交性把配对中的类平均经缩放后与秩 12 的 theta 项中的 Taylor 系数比较，该系数及其下界已由定理 4.3.2.1 给出。第 (iv) 步的配对恒等式给出三个辅助代数因子的乘积，第 (vii) 步除以 q₂ 的扭曲比值，再应用第 (iii) 步借助 V 和乘法形式的抽屉原理得到的 A_q(1)·A_{q₃}(1)·η·A_{q₂}(1) 的下界。要借助正则性把配对的下界转化为扭曲提升的范数平方的下界，既需要这个分解，也需要测试形式满足正则性估计的适用条件。
 
@@ -87,7 +87,7 @@
 
 **子定理 (1)**
 
-- [定理 4.3.2.2.1 · 伪提升的 theta 周期为零：若秩为…的定空间上的形式 Ξ…](4.3.2.2.1_theta-periods-false-lifts-vanish/) — *为何伪提升 Ξ 的 theta 周期为零？* — Theorem 4.3.2.2.1 (vanishing of theta periods of false lifts) is applied with O = O_X, r = 1, N = R₁₂ ⊔ R₄ ⊔ R₄′ (|N| = 20), L = R_L, x = 1, Ψ = Ψ_{(q,1)}, K = K_q and C(ζ) = ζ̄·c.
+- [定理 4.3.2.2.1 · 伪提升的 theta 周期为零：若秩为…的定空间上的形式 Ξ…](4.3.2.2.1_theta-periods-false-lifts-vanish/) — *为何伪提升 Ξ 的 theta 周期为零？* — 应用定理 4.3.2.2.1（伪提升的 theta 周期消失）时，取 O = O_X、r = 1、N = R₁₂ ⊔ R₄ ⊔ R₄′（|N| = 20）、L = R_L、x = 1、Ψ = Ψ_{(q,1)}、K = K_q 以及 C(ζ) = ζ̄·c。该定理使 (4) 中每个对 h₁ 的内层类和为零，因此对每个 y ∈ 𝒵_w 都有 ⟨Ξ, y⟩ = 0，这正是与伪提升的正交性。
 
 **命题 (2)**
 

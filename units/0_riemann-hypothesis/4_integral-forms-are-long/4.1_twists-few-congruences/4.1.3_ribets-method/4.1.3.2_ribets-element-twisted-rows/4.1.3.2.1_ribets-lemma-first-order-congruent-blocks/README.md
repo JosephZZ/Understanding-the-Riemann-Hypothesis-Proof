@@ -49,7 +49,7 @@
 
 新颖度：**新想法**
 
-**陈述：**If on a subset 𝓧 every representation u_x is block diagonal, a block ρ_x plus fixed characters ξ_0 = 1, ξ_1, …, ξ_{t−1}, then β(x) = det Σ_g ω_g(u_x(g) − 1) for the normalised combination ω = [γ_π a] − y_π[a] + p₀C·Σ n(g)[g] is a Ribet element at π. Its coefficient c satisfies v(c) ≤ b₀ + Σ_e b_e + t(Σ_w v(o_w(1)) + 2|s|v(C)) + (|J|+1)v(C).
+**陈述：**若在子集 𝓧 上，每个表示 u_x 都是块对角的，由一个块 ρ_x 和固定特征标 ξ_0 = 1, ξ_1, …, ξ_{t−1} 组成，那么由归一化组合 ω = [γ_π a] − y_π[a] + p₀C·Σ n(g)[g] 定义的 β(x) = det Σ_g ω_g(u_x(g) − 1) 是 π 处的一个 Ribet 元。其系数 c 满足 v(c) ≤ b₀ + Σ_e b_e + t(Σ_w v(o_w(1)) + 2|s|v(C)) + (|J|+1)v(C)。
 
 **为什么需要：**这一步把几项分头得到的估计合成证明所需的一个上界。上层定理在第 9 步逐项估计 B_O，随后在结论中用所得的界和假设 (H5) 验证扭曲行块的严格不等式。上层定理在结论中利用各块的余循环上界和辅助素位的联结关系，应用定理 4.1.3.2.1 得到一个乘子，使 Ribet 行列式乘上它后落入迹理想，且该乘子的指定系数 d₀ 满足 v_O(d₀) ≤ B_O。缺少这个系数上界，各项算术估计就无法给出构造 Hecke 算子所需的界。
 
@@ -67,8 +67,8 @@
 
 **子定理 (2)**
 
-- [定理 4.1.3.2.1.1 · Ribet 的 Cramer 法则构造。](4.1.3.2.1.1_ribets-cramer-rule-construction/) — *Cramer 法则如何把行关系化为 S 中的函数？* — Ribet's Cramer-rule construction: shows β ∈ S.
-- [定理 4.1.3.2.1.2 · 三角形排列的辅助素数处绑定将 F·∏_{j∈I}X_j 置于…](4.1.3.2.1.2_exists-mem-fitting-ideal-block/) — *绑定的辅助素数如何把 ∏X_j 的倍元放进 Fitting 理想？* — Triangle Fitting lemma: applied to each character block after the ι₀-coordinates are eliminated, and modulo (𝔮 : P_e), it gives d_e with d_e·∏_{I_e}X_j ∈ Fitt(N_e) and v(d_e(0)) ≤ b_e + (|I_e| + …
+- [定理 4.1.3.2.1.1 · Ribet 的 Cramer 法则构造。](4.1.3.2.1.1_ribets-cramer-rule-construction/) — *Cramer 法则如何把行关系化为 S 中的函数？* — Ribet 的 Cramer 法则构造证明 β ∈ S。将这一构造应用于组装好的矩阵 B(l)，取 h_l = k·∏λ_{e,l_e}·q_0 和 𝔞 = ker η_0，得到 f_l，满足 f_lβ ∈ 𝒥，且在 𝓧 上有 f_l(x) = det χ_x(B(l))·tr χ_x(h_l)（第 11 步）。
+- [定理 4.1.3.2.1.2 · 三角形排列的辅助素数处绑定将 F·∏_{j∈I}X_j 置于…](4.1.3.2.1.2_exists-mem-fitting-ideal-block/) — *绑定的辅助素数如何把 ∏X_j 的倍元放进 Fitting 理想？* — 三角形 Fitting 引理在消去 ι₀ 坐标后，模 (𝔮 : P_e) 应用于每个特征标块，给出 d_e，满足 d_e·∏_{I_e}X_j ∈ Fitt(N_e) 和 v(d_e(0)) ≤ b_e + (|I_e| + |s|)v(C)（第 8 步）。
 
 **引用的结果 (8)**
 

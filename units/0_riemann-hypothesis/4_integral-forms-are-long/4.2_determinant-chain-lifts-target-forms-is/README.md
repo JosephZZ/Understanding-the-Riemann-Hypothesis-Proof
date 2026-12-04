@@ -61,7 +61,7 @@
 
 新颖度：**技术性**
 
-**陈述：**For every m-fold twist ϑ, the determinant 𝔷(ϑ) = det(Θ_ϑ^*Θ_ϑ) of the chain of m theta lifts Y₀ → Y_m, restricted to the target forms R, is non-zero and equals |c(ϑ)|^D ∏_{j=1}^m λ_j(ϑ^j), where λ_j(ϑ^j) is the determinant of the j-th single lift from W_j at the twist ϑ^j, D = dim R, and c costs at most m² squares.
+**陈述：**对于每个 m 重扭曲 ϑ，由 m 次 theta 提升组成的链 Y₀ → Y_m 限制在目标形式空间 R 上所得的行列式 𝔷(ϑ) = det(Θ_ϑ^*Θ_ϑ) 非零，且等于 |c(ϑ)|^D ∏_{j=1}^m λ_j(ϑ^j)，其中 λ_j(ϑ^j) 是扭曲为 ϑ^j 时从 W_j 出发的第 j 次单独提升的行列式，D = dim R，且 c 的代价至多为 m² 个平方。
 
 **为什么需要：**这一步把对多步操作总效果的估计化为逐步估计。上一级证明利用这一分解，通过单步提升的估计和标量因子可控的高度代价，给出比值平方的倒数的高度上界。只要有一个提升链行列式为零，两个平方比值中就有一个无定义，因而无法用乘积公式进行比较。
 
@@ -79,9 +79,9 @@
 
 **子定理 (3)**
 
-- [定理 4.2.1 · 提升与下降的三角形](4.2.1_triangle-lifts-descents/) — *如何构造在相差标量意义下与提升交换的下降？* — Supplies the triangle of lifts (Theorem 4.2.1) with the cost hypothesis.
-- [定理 4.2.2 · Hecke 特征部分中本原标签的唯一性](4.2.2_uniqueness-primitive-label-hecke-eigen-part/) — *为何一个 Hecke 特征部分至多含一个本原标签？* — Label uniqueness (Theorem 4.2.2) is applied in Step 7.
-- [定理 4.2.3 · 好形式的迹转移](4.2.3_trace-transfer-good-forms/) — *为何好形式上的 Hecke 迹与符号无关？* — Trace transfer (Theorem 4.2.3) gives tr(p^k|_{G(Y₀)}) = tr(p^k|_{G(W_j)}) for all k ≥ 0 (Step 8).
+- [定理 4.2.1 · 提升与下降的三角形](4.2.1_triangle-lifts-descents/) — *如何构造在相差标量意义下与提升交换的下降？* — 给出满足代价假设的提升三角阵列（定理 4.2.1）。该定理用在两处：通过下降映射和方格关系进行归纳，将加权链的 Gram 型化为 κ(ϑ)·(w_0w_1^m/w_m)·⟨x, T(ϑ)y⟩，其中 det T = ∏ det S_i，且 κ 的代价为 m² 个平方（第 2 步）；通过关于第一支箭头的关系，得到链在 F(Y₀) 上的单射性（第 6 步）。
+- [定理 4.2.2 · Hecke 特征部分中本原标签的唯一性](4.2.2_uniqueness-primitive-label-hecke-eigen-part/) — *为何一个 Hecke 特征部分至多含一个本原标签？* — 第 7 步应用标签唯一性（定理 4.2.2）。取 L = ι_1，即未扭曲的链，可得到 Y₀ 上的刚性标签，此时驯 parahoric 型的特征标 χ_l = ω_x^{l+c} 两两不同。取 L = θ_j^*(1)，即平凡扭曲下的单次提升，可得到 W_j 上的刚性标签。
+- [定理 4.2.3 · 好形式的迹转移](4.2.3_trace-transfer-good-forms/) — *为何好形式上的 Hecke 迹与符号无关？* — 迹传递（定理 4.2.3）给出对所有 k ≥ 0 均成立的等式 tr(p^k|_{G(Y₀)}) = tr(p^k|_{G(W_j)})（第 8 步）。由 Newton 恒等式，得到两空间维数相同，且 det(p_j(ϑ)|_R) = det(p_j(ϑ)|_{G(W_j)})，从而将链行列式的第 j 个因子与 λ_j(ϑ^j) 对应起来。
 
 **命题 (5)**
 

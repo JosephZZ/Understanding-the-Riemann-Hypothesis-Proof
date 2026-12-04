@@ -110,7 +110,7 @@ Also given to the AI: `thetaTerm_stdDatum_spec` · [Theorem 4.2.1.1.1.1.1.A4](..
 
 新颖度：**新想法**
 
-**陈述：**If, for every real group element h, there is a translate of h by U(V′) × U(W₁) at which the [U(W₁)]-integral of the theta functional of a large-side real slice of v equals ρ(h)·l(𝔠)/(ν_E(z)|z|^{n/2}) times the small-side theta functional of a slice of v′ (period hypothesis (4)), and either the slices of v are supported on Gram matrices represented by the signs t′ of V′ or t′ is all negative (hypothesis (5)), then the theta integrals over U(L), L = V′ ⊕ W₁, and over U(V′) satisfy the standard exchange with factor |l(𝔠)|²/Π𝔠(n/2), n = rk W₁.
+**陈述：**如果对每个实群元素 h，都可以用 U(V′) × U(W₁) 中的元素平移 h，使得在平移所得的点处，v 的大侧实处切片的 theta 泛函在 [U(W₁)] 上的积分等于 v′ 的切片的小侧 theta 泛函乘以 ρ(h)·l(𝔠)/(ν_E(z)|z|^{n/2})（周期假设 (4)），且 v 的切片以可由 V′ 的符号 t′ 表示的 Gram 矩阵为支集，或 t′ 的各分量全为负号（假设 (5)），那么 U(L)（L = V′ ⊕ W₁）与 U(V′) 上的 theta 积分满足标准交换，交换因子为 |l(𝔠)|²/Π𝔠(n/2)，其中 n = rk W₁。
 
 **为什么需要：**这一步把逐块做出的比较合成整体的比较。塔顶构造在验证周期恒等式、确认支集上的 Gram 矩阵可由 V′ 表示之后，调用这条判据得到标准交换，交换因子为 |λ_𝔠(v₁)|²/Π_𝔠(j)。没有这一步，还需要证明切片上的一致性能够推出整体积分的等式。
 
@@ -130,8 +130,8 @@ AI 测试中还提供了：`thetaTerm_stdDatum_spec` · [定理 4.2.1.1.1.1.1.A4
 
 **子定理 (2)**
 
-- [定理 4.2.1.1.1.1.1.1 · 等变提升在标准列数据上的消没](4.2.1.1.1.1.1.1_vanishing-equivariant-lift-standard-column-data/) — *等变提升何时零化全部标准列数据？* — Vanishing criterion (Theorem 4.2.1.1.1.1.1.1): reduces 𝒟(stdCol(ζ)) = 0 for all integral ζ to the vanishing of the centre coefficients 𝒲_{ȷT}(𝒟Ψ₀) at the standard index T = J_{V′}, with Levi factor q …
-- [定理 4.2.1.1.1.1.1.2 · 非负指标处 Fourier 系数的消没](4.2.1.1.1.1.1.2_vanishing-fourier-coefficients-indices-that-are/) — *为何 theta 积分在非负指标处 Fourier 系数为零？* — Negative-index vanishing (Theorem 4.2.1.1.1.1.1.2): in case (5)(b), where t′ = (−1,…,−1) and no support condition on v is available, it gives vanishing of the large-side coefficient at invertible T …
+- [定理 4.2.1.1.1.1.1.1 · 等变提升在标准列数据上的消没](4.2.1.1.1.1.1.1_vanishing-equivariant-lift-standard-column-data/) — *等变提升何时零化全部标准列数据？* — 消失判据（定理 4.2.1.1.1.1.1.1）将证明所有整 ζ 均满足 𝒟(stdCol(ζ)) = 0，归约为证明中心 Fourier 系数 𝒲_{ȷT}(𝒟Ψ₀) 在标准指标 T = J_{V′}（Levi 因子为 q = α·x_{V′}·Y）以及 t′ 无法表示的可逆 T 处消失。
+- [定理 4.2.1.1.1.1.1.2 · 非负指标处 Fourier 系数的消没](4.2.1.1.1.1.1.2_vanishing-fourier-coefficients-indices-that-are/) — *为何 theta 积分在非负指标处 Fourier 系数为零？* — 负指标消失定理（定理 4.2.1.1.1.1.1.2）适用于情形 (5)(b)，此时 t′ = (−1,…,−1)，且没有关于 v 的支集条件。它给出大侧系数在 −1 无法表示的可逆 T 处的消失结论。应用时取 Z = W₁、Y = L、ν′ = ν⁻¹υ₁^{n/2}，并使用权重界 n/2 − μ_u < #pos(s)。
 
 **命题 (1)**
 
