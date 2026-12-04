@@ -1,10 +1,10 @@
-<!-- Theorem 3.1.1.1.3.1 (§3.1.1.1.3.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../long_paper.md -->
+<!-- Theorem 3.1.1.1.3.1 (§3.1.1.1.3.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../long_paper.md -->
 
 <a id="u-U0-4-1-1-1-5-1"></a>
 
 ###### 3.1.1.1.3.1. The class-size bound for amplitude sums of one level
 
-**What this section proves.** Fix a stable set T of rational elements, all of the same level j, together with classes c, c′ and an element s ∈ 𝖦. We bound the cut amplitude sum A_T(c, s, c′) by a sum of explicit *class sizes*, with one summand for each double coset 𝖴⁰_c(g)·γ·𝖴⁰_{c′}(g) that has a near representative. The size attached to such a coset is cs_j(G_j(γ)), where G_j(γ) is the class gauge. The gauge is the larger of two quantities, the archimedean size ∏_v|𝗀(γ)|_v of the term discriminant and N^f·Δ_j(γ), divided by two row indices.
+**What this section proves.** Over a CM field E containing a primitive 5040-th root of unity, fix a stable set T of rational elements, all of the same level j, together with classes c, c′ and an element s ∈ 𝖦. We bound the cut amplitude sum A_T(c, s, c′) by a sum of explicit *class sizes*, with one summand for each double coset 𝖴⁰_c(g)·γ·𝖴⁰_{c′}(g) that has a near representative. The size attached to such a coset is cs_j(G_j(γ)), where G_j(γ) is the class gauge. The gauge is the larger of two quantities, the archimedean size ∏_v|𝗀(γ)|_v of the term discriminant and N^f·Δ_j(γ), divided by two row indices.
 
 **Idea.** The proof splits T according to which of these two quantities is larger.
 
@@ -86,7 +86,7 @@ the sum taken over the near class representatives γ ∈ T_{c,s,c′} for (c, c�
 <a id="l-4-1-1-1-3-1a"></a>
 **Lemma 3.1.1.1.3.1a (thin-class bound)**
 
-**[Lemma 3.1.1.1.3.1a](#l-4-1-1-1-3-1a).** Let γ be a term of level j over (c, s, c′) with
+**[Lemma 3.1.1.1.3.1a](#l-4-1-1-1-3-1a).** Over a CM field E containing a primitive 5040-th root of unity, let γ be a term of level j over (c, s, c′) with
 
   ∏_v|𝗀(γ)|_v ≤ N^f·Δ_j(γ),
 
@@ -151,7 +151,7 @@ Hence the left side is at most N^f·τ^{8−32m}·𝖽₁ ≤ τ^{9−32m}·𝖽
 
 **The theorem**
 
-**Theorem 3.1.1.1.3.1.** Let T be stable with every element of level j. If s does not agree, then A_T(c, s, c′) = 0. If s agrees, then
+**Theorem 3.1.1.1.3.1.** Over a CM field E containing a primitive 5040-th root of unity, let T be stable with every element of level j. If s does not agree, then A_T(c, s, c′) = 0. If s agrees, then
 
   ‖A_T(c, s, c′)‖ ≤ Σ ν·cs_j(G_j(γ)),
 

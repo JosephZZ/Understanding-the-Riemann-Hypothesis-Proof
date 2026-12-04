@@ -1,10 +1,10 @@
-<!-- Theorem 4.1.3.2 (§4.1.3.2): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../long_paper.md -->
+<!-- Theorem 4.1.3.2 (§4.1.3.2): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../long_paper.md -->
 
 <a id="u-U0-5-1-3-2"></a>
 
 ##### 4.1.3.2. Ribet's element for twisted rows
 
-This section proves the following. Let u_x be a finite family of n-dimensional ℓ-adic representations. Suppose that on a subset 𝓧 of the family each u_x has the trace of a twisted row ψR_x plus the cyclotomic string 1 + χ + … + χ^{t−1}, and that the twisted rows have short Selmer modules. Then the determinant β of a normalised combination of the u_x(g) − 1 is a Ribet element at a given point π ∈ 𝓧. Its coefficient d satisfies v_ℓ(Mk³d) ≤ r'β_ℓ, where r' is the rank of the row.
+This section proves the following. Let u_x be a finite family of n-dimensional ℓ-adic representations with a common Hodge–Tate jump assignment. Suppose that on a subset 𝓧 of the family each u_x has the trace of a twisted row ψR_x plus the cyclotomic string 1 + χ + … + χ^{t−1}, and that the twisted rows have short Selmer modules. Then the determinant β of a normalised combination of the u_x(g) − 1 is a Ribet element at a given point π ∈ 𝓧. Its coefficient d satisfies v_ℓ(Mk³d) ≤ r'β_ℓ, where r' is the rank of the row.
 
 The proof applies Ribet's lemma to first order ([Theorem 4.1.3.2.1](4.1.3.2.1_ribets-lemma-first-order-congruent-blocks/paper.md)) to integral models u'_x of the u_x. On 𝓧 these models are literally block diagonal: the twisted row occupies one block and the characters χ^e occupy t one-dimensional blocks. [Theorem 4.1.3.2.1](4.1.3.2.1_ribets-lemma-first-order-congruent-blocks/paper.md) reduces everything to bounding cocycle modules of each block. Our task is to supply each of its hypotheses and pay for each of its costs:
 - The row block is paid for by the short Selmer module and by the crystalline loss above ℓ ([Claim 4.1.3.2a](#l-5-1-3-2a)).
@@ -86,7 +86,7 @@ We use three properties of such ψ:
 - It is conjugate self-dual: R is continuous, its trace form on the span of R(G) is nondegenerate, and tr R(g^c) = χ(g)^{t−1} tr R(g^{−1}).
 - It satisfies local conditions: at every place A of Ω over a place v that lies outside Σ or lies in Λ_ℓ ∪ Λ_g, R is of finite type with the prescribed jumps. If moreover v ∉ Λ_g, then R is good at A, i.e. crystalline, and unramified when v ∉ Λ_ℓ.
 
-A *labelled column* is moreover killed on inertia at the chosen places through the roots of its labels. We use this only through [Lemma 4.1.1.A23](../../../../../../long_paper.md#a-exists_inertia_eigenvalues).
+A *labelled column* is moreover killed on inertia at the chosen places through the roots of its labels. We use this only through [Proposition 4.1.1.A23](../../../../../../long_paper.md#a-exists_inertia_eigenvalues).
 
 A *row* is a column of empty level whose jumps are of row type; in particular its rank r' lies in [1, r_D] and t ≤ t_D. It has bounded level-prime determinants and two elements acting by scalars. It also has big image: for all sufficiently large O, every lattice of it over O has image spanning the full matrix algebra.
 
@@ -125,7 +125,11 @@ A module Z of functions G → B has *triangle cost b* for doubled families τ_±
 A *prime triangle* at level ν for t, with separation exponent h' and cost bound c', consists of new places (w_j, τ_j, φ_j)_{j∈J} at level ν, an element a ∈ G and a monotone ty : J → {1, …, t−1}. Among its conditions we use:
 (detection) There is a finite set s ⊆ G with (|J| + |s|)h' ≤ c' such that, for every O and every e ∈ ℕ, every z ∈ Sel(O(−e), Λ_ℓ, ∅; O/ℓ^ν) vanishing on s is zero.
 (separation) For every e < t, ∏_{k<t, k≠e}(χ(a)^e − χ(a)^k) divides ℓ^{h'} in ℤ_ℓ.
-The remaining conditions (successive cutting of even classes, coboundary control) are used only inside [Claim 4.1.3.2b](#l-5-1-3-2b).
+The remaining two conditions (successive cutting of even classes, coboundary control) are used only inside [Claim 4.1.3.2b](#l-5-1-3-2b), whose proof is part 7 of this section. To state them, let 𝓛_e ⊆ G (e ∈ ℕ) be the union, over all places A of Ω above ℓ, of I_A if e = 0, and of {g ∈ D_A : cyc(g) = 1} if e ≠ 0. Thus 𝓛_e = 𝓛_1 for every e ≠ 0. For a coefficient ring O, a set S of finite places and 0 < e < t, the *even classes* Ev(O, S, e) are the z ∈ Sel(O(−e), Λ_ℓ ∪ S ∪ S̄, ∅; O/ℓ^ν) with z(g^c) = z(g) for all g and z = 0 on 𝓛_1. The two conditions hold for every coefficient ring O.
+(cutting) Let j ∈ J and z ∈ Ev(O, w(J), ty_j). If z(τ_i) = 0 for all i < j, and z(φ_i) = 0 for all i < j with ty_i = ty_j, then ℓ^{h'}·z(τ_j) = 0.
+(coboundary control) Let 0 < e < t and put d(g) = χ(g)^e − 1. Then 4d(a)² divides ℓ^{h'} in O. Moreover, every z ∈ Ev(O, ∅, e) with z(φ_j) = 0 for all j with ty_j = e satisfies d(a)·2z(g) = d(g)·2z(a) for all g.
+
+Finally, Sha_odd(e, ν), the odd part of the twisted Tate–Shafarevich module in [Claim 4.1.3.2b](#l-5-1-3-2b) (and, with n in place of ν, in [Theorem 4.1.A25](../../../../../../long_paper.md#a-exists_length_shaOdd_le)), is the module of z ∈ Sel(O(−e), Λ_ℓ, ∅; O/ℓ^ν) that vanish on 𝓛_e and, if e ≠ 0, are odd: z(g^c) = −z(g) for all g.
 
 **2. The theorem**
 
@@ -150,7 +154,7 @@ The element of the group algebra ω = [γ_π a] − y_π[a] + ℓ^{m₀+h₂h} �
 Then there is d₀ ∈ O such that β is a Ribet element at π with coefficient d₀, and
  v_O(d₀) ≤ b₀ + Σ_e b_e + t(Σ_v v_O(o_v(1)) + 2|s|·v_O(C)) + (|J| + 1)·v_O(C).
 <a id="l-5-1-3-2a"></a>
-**Claim 4.1.3.2a (crystalline losses above ℓ are affordable; proved in the section on crystalline losses).** Let c be apt labels and R a row of rank r' for t (with some jump assignment). Let (R'_x)_{x∈Y} be labelled columns with common jumps, labels c̃_i·(X − 1)^t and arbitrary level, and let π ∈ Y. Then for all sufficiently large O the following holds. Suppose:
+**Claim 4.1.3.2a (crystalline losses above ℓ are affordable; proved in part 6 of this section).** Let V be an auxiliary pair with row rank r' and column rank r' + t. Let c be apt labels for V and R a row of rank r' for t (with some jump assignment). Let Y be finite and let (R'_x)_{x∈Y} be labelled columns for V with common jumps, labels c̃_i·(X − 1)^t and a common level, which is otherwise arbitrary, and let π ∈ Y. Then for all sufficiently large O the following holds. Suppose:
 - T : G → M_{r'}(O) is multiplicative;
 - u_x are lattices of the R'_x over O, with u_π = diag(T, χ⁰, …, χ^{t−1}) after the fixed reindexing;
 - T₀ is a lattice of R, and T and T₀ agree on D_A for the chosen place A over every v ∈ Λ_ℓ.
@@ -158,9 +162,9 @@ Then for all moduli M_i,
  Σ_i ν_O(L_{M_i}(block_i; u)) ≤ 4r'f·loss_ℓ,
 the sum running over the row block T and the t blocks χ^e.
 <a id="l-5-1-3-2b"></a>
-**Claim 4.1.3.2b (triangle cost of the cyclotomic blocks; proved in the section on Tate twists).** Let (w, τ, φ, a, ty) be a prime triangle at level ν for t, with separation exponent h' and any cost bound. Let O be a coefficient ring and e < t. Let Z ⊆ Sel(O(−e), Λ_ℓ ∪ w(J) ∪ w(J)‾, ∅; O/ℓ^ν) be a submodule such that (χ(a)^e − 1)c(g) = 0 for all g whenever c ∈ Z has the form c(g) = (χ(g)^e − 1)m. Suppose
+**Claim 4.1.3.2b (triangle cost of the cyclotomic blocks; proved in part 7 of this section).** Let (w, τ, φ, a, ty) be a prime triangle at level ν for t, with separation exponent h' and any cost bound. Let O be a coefficient ring and e < t. Let Z ⊆ Sel(O(−e), Λ_ℓ ∪ w(J) ∪ w(J)‾, ∅; O/ℓ^ν) be a submodule such that (χ(a)^e − 1)c(g) = 0 for all g whenever c ∈ Z has the form c(g) = (χ(g)^e − 1)m. Suppose
  b ≥ ℓ(Z | Obey(Crys O(−e))) + length Sha_odd(e, ν),
-where Sha_odd(e, ν) is the odd part of the twisted Tate–Shafarevich module of E in (O/ℓ^ν)(−e). Then Z has triangle cost b for the doubled families τ_±, φ_±, the set {j : ty_j = e} and the constant ℓ^{h'}.
+where Sha_odd(e, ν) is the module of locally constant (O/ℓ^ν)(−e)-valued cocycles unramified outside ℓ. They vanish on the inertia groups above ℓ for e = 0 and on the kernels of cyc in the decomposition groups above ℓ for e > 0. The condition z(g^c) = −z(g) for all g ∈ G is required only for e > 0. Then Z has triangle cost b for the doubled families τ_±, φ_±, the set {j : ty_j = e} and the constant ℓ^{h'}.
 
 **Key external result ([Theorem 4.1.A25](../../../../../../long_paper.md#a-exists_length_shaOdd_le); Mazur–Wiles, Greither, Kolyvagin–Rubin).** Let E be a CM field contained in ℚ(ζ_N) and t₀ ≥ 1. There is an integer 1 ≤ X ≤ 2^{4(N+t₀+3)^{27}}·h_E with the following property: for every ℓ, every 0 ≤ e < t₀, every n and every ℓ-adic discrete valuation ring O with finite residue rings containing a primitive root of unity of order the exponent of (ℤ/N)^×, the odd part of the twisted Tate–Shafarevich module of E in (O/ℓ^n)(−e) has length at most v_O(X).
 
@@ -183,7 +187,7 @@ Let δ = (δ_k)_{k∈K'}, K' = (Q ⊔ G₀) × {±}, be the doubling of z. It ha
 (1b) If a set Σ' of places contains both the underlying place of k and its conjugate, then δ_k lies in the inertia above Σ' ([Lemma 4.1.2.1.1.1.A16](../../../../../../long_paper.md#a-idOrConjInv_mem_inertiaAbove)). In particular δ_{P,±} lies in the inertia above Q ∪ Q̄. Likewise δ_{v,±} lies in the inertia above G₀, which is closed under conjugation ([Lemma 4.1.3.2.A19](../../../../../../long_paper.md#a-star_mem_placesAboveG) and [Theorem 4.1.2.1.A9](../../../../../../long_paper.md#a-star_mem_placesDividing)).
 
 *Step 2: the coefficient ring.* Each of the following conditions holds for all sufficiently large O, and there are finitely many of them. Fix a coefficient ring O satisfying all of them.
-(O1) The conclusion of [Claim 4.1.3.2a](#l-5-1-3-2a) holds for the row R_π, the labelled columns (u_x)_{x∈Y} and π.
+(O1) The conclusion of [Claim 4.1.3.2a](#l-5-1-3-2a) holds for the row R_π, the labelled columns (u_x)_{x∈Y} and π. Here Y is finite by (H3), the columns have common jumps by (H4), and V has ranks r' and r' + t.
 (O2) Every u_x (x ∈ Y), which is continuous, has a lattice over O ([Theorem 4.1.3.A20](../../../../../../long_paper.md#a-eventually_exists_isLatticeIn)).
 (O3) O contains a primitive root of unity of order the exponent of (ℤ/N)^× ([Theorem 4.1.2.1.2.A1](../../../../../../long_paper.md#a-CoeffRing-eventually_primitiveRoot)).
 (O4) All coefficients of all ε_j lie in O. These are finitely many elements of ℤ̄_ℓ ([Theorem 4.1.1.A1](../../../../../../long_paper.md#a-CoeffRing-eventually_mem)).
@@ -225,7 +229,7 @@ We claim that (o_k·(X − 1))(u'_x(δ_k)) = 0 for all k ∈ K' and all x ∈ Y.
 Case k = (P, ±). Write U = u_x(δ_k). By (1b) and (H4), (U − ψ(δ_k))(U − 1) = 0. Since ψ(δ_k) = ψ(σ_P) ([Theorem 4.1.3.2.A4](../../../../../../long_paper.md#a-IsFromU1-apply_idOrConjInv)), we get (ψ(σ_P) − X)(X − 1) evaluated at U, which equals −(U − ψ(δ_k))(U − 1) = 0.
 
 Case k = (v, ±). By (1b), δ_k ∈ I_A for a place A of Ω over some v' ∈ {v, v̄} ⊆ G₀. The place v' lies above some g_i and not above ℓ, so g_i ≠ ℓ and ℓ is a unit at A ([Theorem 4.1.1.A14](../../../../../../long_paper.md#a-IsPlaceOver-valuation_natCast_eq_one_iff)).
-- By [Lemma 4.1.1.A23](../../../../../../long_paper.md#a-exists_inertia_eigenvalues) (applied to the apt labels, v', A, t and s = δ_k) there is a multiset μ of size r' + t. Each y ∈ μ satisfies y^{g_i^d − 1} = 1 for some 1 ≤ d ≤ r_D. Moreover P_μ = ∏_{y∈μ}(X − y) kills u_x(δ_k), because u_x is a labelled column with labels c̃_i·(X − 1)^t.
+- By [Proposition 4.1.1.A23](../../../../../../long_paper.md#a-exists_inertia_eigenvalues) (applied to the apt labels, v', A, t and s = δ_k) there is a multiset μ of size r' + t. Each y ∈ μ satisfies y^{g_i^d − 1} = 1 for some 1 ≤ d ≤ r_D. Moreover P_μ = ∏_{y∈μ}(X − y) kills u_x(δ_k), because u_x is a labelled column with labels c̃_i·(X − 1)^t.
 - Since 1 ≤ d ≤ r_D ≤ r_D t_D, [Lemma 4.1.3.2.A14](../../../../../../long_paper.md#a-g_pow_sub_one_dvd_chosenGroupOrder) gives g_i^d − 1 | Mk, so y^{Mk} = 1 for every root y of P_μ.
 - Since v' ∈ Λ_g, the local conditions say u_x is of finite type at A. By [Theorem 4.1.1.A6](../../../../../../long_paper.md#a-IsFiniteTypeAt-aeval_eq_zero_of_roots) the polynomial X^{Mk} − 1 = o_k·(X − 1) kills u_x(δ_k).
 
@@ -257,7 +261,7 @@ and ν_O(length Sel_π^γ) ≤ (10fr' + 1)cr_ℓ by the short Selmer condition.
 
 (7b) Triangle cost. Put b_e = L_ν(χ^e; u') + v_O(X).
 - Since Z ⊆ 𝒪(u', χ^e; ℓ^ν), [Theorem 4.1.3.2.A18](../../../../../../long_paper.md#a-relLength_mono) gives ℓ(Z | Obey(Crys O(−e))) ≤ L_ν(χ^e; u').
-- E ⊆ ℚ(ζ_N) ([Lemma 4.1.3.2.A2](../../../../../../long_paper.md#a-Data-algebraMap_mem_cycloField)), O satisfies (O3), and e < t ≤ t_D. So [Theorem 4.1.A25](../../../../../../long_paper.md#a-exists_length_shaOdd_le) gives length Sha_odd(e, ν) ≤ v_O(X).
+- E ⊆ ℚ(ζ_N) ([Lemma 4.1.3.2.A2](../../../../../../long_paper.md#a-Data-algebraMap_mem_cycloField)), O satisfies (O3), and e < t ≤ t_D. So [Theorem 4.1.A25](../../../../../../long_paper.md#a-exists_length_shaOdd_le) gives length Sha_odd(e, ν) ≤ v_O(X) for the module defined in [Claim 4.1.3.2b](#l-5-1-3-2b), including at e = 0.
 - By (7a) and [Claim 4.1.3.2b](#l-5-1-3-2b) with separation exponent h₂h, Z has triangle cost b_e for τ_±, φ_±, {j : ty_j = e} and C = ℓ^{h₂h}. For e = 0 this set is empty, since ty takes values ≥ 1.
 
 (7c) Detection. Let c ∈ Z vanish on s'. Then c vanishes at every τ_{j,±}, so by (7a) and [Lemma 4.1.3.2.A10](../../../../../../long_paper.md#a-IsNewPlaces-mem_selmerModule_of_tame_eq_zero) for (w, τ, φ) at level ν, c ∈ Sel(O(−e), Λ_ℓ, ∅; O/ℓ^ν). It vanishes on s, so c = 0 by the detection condition of the prime triangle. That condition holds for every exponent e ∈ ℕ; we use it only for e < t.
@@ -311,6 +315,119 @@ Both factors are integral, so the truncation of v_ℓ at 0 plays no role. ∎
 (2) The jump assignments J_x of the rows R_x may depend on x. Only the row R_π enters through its jumps, in [Claim 4.1.3.2a](#l-5-1-3-2a). The other rows enter only through their lattices, their big image and their short Selmer data.
 
 (3) The strict inequality b₀ < v_O(p₀) needed in Ribet's lemma is not an extra hypothesis. It is the same budget as the final bound, read against m₀ > r_Dβ_ℓ.
+
+**6. Proof of [Claim 4.1.3.2a](#l-5-1-3-2a)**
+
+Let c, R, (R'_x)_{x∈Y} and π be as in [Claim 4.1.3.2a](#l-5-1-3-2a). Write J for the jump assignment of R, J' for the common jumps of the R'_x and S for their level. The value of S plays no role, but it must be the same for all x. The blocks are indexed by i ∈ {row, 0, …, t − 1}. The row block is ρ_row = T, of rank r'. The block e is the character ρ_e = χ^e = cyc^{−e}, that is O(−e), of rank 1. Recall that L_M(ρ; u) = ℓ(𝒪(u, ρ; ℓ^M) | Obey(Crys ρ)) (§1.4).
+
+*Local notions.* For v ∈ Λ_ℓ let A_v be the chosen place of Ω over v and Γ_v = D_{A_v}. A lattice of Γ_v is a finite free O-module with an O-linear action of Γ_v. As in the two sections cited in (I1) and (I2) below, we use:
+- the crystalline cocycles Z_f(L) and the Tate dual L^∨(1) of a lattice L;
+- the Hodge–Tate jumps of L at an embedding γ : O → ℚ̄_ℓ, read at the complex embedding σ_γ of E attached to γ;
+- local classes 𝒬 = (F, K, U), made of a local condition F, inertia data K and a jump window U;
+- for a local class 𝒬, the module L^∨(1)^{⊥𝒬} of cocycles of L^∨(1) that are cup-orthogonal to 𝒬.
+
+The *local defect* of L for 𝒬 is def_𝒬(L) = length(Z_f(L^∨(1)) / (Z_f(L^∨(1)) ∩ L^∨(1)^{⊥𝒬})). The inertia datum K(s) is a *tame type with parameters (r₀, N')* if it contains X^M − 1, where M = lcm(ℓ^i − 1 : 1 ≤ i ≤ r₀), and the image of some monic q ∈ ℤ_ℓ[X] of degree ≤ N'.
+
+**Inputs.** Besides [Theorem 4.1.2.A8](../../../../../../long_paper.md#a-CoeffRing-normLength_mono), [Theorem 4.1.3.2.A1](../../../../../../long_paper.md#a-CoeffRing-normLength_natCast_mul) and [Proposition 4.1.1.A23](../../../../../../long_paper.md#a-exists_inertia_eigenvalues), the proof uses seven facts.
+- (I1) *Local crystalline bound* (proved in the section on a local crystalline bound for cocycles obeying a family). Let G be a group, Γ a topological group with an open embedding into G_ℓ = Gal(ℚ̄_ℓ/ℚ_ℓ), and η : Γ → G a homomorphism. Let u_x : G → M_n(O) (x ∈ Y, Y finite) and ρ : G → M_d(O) be multiplicative. Let 𝒬 be a local class containing every O^n[u_x∘η] and L = O^d[ρ∘η]. Then for every m, ℓ(𝒪(u, ρ; ℓ^m) | C^f) ≤ def_𝒬(L). Here C^f is the set of maps c : G → (O/ℓ^m)^d such that c∘η obeys every relation of Z_f(L), i.e. every finitely supported θ : Γ → M_d(O) with Σ_γ θ(γ)z(γ) = 0 for all z ∈ Z_f(L). Lean: `relLength_obeyingCocycles_le`.
+- (I2) *Local loss at one place above ℓ* (proved in the section on the local loss at one place above ℓ). Let v ∈ Λ_ℓ and let (r₀, t₀, J₀) be a row type: 1 ≤ r₀ ≤ r_D, t₀ ≤ t_D, and J₀ consists of row jumps. Then for all sufficiently large O the following holds. Let L_row and L_e (0 ≤ e < t₀) be lattices of Γ_v, and 𝒬 = (F, K, U) a local class such that:
+  (a) either ℓ = g_k for some k and K(s) is a tame type with parameters (r_D, (r_D + t_D)r_D) for every s ∈ Γ_v whose image in G_ℓ lies in inertia, or 𝒬 is the crystalline class (F imposes crystallinity and K is empty);
+  (b) for every γ and every a ∈ U(γ), some member of the family has a nonzero jump a at γ;
+  (c) at every γ, L_row has the jumps J₀(σ_γ), and L_e has the single jump e;
+  (d) rank L_row = r₀.
+  Then every member L_i that lies in 𝒬 satisfies ν_O(def_𝒬(L_i)) ≤ [E_v:ℚ_ℓ]·rank(L_i)·loss_ℓ/x_i, where x_row = 1 and x_e = t_D. Lean: `block_defect_le_at_place`.
+- (I3) *Lattices of columns lie in the local class* ([Lemma 4.1.3.2.A20](../../../../../../long_paper.md#a-inClass_of_isLatticeIn)). Fix v ∈ Λ_ℓ. Let 𝓡 be the set of labelled columns with jumps J', labels c̃_i·(X − 1)^t and level S. Define 𝒬_v = (F_v, K_v, U_v) as follows. U_v(γ) is the set of members of J'(σ_γ). If v ∉ Λ_g, F_v is the crystalline condition and K_v is empty. If v ∈ Λ_g, F_v is potential crystallinity, and K_v(s) is the set of Q ∈ O[X] such that, for every R'' ∈ 𝓡, some polynomial killing s on R'' at A_v has all its roots among the roots of Q. Then a lattice over O of any column restricted to Γ_v has, at every γ, the jumps of the column at σ_γ. If the column lies in 𝓡, the restricted lattice lies in 𝒬_v.
+- (I4) *Closure under injections.* If a lattice of Γ_v has jointly injective Γ_v-equivariant O-linear maps into finitely many members of a local class, it lies in that class. Potential crystallinity, the jump window and the killing of inertia by K all pass to such subobjects. Lean: `Lift.InClass.of_jointly_injective`.
+- (I5) *Jumps under injections.* If a potentially crystalline lattice L has jointly injective equivariant maps into potentially crystalline lattices M_a, then every jump of L at γ is a jump of some M_a at γ. Indeed L[1/ℓ] embeds into ⊕_a M_a[1/ℓ], and the Hodge–Tate decomposition is compatible with equivariant injections. Lean: `exists_jump_of_jointly_injective`.
+- (I6) *Jumps of the cyclotomic blocks.* Γ_v acts on O(−e) through cyc^{−e} read on G_ℓ ([Lemma 4.1.3.2.A21](../../../../../../long_paper.md#a-tateTwist_smul)), and a lattice on which Γ_v acts through cyc^{−e} has the single jump e at every γ. Lean: `hasJumps_of_cyclotomicGp_zpow`.
+- (I7) *Completion groups.* Through the chosen embedding e_v : Ω → ℚ̄_ℓ inducing A_v (Lean `localChart`, built from the library result `exists_inducesPlace`), Γ_v is a completion group at v: it embeds as an open subgroup of G_ℓ, of index [E_v:ℚ_ℓ]. This index is the number of complex embeddings of E inducing v ([Lemma 4.1.3.2.3.A3](../../../../../../long_paper.md#a-IsCompletionGroup-index_eq_card_range)), and these sets of embeddings are disjoint for distinct v ([Lemma 4.1.3.2.A22](../../../../../../long_paper.md#a-sum_complexEmbOf_le)).
+
+**Step 0 (the coefficient ring).** R is a row, so 1 ≤ r' ≤ r_D, t ≤ t_D and J consists of row jumps (§1.6). Apply (I2) at each v ∈ Λ_ℓ with the row type (r', t, J). Since Λ_ℓ is finite, the finitely many conditions "O sufficiently large" hold simultaneously; this is the condition on O in [Claim 4.1.3.2a](#l-5-1-3-2a). Fix such an O, and T, T₀, (u_x) and moduli (M_i) as in [Claim 4.1.3.2a](#l-5-1-3-2a).
+
+**Step 1 (localising the crystalline relations).** For v ∈ Λ_ℓ and a block i, let L_{v,i} = O^{rank_i}[ρ_i|Γ_v]. By definition, Crys(ρ_i) is the union over v ∈ Λ_ℓ of the relations of Z_f(L_{v,i}), viewed as relations supported on Γ_v ⊆ G. Hence
+ Obey(Crys ρ_i) = ⋂_{v∈Λ_ℓ} C_{v,i},
+where C_{v,i} is the set of c whose restriction to Γ_v obeys every relation of Z_f(L_{v,i}). Relative length is subadditive over finite intersections: ℓ(S' | ⋂_v T_v) ≤ Σ_v ℓ(S' | T_v), because S'/(S' ∩ ⋂_v T_v) injects into ∏_v S'/(S' ∩ T_v). Applying ν_O, which is monotone and additive (Theorems [4.1.2.A8](../../../../../../long_paper.md#a-CoeffRing-normLength_mono) and [4.1.3.2.A1](../../../../../../long_paper.md#a-CoeffRing-normLength_natCast_mul)), gives
+ (6.1) ν_O(L_{M_i}(ρ_i; u)) ≤ Σ_{v∈Λ_ℓ} ν_O(ℓ(𝒪(u, ρ_i; ℓ^{M_i}) | C_{v,i})).
+
+**Step 2 (the blocks).** Through the fixed reindexing, O^n = O^{r'} ⊕ O ⊕ … ⊕ O, and by hypothesis u_π(g) acts on the i-th summand by ρ_i(g). Hence, for each v:
+- the inclusion ι_i : L_{v,i} → O^n[u_π|Γ_v] of the i-th summand is Γ_v-equivariant and injective;
+- the projections p_i : O^n[u_π|Γ_v] → L_{v,i} are Γ_v-equivariant and jointly injective.
+
+**Step 3 (one class for all lattices).** Fix v ∈ Λ_ℓ. Every R'_x lies in 𝓡, since the R'_x share their jumps, labels and level. So by (I3) every u_x|Γ_v lies in 𝒬_v. The class 𝒬_v does not depend on x; this is where the common jumps and level are used. By (I4), applied to the single map ι_i, every L_{v,i} lies in 𝒬_v.
+
+**Step 4 (from obeying cocycles to the local defect).** Apply (I1) with G = Gal(Ω/E), Γ = Γ_v, η the inclusion, the family u, ρ = ρ_i, 𝒬 = 𝒬_v and m = M_i. Step 3 gives its hypotheses, and its C^f is C_{v,i}. Hence
+ (6.2) ℓ(𝒪(u, ρ_i; ℓ^{M_i}) | C_{v,i}) ≤ def_{𝒬_v}(L_{v,i}).
+
+**Step 5 (hypotheses of (I2) at v).** We check (a)–(d) for the family (L_{v,i}) and the class 𝒬_v.
+
+(a) If v ∉ Λ_g, then 𝒬_v is the crystalline class. Otherwise v lies above some g_k. As v also lies above ℓ, and the residue field of v has a single characteristic, ℓ = g_k. Let s ∈ Γ_v have image in inertia; then s ∈ I_{A_v}. [Proposition 4.1.1.A23](../../../../../../long_paper.md#a-exists_inertia_eigenvalues), applied to the apt labels c, v, A_v, t and s, gives a multiset μ with #μ = r' + t ≤ r_D + t_D. Each y ∈ μ satisfies y^{ℓ^d − 1} = 1 for some 1 ≤ d ≤ r_D. By part (iv) of [Proposition 4.1.1.A23](../../../../../../long_paper.md#a-exists_inertia_eigenvalues), P_μ = ∏_{y∈μ}(X − y) kills s on every R'' ∈ 𝓡 at A_v. So K_v(s) contains every Q ∈ O[X] that vanishes on μ. Two such Q show that K_v(s) is a tame type with parameters (r_D, (r_D + t_D)r_D):
+- X^M − 1, M = lcm(ℓ^i − 1 : 1 ≤ i ≤ r_D). Indeed each y ∈ μ has y^{ℓ^d − 1} = 1 with d ≤ r_D, and ℓ^d − 1 divides M.
+- q = ∏_{y∈μ} m_y, where m_y is the minimal polynomial of y over ℚ_ℓ. Each y is a root of unity of order dividing ℓ^d − 1, hence prime to ℓ. So y lies in the unramified extension of ℚ_ℓ of degree d, and m_y ∈ ℤ_ℓ[X] is monic of degree ≤ d ≤ r_D. Thus q ∈ ℤ_ℓ[X] is monic of degree ≤ #μ·r_D ≤ (r_D + t_D)r_D, and its image vanishes on μ.
+
+(b) Let a ∈ U_v(γ). Then a is a member of J'(σ_γ), so by (I3) it is a jump of u_π|Γ_v at γ. The lattice u_π|Γ_v and the L_{v,i} are potentially crystalline (Step 3). By (I5), applied to the jointly injective projections p_i of Step 2, a is a jump of some L_{v,i}. Only the family as a whole must carry the jump. This matters for the block χ⁰, whose only jump is 0.
+
+(c) By hypothesis T and T₀ agree on Γ_v, so L_{v,row} = O^{r'}[T₀|Γ_v]. T₀ is a lattice of the row R, which is a column with jumps J. So by (I3) L_{v,row} has the jumps J(σ_γ) at every γ. By (I6), the block L_{v,e}, on which Γ_v acts through χ^e = cyc^{−e}, has the single jump e.
+
+(d) rank L_{v,row} = r'.
+
+**Step 6 (the local bound).** By Step 0, (I2) applies at v with the class 𝒬_v. By Step 3, every L_{v,i} lies in 𝒬_v. Hence
+ ν_O(def_{𝒬_v}(L_{v,row})) ≤ [E_v:ℚ_ℓ]·r'·loss_ℓ and ν_O(def_{𝒬_v}(L_{v,e})) ≤ [E_v:ℚ_ℓ]·loss_ℓ/t_D.
+
+**Step 7 (summation).** By (6.1), (6.2), [Theorem 4.1.2.A8](../../../../../../long_paper.md#a-CoeffRing-normLength_mono) and Step 6,
+ Σ_i ν_O(L_{M_i}(ρ_i; u)) ≤ Σ_{v∈Λ_ℓ} [E_v:ℚ_ℓ]·(r' + t/t_D)·loss_ℓ.
+We bound the two factors.
+- Blocks. t_D = 5r_D is positive, and t ≤ t_D ≤ r'·t_D because r' ≥ 1. So t/t_D ≤ r', and r' + t/t_D ≤ 2r'.
+- Places. By (I7), Σ_{v∈Λ_ℓ} [E_v:ℚ_ℓ] is at most the number of all complex embeddings of E, which is [E:ℚ] = 2f because E is a CM field, hence totally complex.
+
+Since loss_ℓ ≥ 0, the total is at most 2r'·2f·loss_ℓ = 4r'f·loss_ℓ. ∎
+
+*Lean:* `sum_blockLoss_le` (units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/Proof.lean). The steps above follow its proof.
+
+**7. Proof of [Claim 4.1.3.2b](#l-5-1-3-2b)**
+
+Let the prime triangle, O, e < t, Z and b be as in [Claim 4.1.3.2b](#l-5-1-3-2b), and put C = ℓ^{h'}. Write ρ = χ^e for the action on O(−e), so ρ(g) = χ(g)^e, and d(g) = χ(g)^e − 1. For a function z on G put z^c(g) = z(g^c). Let I = {j : ty_j = e}. Elements of Z lie in a Selmer module, so they are locally constant cocycles for ρ with values in O/ℓ^ν. We use 𝓛_e, Ev(O, S, e), Sha_odd(e, ν) and the conditions (cutting) and (coboundary control) of §1.8.
+
+**Inputs.** Besides §1.1, §1.2 and [Lemma 4.1.3.2.A9](../../../../../../long_paper.md#a-IsNewPlaces-cycInv_withConjInv), [Lemma 4.1.3.2.A10](../../../../../../long_paper.md#a-IsNewPlaces-mem_selmerModule_of_tame_eq_zero), [Theorem 4.1.3.2.A18](../../../../../../long_paper.md#a-relLength_mono) and [Theorem 4.1.2.1.A9](../../../../../../long_paper.md#a-star_mem_placesDividing), the proof uses three facts.
+- (T1) *Crystalline cocycles of cyclotomic characters.* Let Γ be a topological group with an open embedding into G_ℓ, acting on a lattice L through cyc^{−a} with a ≥ 0. Then every z ∈ Z_f(L) vanishes at every s with cyc(s)^{−a} = 1, provided s maps into inertia when a = 0. For a ≥ 1, H¹_f of the character cyc^{−a} vanishes by the Bloch–Kato dimension formula dim H¹_f = dim H⁰ + dim D_dR/Fil⁰, both terms being 0. So z(g) = (cyc(g)^{−a} − 1)y for some y ∈ L[1/ℓ]. For a = 0, crystalline cocycles of the trivial character are unramified. Lean: `crysCocycles.apply_eq_zero_of_cyclotomicGp`.
+- (T2) *Relative length through a map.* Let f : M → M' be O-linear and S₁, T₁ ⊆ M, S₂, T₂ ⊆ M' submodules. If f(S₁) ⊆ S₂, and every x ∈ S₁ with f(x) ∈ T₂ lies in T₁, then ℓ(S₁ | T₁) ≤ ℓ(S₂ | T₂). Indeed the map S₁ → S₂/(S₂ ∩ T₂) induced by f has kernel inside S₁ ∩ T₁. So S₁/(S₁ ∩ T₁) is a quotient of a submodule of S₂/(S₂ ∩ T₂). Lean: `relLength_le_of_inj`.
+- (T3) *Places of Ω above ℓ.* Every place A of Ω above ℓ lies over some v ∈ Λ_ℓ. Two places of Ω over v are conjugate: A_v = xA for some x ∈ G. Moreover D_{xA} = xD_Ax⁻¹ and I_{xA} = xI_Ax⁻¹. Lean: `exists_isPlaceOver_of_val_ne_one`, `IsPlaceOver.exists_smul`, `conj_mem_decompGroup_smul`.
+
+**Step 0 (the two copies).** For a cocycle z we have z(1) = 0, hence z(g⁻¹) = −ρ(g⁻¹)z(g). Let g be τ_i or φ_i. By [Lemma 4.1.3.2.A9](../../../../../../long_paper.md#a-IsNewPlaces-cycInv_withConjInv), χ(g^{−c})^e ≡ 1 mod ℓ^ν, so ρ(g^{−c}) acts as 1 on O/ℓ^ν. Hence z(g_−) = z((g^c)⁻¹) = −z(g^c), and
+ (★) z(g_+) − z(g_−) = z(g) + z(g^c) = (z + z^c)(g).
+
+**Step 1 (even parts).** Let e ≠ 0 and let S be a set of finite places. Let z ∈ Sel(O(−e), Λ_ℓ ∪ S ∪ S̄, ∅; O/ℓ^ν) vanish on 𝓛_e. We claim z + z^c ∈ Ev(O, S, e).
+- z^c is a cocycle for ρ. Since cyc(g^c) = cyc(g) (§1.2), z^c(gh) = z(g^c h^c) = z(g^c) + ρ(g^c)z(h^c) = z^c(g) + ρ(g)z^c(h). It is locally constant, since g ↦ g^c is continuous.
+- z^c is unramified outside Λ_ℓ ∪ S ∪ S̄. Let g ∈ I_A with A over v ∉ Λ_ℓ ∪ S ∪ S̄. Then g^c ∈ cI_Ac = I_{cA}, and cA lies over v̄ (§1.1). By [Theorem 4.1.2.1.A9](../../../../../../long_paper.md#a-star_mem_placesDividing), v̄ is again outside Λ_ℓ ∪ S ∪ S̄. So z^c(g) = z(g^c) = 0.
+- z + z^c is even, since (g^c)^c = g.
+- z + z^c vanishes on 𝓛_1 = 𝓛_e. Let g ∈ D_A with A over ℓ and cyc(g) = 1. Then g^c ∈ D_{cA}, cA lies over ℓ ([Theorem 4.1.2.1.A9](../../../../../../long_paper.md#a-star_mem_placesDividing)), and cyc(g^c) = 1. So z(g) = z(g^c) = 0.
+
+**Step 2 (the vanishing set).** We take L = 𝓛_e as the subset in the definition of triangle cost.
+
+**Step 3 (ordered ties).** Let j ∈ I, so e = ty_j ≥ 1. Let z ∈ Z vanish on 𝓛_e, with z(τ_{i,+}) = z(τ_{i,−}) for i < j, and z(φ_{i,+}) = z(φ_{i,−}) for i < j with i ∈ I. By Step 1 with S = w(J), y = z + z^c lies in Ev(O, w(J), ty_j). By (★), y(τ_i) = 0 for all i < j, and y(φ_i) = 0 for all i < j with ty_i = ty_j. The cutting condition gives ℓ^{h'}·y(τ_j) = 0. By (★) again, C·z(τ_{j,+}) = C·z(τ_{j,−}). This is condition (1).
+
+**Step 4 (the crystalline part).** We claim that every z ∈ Z obeying Crys O(−e) vanishes on 𝓛_e. Let g ∈ 𝓛_e, with A a place of Ω above ℓ such that g ∈ I_A if e = 0, and g ∈ D_A with cyc(g) = 1 if e ≠ 0. By (T3), A lies over some v ∈ Λ_ℓ, and A_v = xA for some x ∈ G. Put s = xgx⁻¹. Then s ∈ D_{A_v}, s ∈ I_{A_v} when e = 0, and cyc(s) = cyc(g). Hence ρ(s) = 1: for e ≠ 0 because cyc(s) = 1, and trivially for e = 0. By (T1), applied to O(−e) on D_{A_v} with a = e, every crystalline cocycle of O(−e) on D_{A_v} vanishes at s. So the relation supported at s with value 1 belongs to Crys O(−e), and z(s) = 0. Now evaluate z at gx⁻¹ = x⁻¹s in two ways:
+ z(x⁻¹) + ρ(x⁻¹)z(s) = z(x⁻¹s) = z(gx⁻¹) = z(g) + ρ(g)z(x⁻¹).
+Since z(s) = 0 and ρ(g) = 1, this gives z(g) = 0.
+
+Thus Z ∩ Obey(Crys O(−e)) is contained in the module of functions vanishing on 𝓛_e. By [Theorem 4.1.3.2.A18](../../../../../../long_paper.md#a-relLength_mono),
+ (7.1) ℓ(Z | {vanishing on 𝓛_e}) ≤ ℓ(Z | Obey(Crys O(−e))).
+
+**Step 5 (the torsion part).** Let S' ⊆ Z be as in condition (2): its elements vanish on 𝓛_e and at every τ_{j,±}, and satisfy c(φ_{j,+}) = c(φ_{j,−}) for j ∈ I. By [Lemma 4.1.3.2.A10](../../../../../../long_paper.md#a-IsNewPlaces-mem_selmerModule_of_tame_eq_zero), with Λ_ℓ in the role of S (ρ = χ^e is trivial where cyc is), S' ⊆ Sel(O(−e), Λ_ℓ, ∅; O/ℓ^ν). We show
+ (7.2) ℓ(S' | C-torsion) ≤ length Sha_odd(e, ν).
+
+Case e = 0. Sha_odd(0, ν) has no parity condition, so S' ⊆ Sha_odd(0, ν). By [Theorem 4.1.3.2.A18](../../../../../../long_paper.md#a-relLength_mono), ℓ(S' | C-torsion) ≤ ℓ(Sha_odd(0, ν) | 0) = length Sha_odd(0, ν).
+
+Case e ≠ 0. Let f(z) = z^c − z.
+- (i) f(S') ⊆ Sha_odd(e, ν). Let z ∈ S'. Step 1 with S = ∅ gives z + z^c ∈ Ev(O, ∅, e). So z + z^c lies in Sel(O(−e), Λ_ℓ, ∅; O/ℓ^ν) and vanishes on 𝓛_1 = 𝓛_e. So does z, hence so do z^c = (z + z^c) − z and f(z). Finally f(z) is odd: f(z)^c = z − z^c = −f(z).
+- (ii) If f(z) = 0, then Cz = 0. Indeed z^c = z, so 2z = z + z^c ∈ Ev(O, ∅, e). For j ∈ I, (★) and the hypothesis on S' give 2z(φ_j) = z(φ_{j,+}) − z(φ_{j,−}) = 0. Since 0 < e < t, coboundary control gives d(a)·2z(g) = d(g)·2z(a) for all g. So y = 2d(a)z, which lies in S' ⊆ Z, satisfies y(g) = d(g)·m with m = 2z(a). The hypothesis on Z gives d(a)·y = 0, i.e. 2d(a)²z = 0. Coboundary control also gives ℓ^{h'} = 4d(a)²q with q ∈ O. Hence Cz = 2q·(2d(a)²z) = 0.
+
+By (T2), applied to f with S₁ = S', T₁ the C-torsion, S₂ = Sha_odd(e, ν) and T₂ = 0, we get ℓ(S' | C-torsion) ≤ ℓ(Sha_odd(e, ν) | 0) = length Sha_odd(e, ν).
+
+**Step 6 (conclusion).** By (7.1), (7.2) and the hypothesis on b,
+ ℓ(Z | {vanishing on 𝓛_e}) + ℓ(S' | C-torsion) ≤ ℓ(Z | Obey(Crys O(−e))) + length Sha_odd(e, ν) ≤ b.
+This is condition (2), and Step 3 is condition (1). So Z has triangle cost b for τ_±, φ_±, I and C = ℓ^{h'}, with witness 𝓛_e. ∎
+
+*Lean:* `hasTriangleCost_tateTwist` (units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/Proof.lean). Step 1 is `add_conjGal_mem_evenClasses` in the same file. The steps above follow these proofs.
 
 *Sub-results:* [Theorem 4.1.3.2.1](4.1.3.2.1_ribets-lemma-first-order-congruent-blocks/paper.md), [Theorem 4.1.3.2.2](4.1.3.2.2_local-crystalline-bound-cocycles-obeying-family/paper.md), [Theorem 4.1.3.2.3](4.1.3.2.3_local-loss-one-place-above-l/paper.md).
 

@@ -1,10 +1,10 @@
-<!-- Theorem 4.1.3 (§4.1.3): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../long_paper.md -->
+<!-- Theorem 4.1.3 (§4.1.3): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../long_paper.md -->
 
 <a id="u-U0-5-1-3"></a>
 
 #### 4.1.3. Ribet's method: the ℓ-adic denominator of a space of lifts
 
-**What this section proves.** Let Z be a space of forms on a descent pair O spanned by lifts. A lift here is an eigenform in the image of an apt label projection that lifts a Hecke system whose row R has, after twisting by ψ, a short Selmer module modulo ℓ^M. We show that Z has small ι-adic denominator. Let y_1,…,y_d (d = dim Z) be forms integral at every embedding, and let y′_1,…,y′_d be ι-integral forms that are *tested*, i.e. orthogonal to the false lifts outside Z. Then the determinant det⟨y_a, pr_Z y′_b⟩ has valuation at least −d·r·β_ℓ.
+**What this section proves.** Let Z be a space of forms on a descent pair O spanned by lifts. A lift here is an eigenform in the image of an apt label projection that lifts a Hecke system whose row R for a descent pair V over E of the same ranks as O has, after twisting by ψ, a short Selmer module modulo ℓ^M. We show that Z has small ι-adic denominator. Let y_1,…,y_d (d = dim Z) be forms integral at every embedding, and let y′_1,…,y′_d be ι-integral forms that are *tested*, i.e. orthogonal to the false lifts outside Z. Then the determinant det⟨y_a, pr_Z y′_b⟩ has valuation at least −d·r·β_ℓ.
 
 **Idea.** This is Ribet's method. For each lift p in the spanning set we build a Hecke operator G_p (Steps 2–8) with three properties:
 - G_p acts by a scalar on every lift;
@@ -45,7 +45,7 @@ Given e₀ and Z, a form y′ is *tested* if it is orthogonal to im e₀ ∩ ker
 **Theorem 4.1.3.** Let D, ℓ, ι, ϑ, ψ, Q be as above with (Q, ψ) an auxiliary twist for S_ℓ with constant cr_ℓ. Let O be a descent pair of ranks r < n, let e₀ be an element of the group algebra at the chosen places, and let Z be a space of forms on O. Put M = ⌊r_D β⌋ + 1. Let A be the set of y ∈ Z such that:
 - (a) y ∈ im e_c for a tuple c apt for (O, ϑ) with im e_c ⊆ im e₀;
 - (b) y lifts a Hecke system z;
-- (c) there are a descent pair V with μ_O = μ_V·ϑ and a row R for (V, z) serving all twists, such that for some γ ∈ G_E and a scalar s the twisted Selmer module of ψR with modulus Q modulo ℓ^M is short.
+- (c) there are a descent pair V over E of the same ranks as O with μ_O = μ_V·ϑ and a row R for (V, z) serving all twists, such that for some γ ∈ G_E and a scalar s the twisted Selmer module of ψR with modulus Q modulo ℓ^M is short.
 
 If Z is spanned by A, then for d = dim Z, all forms y_1,…,y_d integral at every embedding and all ι-integral tested forms y′_1,…,y′_d,
 
@@ -123,7 +123,7 @@ Let 𝓧 be the set of isotypic components containing a nonzero vector of A, and
 
 **Step 3. The rows of the lifts and the scalar inertia element**
 
-*Rows.* For each x ∈ 𝓧 choose a nonzero v_x ∈ A in x, with v_{x₀} = p. By (b) and (c), v_x lifts a Hecke system z_x, and there are a descent pair V_x with μ_O = μ_{V_x}·ϑ, a row R_x for (V_x, z_x) serving all twists, and Selmer data (γ_x, s_x) for which the Selmer module of ψR_x with modulus Q modulo ℓ^M is short.
+*Rows.* For each x ∈ 𝓧 choose a nonzero v_x ∈ A in x, with v_{x₀} = p. By (b) and (c), v_x lifts a Hecke system z_x, and there are a descent pair V_x over E of the same ranks as O with μ_O = μ_{V_x}·ϑ, a row R_x for (V_x, z_x) serving all twists, and Selmer data (γ_x, s_x) for which the Selmer module of ψR_x with modulus Q modulo ℓ^M is short.
 
 Apply the defining property of a row serving all twists to the twist ϑ and to the pair O, which has character μ_{V_x}·ϑ = μ_O. The eigenform v_x lifts z_x on O, has eigensystem x ([Theorem 4.1.3.A13](../../../../../long_paper.md#a-Isotypic-isEigenform)), and ρ_x is attached to x ([Theorem 4.1.3.A12](../../../../../long_paper.md#a-Isotypic-attached_galRep)). Hence
 
@@ -139,7 +139,7 @@ The conjugate v̄ divides the same rational prime g_i as v, so v and v̄ are bot
 
 **Step 4. The base level, the Ribet normaliser and the separating polynomial**
 
-*Base level.* Apply [Lemma 4.1.3.A24](../../../../../long_paper.md#a-exists_baseLevel) to c and Q; Q is auxiliary for S_ℓ by hypothesis. It gives a base level B with three properties:
+*Base level.* Apply [Proposition 4.1.3.A24](../../../../../long_paper.md#a-exists_baseLevel) to c and Q; Q is auxiliary for S_ℓ by hypothesis. It gives a base level B with three properties:
 - (B1) im e_c consists of base-level forms;
 - (B2) Mk·e_c maps ι-integral forms to integral forms;
 - (B3) at every finite auxiliary level whose places avoid S_ℓ, the normalised representation of every eigensystem is a labelled column with labels the twisted labels of c times (X − 1)^t, ramification in Q ∪ Q̄ and the conjugate closure of the auxiliary places, and satisfies (N_x − ψ)(N_x − 1) = 0 on inertia above Q ∪ Q̄.

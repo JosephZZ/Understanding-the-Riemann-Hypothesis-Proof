@@ -1,40 +1,91 @@
-# 2.3.4.1.3 Dimension of excess-free forms modulo p: the index of the two-block parahoric …
+# Theorem 2.3.4.1.3 · Dimension of excess-free forms modulo p: the index of the two-block parahoric …
 
-*Theorem 2.3.4.1.3* · `U0.3.3.3.1.3`
+*How is the dimension of excess-free forms mod p bounded?*
 
-**Question.** How is the dimension of excess-free forms mod p bounded?
+`U0.3.3.3.1.3` · Journal tier: **technical**
 
-**Statement.** Dimension of excess-free forms modulo p: the index of the two-block parahoric subgroup times the dimension of the excess-free forms over a field of characteristic p is at most (1+κ)μ^N, where μ is the number of degree-n monomials in k variables.
+**Statement:** Over a field of characteristic p, the space E of excess-free forms of degree n at level h for the pair (a, a+1) satisfies [GL_k(W):𝒫]·dim E ≤ (1+κ)μ^N, where 𝒫 is the two-block parahoric subgroup and μ = C(n+k−1, k−1) is the number of degree-n monomials in k variables.
 
-**Summary (core idea).** A Stepanov-type count with Frobenius bounds the dimension of the excess-free forms by the number of Levi cosets of the Iwahori subgroup times the volume of a slab cut down by an excess cone. The reason: for a nonzero family of forms F_u, a term of least weight among all Levi translates of ∑_u x^{γ(u)}F_u(x^m), with m a large power of q, has exponent (divided by m) obeying the Frobenius interlacing inequalities at every pair of indices except (a, a+1). Shifting this cone by a fixed vector of negative excess turns it into the interlacing cone, which fills exactly the fraction 1/#(full flags over the residue field) of any slab. Hence the parahoric index times the dimension is at most the volume of a slightly enlarged slab, which is at most (1+κ) times the N-th power of n^{k−1}/(k−1)! ≤ μ.
+**Why it is needed:** This step puts a limit on how many exceptions the proof has to account for. The parent applies the pairing lemma to the middle factor, associating each exceptional elementary divisor with an excess-free residue form in a linearly independent family. Without a bound on the size of that family, the parent could not limit the exceptional contribution to the index exponent to κm|X||I|.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): The Stepanov count with Frobenius [Theorem 2.3.4.1.3.1 · Dimension bound via a cone volume: over a field of characteristic p, the …](2.3.4.1.3.1_dimension-bound-via-cone-volume/) bounds the dimension by a cone-slice volume weighted by the Levi Iwahori index, and a controlled nonnegative translation moves the slice into the level-zero cone in a shifted slab. The Frobenius step map sends the interlacing cone onto the level-zero cone, so its slab fraction from [Claim 2.3.1a](../../../2.3.1_fourier-identity-level-prime/paper.md#l-3-3-1a) cancels the full-flag upper bound on the product of the Levi Iwahori and parahoric indices. A simplex-layer estimate for each letter and the size conditions [Definition 2.3.4.D1](../../../../../../../long_paper.md#d-HeckeSizes) bound the remaining slab volume by (1 + κ)μ^N.
 
-In the parent result, Theorem 3.3.4.1 (§3.3.4.1), the index of a Frobenius-twisted Hecke operator modulo p^m is controlled by two counts: deep forms and excess-free forms. The pairing lemma charges every failure of the middle matrix to an independent excess-free residue form. This section supplies the excess-free count. Inserted into the pairing-lemma inequality, after the rank μ^N is subtracted, at most κμ^N remains per coset-free block. That yields l ≤ κ|X||I| and hence the term κm|X||I| in the exponent bound l ≤ (z + κm + y)|X||I|. The previous section's approximate projector feeds the pairing lemma in the parent, and the next section treats the deep forms.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-Over a field of characteristic p, let E be the space of excess-free forms of degree n at level h for a consecutive pair (a, a+1). The space of all forms of degree n in each of the N letters has dimension μ^N, where μ = C(n+k−1, k−1). Theorem 3.3.4.1.3 states that [GL_k(W):𝒫]·dim E ≤ (1+κ)μ^N, where 𝒫 is the two-block parahoric subgroup. In other words, E fills at most the fraction (1+κ)/[GL_k(W):𝒫] of the ambient space. The proof turns this linear-algebra question into a volume computation. Two objects carry the computation. The excess cone C(h) consists of real exponent vectors whose linear excess forms are at most h at (a, a+1) and at most 0 at the other consecutive pairs. A slab Σ_D consists of nonnegative vectors whose column sums lie in [D_j−1, D_j].
+> **The crux** · sub-problem: **Universal slab density** → [Theorem 2.3.4.1.3.2 · The image of the interlacing cone under the Frobenius step map fills the same …](2.3.4.1.3.2_image-interlacing-cone-under-frobenius-step/)
+>
+> The proof hinges on matching the level-zero cone’s share of the shifted slab to the reciprocal of the full flag count that bounds the product of the two indices. That count multiplies any error in the volume bound, which could eat up the small margin for the shift. [Theorem 2.3.4.1.3.2](2.3.4.1.3.2_image-interlacing-cone-under-frobenius-step/) lets us compute the fraction with one letter at the same q, where a triangular change of variables has determinant equal to the full flag count.
 
-The bound on dim E starts as [L:ℐ∩L] times the volume of C(c) ∩ Σ_{n+k+1}, with c = h+N(k+1). A fixed vector τ = cσ, with σ ∈ C(−1), translates this cone into the level-0 cone C(0) at the cost of slightly enlarging the slab. The level-0 cone is exactly the image of an interlacing cone Π under a Frobenius step map Φ. A telescoping identity for the excess forms shows that Φ(ν) ∈ C(0) holds if and only if ν ∈ Π. Consequently C(0) fills exactly 1/F_k(q) of every slab, where F_k(q) = ∏_{l=1}^k (q^l−1)/(q−1). The same number F_k(q) bounds the number of full flags over 𝔽_q, and hence bounds [GL_k(W):𝒫]·[L:ℐ∩L]. The two factors cancel, leaving the slab volume, which is at most e^{N(k−1)/h}(n^{k−1}/(k−1)!)^N ≤ (1+κ)μ^N. The subtle point is that the shift enlarges each slab coordinate by up to k(h+N(k+1))P^{3a′}. Only the size condition, which keeps this below n/h, limits the loss to a factor 1+κ.
+### Depends on (8)
 
-Two subsections supply the ingredients. Theorem 3.3.4.1.3.1 (§3.3.4.1.3.1) gives the starting inequality, which bounds dim E by the index [L:ℐ∩L] times a cone volume. Its proof uses a Stepanov-type auxiliary polynomial in which the Frobenius substitution x ↦ x^m replaces multiplicity. Proposition 3.3.4.1.3.2 (§3.3.4.1.3.2) computes the fraction of every slab occupied by the image of the interlacing cone under the Frobenius step map. Applied to C(0), this gives the exact density 1/F_k(q) that cancels the index.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+Also given to the AI: [Claim 2.3.1a](../../../2.3.1_fourier-identity-level-prime/paper.md#l-3-3-1a)
+
+**Sub-theorems (2)**
+
+- [Theorem 2.3.4.1.3.1 · Dimension bound via a cone volume: over a field of characteristic p, the …](2.3.4.1.3.1_dimension-bound-via-cone-volume/) — *How is the dimension of E bounded by a cone volume?* — Theorem 2.3.4.1.3.1: gives the starting inequality dim E ≤ [L:ℐ∩L]·vol(C(h+N(k+1)) ∩ Σ_{n+k+1}), which turns the linear-algebra bound into a cone-volume bound.
+- [Theorem 2.3.4.1.3.2 · The image of the interlacing cone under the Frobenius step map fills the same …](2.3.4.1.3.2_image-interlacing-cone-under-frobenius-step/) — *What fraction of each slab does the cone's Φ-image fill?* — Claim 2.3.4.1.3a: any Ω with Φ(ν) ∈ Ω ⇔ ν ∈ Π satisfies F_k(q)·vol(Ω ∩ Σ_D) = vol(Σ_D) for every D;
+
+**Lemmas (6)**
+
+6 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 2.3.4.1.2.2.A3](../../../../../../../long_paper.md#a-TwistingData-one_lt_P) · [Lemma 2.3.4.1.3.A1](../../../../../../../long_paper.md#a-TwistingData-excessWeight_dotProduct_permStep) · [Lemma 2.3.4.1.3.1.A7](../../../../../../../long_paper.md#a-isBounded_inter_slab) · [Lemma 2.3.4.1.3.A2](../../../../../../../long_paper.md#a-TwistingData-exists_mem_excessCone_mem_Icc) (**given to the AI**) · [Lemma 2.3.4.1.3.A3](../../../../../../../long_paper.md#a-index_borel_le) · [Lemma 2.3.4.1.3.A4](../../../../../../../long_paper.md#a-volume_sum_mem_Icc_le)
+
+[Open Appendix A](../../../../../../../long_paper.md#app-3-3-4-1-3)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.3.3.3.1.3>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-2.3.4.1.3)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../long_paper.md#u-U0-3-3-3-1-3))
+- Lean: `TwistingData.index_mul_finrank_excessCond_le` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 模 p 无过剩形式的维数如何得到上界？
+#### 定理 2.3.4.1.3 · 模 p 无余量形式的维数：双块 parahoric 的指数…
 
-在上级结果定理 3.3.4.1（§3.3.4.1）中，Frobenius 扭曲 Hecke 算子模 p^m 的指数由两个计数控制：深形式的个数与无超额形式的个数。配对引理把中间矩阵的每一次失效都归到一个独立的无超额剩余形式上。本节给出无超额形式的计数。将其代入配对引理的不等式，减去秩 μ^N 之后，每个无陪集块至多剩下 κμ^N。由此得到 l ≤ κ|X||I|，从而得到指数界 l ≤ (z + κm + y)|X||I| 中的项 κm|X||I|。上一节的近似投影算子在上级结果中为配对引理提供输入，下一节则处理深形式。
+*模 p 无过剩形式的维数如何得到上界？*
 
-在特征 p 的域上，设 E 为相邻对 (a, a+1) 在水平 h 处的 n 次无超额形式所成的空间。关于 N 个字母中每一个均为 n 次的全体形式所成空间的维数为 μ^N，其中 μ = C(n+k−1, k−1)。定理 3.3.4.1.3 断言 [GL_k(W):𝒫]·dim E ≤ (1+κ)μ^N，其中 𝒫 是双块 parahoric 子群。换言之，E 至多占据整个空间的 (1+κ)/[GL_k(W):𝒫] 比例。证明将这一线性代数问题转化为体积计算。该计算依赖两个对象。超额锥 C(h) 由这样的实指数向量组成：其线性超额形式在 (a, a+1) 处不超过 h，在其余相邻对处不超过 0。薄板 Σ_D 由列和落在 [D_j−1, D_j] 中的非负向量组成。
+期刊分档：**技术性**
 
-对 dim E 的界最初是 [L:ℐ∩L] 乘以 C(c) ∩ Σ_{n+k+1} 的体积，其中 c = h+N(k+1)。取定向量 τ = cσ，其中 σ ∈ C(−1)，它将该锥平移到水平 0 的锥 C(0) 中，代价是薄板略微扩大。水平 0 的锥恰好是交错锥 Π 在 Frobenius 步进映射 Φ 下的像。超额形式的一个望远镜恒等式表明：Φ(ν) ∈ C(0) 当且仅当 ν ∈ Π。因此 C(0) 恰好占据每个薄板的 1/F_k(q)，其中 F_k(q) = ∏_{l=1}^k (q^l−1)/(q−1)。同一个数 F_k(q) 是 𝔽_q 上完全旗个数的上界，从而也是 [GL_k(W):𝒫]·[L:ℐ∩L] 的上界。两个因子相互抵消，只剩下薄板的体积，而它至多为 e^{N(k−1)/h}(n^{k−1}/(k−1)!)^N ≤ (1+κ)μ^N。微妙之处在于，平移会使每个薄板坐标扩大至多 k(h+N(k+1))P^{3a′}。只有规模条件（它保证这一扩大量小于 n/h）才能把损失限制在因子 1+κ 之内。
+**陈述：**在特征 p 的域上，对 (a, a+1) 在水平 h 处的 n 次无超额形式所成的空间 E 满足 [GL_k(W):𝒫]·dim E ≤ (1+κ)μ^N，其中 𝒫 是双块 parahoric 子群，μ = C(n+k−1, k−1) 是 k 个变量的 n 次单项式的个数。
 
-两个小节提供所需的组成部分。定理 3.3.4.1.3.1（§3.3.4.1.3.1）给出起始不等式，即用指数 [L:ℐ∩L] 乘以一个锥体积来界定 dim E。其证明使用 Stepanov 型辅助多项式，其中以 Frobenius 代换 x ↦ x^m 代替重数。命题 3.3.4.1.3.2（§3.3.4.1.3.2）计算交错锥在 Frobenius 步进映射下的像在每个薄板中所占的比例。将其应用于 C(0)，便得到恰好抵消该指数的精确密度 1/F_k(q)。
+**为什么需要：**这一步给证明中需要处理的例外数目设定了上限。父节点对中间因子应用配对引理，把每个例外初等因子对应到一个无超额剩余形式，且所得形式线性无关。若没有这组形式的数目上界，父节点就无法把例外初等因子对指数中 p 的幂次的贡献控制在 κm|X||I| 以内。
+
+**怎么证** (*AI 测试所用的总结原文*)：结合 Frobenius 的 Stepanov 计数 [TwistingData.finrank_excessCond_le_volume] 以 Levi 的 Iwahori 子群指数为权，用锥体截片的体积给出维数上界，而一个受控的非负平移将截片移入平移后板层内的零层锥。Frobenius 步进映射将交错锥满射到零层锥，因此 [prod_mul_volume_inter_slab] 给出的板层体积占比抵消了 Levi 的 Iwahori 子群指数与拟抛物子群指数之积的完全旗上界。对每个字母的单纯形分层估计与大小条件 [HeckeSizes] 一起将剩余的板层体积控制在 (1 + κ)μ^N 以内。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 子问题：**薄层体积占比的普适性** → [定理 2.3.4.1.3.2 · 交错锥在 Frobenius 步映射下的像填满同一…](2.3.4.1.3.2_image-interlacing-cone-under-frobenius-step/)
+>
+> 证明的关键是让零级锥在平移后的薄层中所占的比例恰好等于完全旗标数的倒数，因为完全旗标数是两个群指数乘积的上界。体积上界若估得偏大，误差就会被这个旗标数放大，可能耗尽留给平移的少量余量。[定理 2.3.4.1.3.2](2.3.4.1.3.2_image-interlacing-cone-under-frobenius-step/) 让我们在保持 q 不变的情况下，把比例的计算化归到单字母情形，此时一个三角变量代换的行列式恰好等于完全旗标数。
+
+#### 依赖 (8)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+AI 测试中还提供了：[断言 2.3.1a](../../../2.3.1_fourier-identity-level-prime/paper.md#l-3-3-1a)
+
+**子定理 (2)**
+
+- [定理 2.3.4.1.3.1 · 经由锥体积的维数界：在特征 p 的域上，…](2.3.4.1.3.1_dimension-bound-via-cone-volume/) — *如何用锥体积界定 E 的维数？* — 定理 2.3.4.1.3.1：给出起始不等式 dim E ≤ [L:ℐ∩L]·vol(C(h+N(k+1)) ∩ Σ_{n+k+1})，把线性代数的界转化为锥体积的界。
+- [定理 2.3.4.1.3.2 · 交错锥在 Frobenius 步映射下的像填满同一…](2.3.4.1.3.2_image-interlacing-cone-under-frobenius-step/) — *交错锥的 Φ 像占每个板块多大比例？* — 断言 2.3.4.1.3a：任何满足 Φ(ν) ∈ Ω ⇔ ν ∈ Π 的 Ω，对每个 D 都有 F_k(q)·vol(Ω ∩ Σ_D) = vol(Σ_D)；应用于 Ω = C(0)，即得精确比例 1/F_k(q)。
+
+**引理 (6)**
+
+本节用到 6 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 2.3.4.1.2.2.A3](../../../../../../../long_paper.md#a-TwistingData-one_lt_P) · [引理 2.3.4.1.3.A1](../../../../../../../long_paper.md#a-TwistingData-excessWeight_dotProduct_permStep) · [引理 2.3.4.1.3.1.A7](../../../../../../../long_paper.md#a-isBounded_inter_slab) · [引理 2.3.4.1.3.A2](../../../../../../../long_paper.md#a-TwistingData-exists_mem_excessCone_mem_Icc) (**AI 测试中提供**) · [引理 2.3.4.1.3.A3](../../../../../../../long_paper.md#a-index_borel_le) · [引理 2.3.4.1.3.A4](../../../../../../../long_paper.md#a-volume_sum_mem_Icc_le)
+
+[打开附录 A](../../../../../../../long_paper.md#app-3-3-4-1-3)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -44,11 +95,11 @@ Two subsections supply the ingredients. Theorem 3.3.4.1.3.1 (§3.3.4.1.3.1) give
 
 Other declarations of the own layer: 1 (see [index.tsv](../../../../../../../index.tsv)).
 
-**Parent:** [Theorem 2.3.4.1: Elementary divisors of Frobenius-twisted Hecke operators](../)
+**Parent:** [Theorem 2.3.4.1 · Elementary divisors of Frobenius-twisted Hecke operators](../)
 
 **Theorems below it:**
 
-- [Theorem 2.3.4.1.3.1: Dimension bound via a cone volume: over a field of characteristic p, the …](2.3.4.1.3.1_dimension-bound-via-cone-volume/)
-- [Theorem 2.3.4.1.3.2: The image of the interlacing cone under the Frobenius step map fills the same …](2.3.4.1.3.2_image-interlacing-cone-under-frobenius-step/)
+- [Theorem 2.3.4.1.3.1 · Dimension bound via a cone volume: over a field of characteristic p, the …](2.3.4.1.3.1_dimension-bound-via-cone-volume/)
+- [Theorem 2.3.4.1.3.2 · The image of the interlacing cone under the Frobenius step map fills the same …](2.3.4.1.3.2_image-interlacing-cone-under-frobenius-step/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked/2.3.4.1_elementary-divisors-frobenius-twisted-hecke-operators/2.3.4.1.3_dimension-excess-free-forms-modulo-p`.

@@ -1,10 +1,10 @@
-<!-- Theorem 4.3.2.2.1.1 (§4.3.2.2.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../long_paper.md -->
+<!-- Theorem 4.3.2.2.1.1 (§4.3.2.2.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-3-2-3-1-1"></a>
 
 ###### 4.3.2.2.1.1. The tower of descents for false lifts
 
-This section proves the following. Let Ξ be a form on the definite unitary group U(V), dim V = n. Suppose Ξ is a false lift: it is killed by the theta lift θ to U(W), by the reflection sums at the chosen places, and by one Hecke polynomial H_w(t_w) at a split place w. Then every conjugated matrix coefficient Y_u of Ξ has vanishing theta descents to U(ℍ^N ⊕ W), for all data that are the vacuum away from the level places, as soon as n > 2r + 2N + 3.
+This section proves the following under the hypotheses of [Theorem 4.3.2.2.1.1](paper.md). Let Ξ ∈ 𝒜 be a form on the definite unitary group U(V), dim V = n. Suppose Ξ is a false lift: it is killed by the theta lift θ to U(W), by the reflection sums at the chosen places, and by one Hecke polynomial H_w(t_w) at a split place w. Then every conjugated matrix coefficient Y_u of Ξ has vanishing theta descents to U(ℍ^N ⊕ W), for all data that are the vacuum away from the level places, as soon as n > 2r + 2N + 3.
 
 The argument has three stages.
 
@@ -16,16 +16,16 @@ The depth lies in Theorems [4.3.2.2.1.1.1](4.3.2.2.1.1.1_vanishing-descents-from
 
 **1.1 Setting and notation**
 
-**Fields, spaces and characters.** E is a CM field with totally real subfield F, and 𝔸 denotes the adeles. V = I_n is the standard totally definite hermitian space of dimension n, and G_V = U(V). The auxiliary pair is fixed. It provides:
-- a finite family M of chosen finite places and a finite family Q of twist places, with P = M ∪ Q the level places and P̄ their conjugates;
-- a hermitian space W of dimension r with an orthogonal basis of signs s_1, …, s_r, where r₋ is the number of minus signs and G_W = U(W);
+**Fields, spaces and characters.** E is a CM field with totally real subfield F and a primitive 5040th root of unity, equipped with Weil data including the splitting Hecke character υ_E. Here 𝔸 denotes the adeles. V = I_n is the standard totally definite hermitian space of dimension n, and G_V = U(V). The auxiliary pair is fixed. It provides:
+- a finite family M of chosen finite places and a finite family Q of twist places (all distinct and split over F, with no conjugate pair), with P = M ∪ Q the level places and P̄ their conjugates;
+- a hermitian space W of dimension r with a chosen adelic frame whose Gram matrix is diag(s_1, …, s_r) at every real place and the identity at every finite place, where r₋ is the number of minus signs and G_W = U(W);
 - an embedding of the basis of W into that of V, so r < n;
 - column counts k^±;
-- a character μ of U(1)(𝔸) with a weight and a tame part ψ = (ψ_v), trivial outside P. Here ψ_v is a multiplicative character of the residue field k_v^×.
+- an automorphic character μ of U(1)(𝔸) with its prescribed weight and a tame part ψ = (ψ_v), trivial outside P. Here ψ_v is a multiplicative character of k_v^×, where k_v is the residue field at v.
 
 We always assume W ≠ 0. Let υ be the splitting character of U(1)(𝔸) and υ_E the splitting Hecke character of E, so that υ(x/x̄) = υ_E(x)². Put a = υ^{r₋} and b = μυ^{⌊n/2⌋}. Then the base change x ↦ a(x/x̄) of a is υ_E^{2r₋}.
 
-**Forms and coefficients.** The weight of forms on V is (κ, e), with κ_{τ,i} = k⁺(τ,i) + k⁻(τ,n−i) and e_τ = −Σ_{1≤i<n} k⁻(τ,i). Let ρ be the irreducible representation of the compact group G_V(F⊗ℝ) = ∏_τ U(n) on V_κ, with its invariant Gram pairing ⟨·,·⟩, conjugate-linear in the first variable. Let l' be twice the Harish-Chandra parameter of (κ, e) ([Lemma 4.3.2.2.1.1.A2](../../../../../../../../long_paper.md#a-AuxPair-isHCParam_paramV)), and v⁺ ∈ V_κ the highest vector attached to l'. Let 𝒜 be the space of algebraic modular forms Ξ: G_V(𝔸_f) → V_κ of weight (κ, e) with the level structure and character of the pair. Its level group is K ⊂ K₀, where K₀ is the standard maximal compact subgroup.
+**Forms and coefficients.** The weight of forms on V is (κ, e), with κ_{τ,i} = k⁺(τ,i) + k⁻(τ,n−i) and determinant exponent e_τ = −Σ_{1≤i<n} k⁻(τ,i) at each infinite place τ. Let ρ be the corresponding irreducible representation of the compact group G_V(F⊗ℝ) = ∏_τ U(n) on V_κ, with its invariant Gram pairing ⟨·,·⟩, conjugate-linear in the first variable. Let l' be twice the Harish-Chandra parameter of (κ, e) ([Lemma 4.3.2.2.1.1.A2](../../../../../../../../long_paper.md#a-AuxPair-isHCParam_paramV)), and v⁺ ∈ V_κ the highest vector attached to l'. Let 𝒜 be the space of algebraic modular forms Ξ: G_V(𝔸_f) → V_κ of weight (κ, e) transforming under the pair’s level group by its prescribed character, the product over v ∈ Q of ψ_v^{-1} evaluated on the determinant of the r-by-r block indexed by the embedded basis of W in the reduction at v. Its level group is K ⊂ K₀, where K₀ is the standard maximal compact subgroup.
 
 For a linear functional L on V_κ and an algebraic form φ, put
   c_L(φ)(h) = L(ρ(h_∞)^{-1} φ(h_f)),  h ∈ G_V(𝔸),
@@ -96,7 +96,7 @@ where R denotes right translation.
 
 (d) **Moving the translation into the datum.** Fix a polynomial P and x ∈ G_V(F⊗ℝ). The descent is equivariant ([Theorem 4.2.1.A28](../../../../../../../../long_paper.md#a-ThetaKernel-lift_omega_left)): translating the datum by ω_{a,b}(x^{-1}) on the G_V-side equals right-translating the function by x. Hence
   𝓛^{W}_{a,b}(v_P ⊗ Υ, R(x) conj F_Ξ) = 𝓛^{W}_{a,b}(ω_{a,b}(1, x^{-1})(v_P ⊗ Υ), conj F_Ξ).
-By [Theorem 4.3.2.2.1.1.A11](../../../../../../../../long_paper.md#a-pairWeil_integrated), ω_{a,b}(1, x^{-1})(v_P ⊗ Υ) = (Ω(1, x^{-1}) v_P) ⊗ Υ. We apply [Theorem 4.2.1.1.1.1.1.2.A10](../../../../../../../../long_paper.md#a-realPairWeil_polyVector) to the pair (1, x^{-1}). Every element of G_V(F⊗ℝ) is block diagonal for the single sign block of the definite space, and the identity of G_W(F⊗ℝ) is block diagonal for the signs of W. So [Theorem 4.2.1.1.1.1.1.2.A10](../../../../../../../../long_paper.md#a-realPairWeil_polyVector) shows that Ω(1, x^{-1}) v_P is a scalar multiple of v_{P'} for a polynomial P' obtained from P by a linear substitution of the variables. In particular v := Ω(1, x^{-1}) v_P is again a polynomial Fock vector.
+By [Theorem 4.3.2.2.1.1.A11](../../../../../../../../long_paper.md#a-pairWeil_integrated), ω_{a,b}(1, x^{-1})(v_P ⊗ Υ) = (Ω(1, x^{-1}) v_P) ⊗ Υ. We apply [Theorem 4.2.1.1.1.1.1.2.A10](../../../../../../../../long_paper.md#a-realPairWeil_polyVector) to the pair (1, x^{-1}). Every element of G_V(F⊗ℝ) is block diagonal for the single sign block of the definite space, and the identity of G_W(F⊗ℝ) is block diagonal for the signs of W in the archimedean coordinates of the chosen adelic frame. So [Theorem 4.2.1.1.1.1.1.2.A10](../../../../../../../../long_paper.md#a-realPairWeil_polyVector) shows that Ω(1, x^{-1}) v_P is a scalar multiple of v_{P'} for a polynomial P' obtained from P by a linear substitution of the variables. In particular v := Ω(1, x^{-1}) v_P is again a polynomial Fock vector.
 
 (e) **Reproducing property.** By [Lemma 4.3.2.2.1.1.A1](../../../../../../../../long_paper.md#a-AuxPair-FitsParams-isEdge), P_{v⁺} is an edge from e_l to e_{l'}. In particular, for the real Weil representation with the two groups exchanged, P_{v⁺} is a half-edge from conj e_{l'} to conj e_l. We apply [Theorem 4.3.2.2.1.1.A5](../../../../../../../../long_paper.md#a-IsHalfEdge-lift_isForm_and_eq_realConv) to this half-edge, the polynomial vector v of (d), the kernel of the pair with characters (a, b) viewed as a kernel from G_V to G_W, and the form conj F_Ξ of type conj e_{l'} from (b). The kernel satisfies the compatibility with Ω required in [Theorem 4.3.2.2.1.1.A5](../../../../../../../../long_paper.md#a-IsHalfEdge-lift_isForm_and_eq_realConv) by [Theorem 4.3.2.2.1.1.A11](../../../../../../../../long_paper.md#a-pairWeil_integrated). [Theorem 4.3.2.2.1.1.A5](../../../../../../../../long_paper.md#a-IsHalfEdge-lift_isForm_and_eq_realConv) gives a compactly supported continuous function α on G_W(F⊗ℝ) with
   𝓛^{W}_{a,b}(v ⊗ Υ, conj F_Ξ) = R(α) 𝓛^{W}_{a,b}(v_{P_{v⁺}} ⊗ Υ, conj F_Ξ),
@@ -122,7 +122,7 @@ Fix u ∈ V_κ.
 - **Automorphy.** Y_u is automorphic by [Lemma 4.3.2.2.1.A1](../../../../../../../../long_paper.md#a-AuxPair-isAutomorphic_star_algFormCoeff).
 - **w̄ ∈ S.** This holds because w ∉ P and w̄ ∉ P.
 - **The base change of a is unramified at w̄.** By [Theorem 4.2.1.A29](../../../../../../../../long_paper.md#a-WeilData-hasWeight_upsilonU1_pow), a = υ^{r₋} has a weight and trivial tame part. A character of U(1)(𝔸) with a weight whose tame part is trivial at w and w̄ has base change unramified at w (the unramifiedness criterion proved earlier). Apply it at w̄.
-- **Sphericity at w.** Since w ∉ P, Ξ is right invariant under the standard maximal compact subgroup K_w ([Theorem 4.3.2.2.1.1.A6](../../../../../../../../long_paper.md#a-LevelPlaces-LevelForm-mem_sphericalAt)). By [Theorem 4.3.2.2.1.1.A7](../../../../../../../../long_paper.md#a-Space-algFormCoeff_algFormRep), for k ∈ K_w,
+- **Sphericity at w.** Since w ∉ P and w̄ ∉ P, Ξ is right invariant under the standard maximal compact subgroup K_w ([Theorem 4.3.2.2.1.1.A6](../../../../../../../../long_paper.md#a-LevelPlaces-LevelForm-mem_sphericalAt)). By [Theorem 4.3.2.2.1.1.A7](../../../../../../../../long_paper.md#a-Space-algFormCoeff_algFormRep), for k ∈ K_w,
   Y_u(hk) = conj c_{⟨u,·⟩}(π(k)Ξ)(h) = conj c_{⟨u,·⟩}(Ξ)(h) = Y_u(h).
 - **The size of X.** By [Theorem 4.3.2.2.1.1.A4](../../../../../../../../long_paper.md#a-HeckeChar-norm_atUnif), |χ(ϖ_w)| = 1. As used, [Theorem 4.3.2.2.1.1.A4](../../../../../../../../long_paper.md#a-HeckeChar-norm_atUnif) asserts this at every finite place for the chosen uniformizer; that the base change of a is unramified at w̄ was supplied separately above. Hence
   |X| = |t_w| = (q_w^{r/2} q_w^{n−r−1})^{-1}.

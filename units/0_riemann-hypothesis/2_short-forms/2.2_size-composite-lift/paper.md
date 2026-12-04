@@ -1,4 +1,4 @@
-<!-- Theorem 2.2 (§2.2): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../long_paper.md -->
+<!-- Theorem 2.2 (§2.2): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../long_paper.md -->
 
 <a id="u-U0-3-2"></a>
 
@@ -81,7 +81,7 @@ The cutoff is exclusive: columns of height exactly n are not counted. This is th
 
 Vectors in weight representations are written in the standard integral basis. σv denotes the coordinatewise conjugate, and ‖v‖ is the Weyl norm.
 
-**Lemma 4.3.2.1.2.A11 (coarse sizes).** The following hold.
+**Lemma 4.A3 (coarse sizes).** The following hold.
 - (i) N₁ ≤ x²⁵, m ≤ 2√x, n_m ≤ x⁶, n_m·h₂² ≤ x⁸⁸ ≤ b, and C_P ≤ log x.
 - (ii) xb ≤ a ≤ 2xb, a ≥ 20b, and 2a + 4 ≤ b².
 - (iii) b₁, b₂ ≤ b + 2N₁ < 9b, and b₁ + b₂ + h₂ + h₂² ≤ a.
@@ -110,9 +110,9 @@ Vectors in weight representations are written in the standard integral basis. σ
   λ_N = m·(mean over v of log w(v)) + (m−1)·log(g·rd_E/2π) − (15/2)·log b.
 We have w(v) ≤ a ≤ b², and the root discriminant satisfies rd_E ≤ √d·N₁ ≤ b. Hence λ_N ≤ 2m log b + 23(m−1) log b ≤ 25m log b, and log N ≤ 26m log b. ∎
 <a id="l-3-2a"></a>
-**Claim 2.2a (Schur jet estimate; established earlier, the archimedean estimate for conjugates of theta jets).** Let n < n′ be ranks. Let the two characters of U(1) in the Weil representation have weights e_a and e_b. Let f₀ be an admissible combination of translated integral vacua of size B₀. Let σ ∈ Aut(ℂ), c ∈ ℂ, finite points g′, γ, and put u = log(|σc|²/Ω). Let F be the jet series at scale c of ω(g′, γ)f₀.
+**Claim 2.2a (Schur jet estimate; the archimedean estimate for conjugates of theta jets, proved below in the part *Proof of [Claim 2.2a](#l-3-2a)* of this section).** Let n < n′ be ranks. Let the two automorphic characters of adelic U(1) in the Weil representation have respective weights e_a and e_b and tame parts ψ and ψ′. On elements with integral finite part, each character is the product of its archimedean weight factor and the values of its tame residue characters, all but finitely many of which are trivial. Let f₀ be an admissible combination of translated integral vacua of size B₀. Let σ ∈ Aut(ℂ), c ∈ ℂ, finite points g′, γ, and put u = log(|σc|²/Ω). Let F be the jet series at scale c of ω(g′, γ)f₀.
 
-Suppose κ is a lift weight from rank n to rank n′ relative to e_b. That is, κ has no column of height strictly between n and n′, and its last entry at τ is e_b(τ) + κ_τ(n). Then for every positive integer L and every vector ξ,
+Suppose κ is a lift weight from rank n to rank n′ relative to e_b. That is, κ has no column of height strictly between n and n′, and its last entry at τ is e_b(τ) + κ_τ(n). Let J_κ(F) be the matrix of jets of F along the entries of the Schur matrix S_κ(z) of the n′ × n coordinate matrices z_τ. Then for every positive integer L and every vector ξ,
 
   ‖σ(J_κ(F)ξ)‖ ≤ B₀·exp( C_P(N₁nn′+1)² + f·nn′·log(2L+2) + ½·Σ_τ Σ_{i<n}(λ^{n′}_{τ,i}/L + log λ^{n′}_{τ,i}! + λ^{n′}_{τ,i}·u) )·‖σξ‖.
 
@@ -121,14 +121,14 @@ Suppose κ is a lift weight from rank n to rank n′ relative to e_b. That is, �
 
 **Proof**
 
-**Step 1 (restriction).** Put C(g) = Σ_x Ψ(x)·(θ_{m−1}(Φ_{x,m−1}) ∘ ⋯ ∘ θ₀(Φ_{x,0})φ)(g). By [Lemma 2.2.A8](../../../../long_paper.md#a-Data-weylNormSq_restrictToY_le),
+**Step 1 (restriction).** Put C(g) = Σ_x Ψ(x)·(θ_{m−1}(Φ_{x,m−1}) ∘ ⋯ ∘ θ₀(Φ_{x,0})φ)(g). By [Proposition 2.2.A8](../../../../long_paper.md#a-Data-weylNormSq_restrictToY_le),
   ‖σ((B^Ψφ)(h))‖² ≤ exp(x⁷⁰ − (Σ_τ n_τ)·log N)·‖σ(C(ι(h)))‖².  (1)
 
 **Step 2 (one stage).** Fix j < m and x in the support of Ψ.
 
 *Size of the datum.* The datum Φ_{x,j} is a single translate of the integral vacuum, viewed in the space of all data. It is therefore an admissible combination of size B₀ = 1.
 
-*The characters.* By the construction of the lift, for the trivial twist both characters of ω_j come from the base character χ_{j+1} of stage j + 1, whose weight is −w_{j+1}. They are its rank twists χ_{j+1}·υ^{⌊n_j/2⌋} and χ_{j+1}·υ^{⌊n_{j+1}/2⌋}, where υ is the fixed splitting character. Their weights are therefore e_a = ⌊n_j/2⌋ − w_{j+1} and e_b = ⌊n_{j+1}/2⌋ − w_{j+1}.
+*The characters.* By the construction of the lift, for the trivial twist both characters of ω_j come from the base character χ_{j+1} of stage j + 1, whose weight is −w_{j+1}. They are its rank twists χ_{j+1}·υ^{⌊n_j/2⌋} and χ_{j+1}·υ^{⌊n_{j+1}/2⌋}, where υ is the fixed splitting character. Their weights are therefore e_a = ⌊n_j/2⌋ − w_{j+1} and e_b = ⌊n_{j+1}/2⌋ − w_{j+1}. Both inherit the tame part of χ_{j+1}, since the restriction of υ to U(1) has trivial tame part.
 
 *The lift-weight condition.* By [Lemma 2.2.A3](../../../../long_paper.md#a-Data-isLiftWeight_kappa), κ is a lift weight from n_j to n_{j+1}. Its last entry at τ is ⌊n_{j+1}/2⌋ − w_{j+1}(τ) + κ_τ(n_j) = e_b(τ) + κ_τ(n_j). This is exactly the lift-weight condition of [Claim 2.2a](#l-3-2a) relative to the second character. Hence [Claim 2.2a](#l-3-2a) applies to the very kernel used in the chain.
 
@@ -140,7 +140,7 @@ The bound r_j does not depend on x, g′ or γ.
 
 **Step 3 (unrolling the chain).** Apply [Lemma 2.2.A2](../../../../long_paper.md#a-Data-exists_chain_eq_sum) with the seminorms N_j(g, v) = ‖σv‖, the bounds r_j of Step 2 and B₀ = e^{B/2}. This gives, at the point ι(h), a finite index set I and linear maps β_i with
   C(ι(h)) = Σ_{i∈I} Σ_x Ψ(x)·β_i(⊗_jΦ_{x,j}),  ‖σβ_i(⊗_jΦ_{x,j})‖ ≤ e^{B/2}·∏_{j<m} r_j.
-The index set satisfies |I| ≤ ∏_{j<m}|C_j|. By [Lemma 2.2.A7](../../../../long_paper.md#a-Data-principalLevel_le_columnLevel), K_j contains the principal level at π̄_g·π. Since n_j ≤ n_m, [Lemma 4.3.1.3.A3](../../../../long_paper.md#a-Data-card_stdClasses_le_exp) gives |C_j| ≤ exp(x³⁰). Hence |I| ≤ exp(m·x³⁰).
+The index set satisfies |I| ≤ ∏_{j<m}|C_j|. By [Lemma 2.2.A7](../../../../long_paper.md#a-Data-principalLevel_le_columnLevel), K_j contains the principal level at π̄_g·π. Since n_j ≤ n_m, [Proposition 4.3.1.3.A3](../../../../long_paper.md#a-Data-card_stdClasses_le_exp) gives |C_j| ≤ exp(x³⁰). Hence |I| ≤ exp(m·x³⁰).
 
 **Step 4 (summing).** Since σ is a ring automorphism, σC = Σ_iΣ_x σ(Ψ(x))·σβ_i. [Theorem 2.2.A10](../../../../long_paper.md#a-sqrt_weylNormSq_sum_le) (twice) and [Theorem 2.A6](../../../../long_paper.md#a-weylNormSq_comp_smul) give
   ‖σC(ι(h))‖ ≤ Σ_iΣ_x |σ(Ψ(x))|·‖σβ_i‖ ≤ |I|·(Σ_x|σ(Ψ(x))|)·e^{B/2}∏_j r_j.
@@ -151,10 +151,10 @@ If I is empty, then C(ι(h)) = 0 and this still holds. The trivial twist has emp
   ν_{τ,0} = κ_τ(1), ν_{τ,i} = w₀(τ) for 0 < i < k, ν_{τ,i} = 0 for i ≥ k;
   e₀ = b₁ + b₂ + h₂², e_i = h₂² for i > 0.
 
-*Each row.* By [Lemma 2.2.A1](../../../../long_paper.md#a-Data-diagramWeight_le_by_index), λ^{(j)}_{τ,i} ≤ ν_{τ,i} + e_i. We have ν_{τ,i} ≤ a, since κ_τ(1) ∈ {0, a} and w₀(τ) ≤ b₁ + b₂ + h₂ ≤ a. Also e_i ≤ b₁ + b₂ + h₂² ≤ a by [Lemma 4.3.2.1.2.A11](../../../../long_paper.md#a-Data-c_ge)(iii). So ν + e ≤ 2a, and in particular λ^{(j)}_{τ,i}/(a+1) < 2. By [Lemma 2.2.A4](../../../../long_paper.md#a-Data-jetSize_le_add) and [Lemma 4.3.2.1.2.A11](../../../../long_paper.md#a-Data-c_ge)(ii),(vi),
+*Each row.* By [Lemma 2.2.A1](../../../../long_paper.md#a-Data-diagramWeight_le_by_index), λ^{(j)}_{τ,i} ≤ ν_{τ,i} + e_i. We have ν_{τ,i} ≤ a, since κ_τ(1) ∈ {0, a} and w₀(τ) ≤ b₁ + b₂ + h₂ ≤ a. Also e_i ≤ b₁ + b₂ + h₂² ≤ a by [Lemma 4.A3](../../../../long_paper.md#a-Data-le_of_hasLogBound)(iii). So ν + e ≤ 2a, and in particular λ^{(j)}_{τ,i}/(a+1) < 2. By [Lemma 2.2.A4](../../../../long_paper.md#a-Data-jetSize_le_add) and [Lemma 4.A3](../../../../long_paper.md#a-Data-le_of_hasLogBound)(ii),(vi),
   st(λ^{(j)}_{τ,i}) ≤ st(ν_{τ,i}) + e_i·(log(ν_{τ,i}+e_i+1) + log(g/Ω)) ≤ st(ν_{τ,i}) + e_i·(2 log b + 23 log b) = st(ν_{τ,i}) + 25·e_i·log b.
 
-*Total excess.* By [Lemma 4.3.2.1.2.A11](../../../../long_paper.md#a-Data-c_ge)(i),(iii), the total excess at a place and stage is
+*Total excess.* By [Lemma 4.A3](../../../../long_paper.md#a-Data-le_of_hasLogBound)(i),(iii), the total excess at a place and stage is
   Σ_{i<n_j} e_i = b₁ + b₂ + n_j·h₂² ≤ 9b + 9b + b = 19b.
 So it costs at most 475·b·log b.
 
@@ -188,11 +188,11 @@ where
 - (e) = 475·m·f·b·log b;
 - (f) = 2m·f·n_m.
 
-It remains to show that each term is at most 𝓑/6. Recall 𝓑 = f·a·(log b)³ ≥ f·x·b·(log b)³, by [Lemma 4.3.2.1.2.A11](../../../../long_paper.md#a-Data-c_ge)(ii).
+It remains to show that each term is at most 𝓑/6. Recall 𝓑 = f·a·(log b)³ ≥ f·x·b·(log b)³, by [Lemma 4.A3](../../../../long_paper.md#a-Data-le_of_hasLogBound)(ii).
 
-- (a), (b), (f): by [Lemma 4.3.2.1.2.A11](../../../../long_paper.md#a-Data-c_ge)(i) each is at most b ≤ 𝓑/6.
-- (c): by [Lemma 4.3.2.1.2.A11](../../../../long_paper.md#a-Data-c_ge)(vii) and m ≤ 2√x, (c) ≤ 52·m·f·b·log b ≤ 104·√x·f·b·log b. This is at most f·x·b·(log b)³/6 because 624 ≤ √x·(log b)².
-- (d): by [Lemma 4.3.2.1.2.A11](../../../../long_paper.md#a-Data-c_ge)(i),(ii), (d) ≤ 2m·(C_P(N₁n_m²+1)² + 2f·n_m²·log b) ≤ 4√x·(x⁷⁵ + 2f·x¹²·log b) ≤ f·b·log b ≤ 𝓑/6.
+- (a), (b), (f): by [Lemma 4.A3](../../../../long_paper.md#a-Data-le_of_hasLogBound)(i) each is at most b ≤ 𝓑/6.
+- (c): by [Lemma 4.A3](../../../../long_paper.md#a-Data-le_of_hasLogBound)(vii) and m ≤ 2√x, (c) ≤ 52·m·f·b·log b ≤ 104·√x·f·b·log b. This is at most f·x·b·(log b)³/6 because 624 ≤ √x·(log b)².
+- (d): by [Lemma 4.A3](../../../../long_paper.md#a-Data-le_of_hasLogBound)(i),(ii), (d) ≤ 2m·(C_P(N₁n_m²+1)² + 2f·n_m²·log b) ≤ 4√x·(x⁷⁵ + 2f·x¹²·log b) ≤ f·b·log b ≤ 𝓑/6.
 - (e): the larger row-excess constant still fits. From m ≤ 2√x and 5700 ≤ √x·(log b)² we get 6·475·m·f·b·log b ≤ f·x·b·(log b)³ ≤ f·a·(log b)³. Hence (e) ≤ 𝓑/6.
 
 Therefore (a) + … + (f) ≤ 𝓑, which proves the theorem. ∎
@@ -201,6 +201,77 @@ Therefore (a) + … + (f) ≤ 𝓑, which proves the theorem. ∎
 
 1. In Step 5 the rows of index 0 < i < k contribute only (k − 1)·st(w₀), whereas h₀ contains k·U. The missing term m·Σ_σ st(w₀(σ)) is non-negative and is simply discarded. This slack exists only because the jet sizes are non-negative, which follows from Ω ≤ g.
 2. The cancellation in Step 7 is exact, not an estimate. The gains were defined so that twice their logarithmic sum is the prime-sum part of h₀. The only inputs are the vanishing of the local asks at split primes and at prime powers beyond x₁ ([Lemma 4.3.2.A18](../../../../long_paper.md#a-Data-primeSum_eq_sum_localAsk)).
+
+**Proof of [Claim 2.2a](#l-3-2a)**
+
+**Setting.** Let n < n′, and let X, X′ be the standard definite hermitian spaces of ranks n, n′. Put V = Hom(X, X′). It is a standard definite space of rank nn′. Its coordinates at the infinite places are z_{τ,(a,b)} with τ ∈ Φ, a ≤ n′, b ≤ n, so there are D := f·n·n′ of them. For a datum f of V and a ∈ ℂ, T_a(f) = Σ_μ (a^{|μ|}/μ!)·θ(v_μ ⊗ f)·z^μ is its Taylor series, where v_μ is the Fock vector of the monomial z^μ. For a polynomial Q and a power series G, Q(∂)G(0) is the jet pairing.
+
+*Convention on the scale.* As in N8, "the jet series at scale c" is T_{c·per}: the fixed period scale per of the parameters is included. With c = π̄_g this is the series used in the kernels θ_j.
+
+Write f₀ = Σ_x r(x)·ϱ_f(x)θ°, a finite sum of finite Heisenberg translates of the integral vacuum θ° of V, with Σ_x |σ(r(x))| ≤ B₀ for every σ ∈ Aut(ℂ). Fix σ, c, g′, γ, and put u = log(|σc|²/Ω), F = T_{c·per}(ω(g′, γ)f₀) and
+  M(L, w) := B₀·exp(C_P(N₁nn′+1)² + D·log(2L+2) + w).
+
+**Inputs.**
+- (K1) *Galois conjugates of theta jets* (proved in the child section of that title). For σ ∈ Aut(ℂ/K) there are t ∈ ℂ and a σ-semilinear map 𝔏 on the data of V with: (a) |t|² = 1/Ω; (b) σ(T_per(h)) = ρ_σ(T_t(𝔏h)) for every h in the finite part, where σ acts on coefficients and ρ_σ renames z_{τ,·} to z_{π_σ⁻¹(τ),·} for a permutation π_σ of Φ; (c) |(𝔏(ϱ_f(x)ω(k)θ°))(y)| ≤ exp(C_P(N₁nn′+1)²) for every finite adelic vector x, every k ∈ U(V)(𝔸_f) and every adelic vector y. Here h(y) := θ(ϱ(y)h). Lean: `Parameters.exists_semilinear_isJetConjugate`, applied to V = Hom(X, X′) of rank nn′ with R = ∅.
+- (K2) *Unit-size scalars.* If a character of U(1) has a weight and a tame part, then |σ(μ(v))| = 1 for every σ and every finite point v (Lean `AutChar.HasWeight.norm_map_eq_one`). The values of the finite additive character are roots of unity.
+- (K3) *Jets as Gaussian integrals* (Fock model; Weil, Acta Math. 111 (1964)). For a polynomial P and a ∈ ℂ, P(∂)T_a(h)(0) = θ(v_{P(a·)} ⊗ h), where v_P(y) = P(ȳ)·e^{−|y|²/2} is the Fock vector of P; all signs are +1 because V is definite. Moreover θ(v ⊗ h) = ∫_{ℂ^D} v(y)·h(y) dμ(y), where μ is Lebesgue measure divided by π^D and h(y) is the value at the real vector y. Lean: `Space.jet_jetSeries_eq_theta`, `Space.theta_integrated`, `polyVector_apply`, `isVacuum_realVac`.
+- (K4) *Gaussian integral.* ∫_{ℂ^D} e^{−s|y|²} dμ(y) = s^{−D} for s > 0. Lean: `HasGaussianIntegral.integral_exp_eq`.
+- (K5) *Duality for the Weyl norm.* Let v be a vector of the weight space and K₀ ≥ 0. Suppose |σ(A·v)| ≤ K₀ for every coefficient vector A with |σ(A·w)| ≤ ‖σw‖ for all w, where A·w is the bilinear dot product. Then ‖σv‖ ≤ K₀. Lean: `sqrt_weylNormSq_le_of_dual`.
+- (K6) *Schur matrices.* Let κ fit the ranks, that is, have no column of height strictly between n and n′. Then:
+  - A·J_κ(G)ξ = P_{A,ξ}(∂)G(0), with P_{A,ξ}(z) := A·S_κ(z)ξ, where S_κ(z) is the Schur matrix of the matrices z_τ = (z_{τ,(a,b)}) (Lean `dotProduct_schurJet_mulVec`, `eval_schurCoeffPoly`);
+  - σ applied entrywise commutes with S_κ: σ(S_κ(z)) = S_κ(σz) (Lean `schur_map`);
+  - for every z there are reals ρ_{τ,i} ≥ 0 (τ ∈ Φ, i < n) with Σ_{i<n} ρ_{τ,i} ≤ Σ_{a,b} |z_{τ,(a,b)}|² for each τ and ‖S_κ(z)η‖² ≤ ∏_{τ,i} ρ_{τ,i}^{λ^{n′}_{τ,i}}·‖η‖² for all η (Lean `weylNormSq_schur_le`).
+
+*Proof of [Claim 2.2a](#l-3-2a).*
+
+**Step 0 (reducing σ).** The restriction of σ to K = ℚ(√−d) is the identity or complex conjugation. Put σ′ = σ in the first case and σ′ = (complex conjugation)∘σ in the second. Then σ′ fixes K and |σ′(z)| = |σ(z)| for all z ([Lemma 4.3.2.1.A15](../../../../long_paper.md#a-Parameters-exists_algEquiv_norm_eq)).
+
+**Step 1 (a bound for one jet).** We first prove the following claim (i). Let Q be a polynomial in the D coordinates, L a natural number, w real and A₀ ≥ 0. Suppose that |σ(Q(z))| ≤ A₀·e^{w+L·R} whenever z ∈ ℂ^D and R ∈ ℝ satisfy Σ_i |σ(z_i)|² ≤ e^u·(2L+2)·R. Then
+  |σ(Q(∂)F(0))| ≤ M(L, w)·A₀.   (i)
+
+The hypothesis, the conclusion and u involve σ only through |σ(·)|. By Step 0 we may therefore replace σ by σ′ and assume that σ fixes K.
+
+*Expanding the datum.* Let k ∈ U(V)(𝔸_f) be the element through which (g′, γ) acts on V. Then ω(g′, γ) is a scalar ε₀ times ω(k), where ε₀ is a product of values at finite points of the two characters, which have weights and tame parts. The Weil operator moves Heisenberg translates: ω(k)ϱ_f(x) = ϱ_f(kx)ω(k) (Lean `Space.ω_ϱ`). So
+  ω(g′, γ)f₀ = Σ_x r(x)·ε_x·h_x,  h_x := ϱ_f(kx)ω(k)θ°,
+where each ε_x is ε₀ times a value of the finite additive character, so |σ(ε_x)| = 1 by (K2). Each h_x lies in the finite part, which contains θ° and is stable under finite Heisenberg and Weil operators. The jet pairing is linear and σ is additive, so by the triangle inequality and Σ_x|σ(r(x))| ≤ B₀ it suffices to show, for every x,
+  |σ(Q(∂)T_{c·per}(h_x)(0))| ≤ exp(C_P(N₁nn′+1)²)·(2L+2)^D·e^w·A₀.   (1)
+
+*Conjugating the jet.* Scaling gives Q(∂)T_{c·per}(h_x)(0) = Q_c(∂)T_per(h_x)(0), with Q_c(z) := Q(cz). A ring automorphism commutes with the jet pairing when it is applied to the coefficients of both the polynomial and the series (Lean `map_jet`). By (K1)(b),
+  σ(Q_c(∂)T_per(h_x)(0)) = (σQ_c)(∂)ρ_σ(T_t(𝔏h_x))(0) = Q₁(∂)T_t(𝔏h_x)(0).
+Here Q₁ is obtained from Q_c by applying σ to its coefficients and renaming the variables by ρ_σ⁻¹. Renaming the variables of both polynomial and series does not change the jet (Lean `jet_rename`).
+
+*The integral.* By (K3),
+  Q₁(∂)T_t(𝔏h_x)(0) = ∫_{ℂ^D} Q₁(t·ȳ)·e^{−|y|²/2}·(𝔏h_x)(y) dμ(y).
+By (K1)(c), |(𝔏h_x)(y)| ≤ exp(C_P(N₁nn′+1)²) for every y.
+
+For fixed y, let z ∈ ℂ^D be the point with σ(z_{τ,·}) = σ(c)·t·ȳ_{π_σ(τ),·}, that is, z = c·σ⁻¹(t·ȳ) with the places permuted. Then σ(Q(z)) = Q₁(t·ȳ), and Σ_i |σ(z_i)|² = |σc|²·|t|²·|y|² = e^u·|y|², by (K1)(a). With R := |y|²/(2L+2) the hypothesis of (i) applies and gives
+  |Q₁(t·ȳ)| ≤ A₀·e^{w + L|y|²/(2L+2)}.
+
+*The Gaussian integral.* Since L|y|²/(2L+2) − |y|²/2 = −|y|²/(2L+2), (K4) with s = 1/(2L+2) gives
+  |Q₁(∂)T_t(𝔏h_x)(0)| ≤ exp(C_P(N₁nn′+1)²)·A₀·e^w·∫ e^{−|y|²/(2L+2)} dμ(y) = exp(C_P(N₁nn′+1)²)·A₀·e^w·(2L+2)^D.
+This is (1), and (i) follows.
+
+**Step 2 (duality).** Now let σ be arbitrary, L a positive integer, κ a lift weight as in the statement, and ξ a vector. Put
+  w_κ := ½·Σ_τ Σ_{i<n} (λ^{n′}_{τ,i}/L + log λ^{n′}_{τ,i}! + λ^{n′}_{τ,i}·u),  K₀ := M(L, w_κ)·‖σξ‖.
+By (K5) it suffices to show |σ(A·J_κ(F)ξ)| ≤ K₀ for every A with |σ(A·w′)| ≤ ‖σw′‖ for all w′. Fix such an A. By (K6), A·J_κ(F)ξ = P_{A,ξ}(∂)F(0). We apply (i) to Q = P_{A,ξ}, with A₀ = ‖σξ‖ and w = w_κ.
+
+**Step 3 (the hypothesis of (i)).** Let z ∈ ℂ^D and R ∈ ℝ satisfy Σ_i |σ(z_i)|² ≤ e^u(2L+2)R. In particular R ≥ 0.
+- *Removing A.* Since κ fits the ranks, (K6) gives σ(P_{A,ξ}(z)) = σ(A)·S_κ(σz)σ(ξ). By the choice of A, with w′ = S_κ(z)ξ, |σ(P_{A,ξ}(z))| ≤ ‖S_κ(σz)σξ‖.
+- *The Schur bound.* Take ρ_{τ,i} for the matrices σz_τ as in (K6). Then ‖S_κ(σz)σξ‖² ≤ ∏_{τ,i} ρ_{τ,i}^{λ_{τ,i}}·‖σξ‖², with λ_{τ,i} = λ^{n′}_{τ,i}, and Σ_{τ,i} ρ_{τ,i} ≤ Σ_i |σ(z_i)|² ≤ e^u(2L+2)R.
+- *An elementary inequality.* For x ≥ 0, a natural number l and real v, x^l ≤ l!·exp(lv + x·e^{−v}). Indeed (xe^{−v})^l/l! is one term of the exponential series of xe^{−v}. (Lean `pow_le_exp_log_factorial_add`.)
+
+Apply it to each factor with v = u + 1/L:
+  ∏ ρ_{τ,i}^{λ_{τ,i}} ≤ exp(Σ_{τ,i}(log λ_{τ,i}! + λ_{τ,i}u + λ_{τ,i}/L) + e^{−u−1/L}·Σ_{τ,i} ρ_{τ,i}) ≤ exp(2w_κ + e^{−1/L}(2L+2)R).
+Taking square roots,
+  |σ(P_{A,ξ}(z))| ≤ ‖σξ‖·exp(w_κ + e^{−1/L}(L+1)R) ≤ ‖σξ‖·exp(w_κ + LR).
+The last step uses R ≥ 0 and (L+1)e^{−1/L} = L(1 + 1/L)e^{−1/L} ≤ L, since 1 + 1/L ≤ e^{1/L}.
+
+**Step 4 (conclusion).** By Step 3, the hypothesis of (i) holds for Q = P_{A,ξ}, A₀ = ‖σξ‖ and w = w_κ. So (i) gives |σ(A·J_κ(F)ξ)| ≤ M(L, w_κ)·‖σξ‖ = K₀. By Step 2,
+  ‖σ(J_κ(F)ξ)‖ ≤ B₀·exp(C_P(N₁nn′+1)² + f·nn′·log(2L+2) + w_κ)·‖σξ‖,
+which is [Claim 2.2a](#l-3-2a). ∎
+
+
+*Lean:* `Parameters.norm_jet_le_of_isAdmissibleComb` (units/0_riemann-hypothesis/support/Rows/MemberKernels.lean). Step 1 is its first conjunct, and Steps 2–4 are its second.
 
 *Sub-results:* [Theorem 2.2.1](2.2.1_galois-conjugates-theta-jets/paper.md).
 

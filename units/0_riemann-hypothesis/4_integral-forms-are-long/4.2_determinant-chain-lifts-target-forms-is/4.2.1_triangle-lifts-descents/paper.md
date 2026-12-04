@@ -1,17 +1,17 @@
-<!-- Theorem 4.2.1 (§4.2.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../long_paper.md -->
+<!-- Theorem 4.2.1 (§4.2.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../long_paper.md -->
 
 <a id="u-U0-5-2-1"></a>
 
 #### 4.2.1. The triangle of lifts and descents
 
-**What this section proves.** Fix admissible data and one of the two grids of definite hermitian spaces. Along the first row of the grid we have theta lifts a_{i,n} from the forms at column n to the forms at column n+1, one row for each offset i < m. We construct theta descents d_{i,n} going from column n+1 of row i to column n of row i+1 and show that the lifts, the descents, the weights w_n = #GL_{ρ_n}(O_E/𝔪) and the cost predicate form a triangle of size m ([Theorem 4.2.1](paper.md)).
+**What this section proves.** Fix admissible data and one of the two grids of hermitian spaces over the associated CM field E. For each offset i < m and each m-fold twist ϑ, we have theta lifts a_{i,n} from the forms at grid node (0,n) to the forms at grid node (0,n+1). We construct theta descents d_{i,n} going from column n+1 of row i to column n of row i+1 and show that the lifts, the descents, the weights w_n = #GL_{ρ_n}(O_E/𝔪) and the cost predicate form a triangle of size m ([Theorem 4.2.1](paper.md)).
 
 **The idea.**
-- Each descent is a theta lift in the transposed direction along an edge from the space of row i to the space of row i+1. Such edges exist because the archimedean discrete-series parameters at their ends correspond ([Lemma 4.2.1.A14](../../../../../long_paper.md#a-Data-paramsCorrespond_first_arrow), [Lemma 4.2.1.A15](../../../../../long_paper.md#a-Data-paramsCorrespond_grid) and [Theorem 4.2.1.A31](../../../../../long_paper.md#a-isEdgeFamily_of_paramsCorrespond)).
-- The first descent of each row is the adjoint of the first lift, realised through the opposite hermitian space ([Lemma 4.2.1.A21](../../../../../long_paper.md#a-IsEdgeFamily-exists_adjoint_first_arrow)).
-- The later descents get their finite data from a recursion p ↦ p⁺ (the next datum). It is designed so that the One-Square Theorem, which is stated for point data, sums up to the square law with exactly the weights w_n ([Lemma 4.2.1.A26](../../../../../long_paper.md#a-SquareLaw-sum_eq_nextDatum)).
-- In the first grid the square constant costs one square because of the L-value formula in the One-Square Theorem and the cost criterion ([Lemma 4.2.1.A8](../../../../../long_paper.md#a-Data-exists_isTameFor_costsSquares_one)).
-- The adjoint law comes from a second square whose middle corners have equal rank, combined with the Fourier form of the summation ([Lemma 4.2.1.A27](../../../../../long_paper.md#a-SquareLaw-sum_fourier_eq_nextDatum)) and the reversal of theta kernels ([Theorem 4.2.1.A30](../../../../../long_paper.md#a-exists_conj_modKernel_eq_swap)).
+- Each descent is a theta lift in the transposed direction along an edge from the space of row i to the space of row i+1. Such edges exist because the archimedean discrete-series parameters at their ends correspond ([Proposition 4.2.1.A14](../../../../../long_paper.md#a-Data-paramsCorrespond_first_arrow), [Lemma 4.2.1.A15](../../../../../long_paper.md#a-Data-paramsCorrespond_grid) and [Theorem 4.2.1.A31](../../../../../long_paper.md#a-isEdgeFamily_of_paramsCorrespond)).
+- The first descent of each row is the adjoint of the first lift, realised through the opposite hermitian space ([Proposition 4.2.1.A21](../../../../../long_paper.md#a-IsEdgeFamily-exists_adjoint_first_arrow)).
+- The later descents get their finite data from a recursion p ↦ p⁺ (the next datum). It is designed so that the One-Square Theorem, which is stated for point data, sums up to the square law with exactly the weights w_n ([Proposition 4.2.1.A26](../../../../../long_paper.md#a-SquareLaw-sum_eq_nextDatum)).
+- In the first grid the square constant costs one square because of the L-value formula in the One-Square Theorem and the cost criterion ([Proposition 4.2.1.A8](../../../../../long_paper.md#a-Data-exists_isTameFor_costsSquares_one)).
+- The adjoint law comes from a second square whose middle corners have equal rank, combined with the Fourier form of the summation ([Proposition 4.2.1.A27](../../../../../long_paper.md#a-SquareLaw-sum_fourier_eq_nextDatum)) and the reversal of theta kernels ([Theorem 4.2.1.A30](../../../../../long_paper.md#a-exists_conj_modKernel_eq_swap)).
 
 **Where the depth lies.** All analytic depth is in the One-Square Theorem and the Rallis inner product formula. The work here is to make the finite data of consecutive squares match, and to keep track of costs.
 
@@ -32,7 +32,7 @@ The characters are the following.
 - μ⁰_j = μ♭(υ^{−h}χ)^j.
 - w_j(τ) = w₀(τ) + jh is the j-th weight at τ ∈ Φ.
 
-An m-fold twist ϑ is a tame character; ϑ^j denotes its powers, of weight 0. M is the product of the chosen places and Q(ϑ) the product of the places of ϑ.
+An m-fold twist ϑ is a tame character whose tame component at each place in its support stays nontrivial in powers 1 through m; ϑ^j denotes its powers, of weight 0. M is the product of the chosen places and Q(ϑ) the product of the places of ϑ.
 
 For a finite set S of finite places, a character ν and an integer e ≥ 0 we put
 
@@ -40,13 +40,13 @@ For a finite set S of finite places, a character ν and an integer e ≥ 0 we pu
 
 where L^S is the partial Hecke L-function with the Euler factors at the places of S and at their conjugates removed. For e = 0 this is the empty product, equal to 1. When S is the set of places of a modulus 𝔪 we write Λ_𝔪.
 
-**Costs.** A function c on m-fold twists *costs N squares* if, for every regular family θ = (θ_ι) of twists, the family |c(θ_ι)/c(1)|^{−2} has height at most 2N·t·x^{999}.
+**Costs.** A function c on m-fold twists *costs N squares* if, for every regular family θ = (θ_ι) of m-fold twists, the family |c(θ_ι)/c(1)|^{−2} has height at most 2N·t·x^{999}.
 
 **0.2 The grid**
 
 Let ε ∈ {0,1}: ε = 0 is the first grid, ε = 1 the second.
 
-**Ranks.** The space at node (0,n) has rank ρ_n = r + ε + n(t − ε) ([Lemma 4.2.1.A5](../../../../../long_paper.md#a-Data-card_gridIndex)). Its index set is the disjoint union of:
+**Ranks.** At every offset, the space at node (0,n) has rank ρ_n = r + ε + n(t − ε) ([Lemma 4.2.1.A5](../../../../../long_paper.md#a-Data-card_gridIndex)). Its index set is the disjoint union of:
 - r + ε *base indices* a = 0, …, r + ε − 1;
 - n *blocks* of size t − ε.
 
@@ -70,7 +70,7 @@ By [Lemma 4.2.1.A9](../../../../../long_paper.md#a-Data-gridChar_hasWeight) the 
 
 **Moduli and weights.** The *triangle modulus* is 𝔪(ϑ) = M·Q(ϑ) in the first grid and 𝔪(ϑ) = M^{b₁} in the second grid; the latter does not depend on ϑ. Put R_ϑ = O_E/𝔪(ϑ) and w_n(ϑ) = #GL_{ρ_n}(R_ϑ).
 
-**Forms.** F(i,n) is the space of forms of the type prescribed by the grid parameter on the definite unitary group of X^i_n, with the Petersson product ⟨u, v⟩ = ∫_{[G]} conj(u(g)) v(g) dg. The base space B ⊂ F(0,0) consists of the forms fixed by the chosen level (first grid) or by the principal level (second grid). Let T_i : F(0,0) → F(i,0) be the composite of i passages to the opposite space; it is a linear isometric isomorphism, since U(X) = U(−X). Put j_i = T_i|_B.
+**Forms.** F(i,n) is the space of complex-valued automorphic forms of the archimedean type prescribed by the grid parameter on the adelic unitary group of X^i_n at grid node (0,n) with offset i, with the Petersson product ⟨u, v⟩ = ∫_{[G]} conj(u(g)) v(g) dg. The base space B ⊂ F(0,0) consists of the forms fixed by the chosen level (first grid) or by the principal level (second grid). Let T_i : F(0,0) → F(i,0) be the composite of i passages to the opposite space; it is a linear isometric isomorphism, since U(X) = U(−X). Put j_i = T_i|_B.
 
 **Lifts.** For a finite datum Ψ modulo 𝔪 (a function on matrices over R_ϑ) and a polynomial P at infinity, the theta kernel θ[Ψ, P] is the theta function of the Weil representation applied to the polynomial vector of P, Ψ and the Gaussian vacuum ([Theorem 2.1.1.1.1.A18](../../../../../long_paper.md#a-isVacuum_realVac)). The lift a_{ϑ,i,n} : F(i,n) → F(i,n+1) is the theta lift attached to this kernel with:
 - characters g_{n+i}(ϑ; ·) at the two ends;
@@ -81,12 +81,12 @@ By [Lemma 4.2.1.A9](../../../../../long_paper.md#a-Data-gridChar_hasWeight) the 
 
 We use the definition of a triangle of size m, specialised to our objects: properties (T1)–(T4) of the precise statement.
 - (T1), (T2) concern costs.
-- (T3) is the square law: for i + n + 1 < m, the maps a_{i+1,n}∘d_{i,n} and d_{i,n+1}∘a_{i,n+1} from F(i,n+1) to F(i+1,n+1) agree up to the factor conj(β)^{−1}w_{n+2}/w_n. In the first grid, β costs one square and the adjoint law ⟨d_{i,n} a\*_{i,n+1} z, y⟩ = κ⟨d_{i,n+1} z, a_{i+1,n} y⟩ holds with κ costing 0 squares.
+- (T3) is the square law: for i + n + 1 < m and every m-fold twist ϑ, the maps a_{i+1,n}∘d_{i,n} and d_{i,n+1}∘a_{i,n+1} from F(i,n+1) to F(i+1,n+1) agree up to the factor conj(β)^{−1}w_{n+2}/w_n. In the first grid, β costs one square and the adjoint law ⟨d_{i,n} a\*_{i,n+1} z, y⟩ = κ⟨d_{i,n+1} z, a_{i+1,n} y⟩ holds with κ costing 0 squares.
 - (T4) concerns the first arrows.
 
 **0.4 Theorem**
 
-**Theorem 4.2.1.** For each grid there are descents d_{ϑ,i,n} : F(i,n+1) → F(i+1,n) such that (T1)–(T4) hold. The cost and adjoint clauses of (T3) are asserted for the first grid.
+**Theorem 4.2.1.** For each grid there are descents d_{ϑ,i,n} : F(i,n+1) → F(i+1,n), indexed by m-fold twists ϑ, such that (T1)–(T4) hold. The cost and adjoint clauses of (T3) are asserted for the first grid.
 
 The analytic input is the following theorem, proved in its own section.
 
@@ -107,7 +107,7 @@ Then there are constants C, κ independent of ϑ, and for every ϑ a number c_ϑ
 
 with point data δ at the blocks x₁, x₂ of x (respectively y₁, y₂ of y). Then L and L′ satisfy the square law for χ_ϑ with constant κ/c_ϑ:
 - L(kX) = χ_ϑ(det k)L(X) and L′(Yk) = χ_ϑ(det k)L′(Y);
-- Σ_Y Ψ(Y)L′(Y) = (κ/c_ϑ)Σ_X Φ(X)L(X) for every pair (Φ, Ψ) of partner data (see [Lemma 4.2.1.A26](../../../../../long_paper.md#a-SquareLaw-sum_eq_nextDatum)).
+- Σ_Y Ψ(Y)L′(Y) = (κ/c_ϑ)Σ_X Φ(X)L(X) for every pair (Φ, Ψ) of partner data (see [Proposition 4.2.1.A26](../../../../../long_paper.md#a-SquareLaw-sum_eq_nextDatum)).
 
 **1. Edge families**
 
@@ -115,15 +115,15 @@ Fix the grid and a row i.
 
 **(E1) Horizontal edges.** For i + n < m, the step from node (0,n) to node (0,n+1) with offset i is a step of the grid with target column n+1 ≤ m. By [Lemma 4.2.1.A15](../../../../../long_paper.md#a-Data-paramsCorrespond_grid) the archimedean parameters at its two ends correspond. The characters g_{n+i}(ϑ; ·) have weights independent of ϑ and equal tame parts at the two ends ([Lemma 4.2.1.A9](../../../../../long_paper.md#a-Data-gridChar_hasWeight)). [Theorem 4.2.1.A31](../../../../../long_paper.md#a-isEdgeFamily_of_paramsCorrespond) therefore makes the pair (X^i_n, X^i_{n+1}) an edge family indexed by ϑ, with the joint harmonic as polynomial. By [Theorem 4.2.1.A22](../../../../../long_paper.md#a-IsEdgeFamily-isArrow_modDatum) the lift a_{ϑ,i,n} is an arrow. In particular it maps forms to forms, and its kernel pair reproduces rapidly decreasing forms ([Theorem 4.2.1.A20](../../../../../long_paper.md#a-IsConjKernelPair-form_mem_rapidFunctions)).
 
-**(E2) Descent edges.** Put b_i(ϑ; ρ) = g_i(ϑ; ρ)^{−1} υ^{ρ}. By [Theorem 4.2.1.A1](../../../../../long_paper.md#a-AutChar-HasWeight-inv), [Theorem 4.2.1.A3](../../../../../long_paper.md#a-AutChar-HasWeight-mul_upsilonU1_pow), [Lemma 4.2.1.A9](../../../../../long_paper.md#a-Data-gridChar_hasWeight) and [Theorem 4.2.1.A29](../../../../../long_paper.md#a-WeilData-hasWeight_upsilonU1_pow) its weight at τ is ρ − ⌊(ρ+ε)/2⌋ + w_{i+1}(τ), and its tame part is the inverse of that of g_i. For i + n < m, [Lemma 4.2.1.A14](../../../../../long_paper.md#a-Data-paramsCorrespond_first_arrow) (first half) gives correspondence of the negated parameters between X^{i+1}_n and X^i_{n+1}, with these weights. [Theorem 4.2.1.A31](../../../../../long_paper.md#a-isEdgeFamily_of_paramsCorrespond) then gives an edge family with characters b_i and some polynomial Φ_{i,n}.
+**(E2) Descent edges.** Put b_i(ϑ; ρ) = g_i(ϑ; ρ)^{−1} υ^{ρ}. By [Theorem 4.2.1.A1](../../../../../long_paper.md#a-AutChar-HasWeight-inv), [Theorem 4.2.1.A3](../../../../../long_paper.md#a-AutChar-HasWeight-mul_upsilonU1_pow), [Lemma 4.2.1.A9](../../../../../long_paper.md#a-Data-gridChar_hasWeight) and [Theorem 4.2.1.A29](../../../../../long_paper.md#a-WeilData-hasWeight_upsilonU1_pow) its weight at τ is ρ − ⌊(ρ+ε)/2⌋ + w_{i+1}(τ), and its tame part is the inverse of that of g_i. For i + n < m, [Proposition 4.2.1.A14](../../../../../long_paper.md#a-Data-paramsCorrespond_first_arrow) (first half) gives correspondence of the negated parameters between X^{i+1}_n and X^i_{n+1}, with these weights. [Theorem 4.2.1.A31](../../../../../long_paper.md#a-isEdgeFamily_of_paramsCorrespond) then gives an edge family with characters b_i and some polynomial Φ_{i,n}.
 
-**(E3) Reverse edges.** For i + n < m, [Lemma 4.2.1.A14](../../../../../long_paper.md#a-Data-paramsCorrespond_first_arrow) (second half) gives in the same way an edge family between X^i_{n+1} and X^{i+1}_n, again with characters b_i.
+**(E3) Reverse edges.** For i + n < m, [Proposition 4.2.1.A14](../../../../../long_paper.md#a-Data-paramsCorrespond_first_arrow) (second half) gives in the same way an edge family between X^i_{n+1} and X^{i+1}_n, again with characters b_i.
 
 We write D_Ψ for the descent along (E2) with datum Ψ and D^R_Ψ for the map along (E3) with datum Ψ. Both are linear in the finite datum: if Ψ = Σ_y Ψ(y)δ_y then D_Ψ = Σ_y Ψ(y)D_{δ_y}, because the theta kernel is linear in the datum.
 
 **2. The descents**
 
-**First descent.** Apply [Lemma 4.2.1.A21](../../../../../long_paper.md#a-IsEdgeFamily-exists_adjoint_first_arrow) to the edge (E1) at n = 0 (from X^i_0 to X^i_1, datum δ_ι) and to the edge (E2) at n = 0, whose characters are b_i = g_i^{−1}υ^{ρ}. This gives a datum p_i(ϑ) modulo 𝔪(ϑ), a function on Mat_{ρ_1×ρ_0}(R_ϑ), such that
+**First descent.** Apply [Proposition 4.2.1.A21](../../../../../long_paper.md#a-IsEdgeFamily-exists_adjoint_first_arrow) to the edge (E1) at n = 0 (from X^i_0 to X^i_1, datum δ_ι) and to the edge (E2) at n = 0, whose characters are b_i = g_i^{−1}υ^{ρ}. This gives a datum p_i(ϑ) modulo 𝔪(ϑ), a function on Mat_{ρ_1×ρ_0}(R_ϑ), such that
 
   ⟨x, a_{ϑ,i,0} y⟩ = ⟨D_{p_i(ϑ)} x, ν y⟩  for all y ∈ F(i,0), x ∈ F(i,1).   (2.1)
 
@@ -161,7 +161,7 @@ Let i < m and y ∈ B.
 
   ⟨v, x⟩ = ⟨Y, T_{i+1} x⟩ = ⟨d_{i,0}(a_{i,0} j_i y), ν T_i x⟩ = ⟨a_{i,0} T_i y, a_{i,0} T_i x⟩.
 
-By [Lemma 4.2.1.A10](../../../../../long_paper.md#a-Data-hasSum_inner_triLift), any v with this property lies in B, and v = 0 forces y = 0. Since j_{i+1}v = T_{i+1}v = Y, this proves (T4).
+By [Proposition 4.2.1.A10](../../../../../long_paper.md#a-Data-hasSum_inner_triLift), any v with this property lies in B, and v = 0 forces y = 0. Since j_{i+1}v = T_{i+1}v = Y, this proves (T4).
 
 **5. The square law**
 
@@ -180,13 +180,13 @@ Fix i, n with i + n + 1 < m. Throughout, ϑ′ = ϑ in the first grid and ϑ′ 
   The scale inequalities give log b ≥ 10⁶ log x₁ ≥ 10¹² log x. They also give log x ≥ 100·log log b ≥ 100·10¹²·C₀ ≥ 1, where the constant C₀ of the data is at least 64. Hence (81/2) log x + 29 ≤ 70 log x ≤ log b ≤ log(4b), and so (n+1)h ≤ mh ≤ 4b.
 - **Ramification.** The pair is ramified exactly at the chosen places, because ω_w^{n+1} ≠ 1 if and only if w is chosen ([Lemma 4.2.A12](../../../../../long_paper.md#a-Data-omega_zpow_ne_one); here 0 < n+1 ≤ 8m).
 
-**Consequences.<a id="l-5-2-1a"></a>** Lemma 4.2.1a.11, applied with exponent e₀ and lift index s = n+1, yields two facts.
+**Consequences.** Since 1 ≤ n+1 ≤ m, the m-fold twist condition makes ϑ′^{n+1} a twist. [Proposition 4.2.1.A8](../../../../../long_paper.md#a-Data-exists_isTameFor_costsSquares_one), applied with exponent e₀ and lift index s = n+1, yields two facts.
 - For every ϑ, the character
 
   ν_ϑ := (ν·ϑ′^{n+1})^{−1}
 
   is tame for 𝔪(ϑ), of weight (n+1)h, with a finite character χ_ϑ of R_ϑ.
-- In the first grid, every function c on twists with |c(ϑ)|² = C·Λ_{𝔪(ϑ)}(ν_ϑ, t) for all ϑ, with C independent of ϑ, costs one square.
+- In the first grid, every function c on m-fold twists with |c(ϑ)|² = C·Λ_{𝔪(ϑ)}(ν_ϑ, t) for all ϑ, with C independent of ϑ, costs one square.
 
 **5.2 The first square**
 
@@ -232,7 +232,7 @@ satisfy the square law for χ_ϑ with constant κ/c_ϑ.
 
 **5.3 Summation against the descent data**
 
-Take y ∈ F(i,n+1) (playing the role of f) and z ∈ F(i+1,n+1), and let ℓ = ⟨z, ·⟩. Apply [Lemma 4.2.1.A26](../../../../../long_paper.md#a-SquareLaw-sum_eq_nextDatum) with:
+Take y ∈ F(i,n+1) (playing the role of f) and z ∈ F(i+1,n+1), and let ℓ = ⟨z, ·⟩. Apply [Proposition 4.2.1.A26](../../../../../long_paper.md#a-SquareLaw-sum_eq_nextDatum) with:
 - P the index set of ρ_n;
 - N that of ρ_{n+1};
 - B the new block;
@@ -287,7 +287,7 @@ The two middle corners have the same rank ρ_{n+1}, so e = 0. The hypotheses are
 
 We obtain constants C_T, κ_T and c_T(ϑ) ≠ 0 with |c_T|² = C_T·Λ_𝔪(ν_ϑ, 0) = C_T, and the square law with constant κ_T/c_T.
 
-Take y ∈ F(i+1,n), f = R(u_n^{−1})y (right translation) and ℓ = ⟨z, ·⟩. Apply [Lemma 4.2.1.A27](../../../../../long_paper.md#a-SquareLaw-sum_fourier_eq_nextDatum) with N the index set of ρ_n, T the new block of size t and datum p = e_{i,n}; note e_{i,n} is a function on Mat_{(N⊔T)×N}. Since e_{i,n}⁺ = e_{i,n+1}, linearity in the datum gives
+Take y ∈ F(i+1,n), f = R(u_n^{−1})y (right translation) and ℓ = ⟨z, ·⟩. Apply [Proposition 4.2.1.A27](../../../../../long_paper.md#a-SquareLaw-sum_fourier_eq_nextDatum) with N the index set of ρ_n, T the new block of size t and datum p = e_{i,n}; note e_{i,n} is a function on Mat_{(N⊔T)×N}. Since e_{i,n}⁺ = e_{i,n+1}, linearity in the datum gives
 
   ⟨z, a_{i,n+1} D^R_{𝓕(ē_{i,n})} f⟩ = γ_ϑ (κ_T/c_T) ⟨z, D^R_{𝓕(ē_{i,n+1})} a_{i+1,n} f⟩,   (6.1)
 
@@ -319,7 +319,7 @@ where κ_adj(ϑ) is a product of finitely many factors of the following kinds:
 
 **(d) The cost of κ_adj.** Each factor f of κ_adj satisfies |f(ϑ)|² = C_f·#(O_E/𝔪(ϑ))^{k_f} for a constant C_f ≥ 0 and an integer k_f independent of ϑ. By [Lemma 4.2.A2](../../../../../long_paper.md#a-Data-CostsSquares-of_norm_sq_eq_mul_card_zpow) each factor costs 0 squares. By [Lemma 4.2.A1](../../../../../long_paper.md#a-Data-CostsSquares-mul) with 0 + 0 ≤ 0, so does their product. This proves the adjoint clause of (T3) and completes the proof of [Theorem 4.2.1](paper.md). ∎
 
-**Remark.** The weights w_n = #GL_{ρ_n}(R_ϑ) are not an extra normalisation. They are exactly the group orders produced when the partner sums of the One-Square Theorem are collapsed by the GL-equivariance of L and L′ (proof of [Lemma 4.2.1.A26](../../../../../long_paper.md#a-SquareLaw-sum_eq_nextDatum)). The next-datum recursion is what makes the descent datum on the far side of one square equal to the descent datum on the near side of the next square.
+**Remark.** The weights w_n = #GL_{ρ_n}(R_ϑ) are not an extra normalisation. They are exactly the group orders produced when the partner sums of the One-Square Theorem are collapsed by the GL-equivariance of L and L′ (proof of [Proposition 4.2.1.A26](../../../../../long_paper.md#a-SquareLaw-sum_eq_nextDatum)). The next-datum recursion is what makes the descent datum on the far side of one square equal to the descent datum on the near side of the next square.
 
 *Sub-results:* [Theorem 4.2.1.1](4.2.1.1_one-square/paper.md).
 

@@ -1,4 +1,4 @@
-<!-- Known result (Katz 1978): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../long_paper.md -->
+<!-- Known result (Katz 1978): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-1-2-2"></a>
 

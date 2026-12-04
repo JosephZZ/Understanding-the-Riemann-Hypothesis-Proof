@@ -1,40 +1,89 @@
-# 4.1.3.2.3.2.1.2 The safe move
+# Theorem 4.1.3.2.3.2.1.2 · The safe move
 
-*Theorem 4.1.3.2.3.2.1.2* · `U0.5.1.3.2.2.2.2.1.2`
+*How does an exponent inequality make kernel pairs κ-safe?*
 
-**Question.** How does an exponent inequality make kernel pairs κ-safe?
+`U0.5.1.3.2.2.2.2.1.2` · Journal tier: **technical**
 
-**Statement.** The safe move: if w and y are Breuil–Kisin elements of the two paired sides that lie in the kernel of the projection to the trivial part, have exponent profiles o and o′ at a letter i, and a point of the third side over p^κ at the letter σ^{−l}i has jump-nonincreasing exponents o₂ with o(a,u) + o′(a,u′) + [a ≥ l]·o₂(a−l, −u−u′−1) > 0 for all steps and jumps, then the pairs (zτ·w, y) and (w, zτ·y) are safe at level κ.
+**Statement:** If w and y are kernel elements (π(w) = 0, π′(y) = 0) of two paired sides, lying in exponent lattices with profiles o and o′ at a letter i, and the third side has a point n over ℓ^κ at the letter σ^{−l}i whose exponents o₂ are nonincreasing in the jump and satisfy o + o′ + (Frobenius transport of o₂) > 0 on all relevant jumps, then (δw, y) and (w, δy), with δ = zτ, are κ-safe, i.e. ℓ^κ zτ⟨w, y⟩_P lies in 𝒮 = W(𝔪^♭)·(1⊗1).
 
-**Summary (core idea).** After transporting the third-side point by φ^l to the letter i, its third pairing with w⊗y reduces modulo p^m to exactly p^κ⟨w,y⟩, because its trivial component is p^κ at the letter i while its dual component pairs into p^m. Exponents add under pairings, so the inequality (together with monotonicity of o₂ in the jump) gives this value in O(1) the standard exponents; τ then makes it A_inf-integral, and multiplying by z = [ϖ^♭] pushes it into W(𝔪^♭), which is safety.
+**Why it is needed:** This step shows that individual contributions are small enough for the final argument. In the walk along cuts, the parent uses a third-side point to turn an exponent inequality into κ-safety for a letter pair, either directly or through the Galois-difference lemma. At a cut where S′ supplies (D2), for example, this step verifies the contribution to (S1). Without it, that check would remain open and the parent could not apply the safety criterion.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Use [Proposition 4.1.3.2.3.2.3.1.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_inclKer_eq_of_projTriv_eq_zero) to recover the kernel components with unchanged exponents and [Proposition 4.1.3.2.3.2.3.A5](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver) to bring the third point to the same letter with zero-filled exponents. Positivity and jump monotonicity let [Proposition 4.1.3.2.3.2.1.2.A3](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-wittPairing_mem_withExponents) give the tensor a profile summing to 1 with the transported profile at dual jumps, then give the third-pairing lift length-zero standard Tate exponents using [Theorem 4.1.3.2.3.2.1.2.A5](../../../../../../../../../../long_paper.md#a-Lift-Pairing-thirdPairing_equivariant) for equivariance. These exponents let τ make the lift integral by [Lemma 4.1.3.2.3.2.1.2.A2](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-tau_pow_smul_mem_ainfLattice_of_chi), and the lift reduces to the p^κ-weighted side pairing by [Lemma 4.1.3.2.3.2.1.2.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-wittPairing_constantAt_and_thirdPairing), so z sends the integral reduction into the small part by [Theorem 4.1.3.2.3.2.1.2.A1](../../../../../../../../../../long_paper.md#a-Lift-Chart-z_eq_teichmuller) and [Theorem 4.1.3.2.3.2.1.2.A6](../../../../../../../../../../long_paper.md#a-Lift-teichmuller_mem_wittMaxIdeal), with bilinearity allowing zτ on either side.
 
-Theorem 5.1.3.2.3.2.1 (§5.1.3.2.3.2.1) builds the elements X, W, X′ by carrying deep points forward by Frobenius along the letters of a Kummer chart and summing. These sums must satisfy the four safety conditions (S0)–(S3) letter by letter, and the safety criterion of the previous section then turns safety into a coboundary. This section supplies the single local mechanism of that walk. At each cut, with the third-side point taken there or transported from an earlier cut, it turns a deep point's inequalities into the safety of that letter's contribution. It gives (S1) and (S3) directly, and (S0) and (S2) with the two sides exchanged.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The safe move concerns two kernel elements, w and y, with π(w) = 0 and π′(y) = 0. Multiplying one of them by the unit δ = zτ makes their pairing, weighted by ℓ^κ, small: ℓ^κ zτ⟨w, y⟩_P lies in 𝒮 = W(𝔪^♭)·(1⊗1). The device behind this is the third side of the pairing. Its extension lattice is T^∨(1) ⊕ O, and it carries the pairing β((λ, o), s) = ℓ^m λ(s) + o·ψ(s). Modulo ℓ^m, β recovers ⟨ , ⟩_P weighted by the trivial-part image of the third-side element, so a point over ℓ^κ contributes the factor ℓ^κ. Because β is equivariant, the exponent profiles of its inputs add.
+> **The crux** · technique: **Lifting the pairing through the third side**
+>
+> The proof hinges on getting the standard Tate exponent bound for a lift of the weighted pairing. The hypothesis controls exact jump matches, while both steps require bounds at unequal jumps, where the proof could lose the bound that makes one factor of τ enough for integrality. Lifting the pairing through the third side lets the tensor bound complement the transported bound at the dual jump. Monotonicity preserves the required bound when the tensor jump exceeds the input sum or the third-side jump falls below the dual jump.
 
-After passing to kernels, both safety assertions reduce to the single claim ℓ^κ zτ⟨w′, y′⟩_P ∈ 𝒮. Smallness, however, is not directly an exponent condition. The third side converts this safety statement into an exponent statement.
+### Depends on (7)
 
-Transport the third point to N = φ^l n at the letter i and set X = β(N, w′⊗y′). Since π₃(N) = ℓ^κ·1_i, X reduces to ℓ^κ⟨w′, y′⟩_P. The exponent-addition lemma is applied twice, first to the tensor map and then to β. Together with positivity, o + o′ + (transported o₂) > 0, and monotonicity of o₂, this places X in the standard exponent lattice M_i(s₀) of O(1). The frame theorem for Breuil–Kisin modules then makes τX integral over A_inf. Multiplying by z = [ϖ^♭], the Teichmüller lift of a non-unit, puts the result in W(𝔪^♭). The subtle point is the bookkeeping. The transported profile vanishes below l, and monotonicity is used twice to absorb slack. Each factor of δ has its own job, τ for integrality and z for smallness, and neither suffices alone. The depth o₃ of the third point is never used.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Propositions (3)**
+
+- [Proposition 4.1.3.2.3.2.1.2.A3](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-wittPairing_mem_withExponents) (**given to the AI**) `wittPairing_mem_withExponents` — If y ∈ M^A_i(c′), x ∈ M^L_i(c) and c″(a,v) ≤ c(a,u′) + c′(a,u) whenever u + u′ ≤ v, then the Γ-equivariant pairing gives b(y, x) ∈ M^C_i(c″).
+- [Proposition 4.1.3.2.3.2.3.1.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_inclKer_eq_of_projTriv_eq_zero) (**given to the AI**) `Kernel exponent strictness` — Every w ∈ Kᵢ(o) lifts to y ∈ M^Y_i(o) with ιy = w, and if w ∈ 𝒩 then y ∈ 𝒩_Y.
+- [Proposition 4.1.3.2.3.2.3.A5](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver) `Frobenius transport of points` — For a side S, c ∈ C_S and e, l ≥ 0, w ∈ 𝒫^S_{σ⁻ˡi}(ℓᵉ c; o, o′) implies φˡw ∈ 𝒫^S_i(ℓᵉ c; φ_l^[0]o, φ_l^[1]o′).
+
+**Lemmas (4)**
+
+4 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 4.1.3.2.3.2.1.2.A2](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-tau_pow_smul_mem_ainfLattice_of_chi) · [Lemma 4.1.3.2.3.2.1.2.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-wittPairing_constantAt_and_thirdPairing) · [Proposition 4.1.3.2.3.2.3.1.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_inclKer_eq_of_projTriv_eq_zero) (**given to the AI**) · [Proposition 4.1.3.2.3.2.3.A5](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver)
+
+[Open Appendix A](../../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-1-2)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.1.3.2.2.2.2.1.2>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.1.3.2.3.2.1.2)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../../../../long_paper.md#u-U0-5-1-3-2-2-2-2-1-2))
+- Lean: `Lift.KummerChart.PairingSide.SidePairing.isSafe_of_exponents` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 指数不等式如何使核元素对 κ-安全？
+#### 定理 4.1.3.2.3.2.1.2 · 安全步
 
-定理 5.1.3.2.3.2.1（§5.1.3.2.3.2.1）通过沿 Kummer 图表的各个字母用 Frobenius 将深点向前推送并求和，构造出元素 X、W、X′。这些和必须逐个字母地满足四个安全条件 (S0)–(S3)，而上一节的安全性判据随后把安全性转化为上边缘。本节提供这一遍历过程中唯一的局部机制：在每个切口处，取第三边的点于该处，或从更早的切口传送而来，它把深点所满足的不等式转化为该字母贡献的安全性。它直接给出 (S1) 和 (S3)，并在交换两边之后给出 (S0) 和 (S2)。
+*指数不等式如何使核元素对 κ-安全？*
 
-安全移动涉及两个核元素 w 与 y，满足 π(w) = 0 和 π′(y) = 0。将其中之一乘以单位 δ = zτ，可使它们以 ℓ^κ 加权的配对变小：ℓ^κ zτ⟨w, y⟩_P 落在 𝒮 = W(𝔪^♭)·(1⊗1) 中。其背后的工具是配对的第三边。第三边的扩张格为 T^∨(1) ⊕ O，并带有配对 β((λ, o), s) = ℓ^m λ(s) + o·ψ(s)。模 ℓ^m 时，β 还原出以第三边元素的平凡部分像加权的 ⟨ , ⟩_P，因此位于 ℓ^κ 之上的点贡献因子 ℓ^κ。由于 β 是等变的，其输入的指数轮廓相加。
+期刊分档：**技术性**
 
-过渡到核之后，两个安全性断言都归结为同一个论断 ℓ^κ zτ⟨w′, y′⟩_P ∈ 𝒮。然而，“小”并不直接是一个指数条件。第三边把这一安全性陈述转化为指数陈述。
+**陈述：**设 w 与 y 是两条配对边上的核元素（π(w) = 0，π′(y) = 0），在字母 i 处分别位于轮廓为 o 和 o′ 的指数格中，并设第三边在字母 σ^{−l}i 处有一个位于 ℓ^κ 之上的点 n，其指数 o₂ 关于跳跃不增，且在所有相关跳跃上满足 o + o′ +（o₂ 的 Frobenius 传送）> 0；则 (δw, y) 与 (w, δy)（其中 δ = zτ）是 κ-安全的，即 ℓ^κ zτ⟨w, y⟩_P 落在 𝒮 = W(𝔪^♭)·(1⊗1) 中。
 
-将第三个点传送到字母 i 处的 N = φ^l n，并令 X = β(N, w′⊗y′)。由于 π₃(N) = ℓ^κ·1_i，X 约化为 ℓ^κ⟨w′, y′⟩_P。指数相加引理被使用两次，先用于张量映射，再用于 β。结合正性条件 o + o′ + (传送后的 o₂) > 0 以及 o₂ 的单调性，这使 X 落在 O(1) 的标准指数格 M_i(s₀) 中。随后，Breuil–Kisin 模的框架定理使 τX 在 A_inf 上整。再乘以 z = [ϖ^♭]（一个非单位元的 Teichmüller 提升），便把结果放入 W(𝔪^♭)。微妙之处在于记账：传送后的轮廓在 l 以下为零，而单调性被使用两次以吸收余量。δ 的每个因子各司其职，τ 负责整性，z 负责“小”，二者单独都不够。第三个点的深度 o₃ 从未被使用。
+**为什么需要：**这一步说明各处的贡献足够小，可以用于最后的论证。上层证明沿切点行走时，利用第三侧的点把指数不等式转化为某个字母处一对分量的 κ-安全性，既可直接应用，也可通过 Galois 差分引理应用。例如，在由 S′ 提供 (D2) 的切点，这一步验证了对 (S1) 的贡献。缺少这一步，该项检查便无法完成，上层证明也就无法应用安全判据。
+
+**怎么证** (*AI 测试所用的总结原文*)：利用 [Lift.KummerChart.PairingSide.exists_inclKer_eq_of_projTriv_eq_zero] 恢复核分量，保持指数不变，再利用 [Lift.KummerChart.PairingSide.phi_pow_smul_mem_pointsOver] 将第三个点移到同一字母处，并以零补齐指数。借助正性与跳跃的单调性，利用 [Lift.KummerChart.JumpLattice.wittPairing_mem_withExponents] 为张量赋予一个与对偶跳跃处输运后的分布之和为 1 的分布，再为第三配对的提升赋予长度为零的标准 Tate 指数，其中等变性由 [Lift.Pairing.thirdPairing_equivariant] 给出。由 [Lift.KummerChart.JumpLattice.tau_pow_smul_mem_ainfLattice_of_chi]，这些指数使 τ 能使该提升具有整性，而由 [Lift.KummerChart.PairingSide.wittPairing_constantAt_and_thirdPairing]，该提升约化为以 p^κ 加权的侧配对。因此，由 [Lift.Chart.z_eq_teichmuller] 和 [Lift.teichmuller_mem_wittMaxIdeal]，z 将整提升的约化送入小部分，而双线性允许 zτ 作用于任一侧。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**借助第三侧提升配对**
+>
+> 证明的难点是让加权配对的提升满足泰特格的标准指数界。假设只控制跳跃指标恰好匹配的情形，而两步都要处理指标不相等的情形，此时可能失去保证乘一次 τ 后就具有整性的指数界。通过第三侧提升配对，可以把张量的指数界选成与对偶跳跃处经搬运的指数界互补。单调性保证所需的界在两种情形下仍然成立：张量跳跃高于输入跳跃之和，或第三侧跳跃低于对偶跳跃。
+
+#### 依赖 (7)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**命题 (3)**
+
+- [命题 4.1.3.2.3.2.1.2.A3](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-wittPairing_mem_withExponents) (**AI 测试中提供**) `wittPairing_mem_withExponents` — 若 y ∈ M^A_i(c′)，x ∈ M^L_i(c)，且只要 u + u′ ≤ v 就有 c″(a,v) ≤ c(a,u′) + c′(a,u)，则 Γ-等变配对给出 b(y, x) ∈ M^C_i(c″)。
+- [命题 4.1.3.2.3.2.3.1.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_inclKer_eq_of_projTriv_eq_zero) (**AI 测试中提供**) `Kernel exponent strictness` — 每个 w ∈ Kᵢ(o) 都可提升为满足 ιy = w 的 y ∈ M^Y_i(o)，且若 w ∈ 𝒩，则 y ∈ 𝒩_Y。
+- [命题 4.1.3.2.3.2.3.A5](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver) `Frobenius transport of points` — 对一侧 S、c ∈ C_S 且 e, l ≥ 0，若 w ∈ 𝒫^S_{σ⁻ˡi}(ℓᵉ c; o, o′)，则 φˡw ∈ 𝒫^S_i(ℓᵉ c; φ_l^[0]o, φ_l^[1]o′)。
+
+**引理 (4)**
+
+本节用到 4 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 4.1.3.2.3.2.1.2.A2](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-tau_pow_smul_mem_ainfLattice_of_chi) · [引理 4.1.3.2.3.2.1.2.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-wittPairing_constantAt_and_thirdPairing) · [命题 4.1.3.2.3.2.3.1.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_inclKer_eq_of_projTriv_eq_zero) (**AI 测试中提供**) · [命题 4.1.3.2.3.2.3.A5](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver)
+
+[打开附录 A](../../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-1-2)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,6 +91,6 @@ Transport the third point to N = φ^l n at the letter i and set X = β(N, w′�
 
 - `Lift.KummerChart.PairingSide.SidePairing.isSafe_of_exponents` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.1_walk-along-cuts/4.1.3.2.3.2.1.2_safe-move/Proof.lean:147](Proof.lean#L147)
 
-**Parent:** [Theorem 4.1.3.2.3.2.1: The walk along cuts](../)
+**Parent:** [Theorem 4.1.3.2.3.2.1 · The walk along cuts](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.1_walk-along-cuts/4.1.3.2.3.2.1.2_safe-move`.

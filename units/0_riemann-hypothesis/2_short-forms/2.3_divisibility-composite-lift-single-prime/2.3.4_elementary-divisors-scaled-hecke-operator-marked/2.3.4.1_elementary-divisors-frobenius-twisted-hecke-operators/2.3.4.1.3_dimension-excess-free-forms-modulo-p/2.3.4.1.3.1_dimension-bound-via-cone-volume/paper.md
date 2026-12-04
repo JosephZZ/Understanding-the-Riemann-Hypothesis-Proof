@@ -1,4 +1,4 @@
-<!-- Theorem 2.3.4.1.3.1 (§2.3.4.1.3.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../long_paper.md -->
+<!-- Theorem 2.3.4.1.3.1 (§2.3.4.1.3.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../long_paper.md -->
 
 <a id="u-U0-3-3-3-1-3-1"></a>
 
@@ -20,7 +20,7 @@ The method is Stepanov's: build one auxiliary polynomial with many prescribed pr
 The heart of the argument is that α/m then lies in C∩Σ:
 - the slab condition comes from the degrees;
 - the cone condition at the pair (a, a+1) comes from excess-freeness of the F_u;
-- the cone conditions at all other consecutive pairs come from the root lemma ([Theorem 2.3.4.1.3.1.1](2.3.4.1.3.1.1_root-lemma/paper.md)). It says exactly that an exponent of least weight among all Levi translates obeys the Frobenius inequalities inside each Levi block. This is where the depth lies.
+- the cone conditions at all other consecutive pairs come from the root lemma ([Theorem 2.3.4.1.3.1.1](2.3.4.1.3.1.1_root-lemma/paper.md)). It says exactly that for twisting data with alternating parity on ℤ/N, an exponent of least weight among all Levi translates obeys the Frobenius inequalities inside each Levi block. This is where the depth lies.
 
 Consequently, reading the coefficients of the translates at the points of m(C∩Σ) is injective. This gives m^{kN} dim E ≤ [L : I∩L] · #(C∩Σ ∩ m⁻¹ℤ^{kN}), and letting m → ∞ the right side tends to [L : I∩L] · vol(C∩Σ).
 

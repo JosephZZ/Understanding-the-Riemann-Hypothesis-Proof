@@ -1,40 +1,87 @@
-# 3.1.1.1.3.2.1 Lattice-point count of labelled terms
+# Theorem 3.1.1.1.3.2.1 · Lattice-point count of labelled terms
 
-*Theorem 3.1.1.1.3.2.1* · `U0.4.1.1.1.5.2.1`
+*Why is the index-weighted count of labelled terms bounded?*
 
-**Question.** Why is the index-weighted count of labelled terms bounded?
+`U0.4.1.1.1.5.2.1` · Journal tier: **technical**
 
-**Statement.** Lattice-point count of labelled terms: for a subspace T of X₀ of codimension at most s, the sum of w(κ)^{−k} over labelled terms whose frame-value index relative to T divides w(κ) is at most b^{2000 n⁶ (s+1) f}.
+**Statement:** For a fixed level j, class c and label t, the weighted sum Σ ω(κ_p)^{−k} over labelled terms is at most b^{2000n⁶(s+1)f}, provided T ⊆ X₀ has codimension ≤ s and each ω(κ_p) is a multiple of the frame-value index I_T(κ_p).
 
-**Summary (core idea).** Sort the labelled terms by their frame-product matrix, an integral matrix of bounded size that takes only a power of b many values; with it fixed, the weight w(κ)^{−k} exactly pays for the number of residue classes of the frame values along T modulo a small integral idele built from the leading minor, so it remains to show that one residue class (refined by the isotropic frame coordinates) contains at most one term. Within such a class a frame-fixing unipotent makes two terms agree off the isotropic frame, and the shortness of their shared vectors forces the remaining difference to be the frame image of a further integral frame-fixing unipotent, so the two terms are the same chosen representative; every factor counted is a norm bounded by a power of b.
+**Why it is needed:** This step lets the proof bound a sum over pairs by counting one side at a time. The parent fixes the common link and the first term, then uses the lattice-point count to sum over partners on T′ with the saturation index as the weight. It uses the count again to sum over first terms on T with the adjusted frame-value index as the weight. The estimate for each codimension layer needs both sums to be controlled.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Bounded integral frame-product matrices give polynomially many fibres, and within each fibre [Proposition 3.1.1.1.3.2.1.A11](../../../../../../../../../long_paper.md#a-Filling-tsum_inv_index_pow_le_of_congr) reduces the weighted count to bounding middle-frame congruence class sizes after adjoining the integrality preimage under g⁻¹(Y⁻¹)* to the comparison lattice, where Y is the padded leading block and d = q₀^{n⁴}g det(YY*). [Proposition 3.1.1.1.3.2.1.A1](../../../../../../../../../long_paper.md#a-Filling-HasLevel-exists_frameImage_toRows₂_eq_add) supplies the middle displacement for a first frame-fixing unipotent, leaving only the e-coordinates to colour modulo d. Within one colour, shared-vector shortness forces columns indexed at least j of (Ξ/d) adj(Y) to vanish for the e-coordinate gap Ξ. Set X = Ξ/d, Δ = det Y and Θ = Xα, where α is the first ϱ columns of adj(Y) and ξ is the first ϱ rows of Z. The integral parameter σ = q₀^{n⁴}(Δ̄Θ − ΔΘ* − (ξα)*Θ) is skew-hermitian by X*ξ = −ξ*X from unitarity. The identities ξα = ΔI at full level and Θξ = ΔX at lower levels give gσξ = Ξ, so the second frame-fixing unipotent closes the gap. Equal corrected frame images together with the common label identify the terms by double-coset rigidity.
 
-We are inside the bound on the total pair weight at one level, Proposition 4.1.1.1.3.2 (§4.1.1.1.3.2). There, each contributing pair (γ, γ′) is sorted by its common link T of codimension m. The term weight is then factored into a discriminant, an inverse power of a frame-value index of γ, and an inverse power of the saturation index of γ′. Summing those inverse powers needs a lattice-point count, and this section, Proposition 4.1.1.1.3.2.1, supplies it as Theorem 4.1.1.1.3.2.1a. The parent uses it twice. The first use is for the partners γ′ on T′ = T ∩ (γf)^⊥, of codimension at most m + ϱ + 1, weighted by the saturation index. The second is for γ on T, weighted by [Ô^r : gÔ^r]·o(c, κ, 1, T). The next sibling then handles the discriminant factor.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is the frame-value index I_T(κ) of a term position κ relative to a subspace T ⊆ X₀. It compares two lattices. The first is spanned by the middle frame values of κ, meaning the X₀- and z-coordinates of κf, paired against a primitive basis of T in L_c. The second is g times the lattice spanned by the frame products ξ(κ) with the isotropic frame vectors. The index is recorded as 0 if it is infinite. Read as a weight, it expresses rigidity: terms whose frame values agree modulo the index lattice are essentially unique.
+> **The crux** · technique: **Eichler–Siegel correction**
+>
+> The proof hinges on finding an integral skew-Hermitian parameter that closes the remaining gap in the e-coordinates exactly. At lower levels, the padded rows introduce extra terms into the adjugate calculation that would spoil the match. The Eichler–Siegel correction uses short shared vectors and a large modulus to put the relevant scaled algebraic integers below one in absolute value at every embedding. This forces the extra terms to vanish, so the skew relation from unitarity gives the required parameter.
 
-Fix a level j, a class c and a label t, and let ω be any natural-valued weight divisible term by term by I_T(κ_p), where T has codimension at most s. The difficulty is that these weights are lattice indices, not counts of terms. The result is that Σ ω(κ_p)^{−k} is at most b^{2000n⁶(s+1)f}. This bound depends on T only through s, and its exponent is linear in s + 1. Beyond divisibility by I_T and the inequality k ≥ dim T, nothing about ω is used.
+### Depends on (23)
 
-First fix the frame-product matrix Z. Only polynomially many occur, because its entries are algebraic integers bounded at every infinite place. An index-weighted lattice count then turns the weights into a count of terms whose middle frame values are congruent modulo an explicit lattice K, at a cost of a power of [Ô : dÔ]. Two congruent terms are joined by frame-fixing unipotents. One aligns all coordinates except the e-coordinates. The other is an Eichler–Siegel element 1 + g·xσx*J, which closes the remaining gap. After colouring modulo d, a near representative is fixed by its double coset, so each colour class holds at most one term. The subtle point is finding the skew-hermitian σ. This needs a case split, j = ϱ+1 versus j ≤ ϱ, and a vanishing of certain adjugate entries. Those entries vanish because they are algebraic integers below 1 at every infinite place; this uses that shared frame vectors are short and depends on choosing d with the factor q₀^{n⁴}. Finally, the per-fibre moduli d must be replaced by a uniform bound before the colouring can be applied.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Propositions (2)**
+
+- [Proposition 3.1.1.1.3.2.1.A1](../../../../../../../../../long_paper.md#a-Filling-HasLevel-exists_frameImage_toRows₂_eq_add) (**given to the AI**) `frame-image difference` — For rational γ, γ′ of level j with Z(γ′) = Z(γ), under the column condition, γ′f − γf has X₀-coordinates g·lξ (C_c l integral) and zero z- and e*-coordinates.
+- [Proposition 3.1.1.1.3.2.1.A11](../../../../../../../../../long_paper.md#a-Filling-tsum_inv_index_pow_le_of_congr) (**given to the AI**) `tsum_inv_index_pow_le_of_congr` — Index-weighted lattice count: if every K-congruent subset D ⊆ B has at most x elements, then Σ_{a∈B} ω(a)^{−l} ≤ [Ô : dÔ]^{|σ|(|σ|+s′)}·x.
+
+**Lemmas (21)**
+
+21 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 3.1.1.1.A1](../../../../../../../../../long_paper.md#a-Filling-levelPrime_prime) · [Lemma 3.1.1.1.2.A6](../../../../../../../../../long_paper.md#a-Filling-det_paddedLeading) · [Lemma 3.1.1.1.3.1.1.A3](../../../../../../../../../long_paper.md#a-Filling-frameImage_mul) · [Lemma 3.1.1.1.3.1.1.A10](../../../../../../../../../long_paper.md#a-Filling-isIntegral_frameProducts) · [Lemma 3.1.1.1.3.2.1.A2](../../../../../../../../../long_paper.md#a-Filling-HasLevel-norm_shared_vector_lt) · [Lemma 3.1.1.1.3.2.1.A3](../../../../../../../../../long_paper.md#a-Filling-IsLabelledTerm-eq_of_frameImage_eq) · [Lemma 3.1.1.1.3.2.1.A4](../../../../../../../../../long_paper.md#a-Filling-IsNear-norm_frameProducts_le) · [Lemma 3.1.1.1.3.2.1.A5](../../../../../../../../../long_paper.md#a-Filling-IsNear-norm_map_leadingMinor_le) · [Lemma 3.1.1.1.3.2.1.A6](../../../../../../../../../long_paper.md#a-Filling-encard_integral_le) · [Lemma 3.1.1.1.3.2.1.A7](../../../../../../../../../long_paper.md#a-Filling-exists_mem_classUnip) · [Lemma 3.1.1.1.3.2.1.A8](../../../../../../../../../long_paper.md#a-Filling-g_le_b_pow) · [Lemma 3.1.1.1.3.2.1.A9](../../../../../../../../../long_paper.md#a-Filling-submoduleIndex_smul_ne_zero) · [Lemma 3.1.1.1.3.2.1.A10](../../../../../../../../../long_paper.md#a-Filling-termsOver-isIntMatrix_termPosition) · [Lemma 3.1.1.1.3.2.1.A12](../../../../../../../../../long_paper.md#a-Filling-tsum_le_of_colouring) · [Lemma 3.1.1.1.3.2.1.A13](../../../../../../../../../long_paper.md#a-Filling-tsum_le_of_encard_range_le) · [Lemma 3.1.1.1.3.A6](../../../../../../../../../long_paper.md#a-Filling-submoduleIndex_smul_intVectors) · [Lemma 3.1.1.1.3.A11](../../../../../../../../../long_paper.md#a-Filling-termsOver-mul) · [Lemma 3.1.1.1.3.A14](../../../../../../../../../long_paper.md#a-Filling-isUnimodular_latMiddle) · [Lemma 3.1.1.1.3.A16](../../../../../../../../../long_paper.md#a-Filling-gram_classCoordX₀) · [Lemma 3.1.1.1.A18](../../../../../../../../../long_paper.md#a-Filling-frameGram_termPosition) · [Lemma 3.1.1.A2](../../../../../../../../../long_paper.md#a-Filling-levelPrime_le)
+
+[Open Appendix A](../../../../../../../../../long_paper.md#app-4-1-1-1-3-2-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.4.1.1.1.5.2.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-3.1.1.1.3.2.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../../../long_paper.md#u-U0-4-1-1-1-5-2-1))
+- Lean: `Filling.tsum_invPowWeight_le_of_codim_le` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 为何指数加权的标记项计数有界？
+#### 定理 3.1.1.1.3.2.1 · 带标签项的格点计数
 
-我们处于单一层级上总配对权重的界——命题 4.1.1.1.3.2（§4.1.1.1.3.2）——的证明之中。在那里，每个有贡献的配对 (γ, γ′) 按其余维数为 m 的公共链接 T 进行分类。随后，项的权重被分解为三个因子：一个判别式、γ 的某个框架值指数的负幂，以及 γ′ 的饱和指数的负幂。对这些负幂求和需要一个格点计数，而本节，即命题 4.1.1.1.3.2.1，以定理 4.1.1.1.3.2.1a 的形式提供了这一计数。上级结果两次使用它。第一次用于 T′ = T ∩ (γf)^⊥ 上的伙伴 γ′，其余维数至多为 m + ϱ + 1，权重为饱和指数。第二次用于 T 上的 γ，权重为 [Ô^r : gÔ^r]·o(c, κ, 1, T)。随后的同级一节再处理判别式因子。
+*为何指数加权的标记项计数有界？*
 
-新引入的对象是项位置 κ 相对于子空间 T ⊆ X₀ 的框架值指数 I_T(κ)。它比较两个格。第一个格由 κ 的中间框架值（即 κf 的 X₀ 坐标与 z 坐标）与 T 在 L_c 中的一组本原基配对所张成。第二个格是 g 乘以由框架乘积 ξ(κ) 与迷向框架向量所张成的格。若该指数为无穷，则记为 0。将其视为权重时，它刻画的是刚性：框架值模指数格同余的项在本质上是唯一的。
+期刊分档：**技术性**
 
-固定层级 j、类 c 和标签 t，并设 ω 是任意取自然数值的权重，且逐项被 I_T(κ_p) 整除，其中 T 的余维数至多为 s。困难在于这些权重是格的指数，而不是项的个数。结论是 Σ ω(κ_p)^{−k} 至多为 b^{2000n⁶(s+1)f}。该界仅通过 s 依赖于 T，且其指数关于 s + 1 是线性的。除了被 I_T 整除以及不等式 k ≥ dim T 之外，关于 ω 不使用任何其他性质。
+**陈述：**对固定的层级 j、类 c 和标签 t，只要 T ⊆ X₀ 的余维数 ≤ s 且每个 ω(κ_p) 都是框架值指数 I_T(κ_p) 的倍数，则对带标签项的加权和 Σ ω(κ_p)^{−k} 至多为 b^{2000n⁶(s+1)f}。
 
-首先固定框架乘积矩阵 Z。只会出现多项式多个这样的矩阵，因为其元素是在每个无穷位处都有界的代数整数。随后，一个按指数加权的格点计数将这些权重转化为对中间框架值模一个显式格 K 同余的项的计数，代价是 [Ô : dÔ] 的一个幂。两个同余的项由固定框架的幂幺元连接起来。其中一个使除 e 坐标之外的所有坐标对齐。另一个是 Eichler–Siegel 元 1 + g·xσx*J，它弥合剩余的差距。在模 d 着色之后，一个近代表元由其双陪集确定，因此每个颜色类至多含有一个项。微妙之处在于找到斜 Hermite 矩阵 σ。这需要分情形讨论（j = ϱ+1 与 j ≤ ϱ），并需要某些伴随矩阵元素为零。这些元素之所以为零，是因为它们是在每个无穷位处绝对值都小于 1 的代数整数；这一点利用了共享框架向量是短的，并依赖于选取带有因子 q₀^{n⁴} 的 d。最后，必须将逐纤维选取的模 d 替换为一个一致的界，才能应用着色论证。
+**为什么需要：**这一步把对所有配对的求和拆成先后对两边的计数。上一步先固定公共链接和首项，用格点计数控制配对项在 T′ 上以饱和指数为权重的和。然后再用一次格点计数，控制首项在 T 上以修正后的标架取值指数为权重的和。每个余维层的估计都需要控制这两个和。
+
+**怎么证** (*AI 测试所用的总结原文*)：有界的整标架乘积矩阵给出多项式数量的纤维，而在每个纤维内，将 g⁻¹(Y⁻¹)* 下整性条件的原像添入比较格后，[Filling.tsum_inv_index_pow_le_of_congr] 将加权计数归结为估计中间标架同余类的大小，其中 Y 是经填充的首块，且 d = q₀^{n⁴}g det(YY*)。[Filling.HasLevel.exists_frameImage_toRows₂_eq_add] 给出第一个固定标架的幺幂元所需的中间位移，因而只需将 e-坐标模 d 着色。在同一颜色内，共有向量的短性迫使 e-坐标差 Ξ 所对应的 (Ξ/d) adj(Y) 中指标至少为 j 的列为零。令 X = Ξ/d，Δ = det Y，Θ = Xα，其中 α 是 adj(Y) 的前 ϱ 列，ξ 是 Z 的前 ϱ 行。由于酉性给出 X*ξ = −ξ*X，整参数 σ = q₀^{n⁴}(Δ̄Θ − ΔΘ* − (ξα)*Θ) 是斜 Hermite 的。满层级时的恒等式 ξα = ΔI 和较低层级时的恒等式 Θξ = ΔX 给出 gσξ = Ξ，因而第二个固定标架的幺幂元消去该差。校正后的标架像相同且标签相同，由双陪集刚性可知这些项相同。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**Eichler–Siegel 修正**
+>
+> 证明的关键在于找到一个整的斜厄米参数，恰好消去 e 坐标上剩余的差值。在较低层级，补入的行会在伴随矩阵的计算中产生多余项，使校正后的坐标无法精确吻合。在 Eichler–Siegel 校正中，模 d 同余保证相关条目经缩放后是代数整数，而公共向量足够短、模数足够大，使这些整数在每个嵌入下的绝对值都小于一。这样一来，多余项必为零，再利用酉性给出的斜厄米关系，就能构造出所需的参数。
+
+#### 依赖 (23)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**命题 (2)**
+
+- [命题 3.1.1.1.3.2.1.A1](../../../../../../../../../long_paper.md#a-Filling-HasLevel-exists_frameImage_toRows₂_eq_add) (**AI 测试中提供**) `frame-image difference` — 对层级 j 且 Z(γ′) = Z(γ) 的有理元 γ、γ′，在列条件下，γ′f − γf 的 X₀ 坐标为 g·lξ（C_c l 整），z 坐标与 e* 坐标为零。
+- [命题 3.1.1.1.3.2.1.A11](../../../../../../../../../long_paper.md#a-Filling-tsum_inv_index_pow_le_of_congr) (**AI 测试中提供**) `tsum_inv_index_pow_le_of_congr` — 按指数加权的格计数：若每个 K-同余子集 D ⊆ B 至多有 x 个元素，则 Σ_{a∈B} ω(a)^{−l} ≤ [Ô : dÔ]^{|σ|(|σ|+s′)}·x。
+
+**引理 (21)**
+
+本节用到 21 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 3.1.1.1.A1](../../../../../../../../../long_paper.md#a-Filling-levelPrime_prime) · [引理 3.1.1.1.2.A6](../../../../../../../../../long_paper.md#a-Filling-det_paddedLeading) · [引理 3.1.1.1.3.1.1.A3](../../../../../../../../../long_paper.md#a-Filling-frameImage_mul) · [引理 3.1.1.1.3.1.1.A10](../../../../../../../../../long_paper.md#a-Filling-isIntegral_frameProducts) · [引理 3.1.1.1.3.2.1.A2](../../../../../../../../../long_paper.md#a-Filling-HasLevel-norm_shared_vector_lt) · [引理 3.1.1.1.3.2.1.A3](../../../../../../../../../long_paper.md#a-Filling-IsLabelledTerm-eq_of_frameImage_eq) · [引理 3.1.1.1.3.2.1.A4](../../../../../../../../../long_paper.md#a-Filling-IsNear-norm_frameProducts_le) · [引理 3.1.1.1.3.2.1.A5](../../../../../../../../../long_paper.md#a-Filling-IsNear-norm_map_leadingMinor_le) · [引理 3.1.1.1.3.2.1.A6](../../../../../../../../../long_paper.md#a-Filling-encard_integral_le) · [引理 3.1.1.1.3.2.1.A7](../../../../../../../../../long_paper.md#a-Filling-exists_mem_classUnip) · [引理 3.1.1.1.3.2.1.A8](../../../../../../../../../long_paper.md#a-Filling-g_le_b_pow) · [引理 3.1.1.1.3.2.1.A9](../../../../../../../../../long_paper.md#a-Filling-submoduleIndex_smul_ne_zero) · [引理 3.1.1.1.3.2.1.A10](../../../../../../../../../long_paper.md#a-Filling-termsOver-isIntMatrix_termPosition) · [引理 3.1.1.1.3.2.1.A12](../../../../../../../../../long_paper.md#a-Filling-tsum_le_of_colouring) · [引理 3.1.1.1.3.2.1.A13](../../../../../../../../../long_paper.md#a-Filling-tsum_le_of_encard_range_le) · [引理 3.1.1.1.3.A6](../../../../../../../../../long_paper.md#a-Filling-submoduleIndex_smul_intVectors) · [引理 3.1.1.1.3.A11](../../../../../../../../../long_paper.md#a-Filling-termsOver-mul) · [引理 3.1.1.1.3.A14](../../../../../../../../../long_paper.md#a-Filling-isUnimodular_latMiddle) · [引理 3.1.1.1.3.A16](../../../../../../../../../long_paper.md#a-Filling-gram_classCoordX₀) · [引理 3.1.1.1.A18](../../../../../../../../../long_paper.md#a-Filling-frameGram_termPosition) · [引理 3.1.1.A2](../../../../../../../../../long_paper.md#a-Filling-levelPrime_le)
+
+[打开附录 A](../../../../../../../../../long_paper.md#app-4-1-1-1-3-2-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 - [support/](support) — original Lean declarations (definitions, library lemmas, bookkeeping) used only by this theorem and the theorems below it, placed here as their most specific common section; verbatim.
@@ -43,6 +90,6 @@ First fix the frame-product matrix Z. Only polynomially many occur, because its 
 
 - `Filling.tsum_invPowWeight_le_of_codim_le` — [units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.1_lattice-point-count-labelled-terms/Proof.lean:136](Proof.lean#L136)
 
-**Parent:** [Theorem 3.1.1.1.3.2: Total pair weight at one level](../)
+**Parent:** [Theorem 3.1.1.1.3.2 · Total pair weight at one level](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.1_lattice-point-count-labelled-terms`.

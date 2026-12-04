@@ -1,4 +1,4 @@
-<!-- Theorem 3.1.1 (§3.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../long_paper.md -->
+<!-- Theorem 3.1.1 (§3.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../long_paper.md -->
 
 <a id="u-U0-4-1-1"></a>
 
@@ -35,7 +35,7 @@ We use the following result, proved in the next section.
 **Theorem 3.1.1.1 (main-term estimate).** For every A ⊆ P₀ and every choice of data D(w) (w ∈ A),
   E(Fix(A, D)) ≤ (1 − b⁻⁴)·(1 + 9b⁻⁴)·𝖽·b^{−6k|A|}.
 
-We also use the numerical facts k ≤ b ([Lemma 3.1.1.A1](../../../../../long_paper.md#a-Filling-k_le_b)), b¹⁰ ≤ q₀ ≤ b¹¹ (Lemmas [3.1.1.1.A2](../../../../../long_paper.md#a-Filling-le_levelPrime) and [3.1.1.A2](../../../../../long_paper.md#a-Filling-levelPrime_le)), b ≥ 1000 ([Lemma 3.1.1.A3](../../../../../long_paper.md#a-Filling-thousand_le_b)), and 1000(2ϱ + 2) ≤ k ([Lemma 3.1.1.1.A5](../../../../../long_paper.md#a-Filling-ϱ_le_k)).
+We also use the numerical facts k ≤ b ([Lemma 3.1.1.A1](../../../../../long_paper.md#a-Filling-k_le_b)), b¹⁰ ≤ q₀ ≤ b¹¹ (Lemmas [3.1.1.1.A2](../../../../../long_paper.md#a-Filling-le_levelPrime) and [3.1.1.A2](../../../../../long_paper.md#a-Filling-levelPrime_le)), b ≥ 1000 ([Lemma 3.1.1.A3](../../../../../long_paper.md#a-Filling-thousand_le_b)), and 1000(2ϱ + 2) ≤ k ([Proposition 3.1.1.1.A5](../../../../../long_paper.md#a-Filling-ϱ_le_k)).
 
 **Theorem 3.1.1.** Let Θ : 𝖦 → ℝ_{≥0} be of positive type. Assume:
 - (i) Σ_{s∈Ω} Θ(s) ≤ E(Ω) for every Ω ⊆ 𝖦;
@@ -68,7 +68,7 @@ In Steps 4–6 we prove, for each l, the fiber bound
 
   Σ_{s∉F, Θ(s)≠0, L(s)=l} Θ(s) ≤ 3M / b¹⁰.  (4)
 
-Given (4), the right side of (3) is at most (ϱ + 2)·3M/b¹⁰, and this is at most M/b⁴ provided 3(ϱ + 2) ≤ b⁶. To check this last inequality, note that b ≥ 1000 gives b² ≥ 1000b ≥ 3(b + 2) and b⁶ ≥ b². Moreover ϱ ≤ k ≤ b by Lemmas [3.1.1.1.A5](../../../../../long_paper.md#a-Filling-ϱ_le_k) and [3.1.1.A1](../../../../../long_paper.md#a-Filling-k_le_b). Hence 3(ϱ + 2) ≤ 3(b + 2) ≤ b² ≤ b⁶, and (2) follows.
+Given (4), the right side of (3) is at most (ϱ + 2)·3M/b¹⁰, and this is at most M/b⁴ provided 3(ϱ + 2) ≤ b⁶. To check this last inequality, note that b ≥ 1000 gives b² ≥ 1000b ≥ 3(b + 2) and b⁶ ≥ b². Moreover ϱ ≤ k ≤ b by [Proposition 3.1.1.1.A5](../../../../../long_paper.md#a-Filling-ϱ_le_k) and [Lemma 3.1.1.A1](../../../../../long_paper.md#a-Filling-k_le_b). Hence 3(ϱ + 2) ≤ 3(b + 2) ≤ b² ≤ b⁶, and (2) follows.
 
 **Step 4: the vector fixers at w have small mass.** We claim that for every side ε ∈ {w, w̄} and every nonzero d ∈ k_w^{ϱ+1},
 
@@ -112,7 +112,7 @@ Lemma 3.1.1a.7 now gives
 
 It remains to show q₀^l √(q₀^n) ≤ b^{6k}, i.e. q₀^{2l+n} ≤ b^{12k}. Since q₀ ≤ b¹¹ ([Lemma 3.1.1.A2](../../../../../long_paper.md#a-Filling-levelPrime_le)), it suffices that 11(2l + n) ≤ 12k. Now l ≤ ϱ + 1 and n = 2ϱ + k + 1, so
   11(2l + n) ≤ 11(4ϱ + 3) + 11k ≤ 1000(2ϱ + 2) + 11k ≤ 12k
-by [Lemma 3.1.1.1.A5](../../../../../long_paper.md#a-Filling-ϱ_le_k). Therefore the right side is at most 3M. Combined with (6), this gives b¹⁰ times the fiber sum is at most 3M, which is (4).
+by [Proposition 3.1.1.1.A5](../../../../../long_paper.md#a-Filling-ϱ_le_k). Therefore the right side is at most 3M. Combined with (6), this gives b¹⁰ times the fiber sum is at most 3M, which is (4).
 
 This completes Step 3, hence (2), and so contradicts the assumption M > T_A. Hence M ≤ T_A. ∎
 

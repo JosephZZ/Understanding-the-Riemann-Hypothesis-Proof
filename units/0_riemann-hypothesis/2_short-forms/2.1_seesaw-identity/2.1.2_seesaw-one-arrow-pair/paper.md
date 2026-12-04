@@ -1,10 +1,10 @@
-<!-- Theorem 2.1.2 (§2.1.2): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../long_paper.md -->
+<!-- Theorem 2.1.2 (§2.1.2): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../long_paper.md -->
 
 <a id="u-U0-3-1-4"></a>
 
 #### 2.1.2. The seesaw for one arrow pair
 
-**What this section proves.** Let 𝒴 → 𝒴′ → 𝒴″ be an arrow pair of gradings of hermitian spaces V, V′, V″. Its definite space is X″, it has q hyperbolic planes, and ι is its embedding of definite groups. The theorem below concerns the double Bessel integral over [B] × [B′] of a function P generic for 𝒴 against the two consecutive constant terms. It says this integral equals one fixed constant times an iterated integral over the definite quotients [U(X)] × [U(X′)] of a theta functional. The theta functional is applied to the Weil translate of a single datum on Hom(X′, X⁻ ⊕ X″): the zero term ev ϱ(T_st)(f ⊠ f′) of the stacked datum, where T_st = (T^♯, T′) : V′ → V⁻ ⊕ V″.
+**What this section proves.** Let 𝒴 → 𝒴′ → 𝒴″ be an arrow pair of gradings of hermitian spaces V, V′, V″ over a common CM field E containing a primitive 5040th root of unity and equipped with a fixed CM type and fixed Weil data. Its definite space is X″, it has q hyperbolic planes, and ι is its embedding of definite groups. The theorem below concerns the double Bessel integral over [B] × [B′] of a function P generic for 𝒴 against the two consecutive constant terms. It says this integral equals one fixed constant times an iterated integral over the definite quotients [U(X)] × [U(X′)] of a theta functional. The theta functional is applied to the Weil translate of a single datum on Hom(X′, X⁻ ⊕ X″): the zero term ev ϱ(T_st)(f ⊠ f′) of the stacked datum, where T_st = (T^♯, T′) : V′ → V⁻ ⊕ V″.
 
 **Idea.** We unfold the two Bessel integrals one after the other.
 
@@ -130,7 +130,7 @@ The splitting of the arrow pair is composed of two stages.
 
 Then ev = ev₂ ∘ ev₀ ([Theorem 2.1.2.A10](../../../../../long_paper.md#a-Space-Splitting-zeroTerm_comp)). Finally, let j : 𝔸^{Q×X′} → Hom(X′, H)(𝔸) be the map with j(y)e_{x′} = Σ_i y_{i,x′} h_i. Then j is the frame map of the second stage.
 
-**Theorem 2.1.2.** There is a constant z such that, for all a, b, f, f′, k ∈ U(X₀)(𝔸), t ∈ U(V)(𝔸) and every P generic for 𝒴,
+**Theorem 2.1.2.** For V, V′, V″ over a common CM field E containing a primitive 5040th root of unity and equipped with a fixed CM type and fixed Weil data, there is a constant z such that, for all a, b, f, f′, k ∈ U(X₀)(𝔸), t ∈ U(V)(𝔸) and every P generic for 𝒴,
 ∫_{[B′]} ∫_{[B]} F(g, r) dg dr = ∫_{[U(X)]} P(incl(x) t) · ( z ∫_{[U(X′)]} θ(Ω_{a,b}(x, g, ιk) · ev ϱ(T_st)(f ⊠ f′)) dg ) dx,
 where F(g, r) := P(gt) · C_{𝒴,𝒴′}(ω_a(g, r)f)(T) · C_{𝒴′,𝒴″}(ω_b(r, incl k)f′)(T′).
 

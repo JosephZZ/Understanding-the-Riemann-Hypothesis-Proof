@@ -1,40 +1,53 @@
-# 4.2.1.1.1.1.1.2 Vanishing of the Fourier coefficients at indices that are not negative
+# Theorem 4.2.1.1.1.1.1.2 · Vanishing of the Fourier coefficients at indices that are not negative
 
-*Theorem 4.2.1.1.1.1.1.2* · `U0.5.2.1.1.1.1.1.1.3`
+*Why do theta Fourier coefficients vanish at non-negative indices?*
 
-**Question.** Why do theta Fourier coefficients vanish at non-negative indices?
+`U0.5.2.1.1.1.1.1.1.3` · Journal tier: **technical**
 
-**Statement.** Negative-index vanishing: if Y has a positive sign and exactly b more negative signs than Z, and the weight of ν is below the number of positive signs of Z, then the Fourier coefficient at ȷT of the theta integral with characters νυ^b vanishes whenever T is invertible and, at some infinite place, not negative definite. No support assumption on the real datum is needed.
+**Statement:** When Y has a positive sign, q(Y) = b + q(Z), and the weight of ν stays below p(Z) at every infinite place, the Fourier coefficient at ȷT of the theta integral θ(f) for (X, Y) with characters (νυ₁^b, νυ₁^b) vanishes for every invertible T that fails to be negative semidefinite at some infinite place.
 
-**Summary (core idea).** The coefficient unfolds to an integral, over the stabiliser of a rational frame x with Gram matrix T, of theta functions of the smaller pair (Z, Y); it is zero if no such frame exists. At a real place where T is not negative definite, a real isometry moves a vector of the frame onto a positive basis vector, and the count neg(Y) = b + neg(Z) then leaves a negative line of Y orthogonal to the frame. The circle that rotates this line lies in the stabiliser and acts on every Fock vector as η^N times a holomorphic function of η, with N = pos(Z) − weight ≥ 1, so averaging over it kills every vector and the stabiliser integral vanishes.
+**Why it is needed:** This step rules out extra contributions on one side of the comparison. In the all-negative case for V′, the exchange argument uses it to kill the large-side central Fourier coefficients at the required indices that the signs of V′ cannot represent. The slice support condition is unavailable in this case, so without this step those coefficient checks would remain open.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): [Theorem 4.2.1.1.1.1.1.A2](../../../../../../../../../../long_paper.md#a-Space-Splitting-centreCoeff_integral_eq_tsum) handles unrepresented indices, [Theorem 4.2.1.1.1.1.1.A15](../../../../../../../../../../long_paper.md#a-Space-Splitting-centreCoeff_eq_integral_stabilizer) unfolds over the left quotient of the ambient adelic group by the rational stabiliser, and [Theorem 4.2.1.1.1.1.1.2.A5](../../../../../../../../../../long_paper.md#a-integral_quotMeasure_eq_zero_of_mean) reduces vanishing to compact stabiliser averaging. At the chosen real place, [Theorem 4.2.1.1.1.1.1.2.A1](../../../../../../../../../../long_paper.md#a-herm_represents_one) and [Theorem 4.2.1.1.1.1.1.2.A3](../../../../../../../../../../long_paper.md#a-witt) put a positive coordinate vector in the transformed frame span, making one constraint redundant so the signature count gives each vacuum translate a line in the negative coordinate subspace orthogonal to the transformed frame and the translate’s columns from negative directions of Z. Via [Theorem 4.2.1.1.1.1.1.A4](../../../../../../../../../../long_paper.md#a-Space-Splitting-sourceTerm_levi), [Theorem 4.2.1.1.1.1.1.A35](../../../../../../../../../../long_paper.md#a-pairWeil_integrated_right), and [Theorem 4.2.1.1.1.1.1.2.A6](../../../../../../../../../../long_paper.md#a-instIsMulRightInvariantOfCompactSpace_lib), averaging gives a Fock functional invariant under these line rotations, while [Theorem 4.2.1.1.1.1.1.2.A10](../../../../../../../../../../long_paper.md#a-realPairWeil_polyVector), [Theorem 4.2.1.1.1.1.1.2.A11](../../../../../../../../../../long_paper.md#a-Heisenberg-IsVacuum-weilRep_heisOp), and [Theorem 4.2.1.1.1.1.1.2.A12](../../../../../../../../../../long_paper.md#a-beta_mul_realVac) give each rotated translate pointwise as η^N times a holomorphic factor with N = pos(Z) − μ(τ) > 0, so [Theorem 4.2.1.1.1.1.1.2.A13](../../../../../../../../../../long_paper.md#a-integral_toCircle) kills the rotation average and [Theorem 4.2.1.1.1.1.1.2.A9](../../../../../../../../../../long_paper.md#a-Heisenberg-IsVacuum-hom_ext) and [Theorem 4.2.1.1.1.1.1.2.A8](../../../../../../../../../../long_paper.md#a-Space-ext_integrated) extend vanishing by density.
 
-Theorem 5.2.1.1.1.1.1 (§5.2.1.1.1.1.1) proves its exchange identity by showing that a difference of theta integrals is an equivariant lift. The preceding Proposition 5.2.1.1.1.1.1.1 (§5.2.1.1.1.1.1.1) shows that such a lift kills every standard column datum as soon as the centre coefficients of the single function 𝒟Ψ₀ vanish at two kinds of base points. One kind consists of invertible indices not represented by the signs of V′ at some real place. In the sign alternative, V′ is negative definite, and no support condition on the slices is available. At those non-negative indices, the parent therefore needs an unconditional vanishing statement for the large-side coefficient. This section supplies it.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The result is a vanishing theorem for Fourier coefficients at non-negative indices. Its setting is a theta integral θ(f) for (X, Y) with characters (νυ₁^b, νυ₁^b), where Y has a positive sign, q(Y) = b + q(Z), and the weight of ν stays below p(Z) at every infinite place. The coefficient W_{ȷT} is taken along the centre of the unipotent radical of the parabolic subgroup stabilising kE^b. The theorem says that this coefficient vanishes whenever T is invertible and, at some real place τ, T_τ is not of the form −c^*c.
+> **The crux** · technique: **Circle averaging on a negative line**
+>
+> For each vacuum translate, the proof needs a rotation that fixes the frame and makes each point evaluation holomorphic in the circle parameter. There are as many constraints as unknowns, and rotating the wrong coordinates could introduce conjugate powers that cancel the vacuum’s positive power. Witt’s theorem puts a positive coordinate axis in the frame’s span, making one constraint redundant and leaving a negative line to rotate. By the mean value property, circle averaging on that line gives the value at zero, where the vacuum factor vanishes.
 
-If T is not the Gram matrix of a rational frame, unfolding gives an empty sum, and the coefficient is zero. The real difficulty is the represented case. There the coefficient unfolds into a period of a single theta term over the stabiliser H of a rational frame x with Gram matrix T. This period need not vanish for any obvious reason, and the argument must show that it is zero without any condition on the support of the archimedean datum.
+### Links
 
-By an averaging principle, it suffices to show that the theta term averages to zero over a compact subgroup of H. At a real place where T_τ is not negative, Witt's extension theorem moves a positive vector of the frame's image onto a coordinate axis. The dimension count q(Y) = b + q(Z) then produces a unit row vector r: a linear map into a space of dimension n has a nonzero kernel, because injectivity would contradict a forced vanishing coordinate. From r one builds rotations c_η = 1 + (η̄ − 1)r^*r. Each rotates a single negative line, fixes the frame, and acts on the vacuum of the Fock model by η^N with N = p(Z) − μ_τ. The weight hypothesis is used only to make N ≥ 1. Because the rotations shift the Heisenberg parameter only along coordinates of sign −1, each point evaluation of the circle average becomes the mean over |η| = 1 of an entire function that vanishes at 0. The mean value property therefore kills it. Since Heisenberg translates of the vacuum are dense, no nonzero functional on the Fock space is invariant under the stabiliser's compact part, and the period vanishes.
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.2.1.1.1.1.1.1.3>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.2.1.1.1.1.1.2)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../../../../long_paper.md#u-U0-5-2-1-1-1-1-1-1-3))
+- Lean: `centreCoeff_eq_zero_of_not_negative` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 为何 theta 积分在非负指标处 Fourier 系数为零？
+#### 定理 4.2.1.1.1.1.1.2 · 非负指标处 Fourier 系数的消没
 
-定理 5.2.1.1.1.1.1（§5.2.1.1.1.1.1）通过证明 theta 积分之差是一个等变提升，来证明其交换恒等式。此前的命题 5.2.1.1.1.1.1.1（§5.2.1.1.1.1.1.1）表明：只要单个函数 𝒟Ψ₀ 的中心系数在两类基点处为零，这样的提升就会消灭每一个标准列资料。其中一类基点由这样的可逆指标组成：它们在某个实位处不能由 V′ 的符号表示。在符号分支中，V′ 是负定的，切片上没有任何支撑条件可用。因此，在这些非负指标处，上级结果需要一个关于大侧系数的无条件消没命题。本节正是提供这一命题。
+*为何 theta 积分在非负指标处 Fourier 系数为零？*
 
-本节结果是一个关于非负指标处 Fourier 系数的消没定理。其背景是 (X, Y) 的、特征为 (νυ₁^b, νυ₁^b) 的 theta 积分 θ(f)，其中 Y 具有一个正符号，q(Y) = b + q(Z)，且在每个无穷位处 ν 的权都小于 p(Z)。系数 W_{ȷT} 是沿稳定 kE^b 的抛物子群的幂幺根的中心取的。定理断言：只要 T 可逆，且在某个实位 τ 处 T_τ 不具有 −c^*c 的形式，这个系数就为零。
+期刊分档：**技术性**
 
-如果 T 不是某个有理标架的 Gram 矩阵，展开后得到空和，系数为零。真正的困难在于可表示的情形。此时系数展开为单个 theta 项在一个 Gram 矩阵为 T 的有理标架 x 的稳定子 H 上的周期。这个周期并没有什么明显的理由为零，论证必须在不对阿基米德资料的支撑施加任何条件的前提下证明它为零。
+**陈述：**当 Y 具有一个正符号、q(Y) = b + q(Z)，且在每个无穷位处 ν 的权都小于 p(Z) 时，(X, Y) 的、特征为 (νυ₁^b, νυ₁^b) 的 theta 积分 θ(f) 在 ȷT 处的 Fourier 系数，对每个在某个无穷位处不是半负定的可逆 T 都为零。
 
-由平均原理，只需证明 theta 项在 H 的某个紧子群上的平均为零。在 T_τ 非负的实位处，Witt 扩张定理把标架像中的一个正向量移到某个坐标轴上。随后维数计数 q(Y) = b + q(Z) 给出一个单位行向量 r：一个映到 n 维空间的线性映射具有非零核，因为若它是单射，就会与一个被迫为零的坐标相矛盾。由 r 构造旋转 c_η = 1 + (η̄ − 1)r^*r。每个旋转只转动一条负线，固定标架，并以 η^N 作用于 Fock 模型的真空向量，其中 N = p(Z) − μ_τ。权的假设仅用于保证 N ≥ 1。由于这些旋转只沿符号为 −1 的坐标平移 Heisenberg 参数，圆周平均的每个点值都化为一个在 0 处为零的整函数在 |η| = 1 上的平均。于是平均值性质将其消灭。由于真空向量的 Heisenberg 平移是稠密的，Fock 空间上不存在在稳定子紧部分作用下不变的非零泛函，从而周期为零。
+**为什么需要：**这一步排除了比较中一侧多出来的贡献。在 V′ 的符号全负的情形下，交换论证用这一步消去大侧在 V′ 的符号无法表示的那些待检指标处的中心 Fourier 系数。此时无法利用切片的支集条件，少了这一步，这些系数就无法完成核验。
+
+**怎么证** (*AI 测试所用的总结原文*)：[Space.Splitting.centreCoeff_integral_eq_tsum] 处理未被表出的指标，[Space.Splitting.centreCoeff_eq_integral_stabilizer] 在环境阿代尔群关于有理稳定子群的左商上展开积分，而 [integral_quotMeasure_eq_zero_of_mean] 将消失性归结为对紧稳定子群取平均。在选定的实位，[herm_represents_one] 和 [witt] 使变换后标架的张成空间包含一个正坐标向量，从而使一个约束成为冗余条件。由正负惯性指数计数可知，对每个真空平移，负坐标子空间中都有一条直线，既与变换后的标架正交，也与该平移中来自 Z 的负方向的各列正交。借助 [Space.Splitting.sourceTerm_levi]、[pairWeil_integrated_right] 和 [instIsMulRightInvariantOfCompactSpace_lib]，取平均可得一个在这些直线的旋转下不变的 Fock 泛函，而 [realPairWeil_polyVector]、[Heisenberg.IsVacuum.weilRep_heisOp] 和 [beta_mul_realVac] 将每个旋转后的平移逐点表示为 η^N 乘以一个全纯因子，其中 N = pos(Z) − μ(τ) > 0。因此 [integral_toCircle] 使旋转平均为零，而 [Heisenberg.IsVacuum.hom_ext] 和 [Space.ext_integrated] 利用稠密性推广这一消失结论。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**负直线上的圆周平均**
+>
+> 对真空向量的每个平移，证明都需要找到一种旋转，既固定标架，又使旋转后的向量在各点的取值都能关于圆周参数全纯延拓。约束与未知数一样多，而旋转若牵动了不该变动的坐标，就可能引入共轭幂，抵消真空因子的正次幂。维特定理把一条正号坐标轴移入标架张成的空间，使一个约束变得多余，从而留出一条可供旋转的负直线。由全纯函数的平均值性质，对这条直线上的旋转作圆周平均，得到的就是原点处的值，而真空因子在原点为零。
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,6 +55,6 @@ By an averaging principle, it suffices to show that the theta term averages to z
 
 - `centreCoeff_eq_zero_of_not_negative` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.1_top-tower/4.2.1.1.1.1.1_exchange-criterion/4.2.1.1.1.1.1.2_vanishing-fourier-coefficients-indices-that-are/Proof.lean:208](Proof.lean#L208)
 
-**Parent:** [Theorem 4.2.1.1.1.1.1: The exchange criterion](../)
+**Parent:** [Theorem 4.2.1.1.1.1.1 · The exchange criterion](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.1_top-tower/4.2.1.1.1.1.1_exchange-criterion/4.2.1.1.1.1.1.2_vanishing-fourier-coefficients-indices-that-are`.

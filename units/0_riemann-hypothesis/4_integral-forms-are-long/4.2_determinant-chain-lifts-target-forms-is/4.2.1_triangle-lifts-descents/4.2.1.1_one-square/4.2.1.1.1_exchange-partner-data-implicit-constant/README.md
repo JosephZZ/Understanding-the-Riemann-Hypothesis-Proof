@@ -1,44 +1,97 @@
-# 4.2.1.1.1 Exchange for partner data with an implicit constant
+# Theorem 4.2.1.1.1 · Exchange for partner data with an implicit constant
 
-*Theorem 4.2.1.1.1* · `U0.5.2.1.1.1.1`
+*How do complementary-rank theta integrals compare for partner data?*
 
-**Question.** How do complementary-rank theta integrals compare for partner data?
+`U0.5.2.1.1.1.1` · Journal tier: **technical**
 
-**Statement.** Exchange with an implicit constant: theta integrals of complementary rank over U(V) and U(U), for partner data at a split tame set, agree up to a constant c with C·|c|² equal to the L-value product Π(rk V − rk W/2) times the equal-rank ratio of the space ℍ ⊕ X.
+**Statement:** For a hermitian space W of even rank n = b + r that becomes ℍ ⊕ X after adding p ≥ 1 hyperbolic planes, the theta integral over [U(V)] (rank r) of a datum with S-component Φ equals c times the theta integral over [U(U)] (rank b) of a datum with S-component Ψ, for every partner pair (Φ, Ψ) for χ with Ψ locally constant; the constant satisfies C|c|² = Π_𝔠(r − n/2)·R_𝔠(ℍ ⊕ X, z) with C independent of the character 𝔠.
 
-**Summary (core idea).** The identity is first established at the top of a Witt tower — after adding to the big space as many hyperbolic planes as rk U, the large side is the small side plus an equal-rank block, so the exchange constant is governed by the equal-rank theta value λ — and is then brought down to the given ranks by taking constant terms along the added hyperbolic planes, each plane shifting the L-value product by one step while the equal-rank ratio is carried along unchanged. This gives the exchange on the standard pairs of determinant data; equivariance of the difference of the two theta integrals under integral matrices at the tame places extends it to all partner data, and the flip of the theta kernel to the opposite space of U puts the small side in the stated form with a constant of the same modulus.
+**Why it is needed:** This step connects the two routes around a square. After the seesaw identities express the routes as theta integrals, the parent uses the exchange to compare the integrals over the two middle groups and obtain the rapidly decreasing Fock vector it then approximates by polynomials. Without a common comparison scalar for all partner data at a fixed character, the parent could not factor it out of the sum over those data. Once the equal-rank ratio is fixed, the L-value product determines how the squared modulus of this scalar varies across the family.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Prescribe the flip of y as the zero term of a datum for U⁻ on ℍ ⊕ X, then use [Theorem 4.2.1.1.1.1 · Top of the tower: if the big space is the equal-rank block W₁ plus as many …](4.2.1.1.1.1_top-tower/) to obtain the standard exchange with the equal-rank ratio and [Theorem 4.2.1.1.1.2 · Removing hyperbolic planes from a standard exchange](4.2.1.1.1.2_removing-hyperbolic-planes-from-standard-exchange/) to descend to W, recovering the flipped datum by iterated zero terms and lowering the L-value index to rk V − rk W/2. By [Proposition 4.2.1.1.1.A15](../../../../../../../long_paper.md#a-exists_isEquivariantLift), the lifted difference of the theta integrals has a GL_n(F_S)-stable kernel that contains one standard column datum by the descended exchange, so [Proposition 4.2.1.1.1.A17](../../../../../../../long_paper.md#a-partner_mem_of_stdColDatum) extends vanishing to every locally constant Ψ with a partner by contraction and averaging. The common twist γ(det g) divides the second splitting character by γ, giving the small-side character pair (γ⁻¹υ^{rk W}, γ⁻¹υ^{rk U}) for [Theorem 4.2.1.1.1.A18](../../../../../../../long_paper.md#a-exists_pairTheta_flip), which returns the small-side integral to U with characters (γ, γ), with the kernel flip and the tame-unit partner law contributing only factors of modulus one.
 
-Theorem 5.2.1.1 (§5.2.1.1) compares two routes around a square of theta edges, one through A and one through A′. By seesaw identities, both routes are slices of theta integrals on W = U₁ ⊕ U₂, one against A and one against A′. To link them, the parent needs an identity between two theta integrals of complementary rank, with the size of the constant tied to an L-value product. Theorem 5.2.1.1.1 (§5.2.1.1.1) supplies this identity. The parent applies it with X = W, one hyperbolic plane, and U = V′.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is an exchange identity valid for all partner data. Partners are pairs of functions over F_S: Φ on r × n matrices, supported on the r-rows k^r of k⁻¹, and Ψ on n × b matrices, supported on the first b columns k_b of k, for k ∈ GL_n(O_S). They are linked by Φ(k^r) = χ(det k)·Ψ(k_b). Here W has even rank n = b + r and becomes ℍ ⊕ X after adding p ≥ 1 hyperbolic planes. For every partner pair (Φ, Ψ) for χ with Ψ locally constant, the identity says that the theta integral over [U(V)] (rank r) of a datum with S-component Φ equals c times the theta integral over [U(U)] (rank b) of a datum with S-component Ψ, as functions on U(W)(𝔸). The constant satisfies C|c|² = Π_𝔠(r − n/2)·R_𝔠(ℍ ⊕ X, z), where C does not depend on the character 𝔠. This controls c only up to the equal-rank ratio of ℍ ⊕ X, which is a priori character-dependent. The parent deals with the resulting uniformity question separately.
+> **The crux** · sub-problem: **Top-of-tower exchange**
+>
+> The proof hinges on finding a starting comparison that carries the equal-rank factor and yields the prescribed real datum on the small side after descent to W. The extension to all partners varies only the finite data, so with the wrong real slice the identity would compare the wrong theta integrals. The proof works backward from the required slice and uses [Theorem 4.2.1.1.1.1](4.2.1.1.1.1_top-tower/) to build that requirement into the comparison at the top of the tower.
 
-The tower machinery yields a standard exchange only for the standard row and column data. It also uses the opposite space U⁻ as small side, with the flipped real datum y^φ. This section converts that into the identity actually needed: one valid for arbitrary partner pairs with Ψ locally constant, integrating over [U(U)] with the original datum, and keeping exact control of |c|².
+### Depends on (8)
 
-There are three moves. First, the subsections produce a standard exchange for (W, V, U⁻) with factor R_𝔠(Y₀, z), where Y₀ = ℍ ⊕ X. Second, the difference of the two sides, viewed as a function of Ψ, is GL_n(F_S)-equivariant. Its kernel is therefore a stable space containing one standard datum, and a lemma in the appendix shows that such a space contains every partner. Third, the flip of the theta kernel turns the integral over [U(U⁻)] into one over [U(U)], up to a factor of modulus one. The flip also introduces a unit of norm −1 at S. The partner law absorbs it at the cost of χ(t)^b, which also has modulus one, so |c′| = |c|. The subtle point is the bookkeeping. The zero terms must be prescribed along reversed splittings so that the iterated zero term is exactly y^φ. In addition, the sign count relies on the hypothesis 1 + neg(X) = p + neg(V) + neg(U).
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
-The first move is assembled from the two subsections. Theorem 5.2.1.1.1.1 (§5.2.1.1.1.1), taken with V′ = U⁻ and v₁ = z, gives a standard exchange at the top of the tower with factor R_𝔠(Y₀, z). Its small-side datum has a prescribed zero term. Proposition 5.2.1.1.1.2 (§5.2.1.1.1.2) then removes b + p hyperbolic planes, descending to a standard exchange for (W, V, U⁻) with the same factor. Under this descent the small-side datum becomes the iterated zero term y^φ. We begin at the top of the tower.
+**Sub-theorems (2)**
+
+- [Theorem 4.2.1.1.1.1 · Top of the tower: if the big space is the equal-rank block W₁ plus as many …](4.2.1.1.1.1_top-tower/) — *How to build the exchange at the top of the tower?* — Supplies, with Y₁ = Y₀ = ℍ ⊕ X, V′ = U⁻ and v₁ = z, a standard exchange for (ℍ^b ⊕ Y₀, U⁻ ⊕ Y₀, U⁻) with factor R_𝔠(Y₀, z), whose small-side datum has a prescribed zero term w along D^∨.
+- [Theorem 4.2.1.1.1.2 · Removing hyperbolic planes from a standard exchange](4.2.1.1.1.2_removing-hyperbolic-planes-from-standard-exchange/) — *How does a standard exchange survive removing hyperbolic planes?* — Descends that exchange along C = D^∨ ∘ A^∨ (q = b + p planes, L′ = U⁻ ⊕ Y₀, L = V, T = U⁻) to a standard exchange for (W, V, U⁻) with the same factor;
+
+**Propositions (2)**
+
+- [Proposition 4.2.1.1.1.A15](../../../../../../../long_paper.md#a-exists_isEquivariantLift) (**given to the AI**) `equivariant lift lemma` — An equivariant automorphic lift 𝒟 for W exists on a space M of Schwartz–Bruhat functions, with 𝒟Ψ = Θ_L(v, Φ) − c·Θ_S(v′, Ψ) for every locally constant partner Ψ.
+- [Proposition 4.2.1.1.1.A17](../../../../../../../long_paper.md#a-partner_mem_of_stdColDatum) (**given to the AI**) `stable-space partner lemma` — If p ∈ P equals r·Ψ_s with r(x) ≠ 0 (s·x = 1), then every locally constant Ψ with a partner Φ lies in P.
+
+**Lemmas (4)**
+
+4 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 4.2.1.1.1.A5](../../../../../../../long_paper.md#a-exists_rapid_with_realSlice) · [Lemma 4.2.1.1.1.A6](../../../../../../../long_paper.md#a-slice_zero_comp) · [Proposition 4.2.1.1.1.A15](../../../../../../../long_paper.md#a-exists_isEquivariantLift) (**given to the AI**) · [Lemma 4.2.1.1.1.A19](../../../../../../../long_paper.md#a-isForm_neg_iff_and_integral_neg)
+
+[Open Appendix A](../../../../../../../long_paper.md#app-5-2-1-1-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.2.1.1.1.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.2.1.1.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../long_paper.md#u-U0-5-2-1-1-1-1))
+- Lean: `exchange_of_partners` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 伙伴数据的互补秩 theta 积分如何比较？
+#### 定理 4.2.1.1.1 · 带隐含常数的伙伴数据交换
 
-定理 5.2.1.1（§5.2.1.1）比较绕 theta 边构成的正方形的两条路径，一条经过 A，另一条经过 A′。由 seesaw 恒等式，这两条路径都是 W = U₁ ⊕ U₂ 上 theta 积分的切片，一个与 A 配对，另一个与 A′ 配对。为了将二者联系起来，上级定理需要一个秩互补的两个 theta 积分之间的恒等式，并且其常数的大小与一个 L 值乘积相关联。定理 5.2.1.1.1（§5.2.1.1.1）提供了这一恒等式。上级定理在 X = W、一个双曲平面以及 U = V′ 的情形下应用它。
+*伙伴数据的互补秩 theta 积分如何比较？*
 
-新的对象是一个对所有伙伴数据都成立的交换恒等式。伙伴是 F_S 上的函数对：Φ 定义在 r × n 矩阵上，支撑在 k⁻¹ 的 r 行 k^r 上；Ψ 定义在 n × b 矩阵上，支撑在 k 的前 b 列 k_b 上，其中 k ∈ GL_n(O_S)。二者由 Φ(k^r) = χ(det k)·Ψ(k_b) 相联系。这里 W 的秩 n = b + r 为偶数，并且在添加 p ≥ 1 个双曲平面后成为 ℍ ⊕ X。该恒等式断言：对每个关于 χ 的伙伴对 (Φ, Ψ)（其中 Ψ 局部常值），S-分量为 Φ 的数据在 [U(V)]（秩 r）上的 theta 积分，作为 U(W)(𝔸) 上的函数，等于 c 乘以 S-分量为 Ψ 的数据在 [U(U)]（秩 b）上的 theta 积分。常数满足 C|c|² = Π_𝔠(r − n/2)·R_𝔠(ℍ ⊕ X, z)，其中 C 不依赖于特征 𝔠。这只把 c 控制到 ℍ ⊕ X 的等秩比为止，而后者先验地依赖于特征。由此产生的一致性问题由上级定理另行处理。
+期刊分档：**技术性**
 
-塔的机制只对标准的行数据与列数据给出标准交换。它还以相反空间 U⁻ 作为小侧，并配以翻转后的实数据 y^φ。本节将其转化为真正需要的恒等式：对任意 Ψ 局部常值的伙伴对成立，在 [U(U)] 上以原始数据积分，并对 |c|² 保持精确控制。
+**陈述：**设 Hermite 空间 W 的秩 n = b + r 为偶数，并且在添加 p ≥ 1 个双曲平面后成为 ℍ ⊕ X；则对每个关于 χ 的伙伴对 (Φ, Ψ)（其中 Ψ 局部常值），S-分量为 Φ 的数据在 [U(V)]（秩 r）上的 theta 积分等于 c 乘以 S-分量为 Ψ 的数据在 [U(U)]（秩 b）上的 theta 积分；常数满足 C|c|² = Π_𝔠(r − n/2)·R_𝔠(ℍ ⊕ X, z)，其中 C 与特征 𝔠 无关。
 
-共有三步。第一，各小节对 (W, V, U⁻) 给出因子为 R_𝔠(Y₀, z) 的标准交换，其中 Y₀ = ℍ ⊕ X。第二，两侧之差作为 Ψ 的函数是 GL_n(F_S)-等变的。因此其核是一个包含一个标准数据的稳定空间，而附录中的一个引理表明这样的空间包含所有伙伴。第三，theta 核的翻转把 [U(U⁻)] 上的积分变为 [U(U)] 上的积分，相差一个模为 1 的因子。翻转还在 S 处引入一个范数为 −1 的单位。伙伴律以 χ(t)^b 为代价将其吸收，而 χ(t)^b 的模同样为 1，因此 |c′| = |c|。微妙之处在于记账。零项必须沿反向分裂来指定，使得迭代零项恰为 y^φ。此外，符号计数依赖于假设 1 + neg(X) = p + neg(V) + neg(U)。
+**为什么需要：**这一步把方格中的两条路径联系起来。上一级用 seesaw 恒等式把两条路径分别写成 theta 积分，再用交换恒等式比较对两个中间群的积分，得到随后要用多项式逼近的速降 Fock 向量。对固定的特征，只有所有配对数据共用同一个比较标量，上一级才能在求和时把它提出。等秩比值固定后，L 值乘积就决定了这个标量的模平方如何随族成员变化。
 
-第一步由两个小节组装而成。定理 5.2.1.1.1.1（§5.2.1.1.1.1）取 V′ = U⁻ 与 v₁ = z，在塔顶给出因子为 R_𝔠(Y₀, z) 的标准交换。其小侧数据具有指定的零项。随后命题 5.2.1.1.1.2（§5.2.1.1.1.2）去掉 b + p 个双曲平面，下降为 (W, V, U⁻) 的具有相同因子的标准交换。在这一下降过程中，小侧数据变为迭代零项 y^φ。我们从塔顶开始。
+**怎么证** (*AI 测试所用的总结原文*)：将 y 的翻转指定为 ℍ ⊕ X 上 U⁻ 的一个资料的零项，再用 [exists_stdExchange_top] 得到具有等秩比值的标准交换，并用 [exists_stdExchange_removing_planes] 下降到 W，通过反复取零项恢复翻转后的资料，并将 L-值指标降至 rk V − rk W/2。由 [exists_isEquivariantLift]，theta 积分之差的提升具有一个 GL_n(F_S)-稳定的核，由下降所得的交换可知该核包含一个标准列资料，因此 [partner_mem_of_stdColDatum] 通过缩并和平均将消失性推广到每个具有搭档的局部常值 Ψ。共同的扭曲 γ(det g) 将第二个分裂特征除以 γ，从而得到供 [exists_pairTheta_flip] 使用的较小一侧的特征对 (γ⁻¹υ^{rk W}, γ⁻¹υ^{rk U})，而该结果将较小一侧的积分转回到 U 上，特征为 (γ, γ)，其中核的翻转和驯单位的搭档律仅贡献模为一的因子。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 子问题：**塔顶的交换**
+>
+> 证明的关键是，起始的比较既要带有等秩因子，又要在降到 W 后得到小侧预先指定的实数据。推广到所有配对时只改变有限处的数据，因此实切片一旦选错，所得恒等式比较的就是别的 theta 积分。证明从所需的切片倒推，用[定理 4.2.1.1.1.1](4.2.1.1.1.1_top-tower/) 把这一要求纳入塔顶的比较。
+
+#### 依赖 (8)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**子定理 (2)**
+
+- [定理 4.2.1.1.1.1 · 塔顶：若大空间为等秩块 W₁ 加上同样多的…](4.2.1.1.1.1_top-tower/) — *如何在塔顶构造标准交换？* — 取 Y₁ = Y₀ = ℍ ⊕ X、V′ = U⁻ 与 v₁ = z，为 (ℍ^b ⊕ Y₀, U⁻ ⊕ Y₀, U⁻) 提供因子为 R_𝔠(Y₀, z) 的标准交换，其小侧数据沿 D^∨ 具有指定的零项 w。
+- [定理 4.2.1.1.1.2 · 从标准交换中移去双曲平面](4.2.1.1.1.2_removing-hyperbolic-planes-from-standard-exchange/) — *去掉双曲平面后，标准交换如何保持？* — 沿 C = D^∨ ∘ A^∨（q = b + p 个平面，L′ = U⁻ ⊕ Y₀，L = V，T = U⁻）将该交换下降为 (W, V, U⁻) 的具有相同因子的标准交换；小侧数据变为迭代零项，它等于 y^φ。
+
+**命题 (2)**
+
+- [命题 4.2.1.1.1.A15](../../../../../../../long_paper.md#a-exists_isEquivariantLift) (**AI 测试中提供**) `equivariant lift lemma` — W 的等变自守提升 𝒟 存在于施瓦茨–布吕阿函数空间 M 上，且对每个局部常值的伙伴数据 Ψ，有 𝒟Ψ = Θ_L(v, Φ) − c·Θ_S(v′, Ψ)。
+- [命题 4.2.1.1.1.A17](../../../../../../../long_paper.md#a-partner_mem_of_stdColDatum) (**AI 测试中提供**) `stable-space partner lemma` — 若 p ∈ P 等于 r·Ψ_s 且 r(x) ≠ 0（s·x = 1），则每个具有伙伴 Φ 的局部常值 Ψ 都属于 P。
+
+**引理 (4)**
+
+本节用到 4 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 4.2.1.1.1.A5](../../../../../../../long_paper.md#a-exists_rapid_with_realSlice) · [引理 4.2.1.1.1.A6](../../../../../../../long_paper.md#a-slice_zero_comp) · [命题 4.2.1.1.1.A15](../../../../../../../long_paper.md#a-exists_isEquivariantLift) (**AI 测试中提供**) · [引理 4.2.1.1.1.A19](../../../../../../../long_paper.md#a-isForm_neg_iff_and_integral_neg)
+
+[打开附录 A](../../../../../../../long_paper.md#app-5-2-1-1-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -46,11 +99,11 @@ The first move is assembled from the two subsections. Theorem 5.2.1.1.1.1 (§5.2
 
 - `exchange_of_partners` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/Proof.lean:227](Proof.lean#L227)
 
-**Parent:** [Theorem 4.2.1.1: One square](../)
+**Parent:** [Theorem 4.2.1.1 · One square](../)
 
 **Theorems below it:**
 
-- [Theorem 4.2.1.1.1.1: Top of the tower: if the big space is the equal-rank block W₁ plus as many …](4.2.1.1.1.1_top-tower/)
-- [Theorem 4.2.1.1.1.2: Removing hyperbolic planes from a standard exchange](4.2.1.1.1.2_removing-hyperbolic-planes-from-standard-exchange/)
+- [Theorem 4.2.1.1.1.1 · Top of the tower: if the big space is the equal-rank block W₁ plus as many …](4.2.1.1.1.1_top-tower/)
+- [Theorem 4.2.1.1.1.2 · Removing hyperbolic planes from a standard exchange](4.2.1.1.1.2_removing-hyperbolic-planes-from-standard-exchange/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant`.

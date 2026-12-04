@@ -1,4 +1,4 @@
-<!-- Theorem 4.1.1 (§4.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../long_paper.md -->
+<!-- Theorem 4.1.1 (§4.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../long_paper.md -->
 
 <a id="u-U0-5-1-1-1"></a>
 
@@ -54,7 +54,7 @@ The column is labelled with labels c̃ if, for every chosen index i, every place
 
 Write c̃ := c̃_i, a := a_i and q := q_w.
 
-(c) By (A1) and [Lemma 4.1.1.A26](../../../../../long_paper.md#a-isChosen_chosenPlace), w is a chosen place of the data, the tame part of ϑ is trivial at w, and w lies above g₀g₁. By [Lemma 4.2.3.A1](../../../../../long_paper.md#a-Data-dvd_card_resField_sub_one), 9 | q − 1 and M_ω² | q − 1. By [Lemma 4.1.1.A3](../../../../../long_paper.md#a-Data-q_eq_g), q = g_l. The residue field of w has characteristic g_l ([Theorem 4.1.1.A4](../../../../../long_paper.md#a-FinPlace-charP_quotient)). Since g_l ≠ ℓ, [Theorem 4.1.1.A14](../../../../../long_paper.md#a-IsPlaceOver-valuation_natCast_eq_one_iff) shows that ℓ is a unit at every place of ℚ̄ above w, and w is not above ℓ. Fix a place A of ℚ̄ over w.
+(c) By (A1) and [Proposition 4.1.1.A26](../../../../../long_paper.md#a-isChosen_chosenPlace), w is a chosen place of the data, the tame part of ϑ is trivial at w, and w lies above g₀g₁. By [Lemma 4.2.3.A1](../../../../../long_paper.md#a-Data-dvd_card_resField_sub_one), 9 | q − 1 and M_ω² | q − 1. By [Lemma 4.1.1.A3](../../../../../long_paper.md#a-Data-q_eq_g), q = g_l. The residue field of w has characteristic g_l ([Theorem 4.1.1.A4](../../../../../long_paper.md#a-FinPlace-charP_quotient)). Since g_l ≠ ℓ, [Theorem 4.1.1.A14](../../../../../long_paper.md#a-IsPlaceOver-valuation_natCast_eq_one_iff) shows that ℓ is a unit at every place of ℚ̄ above w, and w is not above ℓ. Fix a place A of ℚ̄ over w.
 
 (d) By (A2), ψ = ω^j ψ_ϑ with 1 ≤ j ≤ m. Since (ψ_ϑ)_w = 1, we get ψ_w = ω_w^j.
 
@@ -98,7 +98,7 @@ Put Y := ιT_w(y). The map x ↦ ιT_w(x) is an injective homomorphism k̄_w^× 
 
 (2.5) For 0 ≤ b ≠ b′ < n, |ζ^{q^b} − ζ^{q^{b′}}| = 1. Indeed, by (1c) and injectivity, (ζ^{q^b})^{ℓ^u} ≠ (ζ^{q^{b′}})^{ℓ^u} for every u ≥ 0, and [Lemma 4.1.1.A29](../../../../../long_paper.md#a-norm_pow_sub_pow_eq_one) applies to the root of unity ζ.
 
-**Step 3 (condition (R3)).** Let v be a finite place of E above g_i (i ∈ {0, 1}) and not above ℓ, and let A′ be a place of ℚ̄ over v. Apply [Lemma 4.1.1.A23](../../../../../long_paper.md#a-exists_inertia_eigenvalues) to the apt labels c, the place v, A′ and t = 0. The labelled columns with labels c̃_i·(X − 1)^0 = c̃_i include R. We obtain a tame generator γ at A′, equal to the chosen one if v is a chosen place, which gives (a). For each σ ∈ I_{A′} we also obtain a multiset μ_σ ⊂ ℚ̄_ℓ with four properties:
+**Step 3 (condition (R3)).** Let v be a finite place of E above g_i (i ∈ {0, 1}) and not above ℓ, and let A′ be a place of ℚ̄ over v. Apply [Proposition 4.1.1.A23](../../../../../long_paper.md#a-exists_inertia_eigenvalues) to the apt labels c, the place v, A′ and t = 0. The labelled columns with labels c̃_i·(X − 1)^0 = c̃_i include R. We obtain γ ∈ I_{A′}, equal to the chosen tame generator at A′ if v is a chosen place, which gives (a). For each σ ∈ I_{A′} we also obtain a multiset μ_σ ⊂ ℚ̄_ℓ with four properties:
 - #μ_σ = n;
 - each y′ ∈ μ_σ satisfies y′^{g_i^{n!} − 1} = 1, and y′^{g_i^d − 1} = 1 for some 1 ≤ d ≤ r_D;
 - 1 ∉ μ_γ;

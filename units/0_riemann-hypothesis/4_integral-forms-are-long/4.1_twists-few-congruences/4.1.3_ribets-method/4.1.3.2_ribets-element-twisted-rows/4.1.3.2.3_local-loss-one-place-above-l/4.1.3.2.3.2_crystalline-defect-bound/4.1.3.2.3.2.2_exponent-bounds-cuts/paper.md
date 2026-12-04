@@ -1,4 +1,4 @@
-<!-- Theorem 4.1.3.2.3.2.2 (§4.1.3.2.3.2.2): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../../long_paper.md -->
+<!-- Theorem 4.1.3.2.3.2.2 (§4.1.3.2.3.2.2): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-1-3-2-2-2-2-2"></a>
 
@@ -9,9 +9,9 @@ This section proves the following. Suppose the Hodge–Tate jumps of two paired 
 The strategy runs as follows. The walk along cuts ([Theorem 4.1.3.2.3.2.1](../4.1.3.2.3.2.1_walk-along-cuts/paper.md) below) reduces the claim to a local construction at every cut i. There we need deep points: a point of S over ℓ^{25κ}c and a point of S′ over ℓ^{25κ}c′, with prescribed own exponents and with depths satisfying two positivity conditions (D1), (D2), and a point of the third side over ℓ^κ. The depth of a point is the exponent profile of its Galois differences.
 
 The construction has three ingredients.
-- A cokernel killer at every cut gives a starting point ([Lemma 4.1.3.2.3.2.2.A1](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-killsCokernel_at_cut), then [Lemma 4.1.3.2.3.2.3.1.A8](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel)).
-- In the exceptional configuration (II), the starting point comes instead from the long-gap theorem ([Theorem 4.1.3.2.3.2.2.1](4.1.3.2.3.2.2.1_long-gap/paper.md)) at the far letter, transported to the cut by φ^t ([Lemma 4.1.3.2.3.2.3.A5](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver)).
-- The depth of the starting point is raised to a fixed target at the cost of [Lemma 4.1.3.2.3.2.2.A2](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_costs).
+- A cokernel killer at every cut gives a starting point ([Proposition 4.1.3.2.3.2.2.A1](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-killsCokernel_at_cut), then [Proposition 4.1.3.2.3.2.3.1.A8](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel)).
+- In the exceptional configuration (II), the starting point comes instead from the long-gap theorem ([Theorem 4.1.3.2.3.2.2.1](4.1.3.2.3.2.2.1_long-gap/paper.md)) at the far letter, transported to the cut by φ^t ([Proposition 4.1.3.2.3.2.3.A5](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver)).
+- The depth of the starting point is raised to a fixed target at the cost of [Proposition 4.1.3.2.3.2.2.A2](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_costs).
 
 The depth of the argument lies in the choice of the target profiles. The own exponents are R^ρ, and the target depth carries a slack of A(⌊a/2⌋) instead of A(a). These profiles are chosen so that:
 1. only the levels a ≤ 4J+1 need raising;
@@ -84,13 +84,13 @@ Then every class c has at i a point over ℓ^{κ+4δ}c with own exponents sh_l(u
 
   In all cases the jump is at most β_j + W, because V + 4η ≤ W.
 
-So for each of the three sides and every letter j, every jump at j is ≤ β_j + W. By transitivity, whenever β_j + W ≤ m, every jump at j is ≤ m. This is the jump hypothesis of [Lemma 4.1.3.2.3.2.2.A1](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-killsCokernel_at_cut).
+So for each of the three sides and every letter j, every jump at j is ≤ β_j + W. By transitivity, whenever β_j + W ≤ m, every jump at j is ≤ m. This is the jump hypothesis of [Proposition 4.1.3.2.3.2.2.A1](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-killsCokernel_at_cut).
 
-The remaining hypotheses of [Lemma 4.1.3.2.3.2.2.A1](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-killsCokernel_at_cut) are among (H2)–(H7) of the theorem: W ≤ n, W ≤ G, G ≤ (ℓ−1)n, β_j + s_j + W ≤ 2b, the joint bound (H4), the first three inequalities of (H5), (H6), and the cut dichotomy (H7). Applying [Lemma 4.1.3.2.3.2.2.A1](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-killsCokernel_at_cut) to each of the three sides gives:
+The remaining hypotheses of [Proposition 4.1.3.2.3.2.2.A1](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-killsCokernel_at_cut) are among (H2)–(H7) of the theorem: W ≤ n, W ≤ G, G ≤ (ℓ−1)n, β_j + s_j + W ≤ 2b, the joint bound (H4), the first three inequalities of (H5), (H6), and the cut dichotomy (H7). Applying [Proposition 4.1.3.2.3.2.2.A1](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-killsCokernel_at_cut) to each of the three sides gives:
 
 (3.1) at every cut i, ℓ^κ E^{s_i} kills the cokernel of S, of S′ and of the third side at i.
 
-For the third side, [Lemma 4.1.3.2.3.2.3.1.A8](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) then gives at every cut i a point over ℓ^κ·1 with own exponents and depth equal to z_i := ρ_{−s_i}, that is z_i(a,w) = −s_i[a=0] − w. Each z_i(a, ·) is antitone.
+For the third side, [Proposition 4.1.3.2.3.2.3.1.A8](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) then gives at every cut i a point over ℓ^κ·1 with own exponents and depth equal to z_i := ρ_{−s_i}, that is z_i(a,w) = −s_i[a=0] − w. Each z_i(a, ·) is antitone.
 
 **The index set.** Fix a cut i, a sign ρ ∈ {±1} and a letter σ^{−t}i. For 0 ≤ a ≤ 4J+1 put
 - r_a = s_i[a=0] + W,
@@ -149,7 +149,7 @@ We distinguish two cases.
 
 **5.1 Starting points.**
 
-*Regular case.* By (3.1) and [Lemma 4.1.3.2.3.2.3.1.A8](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel), c has at i a point over ℓ^κ c whose own exponents and depth both equal ρ_{−s_i}. We take r = 0; then σ^{−0}i = i is a cut.
+*Regular case.* By (3.1) and [Proposition 4.1.3.2.3.2.3.1.A8](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel), c has at i a point over ℓ^κ c whose own exponents and depth both equal ρ_{−s_i}. We take r = 0; then σ^{−0}i = i is a cut.
 
 *Long-gap case.* By (II), the chart is unramified, ℓ ≥ 5, s(σ^{−l}i) = 0 and l = t + J + 1. We apply [Theorem 4.1.3.2.3.2.2.1](4.1.3.2.3.2.2.1_long-gap/paper.md) to T at the letter σ^{−t}i, with length J+1, s = s₀, g = G, N = s₀ + G(1+ℓ+⋯+ℓ^J), A = 2b and δ = X. Its hypotheses hold:
 - ℓ^κ kills the cokernel of T at σ^{−(J+1)}σ^{−t}i = σ^{−l}i, by (3.1) at the cut σ^{−l}i, where s(σ^{−l}i) = 0.
@@ -161,7 +161,7 @@ We distinguish two cases.
 - 3e_K ≤ 8e_K ≤ ℓ^{J+1} by (H5).
 - e_K·2b ≤ ℓ^{J+1}X by (H5).
 
-[Theorem 4.1.3.2.3.2.2.1](4.1.3.2.3.2.2.1_long-gap/paper.md) gives at σ^{−t}i a point over ℓ^{κ+4X}c with own exponents sh_{J+1}(u ↦ min(2b, −u−N)) and depth sh_{J+1}(u ↦ 2b). [Lemma 4.1.3.2.3.2.3.A5](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver) transports it by φ^t to a point at i over ℓ^{κ+4X}c. Its own exponents o₁ are:
+[Theorem 4.1.3.2.3.2.2.1](4.1.3.2.3.2.2.1_long-gap/paper.md) gives at σ^{−t}i a point over ℓ^{κ+4X}c with own exponents sh_{J+1}(u ↦ min(2b, −u−N)) and depth sh_{J+1}(u ↦ 2b). [Proposition 4.1.3.2.3.2.3.A5](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver) transports it by φ^t to a point at i over ℓ^{κ+4X}c. Its own exponents o₁ are:
 - 0 at levels a < t;
 - min(2b, −u−N) at a = t;
 - 0 at t < a < l;
@@ -191,7 +191,7 @@ We check that I (§3) contains every step (a,x) with o(a,u) ≤ x < d(a,u), wher
 - For a = t there are none.
 - For l ≤ a ≤ 4J+1, the steps are −u ≤ x < −u + 3η. If u is low, they lie in [−η, 4η) ⊆ [−W, W]. If u is far, they lie in [c_a − V, c_a + V + 3η) ⊆ [c_a − W, c_a + W].
 
-The low windows contain 0, so a step at 0 may be crossed; by the convention of §1 it costs 𝔡 + 3a. The starting exponent is κ (regular case) or κ + 4X (long-gap case). By [Lemma 4.1.3.2.3.2.2a](#l-5-1-3-2-3-2-2a) it satisfies κ + 4X + cost(I) ≤ 25κ. Hence [Lemma 4.1.3.2.3.2.2.A2](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_costs) gives at i a point of T over ℓ^{25κ}c with depth d and own exponents imp(o₁, d), where o₁ denotes the own exponents of the starting point. By [Lemma 4.1.3.2.3.2.3.1.A4](../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_le), this point has own exponents R^ρ_i as soon as R^ρ_i ≤ imp(o₁, d). We verify this inequality next.
+The low windows contain 0, so a step at 0 may be crossed; by the convention of §1 it costs 𝔡 + 3a. The starting exponent is κ (regular case) or κ + 4X (long-gap case). By [Lemma 4.1.3.2.3.2.2a](#l-5-1-3-2-3-2-2a) it satisfies κ + 4X + cost(I) ≤ 25κ. Hence [Proposition 4.1.3.2.3.2.2.A2](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_costs) gives at i a point of T over ℓ^{25κ}c with depth d and own exponents imp(o₁, d), where o₁ denotes the own exponents of the starting point. By [Lemma 4.1.3.2.3.2.3.1.A4](../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_le), this point has own exponents R^ρ_i as soon as R^ρ_i ≤ imp(o₁, d). We verify this inequality next.
 
 **5.3 Own exponents in the regular case.** Here o₁ = ρ_{−s_i}. Since d(a,u) ≥ −u ≥ −u − A(a), it suffices to check two things: −u − A(a) ≤ 0 wherever o₁(a,u) ≤ 0, and, when ε_t = ρ, that s_l(a,u) ≤ imp(o₁, d)(a,u).
 

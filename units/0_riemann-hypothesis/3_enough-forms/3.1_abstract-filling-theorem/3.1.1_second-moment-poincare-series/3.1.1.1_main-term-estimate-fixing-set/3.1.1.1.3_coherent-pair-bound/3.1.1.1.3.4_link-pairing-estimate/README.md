@@ -1,26 +1,89 @@
-# 3.1.1.1.3.4 The link-pairing estimate
+# Theorem 3.1.1.1.3.4 · The link-pairing estimate
 
-*Theorem 3.1.1.1.3.4* · `U0.4.1.1.1.5.4`
+`U0.4.1.1.1.5.4` · Journal tier: **key idea**
 
-**Statement.** Let γ be a term of level j whose reduction s agrees and satisfies the fixing condition with norm at least x, and let γ′ be any rational element. Then link γ splits as a basis of link γ ∩ link γ′ together with i complementary vectors y, where i is the codimension of the intersection, and k ≤ dim T° + i + (j−ϱ)₊. Moreover the lattice spanned by y admits integral lifts whose squared discriminant, multiplied by (P(γ,γ′)·x′)², is at most G_j(γ)².
+**Statement:** For a term γ of level j (whose reduction s agrees and satisfies the fixing condition with norm at least x) and any rational element γ′, link γ splits as a basis M of link γ ∩ link γ′ plus i complementary vectors y, with k ≤ dim T° + i + (j−ϱ)₊, and the transverse lattice spanned by y has integral lifts with (P(γ,γ′)·x′)²·d(y,v) ≤ G_j(γ)².
 
-**Summary (core idea).** Split the link of γ into Q₁-orthogonal blocks m₀ | u | y (the part of the common link killed by the z-pairing, a z-transverse complement u inside the common link, and a complement y of the common link), so that the lifting lemma's bound on the squared discriminant of the whole basis, (Δ_j/(i_j(κ)i_j(κ⁻¹)𝔡(κ)))², factors multiplicatively over the three blocks. Pairing u against the two test vectors ε₁ = (a₁ − z, uz) and ε₂ = (ūz, a₂ − z) of the link (ε₂ comes from link γ⁻¹, the swap of link γ), which by isotropy of the link form represent the z-pairing under Q₁ (Q₁(ε_i, q) = L(q)_i) and whose Gram matrix N·(1, −ū; −u, 1) has determinant N²(1−uū) matching the term discriminant, shows that this block costs at most a factor max(‖𝗀‖_∞, N^fΔ_j)/Δ_j (the block u has dimension r ≤ 1 + (j−ϱ)₊, since at levels j ≤ ϱ the normal form at the index of z gives h(γz, y) = c̄·h(z, y), so the z-pairing maps the link into a line), with an extra factor x at the top level from the fixing condition; the sublattice-index bound gives (disc(L_c∩T°)·o)² ≤ d(m₀,a), and dividing out both blocks leaves (P·x′)²·d(y,v) ≤ G_j(γ)².
+**Why it is needed:** This step helps keep the contributions left over from the main calculation small. The parent applies it to each remaining pair in both orders, then uses Liouville’s inequality on the pairing of the transverse vectors. The discriminant bounds in both orders are needed to bound the products of class sizes by the pair weights.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Split the link Q₁-orthogonally along the intersection and its z-pairing kernel, using [Theorem 3.1.1.1.3.3 · The lifting lemma](../3.1.1.1.3.3_lifting-lemma/) to bound the total squared discriminant and [Lemma 3.1.1.1.3.4.A7](../../../../../../../../long_paper.md#a-Filling-HasIntegralLifts-exists_orthogonal_split) to factor it by adelic triangularization. Apply [Proposition 3.1.1.1.3.4.A9](../../../../../../../../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq) to γ and γ⁻¹ and swap the inverse-link vector’s components so isotropy makes the test vectors represent the z-pairings, whose rank is at most one below top level by normal form and two on the full link at top level by the term discriminant, then use [Lemma 3.1.1.1.3.A23](../../../../../../../../long_paper.md#a-Filling-liouville_gram) with an invertible integral pairing minor and matching test-vector Gram determinant for the transverse lower bound, with [Proposition 3.1.1.1.3.A24](../../../../../../../../long_paper.md#a-Filling-le_genIndex_det_of_fixesNormAtLeast) supplying x at top level when i = 0. Isotropy makes the kernel’s first projection isometric, and [Lemma 3.1.1.1.3.4.A4](../../../../../../../../long_paper.md#a-Filling-xRows_conjTranspose_mul_eq) puts the projected lifts’ frame values in the defining submodule, so [Lemma 3.1.1.1.3.4.A10](../../../../../../../../long_paper.md#a-Filling-sublatticeDisc_mul_index_sq_le) supplies the common-link factor in the complement bound.
 
-*What is new.* The splitting of the link of γ against the link of another element γ′ into three blocks that are orthogonal for the link metric Q₁. The first block m₀ is the part of the common link L_∩ = link γ ∩ link γ′ killed by the z-pairing L, whose first components span the common link T°. The second block u is a complement of m₀ inside L_∩ on which L is injective. The third block y is a complement of L_∩ in link γ, with i = k+1 − dim L_∩ columns. The squared discriminant d(·,·) of a block is the norm of its Q₁-Gram determinant times the square of the adelic change-of-basis index. The estimate says that the transverse block y is cheap: its squared discriminant times (P·x′)² is at most the squared class gauge G_j(γ)². Here P(γ,γ′) = disc(L_c∩T°)·o(c,κ,T°)·𝔡(κ) measures the lattice of the common link (its discriminant, a frame-value index and a saturation index).
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-*Problem solved.* The parent result bounds every pair of terms other than the diagonal pairs whose link lies in R, including equal-link pairs (i = 0) whose link is not in R. For this it needs, for each element of the pair, a lattice on the part of its link transverse to link γ ∩ link γ′ whose squared discriminant is controlled by the class gauge, with the pair invariant P(γ,γ′) extracted as a gain. The lifting lemma only bounds the discriminant of the whole link lattice, by Δ_j(γ)²/w₀². Squared discriminants of Q₁-orthogonal blocks multiply. So isolating the transverse block y requires lower bounds for the other two blocks. For the z-transverse block u, the lower bound is Δ_j²/max(‖𝗀‖_∞, N^fΔ_j)², improved by x² at the top level j = ϱ+1, i = 0. For the block m₀, it is (disc(L_c∩T°)·o)². This section supplies both lower bounds and assembles them into the bound for y.
+> **The crux** · technique: **Test vectors for the z-pairing**
+>
+> Bounding the transverse squared discriminant requires a sharp lower bound for the block detected by the z-pairing in the two links’ intersection. The whole-link bound controls only the product, so a weak lower bound leaves too much room for the transverse factor. Test vectors for the z-pairing turn a nonzero integral minor into a Gram determinant comparison, with the full test-vector Gram determinant tied to the term discriminant. When the links coincide at the top level, the fixing condition strengthens the lower bound on that same minor’s index.
 
-*Why it is introduced.* In the proof of the pair inequality (Proposition 3.4, step (a)), this estimate is applied to both orders (γ,γ′) and (γ′,γ). Since L_∩ and T° are symmetric, the two applications share the same i. They produce transverse blocks y, y′ with (P(γ,γ′)x′)²·d(y,v) ≤ G_j(γ)² and (P(γ′,γ)x′)²·d(y′,v′) ≤ G_j(γ′)². Part (b) supplies the first two assertions of that step; for the second, that step uses the conclusion L_∩ = link γ when i = 0. Combining the two bounds with a Liouville inequality for the link-form pairing of the two links (integral after division by g) yields P(γ,γ′)P(γ′,γ)x′² ≤ (2/g)^{2if}G_j(γ)G_j(γ′). The main theorem then uses this, together with part (a) (disc(L_c∩T°) > 0, o ≥ 1), to dominate products of class sizes by pair weights.
+### Depends on (25)
 
-*Key idea.* Choose the three blocks m₀ | u | y to be Q₁-orthogonal, so that the lifting lemma's bound on the whole basis factors as d(m₀,a)·d(u,b)·d(y,v) ≤ (Δ_j/w₀)². Pairing u against two explicit test vectors ε₁ = (a₁−z, uz), ε₂ = (ūz, a₂−z) in the link turns L(u) into Q₁-pairings. Their Gram matrix N·(1,−ū;−u,1) has determinant N²(1−uū), matching the term discriminant 𝗀 = D_jD̄_j(1−uū). A Liouville (product formula plus Cauchy–Schwarz) inequality then bounds d(u,b) from below, with the integer x entering via the fixing condition at the top level. A sublattice-index comparison bounds d(m₀,a) below by (disc(L_c∩T°)·o)². Dividing out these two blocks leaves (P·x′)²·d(y,v) ≤ G_j(γ)².
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
-*Difficulty.* Several points are easy to miss. The improvement x′ = x applies only when j = ϱ+1 and i = 0: then dim(link γ ∩ ker L) + r = k+1 forces r = 2, and the fixing condition bounds the index of the 2×2 determinant δ from below. Integral lifts must be tracked through two block-triangular changes of basis so that each block (m₀a, m₀z₂+ub, Mz+yv) still has integral lifts. Bounding the block m₀ requires showing that its frame values lie in the module M′ spanned by the frame products with the e_a.
+Also given to the AI: [Theorem 3.1.1.1.3.3 · The lifting lemma](../3.1.1.1.3.3_lifting-lemma/)
+
+**Propositions (3)**
+
+- [Proposition 3.1.1.1.3.A19](../../../../../../../../long_paper.md#a-mem_link_iff_orthogonal) (**given to the AI**) `maximal isotropy of links` — A vector of W ⊕ W lies in link γ iff it is F-orthogonal to link γ; i.e. link γ is a maximal isotropic subspace for F.
+- [Proposition 3.1.1.1.3.4.A9](../../../../../../../../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq) (**given to the AI**) `Frame-supported test vector` — If γ has level j, then link γ contains (a − z, u·z) with a ∈ X₀, u ∈ E and 𝗀(γ) = Dⱼ·D̄ⱼ·(1 − uū).
+- [Proposition 3.1.1.1.3.A24](../../../../../../../../long_paper.md#a-Filling-le_genIndex_det_of_fixesNormAtLeast) (**given to the AI**) `fixing-norm index bound` — If κ's reduction fixes with norm at least x and t₁, t₂ pair to zero with all e_a, κe_a, then x ≤ [δ] whenever δ, their 2×2 pairing determinant with z, κz, is invertible.
+
+**Lemmas (22)**
+
+22 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 3.1.1.1.1.A18](../../../../../../../../long_paper.md#a-Filling-N_prime) · [Lemma 3.1.1.1.3.4.A2](../../../../../../../../long_paper.md#a-Filling-card_eq_finrank_colSpan) · [Lemma 3.1.1.1.3.4.A3](../../../../../../../../long_paper.md#a-Filling-exists_basis_extend_ker) · [Lemma 3.1.1.1.3.4.A4](../../../../../../../../long_paper.md#a-Filling-xRows_conjTranspose_mul_eq) · [Lemma 3.1.1.1.3.4.A5](../../../../../../../../long_paper.md#a-Filling-det_gram_linkMetric_ne_zero) · [Lemma 3.1.1.1.3.4.A6](../../../../../../../../long_paper.md#a-Filling-HasIntegralLifts-exists_isIntMatrix) · [Lemma 3.1.1.1.3.4.A7](../../../../../../../../long_paper.md#a-Filling-HasIntegralLifts-exists_orthogonal_split) · [Lemma 3.1.1.1.3.4.A8](../../../../../../../../long_paper.md#a-Filling-HasLevel-inv) · [Proposition 3.1.1.1.3.4.A9](../../../../../../../../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq) (**given to the AI**) · [Lemma 3.1.1.1.3.4.A10](../../../../../../../../long_paper.md#a-Filling-sublatticeDisc_mul_index_sq_le) · [Lemma 3.1.1.1.3.A11](../../../../../../../../long_paper.md#a-Filling-termsOver-mul) · [Lemma 3.1.1.1.3.A12](../../../../../../../../long_paper.md#a-Filling-termsOver-inv) · [Lemma 3.1.1.1.3.A13](../../../../../../../../long_paper.md#a-Filling-principalLevel_eq_unitaryLevel) · [Lemma 3.1.1.1.3.A14](../../../../../../../../long_paper.md#a-Filling-isUnimodular_latMiddle) · [Lemma 3.1.1.1.3.A15](../../../../../../../../long_paper.md#a-Filling-classCoord_conj_splitGram) · [Lemma 3.1.1.1.3.A16](../../../../../../../../long_paper.md#a-Filling-gram_classCoordX₀) · [Lemma 3.1.1.1.3.A17](../../../../../../../../long_paper.md#a-Filling-gram_linkForm_eq_zero_of_le_link) · [Lemma 3.1.1.1.3.A18](../../../../../../../../long_paper.md#a-Filling-finrank_link) · [Proposition 3.1.1.1.3.A19](../../../../../../../../long_paper.md#a-mem_link_iff_orthogonal) (**given to the AI**) · [Lemma 3.1.1.1.3.A20](../../../../../../../../long_paper.md#a-Filling-linkMetric_posDef) · [Lemma 3.1.1.1.3.A21](../../../../../../../../long_paper.md#a-Filling-HasLevel-minorNorm_pos) · [Lemma 3.1.1.1.3.A23](../../../../../../../../long_paper.md#a-Filling-liouville_gram)
+
+[Open Appendix A](../../../../../../../../long_paper.md#app-4-1-1-1-3-4)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.4.1.1.1.5.4>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-3.1.1.1.3.4)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../../long_paper.md#u-U0-4-1-1-1-5-4))
+- Lean: `Filling.exists_link_split_le_classGauge` (see Files below)
+
+<details><summary>中文</summary>
+
+#### 定理 3.1.1.1.3.4 · The link-pairing estimate
+
+期刊分档：**关键**
+
+**陈述：**For a term γ of level j (whose reduction s agrees and satisfies the fixing condition with norm at least x) and any rational element γ′, link γ splits as a basis M of link γ ∩ link γ′ plus i complementary vectors y, with k ≤ dim T° + i + (j−ϱ)₊, and the transverse lattice spanned by y has integral lifts with (P(γ,γ′)·x′)²·d(y,v) ≤ G_j(γ)².
+
+**为什么需要：**这一步有助于控制主要计算之外余下的贡献。上一步对每个余下的配对按两个次序各应用一次这个估计，再对横向向量之间的配对应用刘维尔不等式。要用配对权重控制类大小的乘积，两个次序的判别式上界都不可少。
+
+**怎么证** (*AI 测试所用的总结原文*)：将链接沿交空间及其 z-配对的核作 Q₁-正交分解，用 [Filling.exists_lifts_linkDiscSq_le] 控制总判别式的平方，并用 [Filling.HasIntegralLifts.exists_orthogonal_split] 通过阿代尔三角化将其分解为乘积。对 γ 和 γ⁻¹ 应用 [Filling.HasLevel.exists_mem_link_termDisc_eq]，并交换逆链接向量的分量，使各向同性保证测试向量表示 z-配对，由标准形可知这些配对在最高层级以下的秩至多为一，由项判别式可知它们在最高层级的整个链接上的秩为二，然后用 [Filling.liouville_gram] 配合一个可逆的整配对子式及相应的测试向量 Gram 行列式，得到横向下界，其中在最高层级且 i = 0 时由 [Filling.le_genIndex_det_of_fixesNormAtLeast] 给出 x。各向同性使核到第一分量的投影为等距映射，而 [Filling.xRows_conjTranspose_mul_eq] 使投影后的提升的标架取值落在定义子模中，因此 [Filling.sublatticeDisc_mul_index_sq_le] 给出补空间界中的公共链接因子。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**z 配对的测试向量**
+>
+> 要控制横向部分的判别式平方，就必须给两个联结的交集中由 z-配对检出的那一块一个足够强的下界。整个联结的上界只控制各因子的乘积，因此这块的下界一旦偏弱，横向因子的上界就会过大。z-配对的测试向量把一个非零整子式纳入 Gram 行列式的比较，而测试向量的完整 Gram 行列式与项的判别式相联系。当两个联结在最高层重合时，固定条件给出同一个子式的指数的更强下界。
+
+#### 依赖 (25)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+AI 测试中还提供了：[定理 3.1.1.1.3.3 · 提升引理](../3.1.1.1.3.3_lifting-lemma/)
+
+**命题 (3)**
+
+- [命题 3.1.1.1.3.A19](../../../../../../../../long_paper.md#a-mem_link_iff_orthogonal) (**AI 测试中提供**) `maximal isotropy of links` — W ⊕ W 中的向量属于 link γ 当且仅当它与 link γ 关于 F 正交；即 link γ 是 F 的极大迷向子空间。
+- [命题 3.1.1.1.3.4.A9](../../../../../../../../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq) (**AI 测试中提供**) `Frame-supported test vector` — 若 γ 的层级为 j，则 link γ 含有 (a − z, u·z)，其中 a ∈ X₀、u ∈ E，且 𝗀(γ) = Dⱼ·D̄ⱼ·(1 − uū)。
+- [命题 3.1.1.1.3.A24](../../../../../../../../long_paper.md#a-Filling-le_genIndex_det_of_fixesNormAtLeast) (**AI 测试中提供**) `fixing-norm index bound` — 若 κ 的约化以范数至少 x 满足固定条件，且 t₁、t₂ 与所有 e_a、κe_a 的乘积为零，则当它们与 z、κz 的 2×2 乘积行列式 δ 可逆时，x ≤ [δ]。
+
+**引理 (22)**
+
+本节用到 22 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 3.1.1.1.1.A18](../../../../../../../../long_paper.md#a-Filling-N_prime) · [引理 3.1.1.1.3.4.A2](../../../../../../../../long_paper.md#a-Filling-card_eq_finrank_colSpan) · [引理 3.1.1.1.3.4.A3](../../../../../../../../long_paper.md#a-Filling-exists_basis_extend_ker) · [引理 3.1.1.1.3.4.A4](../../../../../../../../long_paper.md#a-Filling-xRows_conjTranspose_mul_eq) · [引理 3.1.1.1.3.4.A5](../../../../../../../../long_paper.md#a-Filling-det_gram_linkMetric_ne_zero) · [引理 3.1.1.1.3.4.A6](../../../../../../../../long_paper.md#a-Filling-HasIntegralLifts-exists_isIntMatrix) · [引理 3.1.1.1.3.4.A7](../../../../../../../../long_paper.md#a-Filling-HasIntegralLifts-exists_orthogonal_split) · [引理 3.1.1.1.3.4.A8](../../../../../../../../long_paper.md#a-Filling-HasLevel-inv) · [命题 3.1.1.1.3.4.A9](../../../../../../../../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq) (**AI 测试中提供**) · [引理 3.1.1.1.3.4.A10](../../../../../../../../long_paper.md#a-Filling-sublatticeDisc_mul_index_sq_le) · [引理 3.1.1.1.3.A11](../../../../../../../../long_paper.md#a-Filling-termsOver-mul) · [引理 3.1.1.1.3.A12](../../../../../../../../long_paper.md#a-Filling-termsOver-inv) · [引理 3.1.1.1.3.A13](../../../../../../../../long_paper.md#a-Filling-principalLevel_eq_unitaryLevel) · [引理 3.1.1.1.3.A14](../../../../../../../../long_paper.md#a-Filling-isUnimodular_latMiddle) · [引理 3.1.1.1.3.A15](../../../../../../../../long_paper.md#a-Filling-classCoord_conj_splitGram) · [引理 3.1.1.1.3.A16](../../../../../../../../long_paper.md#a-Filling-gram_classCoordX₀) · [引理 3.1.1.1.3.A17](../../../../../../../../long_paper.md#a-Filling-gram_linkForm_eq_zero_of_le_link) · [引理 3.1.1.1.3.A18](../../../../../../../../long_paper.md#a-Filling-finrank_link) · [命题 3.1.1.1.3.A19](../../../../../../../../long_paper.md#a-mem_link_iff_orthogonal) (**AI 测试中提供**) · [引理 3.1.1.1.3.A20](../../../../../../../../long_paper.md#a-Filling-linkMetric_posDef) · [引理 3.1.1.1.3.A21](../../../../../../../../long_paper.md#a-Filling-HasLevel-minorNorm_pos) · [引理 3.1.1.1.3.A23](../../../../../../../../long_paper.md#a-Filling-liouville_gram)
+
+[打开附录 A](../../../../../../../../long_paper.md#app-4-1-1-1-3-4)
+
+</details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - No reconstructed proof of its own: this theorem was split off its parent after the parent's Lean check, and is covered by the parent's rebuild.
 - [support/](support) — original Lean declarations (definitions, library lemmas, bookkeeping) used only by this theorem and the theorems below it, placed here as their most specific common section; verbatim.
@@ -31,6 +94,6 @@
 
 Other declarations of the own layer: 1 (see [index.tsv](../../../../../../../../index.tsv)).
 
-**Parent:** [Theorem 3.1.1.1.3: Coherent-pair bound: for a stable set of terms all of one level j, the energy …](../)
+**Parent:** [Theorem 3.1.1.1.3 · Crude reduction: the energy of the cut amplitude sums exceeds the link energy by a small error (Theorem 1)](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.4_link-pairing-estimate`.

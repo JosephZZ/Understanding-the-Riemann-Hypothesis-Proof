@@ -1,4 +1,4 @@
-<!-- Theorem 4.3.2.1.3.1.1 (§4.3.2.1.3.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../../long_paper.md -->
+<!-- Theorem 4.3.2.1.3.1.1 (§4.3.2.1.3.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-3-2-2-3-1-1"></a>
 
@@ -17,7 +17,7 @@ This section proves [Theorem 4.3.2.1.3.1.1](paper.md) below. Let p be a prime, �
 **Where the depth lies.** Two inputs are not formal:
 
 1. The height of the formal group of the CM curve (Theorems [4.3.2.1.3.1.1.A16](../../../../../../../../../long_paper.md#a-CMLattice-exists_unit_coeff_degree_le) and [4.3.2.1.3.1.1.A17](../../../../../../../../../long_paper.md#a-CMLattice-one_le_norm_coeff_translatedWp_nonsplit)). It pins down |Z_q| exactly and hence |ϖ|.
-2. The integrality theorems for log θ and for torsion translates of θ (Theorems [4.3.2.1.A4](../../../../../../../../../long_paper.md#a-CMLattice-exists_log_theta) and [4.3.2.1.3.1.1.A18](../../../../../../../../../long_paper.md#a-CMLattice-rescale_translate_eq_theta_pow_mul)).
+2. The integrality theorems for log θ and for torsion translates of θ ([Proposition 4.3.2.1.A4](../../../../../../../../../long_paper.md#a-CMLattice-exists_log_theta) and [Theorem 4.3.2.1.3.1.1.A18](../../../../../../../../../long_paper.md#a-CMLattice-rescale_translate_eq_theta_pow_mul)).
 
 Everything else is manipulation of power series together with elementary p-adic estimates.
 
@@ -82,7 +82,7 @@ Since p ∤ Q, [Theorem 4.1.2.A18](../../../../../../../../../long_paper.md#a-Na
 
 We use the following theorem.
 
-**Theorem 4.3.2.1.A4.** There exist L ∈ ℂ_p[[X]] and L₂ ∈ ℂ_p with
+**Proposition 4.3.2.1.A4.** There exist L ∈ ℂ_p[[X]] and L₂ ∈ ℂ_p with
 
 (2.1)  L_0 = L_1 = 0,  θ̂ = exp(−L),  L″ = L₂ + ξ̂,  |ι(√−d)·L₂| ≤ 1,
 

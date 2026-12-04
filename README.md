@@ -1,10 +1,11 @@
 # Understanding the Riemann Hypothesis Proof
 
 A human-readable account of a Lean 4 proof whose root theorem is Mathlib's `RiemannHypothesis`.
-The proof is Levent Alpöge's, with Claude (see <https://alpo.ge/remark.pdf>; the Lean project:
-[original Lean repository](https://github.com/ORIGINAL-LEAN-REPO-PLACEHOLDER)). This repository takes the main argument of that Lean
+The proof is Levent Alpöge's, with Claude: it was released at <https://alpo.ge> with the note
+<https://alpo.ge/remark.pdf>. We work from its compact version, `grh-compact` in
+[lsernau/grh-lean](https://github.com/lsernau/grh-lean). This repository takes the main argument of that Lean
 proof (`src/New`) apart into 113 theorems, one per section (3 known results are
-cited inside their sections), with 62 propositions and 633 lemmas — pieces that a reader with a
+cited inside their sections), with 179 propositions and 713 lemmas — pieces that a reader with a
 graduate background can take in one at a time — and gives each theorem a short explanation, a
 precise proof in ordinary mathematical language, and its original Lean code, unchanged. The
 background library `src/Lib` is cited, not translated or re-proved.
@@ -14,11 +15,12 @@ background library `src/Lib` is cited, not translated or re-proved.
 1. [GUIDE.md](GUIDE.md) — the Proof Overview: the statement, the route of the proof, the key tricks.
 2. The Explanation Graph ([site](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/), also in [docs/](docs/)) — the tree of theorems with the
    explanation of every theorem, its propositions and the definitions at hand.
-3. [long_paper.md](long_paper.md) — the Full Proof, a precise translation of the Lean proof into
-   mathematics ([HTML](docs/long_paper.html)): one section per theorem, Appendix A for propositions,
-   lemmas and cited results, Appendix D for the 287 definitions.
-4. [units/](units/) — one folder per theorem, nested like the Full Proof's sections: `README.md`
-   (explanation), `paper.md` (the theorem's section of the Full Proof), and its Lean code.
+3. The Full Proof ([HTML](docs/journal.html)) — the proof written as a concise journal-style paper.
+4. [long_paper.md](long_paper.md) — the Detailed Proof in Human Language, a precise translation of
+   the Lean proof into mathematics ([HTML](docs/long_paper.html)): one section per theorem,
+   Appendix A for propositions, lemmas and cited results, Appendix D for the 1,363 definitions.
+5. [units/](units/) — one folder per theorem, nested like the Detailed Proof's sections: `README.md`
+   (explanation), `paper.md` (the theorem's section of the Detailed Proof), and its Lean code.
 
 ## What was checked
 
@@ -31,8 +33,14 @@ background library `src/Lib` is cited, not translated or re-proved.
   and §3.1.1.1.3.4, split off a checked theorem later, is covered by its rebuild. 3
   known results (Behrend 1946, Labesse 2011, Katz 1978) are cited, not re-proved. The rebuilds are largely independent of
   the original proofs (106 of 112 share no non-trivial proof line with them).
-- Every theorem's summary passes the receiver check: a reader-model rebuilds the proof sketch from
-  the summary alone (113/113).
+- Every precise statement in the Detailed Proof was re-checked clause by clause against its Lean
+  statement.
+- In the receiver test, a reader model in a fresh read-only session saw only each theorem's
+  precise statement, its core idea (one short paragraph), and the precise statements of its child
+  units and of the named results the core idea cites; it saw no definitions, proof, outline or
+  lemma library, and sketched the proof. A separate judge compared each sketch with the reference proof.
+  Reader and judge are both GPT-6.2 Sol. Of the 113 sketches, 113 were
+  sufficient, 0 partial, and 0 insufficient.
 - The original Lean development was rechecked by independent kernels: nanoda checked 209,630
   declarations with no type errors, and leanchecker replayed 794 modules.
 - Detected Issues in the Original Proof ([ORIGINAL_PROOF_ISSUES.md](ORIGINAL_PROOF_ISSUES.md)): the
@@ -51,7 +59,7 @@ a proof that its statement is equivalent to the original Lean statement (`fideli
 
 ## Layout
 
-- `units/` — the tree of theorems. Folders are named by the theorem's number in the Full Proof and a
+- `units/` — the tree of theorems. Folders are named by the theorem's number in the Detailed Proof and a
   slug (`2_short-forms` holds Theorem 2, *Short forms*); a known result cited inside a section sits in
   that section's `cited/` folder. In each theorem's folder: `README.md`, `paper.md`, `Proof.lean`
   (the theorem's own original Lean code; `Proof_2.lean`, ... when split), `support/` (original
@@ -61,9 +69,9 @@ a proof that its statement is equivalent to the original Lean statement (`fideli
 - `Lib/` — the background library of the original project, unchanged.
 - `library/` — the library of propositions, lemmas and cited results (Appendix A entries with their
   statements and code locations) and the definitions.
-- `long_paper.md` (the Full Proof), `GUIDE.md` (the Proof Overview), `ORIGINAL_PROOF_ISSUES.md`,
-  `docs/` (the site: Proof Overview, Explanation Graph, Full Proof, AI Explanation Method, Results,
-  Detected Issues in the Original Proof).
+- `long_paper.md` (the Detailed Proof in Human Language), `GUIDE.md` (the Proof Overview), `ORIGINAL_PROOF_ISSUES.md`,
+  `docs/` (the site: Proof Overview, Explanation Graph, Full Proof (journal style), Detailed Proof
+  in Human Language, Detected Issues in the Original Proof, AI Explanation Method, Results).
 - `index.tsv` — every Lean declaration → its file and line here and in the original project;
   `units.tsv` — every theorem → section, label, folder.
 - `tools/` — the scripts that regenerate this layout from the sources.

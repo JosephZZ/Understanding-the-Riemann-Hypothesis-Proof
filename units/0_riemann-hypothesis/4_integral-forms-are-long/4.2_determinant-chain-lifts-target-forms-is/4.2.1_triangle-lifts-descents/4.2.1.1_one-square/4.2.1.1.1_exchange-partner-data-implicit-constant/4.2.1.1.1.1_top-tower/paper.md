@@ -1,4 +1,4 @@
-<!-- Theorem 4.2.1.1.1.1 (§4.2.1.1.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../long_paper.md -->
+<!-- Theorem 4.2.1.1.1.1 (§4.2.1.1.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-2-1-1-1-1-1"></a>
 
@@ -6,17 +6,17 @@
 
 **Overview**
 
-This section proves the top case of the exchange tower. The big space X is W₁ plus b = rk V′ hyperbolic planes, the large side is V = V′⊕W₁, and the small side is V′. Given a rapidly decreasing real datum v of (W₁, V′) and a rapidly decreasing real datum v₁ of the equal-rank pair (W₁, W₁), we construct a large-side datum Φ and a small-side datum Φ′ with zero term v. We then show that they satisfy the standard exchange with factor the equal-rank ratio R_𝔠(v₁).
+This section proves the top case of the exchange tower over a CM field E with its fixed CM type and Weil data (so E contains a primitive 5040th root of unity). The big space X is W₁ plus b = rk V′ hyperbolic planes, the large side is V = V′⊕W₁, and the small side is V′. The spaces in the statement have fixed adelic frames in which their Gram matrices are diagonal sign matrices at every infinite place and identity matrices at every finite place. Given a rapidly decreasing real datum v of (W₁, V′) and a rapidly decreasing real datum v₁ of the equal-rank pair (W₁, W₁), we construct a large-side datum Φ and a small-side datum Φ′ with zero term v. We then show that they satisfy the standard exchange with factor the equal-rank ratio R_𝔠(v₁).
 
-The exchange criterion ([Theorem 4.2.1.1.1.1.1](4.2.1.1.1.1.1_exchange-criterion/paper.md), proved in the first subsection) reduces the standard exchange to a *period identity*. For every real group element h ∈ U(V)_∞ there must be a block-diagonal correction p such that the following holds. Integrate over [U(W₁)], against the equal-rank theta kernel, the slice of Φ at (diag(p)h)⁻¹(B;0), transported by diag(p)h. The result must be ρ(h)·l(𝔠)/(ν_E(z)|z|^{n/2}) times the slice of Φ′ at B.
+The exchange criterion ([Theorem 4.2.1.1.1.1.1](4.2.1.1.1.1.1_exchange-criterion/paper.md), proved in the first subsection) reduces the standard exchange to a *period identity*. For every real group element h ∈ U(V)_∞ there must be an adelic point p ∈ U(V′)(𝔸) × U(W₁)(𝔸) such that the following holds, where p̃ is the real component of the block-diagonal image of p in U(V). Integrate over [U(W₁)], against the equal-rank theta kernel, the slice of Φ at (p̃h)⁻¹(B;0), transported by p̃h. The result must be ρ(h)·l(𝔠)/(ν_E(z)|z|^{n/2}) times the slice of Φ′ at B.
 
-We realise this by a geometric construction near the base frame x₀ = (1_b; 0). A smooth local form of Witt's theorem gives unitary k(y), depending smoothly on y, with k(y)x₀c = y. We let the slice of Φ at x be a scalar cut-off times ω(k(z(x)))(v⊠v₁), where z(x) is a normalized frame of the column space of x. For a given h, one block-diagonal element p makes diag(p)h equal to k(z(h⁻¹x₀))⁻¹, and this undoes the transport. The theta term of the product datum then factors as a theta term for V′ times the equal-rank theta kernel of (W₁, W₁) ([Lemma 4.2.1.1.1.1.A11](../../../../../../../../long_paper.md#a-thetaOnRealData_boxProd_eq_mul)). Integrating over [U(W₁)] turns the kernel into the constant λ_𝔠(v₁), by equal-rank constancy ([Theorem 4.2.1.1.1.1.2](4.2.1.1.1.1.2_equal-rank-constancy-theta-integral/paper.md), proved in the second subsection).
+We realise this by a geometric construction near the base frame x₀ = (1_b; 0). A smooth local form of Witt's theorem gives unitary k(y), depending smoothly on y, with k(y)x₀c = y. We let the slice of Φ at x be a scalar cut-off times ω(k(z(x)))(v⊠v₁), where z(x) is a normalized frame of the column space of x. For a given h, one choice of p makes p̃h equal to k(z(h⁻¹x₀))⁻¹, and this undoes the transport. The theta term of the product datum then factors as a theta term for V′ times the equal-rank theta kernel of (W₁, W₁) ([Lemma 4.2.1.1.1.1.A11](../../../../../../../../long_paper.md#a-thetaOnRealData_boxProd_eq_mul)). Integrating over [U(W₁)] turns the kernel into the constant λ_𝔠(v₁), by equal-rank constancy ([Theorem 4.2.1.1.1.1.2](4.2.1.1.1.1.2_equal-rank-constancy-theta-integral/paper.md), proved in the second subsection).
 
 The depth lies in this construction. The smooth Witt section, the normalized frame and the support of the bump function make the slices globally smooth, compactly supported and rapid, and yet exactly matched at every h. The determinant weights are forced by the arithmetic: conj(det)^{2μ} on the large side and |det|^{2(j+μ)} on the small side are exactly what absorbs the infinity type of the base change ν_E and the modulus factor |z|^{n/2}.
 
 **Statement**
 
-**Theorem 4.2.1.1.1.1.** Let X, W₁, V′ be hermitian spaces of ranks 2b+n, n, b, with n = 2j even. Let D be an adapted splitting of X into b hyperbolic planes and W₁, with reverse D^∨, and let D₁ be an adapted splitting of W₁ into a hyperbolic plane and a hermitian space W. Let μ be an integer-valued function on the infinite places, and let σ′ be an ordering of coordinates. Let v be a rapidly decreasing real datum of (W₁, V′), and let v₁ be one of (W₁, W₁). Then there are rapidly decreasing real data Φ of (X, V′⊕W₁) and Φ′ of (X, V′) with two properties:
+**Theorem 4.2.1.1.1.1.** Let E be a CM field with its fixed CM type and Weil data (so E contains a primitive 5040th root of unity). Let X, W₁, V′ be hermitian spaces over E of ranks 2b+n, n, b, with n = 2j even. Let D be an adapted splitting of X into b hyperbolic planes and W₁, with reverse D^∨, and let D₁ be an adapted splitting of W₁ into a hyperbolic plane and a hermitian space W. Each of X, W₁, W, and V′ comes with a fixed adelic frame in which its Gram matrix is the diagonal matrix of its signs at every infinite place and the identity at every finite place. Let μ be an integer-valued function on the infinite places, and let σ′ be an ordering of coordinates. Let v be a rapidly decreasing real datum of (W₁, V′), and let v₁ be one of (W₁, W₁). Then there are rapidly decreasing real data Φ of (X, V′⊕W₁) and Φ′ of (X, V′) with two properties:
 (i) the zero term of Φ′ along D^∨ is v;
 (ii) (Φ, Φ′) satisfy the standard exchange for (X, V′⊕W₁, V′) with weight μ, ordering σ′ and factor R_𝔠(v₁) = |λ_𝔠(v₁)|²/Π_𝔠(j).
 
@@ -26,7 +26,7 @@ The weight μ is an arbitrary integer-valued function. Strict positivity of μ a
 
 1. **Infinite places.** E is a CM field, so every infinite place w is complex and E_w = ℂ. An element of a real group or of a real coordinate space is a family indexed by the infinite places. Maps defined on one component are applied componentwise. For an adelic matrix we use its family of infinite components.
 
-2. **Forms.** At each infinite place, the forms of V′, W₁ and V = V′⊕W₁ are the sign matrices J′, J₁ and J = diag(J′, J₁). These are hermitian involutions, so J′ is invertible with J′⁻¹ = J′. Put U(J) = {g ∈ GL_{b+n}(ℂ) : gᴴJg = J}. For g ∈ U(J) we have g⁻¹ = JgᴴJ. Moreover |det g| = 1 ([Theorem 4.2.1.1.1.1.A5](../../../../../../../../long_paper.md#a-U-norm_det)).
+2. **Forms.** At each infinite place, the forms of V′, W₁ and V = V′⊕W₁ in their fixed adelic frames are the sign matrices J′, J₁ and J = diag(J′, J₁). These are hermitian involutions, so J′ is invertible with J′⁻¹ = J′. Put U(J) = {g ∈ GL_{b+n}(ℂ) : gᴴJg = J}. For g ∈ U(J) we have g⁻¹ = JgᴴJ. Moreover |det g| = 1 ([Theorem 4.2.1.1.1.1.A5](../../../../../../../../long_paper.md#a-U-norm_det)).
 
 3. **Frames.** Let Mat = Mat_{(b+n)×b}(ℂ) and let 𝕄 = ∏_w Mat. For x ∈ Mat put G(x) = xᴴJx ∈ Mat_b(ℂ), and let x₀ = (1_b; 0). Then G(x₀) = J′. For g ∈ U(J) and e ∈ Mat_b(ℂ) we have G(gx) = G(x) and G(xe) = eᴴG(x)e. For x ∈ Mat, x^top denotes its first b rows.
 
@@ -50,8 +50,8 @@ The weight μ is an arbitrary integer-valued function. Strict positivity of μ a
 
 **Theorem 4.2.1.1.1.1.1 (exchange criterion; first subsection).** Let D, D₁, μ, σ′ be as above. Let Φ and Φ′ be rapidly decreasing real data of (X, V) and (X, V′). Let l be a complex-valued function on split tame characters of weight μ. Let ρ : U(V)_∞ → ℝ satisfy ρ ≥ 0 and ρ ≠ 0 on a neighbourhood of 1. Assume conditions (P) and (R).
 
-(P) Let 𝔠 be a split tame character of weight μ and let h ∈ U(V)_∞. Then there is p = (p′, p₁) ∈ U(V′)_∞ × U(W₁)_∞ with the following property. Let B be an invertible b×b adelic matrix, and let z = (det B_w)_w, regarded as an idele with all finite components 1. Then for all β, f, a, g ∈ U(W₁)(𝔸) and y′ ∈ U(V′)(𝔸):
-∫_{[U(W₁)]} θ^V_{α,αβ}(f⊠F_𝔠; (a;0); g, diag(y′,l); ω_{j−μ}(diag(p)h) Sl_D(Φ; (diag(p)h)⁻¹(B;0))) dl = ρ(h)·l(𝔠) / (ν_E(z)·(√|z|_𝔸)^n) · θ^{V′}_{α,β}(f; a; g, y′; Sl_D(Φ′; B)).
+(P) Let 𝔠 be a split tame character of weight μ and let h ∈ U(V)_∞. Then there is p = (p′, p₁) ∈ U(V′)(𝔸) × U(W₁)(𝔸) with the following property. Let p̃ be the real component of the block-diagonal image of p in U(V). Let B be an invertible b×b adelic matrix, and let z = (det B_w)_w, regarded as an idele with all finite components 1. Then for all β, f, a, g ∈ U(W₁)(𝔸) and y′ ∈ U(V′)(𝔸):
+∫_{[U(W₁)]} θ^V_{α,αβ}(f⊠F_𝔠; (a;0); g, diag(y′,l); ω_{j−μ}(p̃h) Sl_D(Φ; (p̃h)⁻¹(B;0))) dl = ρ(h)·l(𝔠) / (ν_E(z)·(√|z|_𝔸)^n) · θ^{V′}_{α,β}(f; a; g, y′; Sl_D(Φ′; B)).
 
 (R) If Sl_D(Φ; x) ≠ 0, then at every infinite place w one has x_wᴴJx_w = cᴴJ′c for some c ∈ Mat_b(ℂ). An alternative sign condition is also allowed; we do not use it.
 
@@ -118,7 +118,7 @@ where κ is the constant of Step 3 and k(y) = (k(y_w))_w. Since |det k(y_w)| = 1
 a smooth function of y.
 
 We claim there is a rapidly decreasing real datum Φ of (X, V) with
-Sl_D(Φ; x) = τ(z(x), x) for every x ∈ 𝕄. The slices are thus built at the normalized frame z(x) of [Proposition 4.2.1.1.1.1a](#l-5-2-1-1-1-1a) (normalized frame): the Witt transport k(z(x)) depends only on the column space of x, so it is constant on each orbit h⁻¹x₀·GL_b, and one block-diagonal real correction undoes it for all B at once (Step 5).
+Sl_D(Φ; x) = τ(z(x), x) for every x ∈ 𝕄. The slices are thus built at the normalized frame z(x) of [Proposition 4.2.1.1.1.1a](#l-5-2-1-1-1-1a) (normalized frame): the Witt transport k(z(x)) depends only on the column space of x, so it is constant on each orbit h⁻¹x₀·GL_b, and one adelic correction p undoes it through p̃ for all B at once (Step 5).
 This follows from [Theorem 4.2.1.1.1.1.A3](../../../../../../../../long_paper.md#a-MixedModel-exists_section) in the mixed model of D, with three inputs.
 - The scalar function is s(x) = σ(z(x))·σ(w(z(x),x))·∏_w conj(det w(z(x),x)_w^top)^{2M_w}·κ·∏_w det k(z(x)_w)^j·conj(det k(z(x)_w))^{M_w}.
 - The unitary family is x ↦ the element (1, k(z(x))), acting by the Fock operator of z ↦ k(z(x))z.
@@ -142,15 +142,15 @@ G(x_w) = G(k(y\*_w)⁻¹x_w) = G(w(y*, x)_w) ∈ O.
 
 *Case σ(y) = 0.* Take p = 1. For B as in (P), the slice point h⁻¹(B;0) has components h_w⁻¹x₀B_w. By Step 4 and Claim C, the slice there is τ(y, ·), which contains the factor σ(y) = 0. Hence the left side of (P) is 0. The right side is 0 because ρ(h) = σ(y) = 0.
 
-*Case σ(y) ≠ 0.* Then y_w ∈ K for each w. [Proposition 4.2.1.1.1.1a](#l-5-2-1-1-1-1a)(a), applied to h_w⁻¹x₀ (whose normalized frame is y_w), gives c_w with k(y_w)x₀c_w = h_w⁻¹x₀ and c_wᴴJ′c_w = G(h_w⁻¹x₀) = J′. Hence u_w := c_w ∈ U(J′). Put g_w = h_w·k(y_w)·diag(u_w, 1) ∈ U(J). Then g_wx₀ = h_wk(y_w)x₀u_w = x₀, so the first block of columns of g_w is that of the identity. Since J′ is invertible, [Theorem 4.2.1.1.1.1.A4](../../../../../../../../long_paper.md#a-U-mem_range_sum) gives g_w = diag(1, q_w) with q_w ∈ U(J₁). Let p = (u, q⁻¹) ∈ U(V′)_∞ × U(W₁)_∞. From h k(y) diag(u,1) = diag(1,q),
+*Case σ(y) ≠ 0.* Then y_w ∈ K for each w. [Proposition 4.2.1.1.1.1a](#l-5-2-1-1-1-1a)(a), applied to h_w⁻¹x₀ (whose normalized frame is y_w), gives c_w with k(y_w)x₀c_w = h_w⁻¹x₀ and c_wᴴJ′c_w = G(h_w⁻¹x₀) = J′. Hence u_w := c_w ∈ U(J′). Put g_w = h_w·k(y_w)·diag(u_w, 1) ∈ U(J). Then g_wx₀ = h_wk(y_w)x₀u_w = x₀, so the first block of columns of g_w is that of the identity. Since J′ is invertible, [Theorem 4.2.1.1.1.1.A4](../../../../../../../../long_paper.md#a-U-mem_range_sum) gives g_w = diag(1, q_w) with q_w ∈ U(J₁). Let p ∈ U(V′)(𝔸) × U(W₁)(𝔸) have real component (u, q⁻¹) and finite component 1, so p̃ = diag(u, q⁻¹). From h k(y) diag(u,1) = diag(1,q),
 diag(1, q⁻¹)·h = diag(u⁻¹, 1)·k(y)⁻¹,  hence  diag(u, q⁻¹)·h = k(y)⁻¹.
 
-Now fix B, z, β, f, a, g, y′ as in (P), and put d_w = det B_w = z_w ≠ 0. The slice point is (diag(p)h)⁻¹(B;0), with components
+Now fix B, z, β, f, a, g, y′ as in (P), and put d_w = det B_w = z_w ≠ 0. The slice point is (p̃h)⁻¹(B;0), with components
 x_w = k(y_w)x₀B_w = h_w⁻¹x₀u_w⁻¹B_w.
 By Step 4 and Claim C (with e = u⁻¹B), the slice there equals τ(y, x). Here w(y, x)_w = x₀B_w = (B_w; 0), whose first b rows form B_w. Hence
 Sl_D(Φ; x) = σ(y)·σ((B;0))·∏_w conj(d_w)^{2μ_w}·κ·ω_{j−μ}(k(y))ξ.
-Since ω_{j−μ} is a homomorphism and diag(p)h = k(y)⁻¹,
-ω_{j−μ}(diag(p)h)·Sl_D(Φ; x) = σ(y)·σ((B;0))·∏_w conj(d_w)^{2μ_w}·κ·(v⊠v₁).
+Since ω_{j−μ} is a homomorphism and p̃h = k(y)⁻¹,
+ω_{j−μ}(p̃h)·Sl_D(Φ; x) = σ(y)·σ((B;0))·∏_w conj(d_w)^{2μ_w}·κ·(v⊠v₁).
 
 Apply [Lemma 4.2.1.1.1.1.A11](../../../../../../../../long_paper.md#a-thetaOnRealData_boxProd_eq_mul) with F = F_𝔠, and then [Theorem 4.2.1.1.1.1.2](4.2.1.1.1.1.2_equal-rank-constancy-theta-integral/paper.md). The left side of (P) becomes
 σ(y)σ((B;0))∏_w conj(d_w)^{2μ_w}κ · θ^{V′}_{α,β}(f; a; g, y′; v) · ∫_{[U(W₁)]} ϑ_{α,α}(v₁, F_𝔠)(g, l) dl

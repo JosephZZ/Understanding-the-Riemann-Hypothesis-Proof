@@ -1,44 +1,95 @@
-# 3.1 Abstract filling theorem (second moment): if translates of a family of source …
+# Theorem 3.1 · Abstract filling theorem (second moment): if translates of a family of source …
 
-*Theorem 3.1* · `U0.4.1`
+*Why can't all projected translates crowd into one subspace F?*
 
-**Question.** Why can't all projected translates crowd into one subspace F?
+`U0.4.1` · Journal tier: **technical**
 
-**Statement.** Abstract filling theorem (second moment): if translates of a family of source vectors have Gram correlations given by amplitude sums, and the projection onto the good part has small bad share and rank at most the mass bound, then every subspace of its range is escaped by some projected translate, which sends into it at most about a (1 + share)/2 part of the source space.
+**Statement:** This section proves the abstract filling theorem: if unitary translates of the source vectors Qe_ι have Gram correlations equal to a positive multiple of the amplitude sums, and the central projection R = ρ(g₀⊗g₁) has small bad share (Re(1−g_i)(1) ≤ b⁻⁸/2) and rank at most the mass bound (dim R(V) ≤ |𝖦|·deg·mass(r)), then for every subspace F ⊆ R(V) of share φ some projected translate Rρ(s)Q pulls F back to at most a ((1+φ)/2 + 19/(2b⁴)) share of the source space.
 
-**Summary (core idea).** For each translate s, a Hilbert–Schmidt inequality bounds the dimension of the preimage of F by the energy of the translated source vectors inside F, plus their defect from orthonormality and their bad part; the Gram identity turns defect and bad part into amplitude sums off the identity (outside the Bessel subgroup, or weighted by the small bad idempotents), each O(b⁻⁴D_c). Averaging over 𝖦, Cauchy–Schwarz in the tensor square bounds the energy in F by the geometric mean of dim F (controlled by the rank bound) and the second moment of the translates (controlled by the main-term estimate, where the mass in the denominator cancels), so AM–GM and pigeonhole give some s with preimage of dimension about (1 + φ)/2·D_c.
+**Why it is needed:** This step makes sure there is a way to fill part of the gap whenever it is still large. The parent uses it to establish spreadness for the projected Poincaré maps on the full source before applying the ramifying operator. Without that control on preimage dimensions, the greedy selection would have no guaranteed way to enlarge its current span.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Normalize using the Bessel identity term [Lemma 3.1.A2](../../../../long_paper.md#a-Filling-amplitudeSum_besselS_one) and apply [Lemma 3.1.A5](../../../../long_paper.md#a-finrank_sub_le_re_inner_dyadSum) to bound each preimage dimension by the energy captured in F plus the Gram defect and discarded mass. Drop the nonnegative overlap of the two bad projections to bound the discarded mass by their separate contributions, then use the Gram identity with [Proposition 3.1.A12](../../../../long_paper.md#a-Filling-sum_norm_amplitudeSum_le) to control the defect and off-Bessel errors and with [Proposition 3.1.A11](../../../../long_paper.md#a-Filling-re_trace_besselS_le) to control the Bessel traces. Pair the average of the translate dyads with the dyad of F using [Lemma 3.1.A4](../../../../long_paper.md#a-inner_dyadSum), which also realizes amplitude energy as a positive-type Gram kernel, so [Theorem 3.1.1 · Second moment of the Poincaré series: the vector-fixer bootstrap](3.1.1_second-moment-poincare-series/) bounds the second moment and Cauchy–Schwarz combines it with the rank bound, canceling the degree and mass factors before AM–GM and pigeonholing give the spread bound.
 
-Theorem 4 (§4) has to show that a modest number of translates of the ramified source forms already span most of the target space ℛ. Its greedy selection works only if the family of projected translates is spread. That means: for every subspace F of share φ, some translate pulls F back to at most a ((1+φ)/2 + O(b⁻⁴)) share of the source forms. Theorem 4.1 (§4.1) is exactly this spreadness statement, a Petersson-type second moment. Its hypotheses are three. The unitary translates of the source vectors Qe_ι have Gram correlations equal to a positive multiple of the amplitude sums. The central projection R = ρ(g₀⊗g₁) has small bad share, Re(1 − g_i)(1) ≤ b⁻⁸/2. And its rank satisfies dim R(V) ≤ |𝖦|·deg·mass(r). Under these, for every subspace F ⊆ R(V) of share φ, some projected translate Rρ(s)Q pulls F back to at most a ((1+φ)/2 + 19/(2b⁴)) share of the source space. Taking R = ρ(e₀) gives the parent the spreadness of the projected translates on all source forms. The parent then precomposes with the ramifying operator T and runs its logarithmic-potential greedy selection.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is the Hilbert–Schmidt mass H_s = Σ_{ι,y} |⟨f_y, ρ(s)Pe_ι⟩|². Here (f_y) is an orthonormal basis of F, and ρ(s)P is the normalised translate of the source vectors. H_s measures how much of the source space the translate s sends into F. The key reformulation writes H_s = ⟨w_s, w_F⟩, with tensors w_s = Σ_ι conj(ρ(s)Pe_ι) ⊗ ρ(s)Pe_ι and w_F = Σ_y conj(f_y) ⊗ f_y in V̄⊗V. Averaging H_s over the group then becomes a statement about the single tensor Σ_s w_s. Its squared norm is |𝖦| times the total energy of the amplitude sums.
+> **The crux** · technique: **Tensor averaging of captured mass**
+>
+> The proof hinges on controlling the average mass that the translates place in an arbitrary subspace F. The available energy bound measures overlaps between translates, so the difficulty is turning it into a limit on how much they can all concentrate in F. Tensor averaging of captured mass pairs each vector with its complex conjugate, letting the same tensors encode both kinds of overlap. Cauchy–Schwarz then bounds the average in terms of the energy and the square root of the dimension of F.
 
-The dimension of the preimage (Rρ(s)Q)⁻¹(F) is controlled by H_s, but only up to two errors. First, P is not exactly an isometry; these non-Bessel terms contribute at most b⁻⁴D_c. Second, ρ(s)P has mass outside R, and the bad idempotents 1 − g_i contribute at most 4b⁻⁴D_c, uniformly in s. Once both defects are bounded, the averaged second moment of H_s alone decides the share.
+### Depends on (9)
 
-A trace and Hilbert–Schmidt comparison bounds the preimage dimension by H_s plus the two defects. Averaging over s gives Σ_s H_s = ⟨Σ_s w_s, w_F⟩. Cauchy–Schwarz, with ‖Σ_s w_s‖² ≤ |𝖦|(1+9b⁻⁴)𝖽, then produces the geometric mean √((1+9b⁻⁴)φ). AM–GM turns this into (1+9b⁻⁴+φ)/2, so the main term is (1+φ)/2 rather than φ precisely because Cauchy–Schwarz yields a geometric mean. The mass outside R is split through 1 − g₀⊗g₁ = h₀ + h₁ − h₀₁, so each bad idempotent 1 − g_i can be handled on its own factor. Bessel terms are treated by Cauchy–Schwarz against the phase integrals, and non-Bessel terms by the energy bound. The subtlest step is the Bessel trace bound. It rewrites the trace, for each conjugating y in the maximal level, as D_c times the phase χ_g at conjugates of lifts of t. It then integrates over the level, using ϰ(Z) ≤ 2M(Z)²M(K(g)) and Σ_t |x(t)|² = x(1). The final constant collects the three losses: 19/2 = 9/2 + 1 + 4.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
-The single subsection supplies the energy input to the averaging step. Theorem 4.1.1 (§4.1.1) bounds a nonnegative function Θ of positive type on 𝖦, whose mass on every subset is at most the energy of the amplitude sums. Its total mass is at most (1 + 9b⁻⁴)·𝖽, with further savings when Θ lives on fixers of frame vectors. Here it is used without chosen places, on the Gram function Θ(a⁻¹b) = ⟨w_a, w_b⟩ of the translated tensors. The resulting bound Σ_s Θ(s) ≤ (1+9b⁻⁴)𝖽 controls ‖Σ_s w_s‖², and hence the averaged captured mass. We turn to it next.
+**Sub-theorems (1)**
+
+- [Theorem 3.1.1 · Second moment of the Poincaré series: the vector-fixer bootstrap](3.1.1_second-moment-poincare-series/) — *How is the second moment of the translates bounded?* — Applied, with no chosen places, to the Gram function Θ(a⁻¹b) = ⟨w_a, w_b⟩ of the translated tensors w_s;
+
+**Propositions (2)**
+
+- [Proposition 3.1.A11](../../../../long_paper.md#a-Filling-re_trace_besselS_le) (**given to the AI**) `bad-type trace bound` — For an admissible filling datum S and central idempotent x of ℂ[𝖦ᵢ] with Re x(1) ≤ b⁻⁸/2, Re Σ_{t∈𝖦ᵢ} x(t)τ(t) ≤ b⁻⁴·D_c.
+- [Proposition 3.1.A12](../../../../long_paper.md#a-Filling-sum_norm_amplitudeSum_le) (**given to the AI**) `off-Bessel row bound` — For admissible filling data, the row ℓ²-norms of the matrix M of central-idempotent-weighted amplitudes outside the Bessel subgroup sum to ≤ b⁻⁴·D_c.
+
+**Lemmas (6)**
+
+6 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 3.1.A1](../../../../long_paper.md#a-Filling-unipCovolume_pos) · [Lemma 3.1.A2](../../../../long_paper.md#a-Filling-amplitudeSum_besselS_one) · [Lemma 3.1.A3](../../../../long_paper.md#a-inner_sum_sum_eq_card_mul) · [Lemma 3.1.A4](../../../../long_paper.md#a-inner_dyadSum) · [Lemma 3.1.A5](../../../../long_paper.md#a-finrank_sub_le_re_inner_dyadSum) · [Proposition 3.1.A12](../../../../long_paper.md#a-Filling-sum_norm_amplitudeSum_le) (**given to the AI**)
+
+[Open Appendix A](../../../../long_paper.md#app-4-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.4.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-3.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../long_paper.md#u-U0-4-1))
+- Lean: `Filling.Fits.exists_translate_finrank_comap_le` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 为何投影平移不能全挤进同一子空间 F？
+#### 定理 3.1 · 抽象填充定理（二阶矩）：若源族的平移…
 
-定理 4（§4）需要证明：分歧源形式的适量平移已经张成目标空间 ℛ 的大部分。其贪心选取只有在投影平移族是分散的情形下才能奏效。这意味着：对每个占比为 φ 的子空间 F，存在某个平移，使 F 的拉回至多占源形式的 ((1+φ)/2 + O(b⁻⁴)) 比例。定理 4.1（§4.1）恰好就是这一分散性命题，即一个 Petersson 型二阶矩。其假设有三条。源向量 Qe_ι 的酉平移的 Gram 相关等于振幅和的一个正倍数。中心投影 R = ρ(g₀⊗g₁) 的坏占比很小，即 Re(1 − g_i)(1) ≤ b⁻⁸/2。并且其秩满足 dim R(V) ≤ |𝖦|·deg·mass(r)。在这些条件下，对每个占比为 φ 的子空间 F ⊆ R(V)，存在某个投影平移 Rρ(s)Q，使 F 的拉回至多占源空间的 ((1+φ)/2 + 19/(2b⁴)) 比例。取 R = ρ(e₀)，便为上级结果给出投影平移在全部源形式上的分散性。上级结果随后与分歧算子 T 作预复合，并执行其对数势贪心选取。
+*为何投影平移不能全挤进同一子空间 F？*
 
-新对象是 Hilbert–Schmidt 质量 H_s = Σ_{ι,y} |⟨f_y, ρ(s)Pe_ι⟩|²。这里 (f_y) 是 F 的一组标准正交基，ρ(s)P 是源向量的归一化平移。H_s 度量平移 s 将源空间中多少部分送入 F。关键的重新表述是写成 H_s = ⟨w_s, w_F⟩，其中张量 w_s = Σ_ι conj(ρ(s)Pe_ι) ⊗ ρ(s)Pe_ι 与 w_F = Σ_y conj(f_y) ⊗ f_y 位于 V̄⊗V 中。于是，H_s 在群上的平均就化为关于单个张量 Σ_s w_s 的命题。该张量的范数平方等于 |𝖦| 乘以振幅和的总能量。
+期刊分档：**技术性**
 
-原像 (Rρ(s)Q)⁻¹(F) 的维数由 H_s 控制，但仅在相差两项误差的意义下成立。其一，P 并非严格的等距；这些非 Bessel 项的贡献至多为 b⁻⁴D_c。其二，ρ(s)P 在 R 之外有质量，坏幂等元 1 − g_i 的贡献至多为 4b⁻⁴D_c，且关于 s 一致。一旦这两个缺陷都得到控制，占比就仅由 H_s 的平均二阶矩决定。
+**陈述：**本节证明抽象填充定理：若源向量 Qe_ι 的酉平移的 Gram 相关等于振幅和的一个正倍数，且中心投影 R = ρ(g₀⊗g₁) 的坏占比很小（Re(1−g_i)(1) ≤ b⁻⁸/2）、秩不超过质量界（dim R(V) ≤ |𝖦|·deg·mass(r)），则对每个占比为 φ 的子空间 F ⊆ R(V)，存在某个投影平移 Rρ(s)Q，使 F 的拉回至多占源空间的 ((1+φ)/2 + 19/(2b⁴)) 比例。
 
-通过迹与 Hilbert–Schmidt 范数的比较，可将原像维数界为 H_s 加上上述两个缺陷。对 s 求平均得 Σ_s H_s = ⟨Σ_s w_s, w_F⟩。再结合 ‖Σ_s w_s‖² ≤ |𝖦|(1+9b⁻⁴)𝖽 使用 Cauchy–Schwarz 不等式，便得到几何平均 √((1+9b⁻⁴)φ)。AM–GM 不等式将其化为 (1+9b⁻⁴+φ)/2；因此主项之所以是 (1+φ)/2 而非 φ，正是因为 Cauchy–Schwarz 给出的是几何平均。R 之外的质量通过 1 − g₀⊗g₁ = h₀ + h₁ − h₀₁ 进行拆分，从而每个坏幂等元 1 − g_i 都可以在其自身的因子上单独处理。Bessel 项通过与相位积分作 Cauchy–Schwarz 来处理，非 Bessel 项则通过能量界来处理。最精细的一步是 Bessel 迹界。对最大层级中的每个共轭元 y，它把迹改写为 D_c 乘以相位 χ_g 在 t 的提升的共轭处的值。然后在该层级上积分，利用 ϰ(Z) ≤ 2M(Z)²M(K(g)) 以及 Σ_t |x(t)|² = x(1)。最终常数汇总了三项损失：19/2 = 9/2 + 1 + 4。
+**为什么需要：**这一步保证，只要缺口还够大，就总有办法补上一部分。上一步用它得到整个源空间上的投影庞加莱映射族的分散性，再施加分歧化算子。若无法控制原像的维数，贪心选取就无法保证当前张成空间还能扩大。
 
-唯一的小节为平均步骤提供能量输入。定理 4.1.1（§4.1.1）对 𝖦 上一个非负的正型函数 Θ 给出界，该函数在每个子集上的质量至多为振幅和的能量。其总质量至多为 (1 + 9b⁻⁴)·𝖽；当 Θ 支撑在标架向量的稳定子上时，还有进一步的节省。这里使用它时不选定任何素位，作用于平移张量的 Gram 函数 Θ(a⁻¹b) = ⟨w_a, w_b⟩。由此得到的界 Σ_s Θ(s) ≤ (1+9b⁻⁴)𝖽 控制了 ‖Σ_s w_s‖²，从而控制了平均捕获质量。下面我们转向这一小节。
+**怎么证** (*AI 测试所用的总结原文*)：利用单位元处的 Bessel 项 [Filling.amplitudeSum_besselS_one] 进行归一化，并应用 [finrank_sub_le_re_inner_dyadSum]，以 F 所捕获的能量、Gram 亏量和舍弃质量之和作为各原像维数的上界。舍去两个坏投影的非负重叠项，以二者各自贡献之和作为舍弃质量的上界，再利用 Gram 恒等式，结合 [Filling.sum_norm_amplitudeSum_le] 控制亏量和 Bessel 部分以外的误差，并结合 [Filling.re_trace_besselS_le] 控制 Bessel 迹。利用 [inner_dyadSum] 将平移所得并矢的平均与 F 的并矢配对，该恒等式也将振幅能量表示为正型 Gram 核，从而由 [Filling.sum_le_of_positive_type] 控制二阶矩，再用 Cauchy–Schwarz 不等式结合二阶矩界与秩界，消去次数因子和质量因子，最后由 AM–GM 不等式和鸽巢原理得到展布界。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**用张量求平均捕获质量**
+>
+> 证明的关键是控制各个平移落入任意子空间 F 的平均质量。已有的能量界衡量的是平移之间的重叠，难点在于怎样用它限制这些平移在同一个 F 中的集中程度。捕获质量的张量平均法将每个向量与其复共轭作张量积，使同一组张量能同时表示两种重叠。再用柯西–施瓦茨不等式，就能用能量和 F 的维数的平方根来控制这个平均值。
+
+#### 依赖 (9)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**子定理 (1)**
+
+- [定理 3.1.1 · Poincaré 级数的二阶矩：向量稳定子自举](3.1.1_second-moment-poincare-series/) — *平移族的二阶矩如何被控制？* — 在不选定任何素位的情形下，应用于平移张量 w_s 的 Gram 函数 Θ(a⁻¹b) = ⟨w_a, w_b⟩；它给出 Σ_sΘ(s) ≤ (1+9b⁻⁴)𝖽，从而界定 ‖Σ_s w_s‖²，进而界定第 4 步中的平均捕获质量 Σ_s H_s。
+
+**命题 (2)**
+
+- [命题 3.1.A11](../../../../long_paper.md#a-Filling-re_trace_besselS_le) (**AI 测试中提供**) `bad-type trace bound` — 对容许填充数据 S 及满足 Re x(1) ≤ b⁻⁸/2 的 ℂ[𝖦ᵢ] 中心幂等元 x，有 Re Σ_{t∈𝖦ᵢ} x(t)τ(t) ≤ b⁻⁴·D_c。
+- [命题 3.1.A12](../../../../long_paper.md#a-Filling-sum_norm_amplitudeSum_le) (**AI 测试中提供**) `off-Bessel row bound` — 对容许填充数据，由贝塞尔子群外的振幅经中心幂等元加权所得的矩阵 M，其各行 ℓ² 范数之和 ≤ b⁻⁴·D_c。
+
+**引理 (6)**
+
+本节用到 6 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 3.1.A1](../../../../long_paper.md#a-Filling-unipCovolume_pos) · [引理 3.1.A2](../../../../long_paper.md#a-Filling-amplitudeSum_besselS_one) · [引理 3.1.A3](../../../../long_paper.md#a-inner_sum_sum_eq_card_mul) · [引理 3.1.A4](../../../../long_paper.md#a-inner_dyadSum) · [引理 3.1.A5](../../../../long_paper.md#a-finrank_sub_le_re_inner_dyadSum) · [命题 3.1.A12](../../../../long_paper.md#a-Filling-sum_norm_amplitudeSum_le) (**AI 测试中提供**)
+
+[打开附录 A](../../../../long_paper.md#app-4-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 - [support/](support) — original Lean declarations (definitions, library lemmas, bookkeeping) used only by this theorem and the theorems below it, placed here as their most specific common section; verbatim.
@@ -47,10 +98,10 @@ The single subsection supplies the energy input to the averaging step. Theorem 4
 
 - `Filling.Fits.exists_translate_finrank_comap_le` — [units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/Proof.lean:341](Proof.lean#L341)
 
-**Parent:** [Theorem 3: Enough forms](../)
+**Parent:** [Theorem 3 · Enough forms](../)
 
 **Theorems below it:**
 
-- [Theorem 3.1.1: Second moment of the Poincaré series: the vector-fixer bootstrap](3.1.1_second-moment-poincare-series/)
+- [Theorem 3.1.1 · Second moment of the Poincaré series: the vector-fixer bootstrap](3.1.1_second-moment-poincare-series/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem`.

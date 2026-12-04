@@ -1,40 +1,103 @@
-# 2.1.1 The iterated unfolding identity
+# Theorem 2.1.1 · The iterated unfolding identity
 
-*Theorem 2.1.1* · `U0.3.1.3`
+*How does the period of the k-fold theta lift become algebraic?*
 
-**Question.** How does the period of the k-fold theta lift become algebraic?
+`U0.3.1.3` · Journal tier: **key idea**
 
-**Statement.** Iterated unfolding: the period of the k-fold chain of theta lifts of a Poincaré series against any form on Y_k equals a fixed constant times a linear functional applied to an admissible, level-invariant finite combination of the values of the data that describe the unfolded Bessel periods.
+**Statement:** At every stage k ≤ m, the Petersson period of the k-fold theta lift Θ^{(k)}(𝒫φ) of a Poincaré series against an arbitrary form z on U(Y_k) equals κ·L(w). Here κ is independent of the twist, z, φ and L, and w is a level-invariant admissible combination, of size at most N^k = (g^{f𝗇²})^k, of values S([y]) of any function S whose pairings L(S([y])) describe the stage-k unfolded Bessel periods of z.
 
-**Summary (core idea).** Induct on the number of lifts. The case of no lift is the unfolding of the Poincaré series into its Bessel period. At each further step we move the last theta lift onto the test form by adjointness, and unfold the Bessel period of the transposed lift against the previous unfolded function. This unfolds one more stage of the theta integral, and the finite Bessel variable, cut along a fundamental set, turns the period into a finite sum over classes weighted by reciprocal cover multiplicities. These multiplicities divide powers of the norm of the twist's conductor, the classes number at most the cut bound, and the cut is stable under the column level. So each step replaces the data by an admissible, level-invariant combination of themselves, and composing admissible combinations proves the claim.
+**Why it is needed:** This step turns a calculation with several layers into a finite sum. In proving the seesaw identity, the parent pairs both constructions with an arbitrary form on Y_m and uses this step to unfold the successive theta integrals on the Poincaré-series side. The resulting finite data feed into the expansion in reduced vacua, and a single rescaling can work for every twist only if the unfolding constant is independent of the twist.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Induct on the number of lifts for every grading of the prescribed length and Gram parameter and every coefficient function, unfolding at the identity by [Lemma 2.1.1.A10](../../../../../long_paper.md#a-Filling-Fits-integral_poincare). In the fixed predecessor grading, use [Proposition 2.1.1.A6](../../../../../long_paper.md#a-Data-isArrow_datumY) and [Theorem 2.1.1.A16](../../../../../long_paper.md#a-IsArrow-integral_mul_formLift_swap) to transpose the normalized last lift onto the test form, then use [Proposition 2.1.1.A7](../../../../../long_paper.md#a-Data-isGeneric_unfoldStage) and [Theorem 2.1.1.A13](../../../../../long_paper.md#a-Grading-integral_besselGroup_unfold) to identify the inner Bessel average divided by the predecessor twist-level index with the integrable successor period after replacing the current auxiliary entries. Apply the successor hypothesis on ambient cut classes modulo the predecessor twist level using the stage-zero chosen-level property, then apply [Proposition 2.1.1.A11](../../../../../long_paper.md#a-Grading-exists_integral_eq_sum_over_cut) with a twist-independent compact open subgroup containing the embedded column level, classes stable under its finite Bessel intersection, and multiplicities dividing a conductor power on the cut and wherever the predecessor unfolded function is nonzero for ramified sources with y₀ in the chosen level, yielding an inverse-multiplicity sum of updated S-values for induction and a twist-independent coefficient by index–volume cancellation, with admissibility from off-conductor support and integrality, the unramified class bound and [Lemma 2.1.A4](../../../../../long_paper.md#a-IsAdmissibleComb-bind), and invariance by reindexing via [Lemma 2.1.1.A17](../../../../../long_paper.md#a-coverMultiplicity_smul).
 
-The seesaw identity, Theorem 3.1 (§3.1), equates the chain of theta lifts of the Poincaré series of cφ with the composite lift of φ through the definite spaces, restricted to Y_m, by testing both sides against an arbitrary form Ξ on Y_m. To do this it needs the period ⟨Ξ, Θ⁽ᵐ⁾(𝒫φ)⟩ in a controlled algebraic shape: a fixed constant κ times a linear functional of an admissible, level-invariant combination of finite data. This section supplies that shape as the case k = m of Theorem 3.1.1 (§3.1.1), which is proved at every stage k ≤ m.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The iterated unfolding identity states that, for any form z on U(Y_k), the period of z against Θ⁽ᵏ⁾(𝒫φ) over [U(Y_k)] equals κ·L(w). The scalar κ depends only on k and an archimedean weight function a, and not on the twist, z, φ or L. The vector w = Σ r(y)S([y]) combines values of an arbitrary function S on tuples of finite cosets. The only requirement on S is the stage-k hypothesis: L(S([y])) must equal the stage-k unfolded Bessel period of z up to the factor a(ξ). The coefficients of w are integral away from the conductor norm n of the twist. For unramified twists their total size is at most N^k, where N = g^{f𝗇²}. Finally, w is invariant under the column levels. In this way a nested integral of theta kernels becomes an algebraic object whose denominators, size and level are controlled uniformly in the twist.
+> **The crux** · sub-problem: **Finite cuts with controlled cover multiplicities** → [Theorem 2.1.1.1 · Finite cuts with controlled cover multiplicities](2.1.1.1_finite-cuts-controlled-cover-multiplicities/)
+>
+> The induction hinges on turning the remaining integral into a finite sum without losing control of its coefficients or its level symmetry. An overlap count can introduce a denominator at a prime outside the conductor, and for an unramified twist too many classes can push the sum past its size bound. [Theorem 2.1.1.1](2.1.1.1_finite-cuts-controlled-cover-multiplicities/) lets the proof fix the scalar before choosing the twist and absorb the sum into a new data function whose column-level symmetry follows by reindexing.
 
-The proof is by induction on k. Adjointness of the theta lift moves the last lift onto z, which produces a form z′ on U(Y_k). A one-step unfolding of Bessel periods then turns stage-k Bessel integrals of z′ into stage-(k+1) periods of z. Integrating over a finite stage cut T converts the remaining integral into a weighted sum of terms c(t)⁻¹L(…) over t in T. This sum is absorbed into a new function S′, so the stage-k hypothesis applies again. The weights 1/c(t) are integral away from n. When the twist is unramified they equal 1 and #T ≤ N, which gives the factor N per step. The subtle point is the order of quantifiers. The constant κ must be fixed before ϑ and S are chosen, and this is possible because neither the subgroup of the cut nor the constants κ(ξ) depend on ϑ. Since each step introduces a new weight function, the statement is proved for all gradings and all a at once.
+### Depends on (41)
 
-The cuts come from Theorem 3.1.1.1 (§3.1.1.1). At each stage it provides a compact open subgroup A ⊇ ι(Kₖ), and for every twist a finite set T of cosets. Stability of T under Bₖ ∩ A gives the level invariance of S′, and hence of w. The points of T are integral away from n, and lie in K(g) at stage 0, which yields #T ≤ N. The control of cover multiplicities makes each 1/c(t) integral away from n and keeps c(t) nonzero on the support of the unfolded integrand. We turn now to that construction.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Sub-theorems (1)**
+
+- [Theorem 2.1.1.1 · Finite cuts with controlled cover multiplicities](2.1.1.1_finite-cuts-controlled-cover-multiplicities/) — *How to choose a finite cut with weights integral away from n?* — Supplies the stage cuts T_ϑ (Theorem 2.1.1.1).
+
+**Propositions (6)**
+
+- [Proposition 2.1.1.A4](../../../../../long_paper.md#a-Data-filling_fits) (**given to the AI**) `Global filling fit` — Admissible filling data fit Y₀ and its lattice, with prescribed Bessel types, standard indexing, an idempotent type kernel and the required base-point factorization.
+- [Proposition 2.1.1.A6](../../../../../long_paper.md#a-Data-isArrow_datumY) (**given to the AI**) `Chain theta type compatibility` — For j < m, Φⱼ lifts forms of type Yⱼ to type Yⱼ₊₁, and its transpose lifts forms of conjugate type back. Both source types are rapidly decreasing.
+- [Proposition 2.1.1.A7](../../../../../long_paper.md#a-Data-isGeneric_unfoldStage) (**given to the AI**) `Genericity under unfolding` — For 0 ≤ k < m, every twist ϑ and source form φ, and all ξ, y, the unfolded function Pₖ(ξ, y; Yₖ^♮) is generic for the grading Yₖ^♮.
+- [Proposition 2.1.1.A11](../../../../../long_paper.md#a-Grading-exists_integral_eq_sum_over_cut) (**given to the AI**) `exists_integral_eq_sum_over_cut` — Integration over a cut. Under the integrability and support hypotheses, ∫_{B(F)∖G} P·y = κ·Σ_{t∈T} c(t)⁻¹b(t), with κ depending only on Y, A and a.
+- [Proposition 3.A5](../../../../../long_paper.md#a-Data-exists_besselSystem) `exists_besselSystem` — For admissible data D and an infinite place v, there is a Bessel system on the real group G₁ with scale b and count f, of type (l_v, κ_v).
+- [Proposition 2.3.4.A12](../../../../../long_paper.md#a-Data-classAut_columnLevel_eq_bot) `Trivial source-level stabilizers` — At the source level K₀, U(E) ∩ gK₀g⁻¹ = {1} for every g ∈ U(𝔸_f).
+
+**Lemmas (34)**
+
+34 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 2.1.1.A1](../../../../../long_paper.md#a-Data-absNorm_piGBar) · [Lemma 2.1.1.1.A6](../../../../../long_paper.md#a-Data-columnLevel_zero_eq_comap) · [Lemma 2.1.1.1.A11](../../../../../long_paper.md#a-Data-piIdele_spec) · [Lemma 2.1.1.A2](../../../../../long_paper.md#a-Data-card_Y_le) · [Lemma 2.1.1.A3](../../../../../long_paper.md#a-Data-chosenLevel_inf_trivialOn_le) · [Proposition 2.1.1.A4](../../../../../long_paper.md#a-Data-filling_fits) (**given to the AI**) · [Lemma 2.1.1.A5](../../../../../long_paper.md#a-Data-instIsAdmissibleEFilling) · [Proposition 2.1.1.A6](../../../../../long_paper.md#a-Data-isArrow_datumY) (**given to the AI**) · [Proposition 2.1.1.A7](../../../../../long_paper.md#a-Data-isGeneric_unfoldStage) (**given to the AI**) · [Lemma 2.1.1.A8](../../../../../long_paper.md#a-Data-piGBar_ne_zero) · [Lemma 2.1.1.A9](../../../../../long_paper.md#a-Data-unfoldStage_update) · [Lemma 2.1.1.A10](../../../../../long_paper.md#a-Filling-Fits-integral_poincare) · [Lemma 2.1.1.A14](../../../../../long_paper.md#a-IsAdmissibleComb-of_eq_isOfFinOrder_smul) · [Lemma 2.1.1.A15](../../../../../long_paper.md#a-IsAdmissibleComb-of_sum) · [Lemma 2.1.1.A17](../../../../../long_paper.md#a-coverMultiplicity_smul) · [Lemma 2.1.1.A18](../../../../../long_paper.md#a-div_mem_integralAway) · [Lemma 2.1.1.A21](../../../../../long_paper.md#a-Data-hasGap_signsY_paramW) · [Lemma 2.1.1.A22](../../../../../long_paper.md#a-Data-exists_spaceY) · [Lemma 2.1.1.A23](../../../../../long_paper.md#a-Filling-Fits-reduction_finiteEquiv_iff) · [Lemma 2.1.1.A24](../../../../../long_paper.md#a-Data-log_filling_besselDegree_mem_Icc) · [Lemma 2.1.1.A25](../../../../../long_paper.md#a-Data-card_besselCoord_mul_factorial_le) · [Lemma 2.1.1.A26](../../../../../long_paper.md#a-Data-relIndex_latStabilizer) · [Lemma 2.1.1.A27](../../../../../long_paper.md#a-Data-card_classes_filling) · [Lemma 2.1.A4](../../../../../long_paper.md#a-IsAdmissibleComb-bind) · [Lemma 2.3.1.A2](../../../../../long_paper.md#a-Data-isSplitLevel_piPlaces) · [Proposition 2.3.4.A12](../../../../../long_paper.md#a-Data-classAut_columnLevel_eq_bot) · [Lemma 3.1.1.1.1.A12](../../../../../long_paper.md#a-Filling-card_reducedImage_besselS) · [Lemma 3.1.1.1.3.2.2.A5](../../../../../long_paper.md#a-Filling-inclHFin_mem_latStabilizer) · [Lemma 4.1.2.A10](../../../../../long_paper.md#a-Data-IsChosen-not_star) · [Lemma 4.2.3.A4](../../../../../long_paper.md#a-Data-isCuspKernel_paramW) · [Lemma 4.3.2.A16](../../../../../long_paper.md#a-Data-nominalWeight_le_w_sub) · [Lemma 4.3.2.A17](../../../../../long_paper.md#a-Data-w_le_nominalWeight_add) · [Lemma 4.4.1.1.A3](../../../../../long_paper.md#a-Data-hasGap_gridParam) · [Lemma 4.4.A9](../../../../../long_paper.md#a-Data-principalLevel_le_chosenLevel)
+
+[Open Appendix A](../../../../../long_paper.md#app-3-1-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.3.1.3>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-2.1.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../long_paper.md#u-U0-3-1-3))
+- Lean: `Data.exists_isAdmissibleComb_unfolding` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** k 重 theta 提升的周期如何化为代数形式？
+#### 定理 2.1.1 · 迭代展开恒等式
 
-跷跷板恒等式，即定理 3.1（§3.1），将 cφ 的 Poincaré 级数的 theta 提升链与 φ 经由定空间的复合提升（限制到 Y_m 上）等同起来，其方法是用 Y_m 上任意一个形式 Ξ 来检验两边。为此，它需要周期 ⟨Ξ, Θ⁽ᵐ⁾(𝒫φ)⟩ 具有一种受控的代数形状：一个固定常数 κ 乘以有限数据的某个容许的、水平不变的组合上的线性泛函。本节以定理 3.1.1（§3.1.1）的 k = m 情形提供这一形状，而该定理在每一阶段 k ≤ m 都得到证明。
+*k 重 theta 提升的周期如何化为代数形式？*
 
-迭代展开恒等式断言：对 U(Y_k) 上的任意形式 z，z 与 Θ⁽ᵏ⁾(𝒫φ) 在 [U(Y_k)] 上的周期等于 κ·L(w)。标量 κ 只依赖于 k 和一个阿基米德权函数 a，而与扭曲、z、φ 或 L 无关。向量 w = Σ r(y)S([y]) 是任意函数 S 在有限陪集元组上取值的组合。对 S 的唯一要求是第 k 阶段假设：L(S([y])) 必须在相差因子 a(ξ) 的意义下等于 z 的第 k 阶段展开 Bessel 周期。w 的系数在扭曲的导子范数 n 之外是整的。对于非分歧扭曲，它们的总大小至多为 N^k，其中 N = g^{f𝗇²}。最后，w 在列水平下不变。这样，theta 核的嵌套积分就变成了一个代数对象，其分母、大小和水平都关于扭曲一致地受控。
+期刊分档：**关键**
 
-证明对 k 进行归纳。theta 提升的伴随性将最后一个提升移到 z 上，从而得到 U(Y_k) 上的一个形式 z′。随后，Bessel 周期的一步展开把 z′ 的第 k 阶段 Bessel 积分转化为 z 的第 (k+1) 阶段周期。在一个有限的阶段截集 T 上积分，把剩余的积分转化为对 T 中 t 求和的加权和，各项为 c(t)⁻¹L(…)。这个和被吸收进一个新的函数 S′，于是第 k 阶段假设可以再次应用。权重 1/c(t) 在 n 之外是整的。当扭曲非分歧时，它们都等于 1 且 #T ≤ N，这就给出了每一步的因子 N。微妙之处在于量词的次序。常数 κ 必须在选取 ϑ 和 S 之前就固定下来，而这之所以可行，是因为截集的子群和常数 κ(ξ) 都不依赖于 ϑ。由于每一步都引入一个新的权函数，该命题要对所有分次和所有 a 同时证明。
+**陈述：**在每一阶段 k ≤ m，Poincaré 级数的 k 重 theta 提升 Θ^{(k)}(𝒫φ) 与 U(Y_k) 上任意形式 z 的 Petersson 周期等于 κ·L(w)。这里 κ 与扭曲、z、φ 和 L 无关，而 w 是一个水平不变的容许组合，其大小至多为 N^k = (g^{f𝗇²})^k，由任意函数 S 的值 S([y]) 组成，只要 S 的配对 L(S([y])) 刻画 z 的第 k 阶段展开 Bessel 周期。
 
-这些截集来自定理 3.1.1.1（§3.1.1.1）。在每一阶段，它提供一个紧开子群 A ⊇ ι(Kₖ)，并对每个扭曲提供一个由陪集构成的有限集 T。T 在 Bₖ ∩ A 下的稳定性给出 S′ 的水平不变性，从而给出 w 的水平不变性。T 中的点在 n 之外是整的，并且在第 0 阶段位于 K(g) 中，由此得到 #T ≤ N。对覆盖重数的控制使每个 1/c(t) 在 n 之外是整的，并保证 c(t) 在展开后被积函数的支集上非零。下面我们转向这一构造。
+**为什么需要：**这一步把层层嵌套的计算化为有限求和。证明跷跷板恒等式时，父节点将两种构造分别与 Y_m 上的任意形式配对，并借助这一步依次展开庞加莱级数一侧的 theta 积分。所得有限数据用于按约化真空向量展开，而展开积分所得的常数必须与扭曲无关，才能对所有扭曲使用同一次缩放。
+
+**怎么证** (*AI 测试所用的总结原文*)：对每个具有指定长度和 Gram 参数的分次以及每个系数函数，按提升次数归纳，并用 [Filling.Fits.integral_poincare] 在单位元处展开。在固定的前驱分次中，利用 [Data.isArrow_datumY] 和 [IsArrow.integral_mul_formLift_swap] 将归一化后的最后一次提升转置到测试形式上，再利用 [Data.isGeneric_unfoldStage] 和 [Grading.integral_besselGroup_unfold]，在替换当前辅助条目后，将内层 Bessel 平均除以前驱扭曲层的指数所得的量等同于可积的后继周期。利用第零阶段所选层的性质，将后继归纳假设应用于模前驱扭曲层的环境截切类，再应用 [Grading.exists_integral_eq_sum_over_cut]，其中使用一个与扭曲无关且包含嵌入的列层的紧开子群，各类在该子群与 Bessel 群的有限交下稳定，并且对满足 y₀ 属于所选层的分歧源，在截切上及前驱展开函数非零的所有地方，重数均整除导子的某个幂。由此得到供归纳使用的、以重数的倒数为权的更新后 S-值之和，并通过指数与体积相消得到与扭曲无关的系数。可容许性来自导子之外的支撑与整性、非分歧类的界以及 [IsAdmissibleComb.bind]，而不变性则通过 [coverMultiplicity_smul] 重新编指标得到。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 子问题：**覆盖重数可控的有限截集** → [定理 2.1.1.1 · 覆盖重数受控的有限割](2.1.1.1_finite-cuts-controlled-cover-multiplicities/)
+>
+> 归纳的关键是把剩下的积分化为有限和，同时控制系数并保住水平不变性。覆盖重数一旦取倒数，就可能在分母里引入不整除导子的素因子；对无分歧扭曲，类数过多又会使总大小超出上界。借助[定理 2.1.1.1](2.1.1.1_finite-cuts-controlled-cover-multiplicities/)，证明可以在选定扭曲之前固定标量，再把有限和并入新的数据函数，并通过重排求和指标得到所需的列水平不变性。
+
+#### 依赖 (41)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**子定理 (1)**
+
+- [定理 2.1.1.1 · 覆盖重数受控的有限割](2.1.1.1_finite-cuts-controlled-cover-multiplicities/) — *如何选取权重仅含 n 幂分母的有限切割?* — 提供阶段截集 T_ϑ（定理 2.1.1.1）。性质 (T3) 使每个 1/c(t) 属于 R_{n_ϑ}（整性），在非分歧时 c(t)=1，并使 c(t) 在展开后被积函数的支集上满足 c(t) ≠ 0。性质 (T2) 使 T 中的点在 n_ϑ 之外是整的，且在第 0 阶段位于 K(g) 中，这给出 #T ≤ N 并保持 y′_0 ∈ K(g)。性质 (T1)，即在 B_f ∩ A ⊇ …
+
+**命题 (6)**
+
+- [命题 2.1.1.A4](../../../../../long_paper.md#a-Data-filling_fits) (**AI 测试中提供**) `Global filling fit` — 容许填充数据与 Y₀ 及其格相容，具有指定的贝塞尔型、标准索引、幂等的型核以及所要求的基点分解。
+- [命题 2.1.1.A6](../../../../../long_paper.md#a-Data-isArrow_datumY) (**AI 测试中提供**) `Chain theta type compatibility` — 对 j < m，Φⱼ 将 Yⱼ 型形式提升为 Yⱼ₊₁ 型形式，其转置提升沿反方向作用于共轭型形式。两种源端形式均快速衰减。
+- [命题 2.1.1.A7](../../../../../long_paper.md#a-Data-isGeneric_unfoldStage) (**AI 测试中提供**) `Genericity under unfolding` — 对 0 ≤ k < m、任意扭曲 ϑ 和源端形式 φ 以及所有 ξ, y，展开函数 Pₖ(ξ, y; Yₖ^♮) 关于分次 Yₖ^♮ 是泛型的。
+- [命题 2.1.1.A11](../../../../../long_paper.md#a-Grading-exists_integral_eq_sum_over_cut) (**AI 测试中提供**) `exists_integral_eq_sum_over_cut` — 沿割的积分。在可积性与支撑假设下，∫_{B(F)∖G} P·y = κ·Σ_{t∈T} c(t)⁻¹b(t)，其中 κ 仅依赖于 Y、A 和 a。
+- [命题 3.A5](../../../../../long_paper.md#a-Data-exists_besselSystem) `exists_besselSystem` — 对容许数据 D 及无穷位 v，实群 G₁ 上存在尺度为 b、计数为 f、类型为 (l_v, κ_v) 的 Bessel 系统。
+- [命题 2.3.4.A12](../../../../../long_paper.md#a-Data-classAut_columnLevel_eq_bot) `Trivial source-level stabilizers` — 在源端层级 K₀，对每个 g ∈ U(𝔸_f)，都有 U(E) ∩ gK₀g⁻¹ = {1}。
+
+**引理 (34)**
+
+本节用到 34 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 2.1.1.A1](../../../../../long_paper.md#a-Data-absNorm_piGBar) · [引理 2.1.1.1.A6](../../../../../long_paper.md#a-Data-columnLevel_zero_eq_comap) · [引理 2.1.1.1.A11](../../../../../long_paper.md#a-Data-piIdele_spec) · [引理 2.1.1.A2](../../../../../long_paper.md#a-Data-card_Y_le) · [引理 2.1.1.A3](../../../../../long_paper.md#a-Data-chosenLevel_inf_trivialOn_le) · [命题 2.1.1.A4](../../../../../long_paper.md#a-Data-filling_fits) (**AI 测试中提供**) · [引理 2.1.1.A5](../../../../../long_paper.md#a-Data-instIsAdmissibleEFilling) · [命题 2.1.1.A6](../../../../../long_paper.md#a-Data-isArrow_datumY) (**AI 测试中提供**) · [命题 2.1.1.A7](../../../../../long_paper.md#a-Data-isGeneric_unfoldStage) (**AI 测试中提供**) · [引理 2.1.1.A8](../../../../../long_paper.md#a-Data-piGBar_ne_zero) · [引理 2.1.1.A9](../../../../../long_paper.md#a-Data-unfoldStage_update) · [引理 2.1.1.A10](../../../../../long_paper.md#a-Filling-Fits-integral_poincare) · [引理 2.1.1.A14](../../../../../long_paper.md#a-IsAdmissibleComb-of_eq_isOfFinOrder_smul) · [引理 2.1.1.A15](../../../../../long_paper.md#a-IsAdmissibleComb-of_sum) · [引理 2.1.1.A17](../../../../../long_paper.md#a-coverMultiplicity_smul) · [引理 2.1.1.A18](../../../../../long_paper.md#a-div_mem_integralAway) · [引理 2.1.1.A21](../../../../../long_paper.md#a-Data-hasGap_signsY_paramW) · [引理 2.1.1.A22](../../../../../long_paper.md#a-Data-exists_spaceY) · [引理 2.1.1.A23](../../../../../long_paper.md#a-Filling-Fits-reduction_finiteEquiv_iff) · [引理 2.1.1.A24](../../../../../long_paper.md#a-Data-log_filling_besselDegree_mem_Icc) · [引理 2.1.1.A25](../../../../../long_paper.md#a-Data-card_besselCoord_mul_factorial_le) · [引理 2.1.1.A26](../../../../../long_paper.md#a-Data-relIndex_latStabilizer) · [引理 2.1.1.A27](../../../../../long_paper.md#a-Data-card_classes_filling) · [引理 2.1.A4](../../../../../long_paper.md#a-IsAdmissibleComb-bind) · [引理 2.3.1.A2](../../../../../long_paper.md#a-Data-isSplitLevel_piPlaces) · [命题 2.3.4.A12](../../../../../long_paper.md#a-Data-classAut_columnLevel_eq_bot) · [引理 3.1.1.1.1.A12](../../../../../long_paper.md#a-Filling-card_reducedImage_besselS) · [引理 3.1.1.1.3.2.2.A5](../../../../../long_paper.md#a-Filling-inclHFin_mem_latStabilizer) · [引理 4.1.2.A10](../../../../../long_paper.md#a-Data-IsChosen-not_star) · [引理 4.2.3.A4](../../../../../long_paper.md#a-Data-isCuspKernel_paramW) · [引理 4.3.2.A16](../../../../../long_paper.md#a-Data-nominalWeight_le_w_sub) · [引理 4.3.2.A17](../../../../../long_paper.md#a-Data-w_le_nominalWeight_add) · [引理 4.4.1.1.A3](../../../../../long_paper.md#a-Data-hasGap_gridParam) · [引理 4.4.A9](../../../../../long_paper.md#a-Data-principalLevel_le_chosenLevel)
+
+[打开附录 A](../../../../../long_paper.md#app-3-1-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,10 +105,10 @@ The cuts come from Theorem 3.1.1.1 (§3.1.1.1). At each stage it provides a comp
 
 - `Data.exists_isAdmissibleComb_unfolding` — [units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/Proof.lean:788](Proof.lean#L788)
 
-**Parent:** [Theorem 2.1: The seesaw identity](../)
+**Parent:** [Theorem 2.1 · The seesaw identity](../)
 
 **Theorems below it:**
 
-- [Theorem 2.1.1.1: Finite cuts with controlled cover multiplicities](2.1.1.1_finite-cuts-controlled-cover-multiplicities/)
+- [Theorem 2.1.1.1 · Finite cuts with controlled cover multiplicities](2.1.1.1_finite-cuts-controlled-cover-multiplicities/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity`.

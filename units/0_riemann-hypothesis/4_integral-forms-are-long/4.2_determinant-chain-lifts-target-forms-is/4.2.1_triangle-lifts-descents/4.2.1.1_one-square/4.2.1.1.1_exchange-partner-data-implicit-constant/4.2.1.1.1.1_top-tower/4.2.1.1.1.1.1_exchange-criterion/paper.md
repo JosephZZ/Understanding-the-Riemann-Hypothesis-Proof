@@ -1,4 +1,4 @@
-<!-- Theorem 4.2.1.1.1.1.1 (§4.2.1.1.1.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../../long_paper.md -->
+<!-- Theorem 4.2.1.1.1.1.1 (§4.2.1.1.1.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-2-1-1-1-1-1-1"></a>
 
@@ -8,7 +8,7 @@ This section proves the following criterion. It is the final step in establishin
 
 **Theorem 4.2.1.1.1.1.1.** Let X = W₁ ⊕ (b hyperbolic planes) be an adapted splitting D, with rk W₁ = n even and W₁ itself adaptedly split as W ⊕ (one hyperbolic plane). Let V′ be a hermitian space of rank b with signs t′, and L = V′ ⊕ W₁. Let v, v′ be rapid real data for (X, L) and (X, V′), ρ ≥ 0 a function on G_∞(L) that is non-zero near 1, and l a function on split tame characters of weight μ. Assume the period hypothesis (4) and the support-or-sign hypothesis (5) of the precise statement. Then the standard exchange holds for (X, L, V′) with factor |l(𝔠)|²/Π_𝔠(n/2).
 
-**Idea.** Fix 𝔠 and compare the two theta integrals through their difference 𝒟 = I_L(v, stdRow) − c·I_{V′}(v′, stdCol). This difference is an equivariant lift ([Lemma 4.2.1.1.1.A15](../../../../../../../../../long_paper.md#a-exists_isEquivariantLift)).
+**Idea.** Fix 𝔠 and compare the two theta integrals through their difference 𝒟 = I_L(v, stdRow) − c·I_{V′}(v′, stdCol). This difference is an equivariant lift ([Proposition 4.2.1.1.1.A15](../../../../../../../../../long_paper.md#a-exists_isEquivariantLift)).
 
 The vanishing criterion ([Theorem 4.2.1.1.1.1.1.1](4.2.1.1.1.1.1.1_vanishing-equivariant-lift-standard-column-data/paper.md) below) says that such a lift is zero once its Fourier coefficients along the parabolic of the b added planes vanish at two kinds of indices:
 - the standard index T = J_{V′}, with a Levi factor coming from V′;
@@ -104,7 +104,7 @@ Throughout, rk X = 2b + n and rk L = n + b, so rk L − rk X/2 = n/2.
 
 **2. Results used**
 
-**Lemma 4.2.1.1.1.A15 (differences of theta integrals are equivariant; [Lemma 4.2.1.1.1.A15](../../../../../../../../../long_paper.md#a-exists_isEquivariantLift)).** Let 𝔠 be a split tame character, rk W₁ even, v and v′ rapid, and c ∈ ℂ. Then there are a space M of Schwartz–Bruhat functions on matrices over O_S and a linear map 𝒟 from M to automorphic functions on U(X), such that:
+**Proposition 4.2.1.1.1.A15 (differences of theta integrals are equivariant; [Proposition 4.2.1.1.1.A15](../../../../../../../../../long_paper.md#a-exists_isEquivariantLift)).** Let 𝔠 be a split tame character, rk W₁ even, v and v′ rapid, and c ∈ ℂ. Then there are a space M of Schwartz–Bruhat functions on matrices over O_S and a linear map 𝒟 from M to automorphic functions on U(X), such that:
 - (M, 𝒟) is an equivariant lift;
 - every locally constant Ψ that has a partner Φ lies in M;
 - 𝒟Ψ = I_L(v, Φ) − c·I_{V′}(v′, Ψ).
@@ -131,17 +131,17 @@ We also use the following known results:
 
 **3. Fourier coefficients for a standard finite datum**
 <a id="l-5-2-1-1-1-1-1b"></a>
-**Lemma 4.2.1.1.1.1.1b (Fourier coefficients for a standard finite datum).** Let V be a hermitian space of rank a with Gram matrix J_V, frame x_V, signs t_V and standard form ε_V. Let π : 𝔸_f → E_P read the components at a set A of finite places, and let (K | I) be the frame read through π. Take the following data:
+**Lemma 4.2.1.1.1.1.1b (Fourier coefficients for a standard finite datum).** Assume E is equipped with Weil data, which require E to contain a primitive 5040th root of unity. Let V be a hermitian space of rank a with Gram matrix J_V, frame x_V, signs t_V and standard form ε_V. Let π : 𝔸_f → E_P read the components at a set A of finite places, and let (K | I) be the frame read through π. Take the following data:
 - χ, a character of O_P^×;
 - N ∈ M_{(b+n)×a}(E_P) and ε ∈ ℂ;
 - G(w) = ε·χ⁻¹(det(wN)), with Φ = Std_G, i.e. Φ(y) = 𝟙(y integral)·ε·χ⁻¹(det(y(K | I)N)); assume Φ is Schwartz–Bruhat;
 - v, a rapid real datum, and f = v ⊗ Φ ⊗ vac;
-- characters β, δ of [U(1)], and β′ = β·υ₁^b;
+- continuous unitary characters β, δ of the norm-one ideles that are trivial on rational norm-one elements, and β′ = β·υ₁^b;
 - I(f), the theta integral of (X, V) with character β′ on U(V) and δ on U(X).
 
-Fix p = n(c, z)m(q, g). Then:
+Fix c ∈ M_{n×b}(𝔸), z ∈ M_b(𝔸), q ∈ GL_b(𝔸) and g ∈ U(W₁)(𝔸). Put p = n(c, z)m(q, g), using ½(z + z*) in place of z in the formula for n(c, z) above. Then:
 
-(i) The theta terms Θ_x(p, ·) of f are integrable over [U(V)], and their integrals are absolutely summable over x ∈ M_{a×b}(E).
+(i) The sum Σ_{x ∈ M_{a×b}(E)} |Θ_x(p, ·)| of the absolute values of the theta terms of f has finite integral over [U(V)] = U(V)(E)∖U(V)(𝔸).
 
 (ii) Fix a rational x ∈ M_{a×b}(E) and put x′ = x_V⁻¹x. Let Y ∈ M_{a×b}(𝔸) satisfy x′q = α·Y. For h ∈ U(V)(𝔸) put y = h_f⁻¹·Y_f. Then
   Θ_x(p, h) = ψ(½ tr(z·x\*J_V x)) · δ^{[a]}(det q)⁻¹ · |det q|^{a/2} · 𝟙(y ∈ M_{a×b}(Ô)) · vf(D, V) · Θ^{β,δ}_{W₁,V}[F_y ; x′c\*ε_{W₁} ; (g, h)]\(v|_{h⁻¹Y}).
@@ -177,7 +177,7 @@ Lemma 4.2.1.1.1.1.1c.1 now gives claim (i).
   ω(p, h)f = ω(n(c,z), 1)·ω(m(q,g), h)f.
 We treat the two factors and the resulting datum in turn.
 
-(a) *Unipotent part.* By [Theorem 4.2.1.1.1.1.1.A3](../../../../../../../../../long_paper.md#a-Space-Splitting-sourceTerm_radicalElt), at the point x′,
+(a) *Unipotent part.* Apply [Theorem 4.2.1.1.1.1.1.A3](../../../../../../../../../long_paper.md#a-Space-Splitting-sourceTerm_radicalElt) at x′ with ½(z + z*) as the hermitian parameter. Since x′\*ε_V x′ is hermitian and ψ takes the same value on an adele and on its average with its conjugate, this gives
   (ω(n(c,z), 1)f′)[x′] = ψ(½ tr(z·x′\*ε_V x′))·ϱ(x′c\*ε_{W₁})(f′[x′])
 for every datum f′. Since x_V carries J_V to ε_V, the matrix x′\*ε_V x′ is the image in M_b(𝔸) of the rational Gram matrix x\*J_V x. So the scalar is ψ(½ tr(z·x\*J_V x)).
 
@@ -230,7 +230,7 @@ Put c = R·κ·ε·ν_E(a)·l(𝔠). Since ν takes values in the unit circle, |
   C|c|² = |Rκ|^{−2}·|Rκ|²·|ε|²·|ν_E(a)|²·|l(𝔠)|² = |l(𝔠)|² = Π_𝔠(n/2)·|l(𝔠)|²/Π_𝔠(n/2).
 The last step uses Π_𝔠(n/2) > 0. This is the required constant relation, since Π_𝔠(rk L − rk X/2) = Π_𝔠(n/2).
 
-Apply [Lemma 4.2.1.1.1.A15](../../../../../../../../../long_paper.md#a-exists_isEquivariantLift) ([Lemma 4.2.1.1.1.A15](../../../../../../../../../long_paper.md#a-exists_isEquivariantLift)) with this c to get (M, 𝒟); its hypotheses hold because n is even and v, v′ are rapid. Let ζ be integral. Then stdRow(ζ) and stdCol(ζ) are partners ([Theorem 4.2.1.1.1.A10](../../../../../../../../../long_paper.md#a-isPartner_stdRowDatum_stdColDatum)), and stdCol(ζ) is Schwartz–Bruhat ([Theorem 4.2.1.1.1.A11](../../../../../../../../../long_paper.md#a-stdColDatum_mem_schwartzBruhat)), hence locally constant. So stdCol(ζ) ∈ M and
+Apply [Proposition 4.2.1.1.1.A15](../../../../../../../../../long_paper.md#a-exists_isEquivariantLift) ([Proposition 4.2.1.1.1.A15](../../../../../../../../../long_paper.md#a-exists_isEquivariantLift)) with this c to get (M, 𝒟); its hypotheses hold because n is even and v, v′ are rapid. Let ζ be integral. Then stdRow(ζ) and stdCol(ζ) are partners ([Theorem 4.2.1.1.1.A10](../../../../../../../../../long_paper.md#a-isPartner_stdRowDatum_stdColDatum)), and stdCol(ζ) is Schwartz–Bruhat ([Theorem 4.2.1.1.1.A11](../../../../../../../../../long_paper.md#a-stdColDatum_mem_schwartzBruhat)), hence locally constant. So stdCol(ζ) ∈ M and
   𝒟(stdCol(ζ)) = I_L(v, stdRow(ζ)) − c·I_{V′}(v′, stdCol(ζ)).
 The exchange identity for ζ is therefore equivalent to 𝒟(stdCol(ζ)) = 0. In particular Ψ₀ = stdCol(L′) ∈ M, since L′ is integral.
 
@@ -252,7 +252,7 @@ We apply [Lemma 4.2.1.1.1.1.1b](#l-5-2-1-1-1-1-1b) on both sides, with P = S.
   - #neg(t′ ⊕ s) = b + #neg(s), by [Theorem 4.2.1.A32](../../../../../../../../../long_paper.md#a-negCount_sumElim);
   - ν′ has weight n/2 − μ_u at u, by [Theorem 4.2.1.A1](../../../../../../../../../long_paper.md#a-AutChar-HasWeight-inv);
   - #pos(s) = n − #neg(s) ([Theorem 4.2.1.1.1.1.1.A34](../../../../../../../../../long_paper.md#a-negCount_neg_add)), so 2·#neg(s) ≤ n and μ_u > 0 give n/2 − μ_u < n/2 ≤ n − #neg(s);
-  - the terms are integrable, by [Lemma 4.2.1.1.1.1.1b](#l-5-2-1-1-1-1-1b)(i).
+  - the sum of the absolute values of the theta terms has finite integral over [U(L)], by [Lemma 4.2.1.1.1.1.1b](#l-5-2-1-1-1-1-1b)(i).
   So the coefficient is 0.
 
 Hence both sides of (4.3) vanish at non-standard indices.

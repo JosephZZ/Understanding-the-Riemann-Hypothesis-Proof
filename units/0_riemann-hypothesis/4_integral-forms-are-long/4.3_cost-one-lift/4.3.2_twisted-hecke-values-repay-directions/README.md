@@ -1,40 +1,113 @@
-# 4.3.2 Twisted Hecke values repay the directions
+# Theorem 4.3.2 · Twisted Hecke values repay the directions
 
-*Theorem 4.3.2* · `U0.5.3.2`
+*How do twisted Hecke L-values repay the cost of each direction?*
 
-**Question.** How do twisted Hecke L-values repay the cost of each direction?
+`U0.5.3.2` · Journal tier: **key idea**
 
-**Statement.** Twisted Hecke values repay the directions: for a regular family of twists θ and 1 ≤ j ≤ m, the inverse ratios Γ_j(1)/Γ_j(θ_ι^j) of products of Hecke L-values have height at most 10m·x^999 + k(6B₀ − U).
+**Statement:** For a regular family of twists θ and each lift index j, the inverse ratio Γ_j(1)/Γ_j(θ_ι^j) of untwisted to twisted products of squared Hecke L-values on the three line pairs of index j has height at most 10m·x^999 + k(6B₀ − U). The k/2 rank-one points on the main line are each bounded by 6B₀ − U via Claim 4.3.2a, and the 5m ramified points are each bounded by x^999; squaring doubles the total to k(6B₀ − U) + 10m·x^999.
 
-**Summary (core idea).** Splitting Γ_j(θ^j)/Γ_j(1) into the squared L-value ratios at its points, the 5m ramified points cost at most x^999 each by regularity, while each of the k/2 rank-one points on the main line repays one direction: by the Rallis inner product formula its inverse ratio is ‖Ξ_1‖²/‖Ξ_ϑ‖² for the theta lifts Ξ_ϑ of the trivial character from U(1), and the untwisted norm is small by the archimedean size of jets. The twisted norm cannot be small at any ℓ, because an integral test form pairs with Ξ_ϑ to a product of untwisted algebraic L-values times a theta jet that is no more divisible than the forced power, while the few-congruences condition bounds the denominator of the projection onto the line ℂΞ_ϑ.
+**Why it is needed:** This step supplies the saving needed at each stage of the argument. The parent’s determinant identity includes a power of the inverse Hecke L-value product ratio. The height estimate for that factor supplies the negative contribution −kU before multiplication by D_r. Using the regularity bound alone would lose that saving.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): By [Lemma 4.3.2.A10](../../../../../long_paper.md#a-Data-Pair-lValueProd_eq), the target is the square of a product of inverse point ratios up to ℓ-adic units, with regularity charging 5m factors at x^999 each and [Proposition 4.3.2.A7](../../../../../long_paper.md#a-Data-Pair-ratio_eq_intAlgPart_div) converting the k/2 upper main-line factors to inverse ratios of normalised squared lift norms. Retain [Theorem 4.3.2.1 · Some jet is no more divisible than predicted: for degrees n_σ near the nominal …](4.3.2.1_some-jet-is-no-more-divisible/)’s lower bound in a translated average via [Lemma 4.3.2.A13](../../../../../long_paper.md#a-exists_twisted_classSum_ge), absorbing its character into the splitting character and splitting it between two untwisted flat pairs via [Proposition 4.3.2.A14](../../../../../long_paper.md#a-Data-exists_factorisation_le), with [Proposition 4.3.2.A19](../../../../../long_paper.md#a-Data-Pair-norm_conj_intAlgPart_le) controlling conjugates of the common geometric-mean witness V built from their factors, the jet witness and the fixed ramified pair’s untwisted factor. Unfold [Theorem 4.3.2.2 · Block test forms](4.3.2.2_block-test-forms/) and divide by the auxiliary ratio ρ, combining pairings at conjugate embeddings for the same twist to bound V·V̄·ρ²/(N³‖Ξ_ϑ‖²) via [Proposition 4.3.2.A22](../../../../../long_paper.md#a-DenominatorLe-rank_one_bound), then balance jet losses from [Lemma 4.3.2.A18](../../../../../long_paper.md#a-Data-primeSum_eq_sum_localAsk) against [Lemma 4.3.1.3a](../4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers/paper.md#l-5-3-1-3a)’s saving and apply regularity to ρ⁻² for 6B₀−U per rank-one factor before squaring.
 
-The parent result, Theorem 5.3 (§5.3), writes the ratio λ_j(1)/λ_j(θ^j) of untwisted and twisted determinants as an inverse Hecke-value ratio times det G_{θ^j}/det G_1, and controls the determinant factor by archimedean size and the regularity denominator bound. What remains is Γ_j(1)/Γ_j(θ_ι^j), the inverse ratio of untwisted to twisted products of squared Hecke L-values on the three line pairs of index j. Theorem 5.3.2 bounds its height by 10m·x^999 + k(6B₀ − U). Raised to the power D, this is exactly where the cost −kU enters the parent bound.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-Up to a power of Nm(Q), which is invisible ℓ-adically, the quotient is a product of squared inverse ratios 1/ρ_p of lower pairs. Here ρ_p(ϑ) = |L^{S∪Q(ϑ)}(z,(νϑ)^{-1})| / |L^S(z,ν^{-1})| measures a twisted partial Hecke L-value against the untwisted one. A regularity bound x^999 is available at every point, but charging every point of the main line at that rate would produce no gain. Instead, Proposition 5.3.2a proves at each of the k/2 rank-one points that ι ↦ 1/ρ_p(θ_ι^j) has height at most 6B₀ − U, where U = Σ_σ (st(w₀(σ)) − Ask(w(σ), σ)) is the cost of one direction. Only the 5m ramified points are charged at x^999, and squaring yields the stated total. In the paper's words, each such ratio repays one direction.
+> **The crux** · sub-problem: **Sharp divisibility bound for a Taylor coefficient** → [Theorem 4.3.2.1 · Some jet is no more divisible than predicted: for degrees n_σ near the nominal …](4.3.2.1_some-jet-is-no-more-divisible/)
+>
+> The proof hinges on bounding how divisible the twisted rank-one lift’s squared norm can be, using one normalization across all primes and embeddings. The doubled Taylor-coefficient losses add up to the prime sum in U, and projection adds a denominator loss γ_ℓ at each prime, so further losses would weaken the stated height bound only if they exceeded the remaining margin. [Theorem 4.3.2.1](4.3.2.1_some-jet-is-no-more-divisible/) gives the argument a Taylor coefficient to start from, and character averaging and a test pairing carry its divisibility bound over to the squared norm.
 
-The Rallis inner product formula gives 1/ρ_p(ϑ) = Nm(Q)^{2z−1}·‖Ξ_p(1)‖²/‖Ξ_p(ϑ)‖². The numerator is short by a separately established size estimate. The real task is to show that ‖Ξ_p(ϑ)‖² is ℓ-adically large for all primes ℓ simultaneously, with total loss equal to the prime sum Σ_σ Ask(w(σ), σ). To do this, one pairs Ξ_p(ϑ) with a block test form of rank (2z−20)+4+4+12. The pairing unfolds into a class sum over U(1) of three algebraic parts of auxiliary flat pairs times a rank-12 theta jet, and character orthogonality isolates the jet. Lemma 5.3.2b then gives the local lower bound |ιV|·ℓ^{−F(ℓ)} ≤ |ι(N²⟨Ξ, Ξ_p(ϑ)⟩/ρ_{q₂}(ϑ))|. The subtle point is uniformity in ℓ. The character ψ selected by the class average depends on ℓ and ι, so the auxiliary parts could vary in archimedean size. This is cured by fixing in advance one algebraic number V, a |G|-th root of a product over all characters, which dominates every factorisation ψ = ψ₃ψ₁. The reader should also check that the jet-scale power (π̄·per)^{D_p} matches the jet degree |α| = D_p.
+### Depends on (54)
 
-The two subsections supply the two inputs to this lower bound. Theorem 5.3.2.1 (§5.3.2.1) provides a nonzero η whose conjugates are at most exp(fmb/k). For each ℓ and ι, it also provides a multi-index α and a point x₀ at which the scaled jet coefficient has ℓ-adic size at least ℓ^{−F(ℓ)}; this is the source of the prime-sum part of U. Theorem 5.3.2.2 (§5.3.2.2) constructs the ℓ-integral block test form Ξ. Its pairing with the twisted kernel, multiplied by N³·κ₀^{2z−12}, equals (∏_τ m_τ!/α!)·A_q(1)A_{q₃}(1)A_{q₂}(ϑ) times that rank-12 theta jet for all g, which is the identity that lets ⟨Ξ, Ξ_p(ϑ)⟩ be unfolded and bounded below. We turn first to jet non-divisibility, then to the block test forms.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+Also given to the AI: [Lemma 4.3.1.3a](../4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers/paper.md#l-5-3-1-3a)
+
+**Sub-theorems (2)**
+
+- [Theorem 4.3.2.1 · Some jet is no more divisible than predicted: for degrees n_σ near the nominal …](4.3.2.1_some-jet-is-no-more-divisible/) — *Why can't all normalized theta jets be divisible beyond p^{F(p)}?* — Theorem 4.3.2.1 supplies a nonzero η with |ση| ≤ exp(fmb/k) and, for each ℓ and ι, a multi-index α and point x₀ such that the scaled jet coefficient satisfies |ι(κ₀^{12}∏m_τ!·c_α/η)| ≥ ℓ^{−F(ℓ)}.
+- [Theorem 4.3.2.2 · Block test forms](4.3.2.2_block-test-forms/) — *How to build a test form with an explicit kernel pairing?* — Theorem 4.3.2.2 supplies, for the rank-one pair p, the twist ϑ, the flat pairs q, q₂, q₃ and the character β/ψ, an ℓ-integral tested form Ξ with ⟨Ξ, 𝒦_ϑ(g)⟩·N³·κ₀^{2z−12} = (∏_τ …
+
+**Propositions (8)**
+
+- [Proposition 4.3.2.A7](../../../../../long_paper.md#a-Data-Pair-ratio_eq_intAlgPart_div) (**given to the AI**) `Exact Rallis ratio identity` — For p = (ν, z) with z ≥ 2, some A₀ ≠ 0 gives A_p(ϑ) = A₀·L^(S∪Q(ϑ))(z, (νϑ)⁻¹) for all twists ϑ, and ρ_p(ϑ) = A_p(ϑ)/A_p(1).
+- [Proposition 4.3.2.A14](../../../../../long_paper.md#a-Data-exists_factorisation_le) (**given to the AI**) `factorisation bound` — For a finite group G and a, b : G → ℂ with V^{|G|} = ∏_χ a(χ)b(χ), every ψ ∈ G factors as ψ = φχ with |ιV| ≤ |ι(a(φ)b(χ))|.
+- [Proposition 4.3.2.A19](../../../../../long_paper.md#a-Data-Pair-norm_conj_intAlgPart_le) (**given to the AI**) `Flat factor size bound` — For a flat pair p, every conjugate of the untwisted algebraic part A_p(1) under Aut ℂ has modulus ≤ exp(x³⁴).
+- [Proposition 4.3.2.A22](../../../../../long_paper.md#a-DenominatorLe-rank_one_bound) (**given to the AI**) `Sharp rank-one projection` — For the lift line ℂΞ₀ of ι-adic denominator ≤ β, trivial stabilizers and h classes at the chosen level give |ι(h·⟨Ξ, pr Ξ′⟩)| ≤ e^β for integral tested forms.
+- [Proposition 4.3.2.A23](../../../../../long_paper.md#a-Data-Pair-log_norm_map_norm_sq_trivialLift) `log_norm_map_norm_sq_trivialLift` — For admissible pairs of weight −c and |n| = 2z ≥ 4, log|σ(‖Ξ_p(1)‖²)| = c₀ + ρ + Σ_τ st(c(τ) − z) with fixed c₀, ρ ≥ −4f, and ρ ≤ 4f if p is flat on n.
+- [Proposition 4.3.2.A24](../../../../../long_paper.md#a-LValueData-map_trivialLift) `map_trivialLift` — For Galois-related lift data X, Y, σ(per^D·Ξ_X(h)_i) = t^D·l·b_Y(u)·m_σ(h)·Ξ_Y(h)_{π_σ i}, with |t| = Ω^{−1/2} and l ≠ 0.
+- [Proposition 4.3.2.A26](../../../../../long_paper.md#a-LValueData-inner_trivialLift_self_eq_L) `inner_trivialLift_self_eq_L` — For a rank 2k ≥ 4 lift from U(1), ⟨Ξ_X, Ξ_X⟩ = C_{M,Q}·h(κ)·#WeylIndex(n, κ)·L^S(k, μ⁻¹), with C_{M,Q} ≠ 0 depending only on k, M, Q.
+- [Proposition 4.3.2.A33](../../../../../long_paper.md#a-Data-Pair-isIntegralMeasure_intAlgPart) `isIntegralMeasure_intAlgPart` — For a pair p of rank 2z ≥ 4, A_p(ϑ′) = Σ_a c_a·ϑ′(u_a) for all tame ϑ′ of modulus Q, with finitely many u_a ∈ U(1)(𝔸) and c_a integral at ℓ ∤ Nm(Q).
+
+**Lemmas (44)**
+
+44 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 2.2.1.1.A14](../../../../../long_paper.md#a-Parameters-placePerm_spec) · [Lemma 2.2.A4](../../../../../long_paper.md#a-Data-jetSize_le_add) · [Lemma 2.2.A6](../../../../../long_paper.md#a-Data-norm_map_star_piG_sq) · [Lemma 2.3.2.A4](../../../../../long_paper.md#a-Data-norm_star_piG_le_one) · [Lemma 4.1.2.A11](../../../../../long_paper.md#a-Data-TameChar-IsIntegralMeasure-norm_apply_one_le) · [Lemma 4.1.3.A6](../../../../../long_paper.md#a-Data-card_classAut_dvd_chosenGroupOrder) · [Lemma 4.2.1.A7](../../../../../long_paper.md#a-Data-chi_hasWeight) · [Lemma 4.2.1.A13](../../../../../long_paper.md#a-Data-omega_eq_one_of_not_isChosen) · [Lemma 4.2.A12](../../../../../long_paper.md#a-Data-omega_zpow_ne_one) · [Lemma 4.3.1.3.A5](../../../../../long_paper.md#a-Data-norm_mul_gProd_pow_mem_modulus) · [Lemma 4.3.1.A6](../../../../../long_paper.md#a-Data-prod_q_chosenPlace) · [Lemma 4.3.2.A1](../../../../../long_paper.md#a-HeightLe-mono) · [Lemma 4.3.2.1.A15](../../../../../long_paper.md#a-Parameters-exists_algEquiv_norm_eq) · [Lemma 4.3.2.A2](../../../../../long_paper.md#a-HeightLe-mul) · [Lemma 4.3.2.A3](../../../../../long_paper.md#a-HeightLe-prod) · [Lemma 4.3.2.A4](../../../../../long_paper.md#a-HeightLe-pow) · [Lemma 4.3.2.A5](../../../../../long_paper.md#a-Data-IsFitFamily-heightLe_of_eq_zpow_mul) · [Lemma 4.3.2.A6](../../../../../long_paper.md#a-Data-Pair-ratio_ne_zero_and_real) · [Proposition 4.3.2.A7](../../../../../long_paper.md#a-Data-Pair-ratio_eq_intAlgPart_div) (**given to the AI**) · [Lemma 4.3.2.A8](../../../../../long_paper.md#a-Data-Pair-intAlgPart_ne_zero) · [Lemma 4.3.2.A9](../../../../../long_paper.md#a-Data-Pair-trivialLift_ne_zero) · [Lemma 4.3.2.A10](../../../../../long_paper.md#a-Data-Pair-lValueProd_eq) · [Lemma 4.3.2.A12](../../../../../long_paper.md#a-Data-classAut_eq_bot_of_le_chosenLevel) · [Lemma 4.3.2.A13](../../../../../long_paper.md#a-exists_twisted_classSum_ge) · [Proposition 4.3.2.A14](../../../../../long_paper.md#a-Data-exists_factorisation_le) (**given to the AI**) · [Lemma 4.3.2.A15](../../../../../long_paper.md#a-Data-exists_isFlat) · [Lemma 4.3.2.A16](../../../../../long_paper.md#a-Data-nominalWeight_le_w_sub) · [Lemma 4.3.2.A17](../../../../../long_paper.md#a-Data-w_le_nominalWeight_add) · [Lemma 4.3.2.A18](../../../../../long_paper.md#a-Data-primeSum_eq_sum_localAsk) · [Proposition 4.3.2.A19](../../../../../long_paper.md#a-Data-Pair-norm_conj_intAlgPart_le) (**given to the AI**) · [Lemma 4.3.2.A20](../../../../../long_paper.md#a-LValueData-theta_eq_inner_kernelForm) · [Lemma 4.3.2.A21](../../../../../long_paper.md#a-LValueData-inner_trivialLift) · [Proposition 4.3.2.A22](../../../../../long_paper.md#a-DenominatorLe-rank_one_bound) (**given to the AI**) · [Lemma 4.3.2.A25](../../../../../long_paper.md#a-LValueData-trivialLift_eq_stdClassSum_translate) · [Lemma 4.3.2.A27](../../../../../long_paper.md#a-AuxPair-levelIndicator_support_and_normSq) · [Lemma 4.3.2.A28](../../../../../long_paper.md#a-AuxPair-lift_auxDatum_eq_lift_modDatum) · [Lemma 4.3.2.A29](../../../../../long_paper.md#a-LevelPlaces-LevelForm-inner_eq_petersson) · [Lemma 4.3.2.A30](../../../../../long_paper.md#a-LevelPlaces-card_levelModulus_resRing) · [Lemma 4.3.2.A31](../../../../../long_paper.md#a-LevelPlaces-card_GL_levelModulus) · [Lemma 4.3.2.A32](../../../../../long_paper.md#a-LValueData-hookNumber_eq_prod_factorial) · [Lemma 4.3.2.A34](../../../../../long_paper.md#a-Data-Pair-trivialLift_apply) · [Lemma 4.3.2.A35](../../../../../long_paper.md#a-Data-Pair-weylGauge_pointKernel_le_one) · [Lemma 4.4.A22](../../../../../long_paper.md#a-Parameters-smul_vacuumDatum_mem_standardData) · [Lemma 4.4.A23](../../../../../long_paper.md#a-Parameters-mem_raises_of_dvd)
+
+[Open Appendix A](../../../../../long_paper.md#app-5-3-2)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.3.2>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.3.2)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../long_paper.md#u-U0-5-3-2))
+- Lean: `Data.heightLe_inv_heckeValueProd_div` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 扭曲 Hecke L 值如何偿还每个方向的代价？
+#### 定理 4.3.2 · 扭 Hecke 值补偿方向
 
-上一级结果定理 5.3（§5.3）将未扭与扭曲行列式之比 λ_j(1)/λ_j(θ^j) 写成一个 Hecke 值逆比乘以 det G_{θ^j}/det G_1，并借助阿基米德尺寸与正则性分母界控制行列式因子。剩下的是 Γ_j(1)/Γ_j(θ_ι^j)，即在指标为 j 的三个线对上，Hecke L 值平方的未扭乘积与扭曲乘积之逆比。定理 5.3.2 把它的高度界定为至多 10m·x^999 + k(6B₀ − U)。取 D 次幂后，代价 −kU 恰在此处进入上一级的界。
+*扭曲 Hecke L 值如何偿还每个方向的代价？*
 
-除去一个 Nm(Q) 的幂（它在 ℓ 进意义下不可见）之外，该商是若干低阶对的平方逆比 1/ρ_p 的乘积。这里 ρ_p(ϑ) = |L^{S∪Q(ϑ)}(z,(νϑ)^{-1})| / |L^S(z,ν^{-1})| 衡量扭曲的部分 Hecke L 值相对于未扭值的大小。正则性界 x^999 在每一点都可用，但若主线上的每一点都按此代价计入，将得不到任何增益。为此，命题 5.3.2a 在 k/2 个秩一点中的每一点上证明 ι ↦ 1/ρ_p(θ_ι^j) 的高度至多为 6B₀ − U，其中 U = Σ_σ (st(w₀(σ)) − Ask(w(σ), σ)) 是一个方向的代价。只有 5m 个分歧点按 x^999 计入，平方后即得所述总量。用论文的话说，每个这样的比值偿付一个方向。
+期刊分档：**关键**
 
-Rallis 内积公式给出 1/ρ_p(ϑ) = Nm(Q)^{2z−1}·‖Ξ_p(1)‖²/‖Ξ_p(ϑ)‖²。由另行建立的尺寸估计，分子是短的。真正的任务是证明 ‖Ξ_p(ϑ)‖² 对所有素数 ℓ 同时在 ℓ 进意义下是大的，且总损失等于素数和 Σ_σ Ask(w(σ), σ)。为此，将 Ξ_p(ϑ) 与一个秩为 (2z−20)+4+4+12 的分块检验形式配对。该配对展开为 U(1) 上的类和，其各项是辅助平坦对的三个代数部分乘以一个秩 12 的 theta 射流，而特征标正交性把该射流分离出来。随后引理 5.3.2b 给出局部下界 |ιV|·ℓ^{−F(ℓ)} ≤ |ι(N²⟨Ξ, Ξ_p(ϑ)⟩/ρ_{q₂}(ϑ))|。微妙之处在于关于 ℓ 的一致性。类平均所选出的特征标 ψ 依赖于 ℓ 和 ι，因此辅助部分的阿基米德尺寸可能随之变化。解决办法是预先固定一个代数数 V——它是关于所有特征标的某个乘积的 |G| 次根——它控制每一个分解 ψ = ψ₃ψ₁。读者还应核对射流尺度的幂 (π̄·per)^{D_p} 与射流次数 |α| = D_p 相匹配。
+**陈述：**对于正则的扭曲族 θ 及每个提升指标 j，在指标为 j 的三个线对上，Hecke L 值平方的未扭乘积与扭曲乘积之逆比 Γ_j(1)/Γ_j(θ_ι^j) 的高度至多为 10m·x^999 + k(6B₀ − U)。主线上 k/2 个秩一点中的每一点由断言 4.3.2a 界定为 6B₀ − U，5m 个分歧点中的每一点界定为 x^999；平方使总量加倍，得到 k(6B₀ − U) + 10m·x^999。
 
-两个小节为这一下界提供两项输入。定理 5.3.2.1（§5.3.2.1）给出一个非零的 η，其各共轭至多为 exp(fmb/k)。对每个 ℓ 和 ι，它还给出一个多重指标 α 和一点 x₀，使得在该点处经缩放的射流系数的 ℓ 进尺寸至少为 ℓ^{−F(ℓ)}；这正是 U 中素数和部分的来源。定理 5.3.2.2（§5.3.2.2）构造 ℓ 整的分块检验形式 Ξ。它与扭曲核的配对乘以 N³·κ₀^{2z−12} 后，对所有 g 等于 (∏_τ m_τ!/α!)·A_q(1)A_{q₃}(1)A_{q₂}(ϑ) 乘以那个秩 12 的 theta 射流；正是这一恒等式使得 ⟨Ξ, Ξ_p(ϑ)⟩ 能够被展开并得到下界。我们先讨论射流的不可整除性，再讨论分块检验形式。
+**为什么需要：**这一步给出了论证中每个环节所需的节省量。上一级的行列式恒等式中含有 Hecke L 值乘积之比的倒数的一个幂。对这部分作高度估计，在乘以 D_r 之前就得到负项 −kU。若只用正则性给出的上界，就会失去这部分节省。
+
+**怎么证** (*AI 测试所用的总结原文*)：由 [Data.Pair.lValueProd_eq]，目标量等于各点处比值的倒数之积的平方，相差一个 ℓ-进单位因子。正则性对 5m 个因子各计入 x^999 的代价，而 [Data.Pair.ratio_eq_intAlgPart_div] 将上侧主线上的 k/2 个因子转化为归一化提升范数平方之比的倒数。借助 [exists_twisted_classSum_ge]，在平移后的平均中保留 [Data.depth_indicator_jet] 的下界，将其特征吸收到分裂特征中，再借助 [Data.exists_factorisation_le] 将该下界分配到两个未扭曲的平坦对上。共同的几何平均见证元 V 由这两个对的因子、射流见证元和固定分歧对的未扭曲因子构成，其各个共轭由 [Data.Pair.norm_conj_intAlgPart_le] 控制。展开 [Data.exists_test_form_inner_kernelForm] 并除以辅助比值 ρ，将同一扭曲在共轭嵌入处的配对合并，借助 [DenominatorLe.rank_one_bound] 给出 V·V̄·ρ²/(N³‖Ξ_ϑ‖²) 的上界。随后，用 [Data.heightLe_norm_trivialLift_sq] 带来的增益平衡 [Data.primeSum_eq_sum_localAsk] 带来的射流损失，并在平方之前对 ρ⁻² 应用正则性，为每个秩一因子取得 6B₀−U。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 子问题：**Taylor 系数的精确整除性界** → [定理 4.3.2.1 · 某喷射的整除性不超过预期：对接近名义值的次数 n_σ…](4.3.2.1_some-jet-is-no-more-divisible/)
+>
+> 证明的关键是用同一个归一化因子，在所有素数及其对应的嵌入下控制扭曲秩一提升的平方范数的整除程度。泰勒系数带来的损失加倍后求和，恰好得到 U 中的素数和，而投影的分母还在每个素数 ℓ 处带来 γ_ℓ 的损失，因此只有额外损失超过剩余的余量，才会抬高最终给出的高度上界。[定理 4.3.2.1](4.3.2.1_some-jet-is-no-more-divisible/) 让证明从一个泰勒系数入手，再借助特征标平均和测试配对，把这个系数的整除性界传递到平方范数上。
+
+#### 依赖 (54)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+AI 测试中还提供了：[引理 4.3.1.3a](../4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers/paper.md#l-5-3-1-3a)
+
+**子定理 (2)**
+
+- [定理 4.3.2.1 · 某喷射的整除性不超过预期：对接近名义值的次数 n_σ…](4.3.2.1_some-jet-is-no-more-divisible/) — *为何归一化 theta 射流不能都被高于 p^{F(p)} 的幂整除?* — 定理 4.3.2.1 给出一个满足 |ση| ≤ exp(fmb/k) 的非零 η，并且对每个 ℓ 和 ι 给出一个多重指标 α 与一点 x₀，使得经缩放的射流系数满足 |ι(κ₀^{12}∏m_τ!·c_α/η)| ≥ ℓ^{−F(ℓ)}。这一 ℓ 进下界是 U 中素数和部分的来源。
+- [定理 4.3.2.2 · 块检验形式](4.3.2.2_block-test-forms/) — *如何构造与核形式配对可显式算出的测试形式？* — 定理 4.3.2.2 对秩一对 p、扭曲 ϑ、平坦对 q、q₂、q₃ 以及特征标 β/ψ，给出一个 ℓ 整的检验形式 Ξ，使得对所有 g 有 ⟨Ξ, 𝒦_ϑ(g)⟩·N³·κ₀^{2z−12} = (∏_τ m_τ!/α!)·A_q(1)A_{q₃}(1)A_{q₂}(ϑ)·Θ_{1,β/ψ}[δ_{x₀}, x^α]\(1, g;
+
+**命题 (8)**
+
+- [命题 4.3.2.A7](../../../../../long_paper.md#a-Data-Pair-ratio_eq_intAlgPart_div) (**AI 测试中提供**) `Exact Rallis ratio identity` — 对 z ≥ 2 的 p = (ν, z)，存在 A₀ ≠ 0，使所有扭曲 ϑ 满足 A_p(ϑ) = A₀·L^(S∪Q(ϑ))(z, (νϑ)⁻¹)，且 ρ_p(ϑ) = A_p(ϑ)/A_p(1)。
+- [命题 4.3.2.A14](../../../../../long_paper.md#a-Data-exists_factorisation_le) (**AI 测试中提供**) `factorisation bound` — 对有限群 G 及 a, b : G → ℂ，若 V^{|G|} = ∏_χ a(χ)b(χ)，则每个 ψ ∈ G 可写成 ψ = φχ 且 |ιV| ≤ |ι(a(φ)b(χ))|。
+- [命题 4.3.2.A19](../../../../../long_paper.md#a-Data-Pair-norm_conj_intAlgPart_le) (**AI 测试中提供**) `Flat factor size bound` — 对平坦对 p，未扭曲代数部分 A_p(1) 在 Aut ℂ 下的每个共轭值的模均 ≤ exp(x³⁴)。
+- [命题 4.3.2.A22](../../../../../long_paper.md#a-DenominatorLe-rank_one_bound) (**AI 测试中提供**) `Sharp rank-one projection` — 若提升直线 ℂΞ₀ 的 ι-进分母 ≤ β，且选定层级具有平凡稳定子和 h 个类，则对整检验形式有 |ι(h·⟨Ξ, pr Ξ′⟩)| ≤ e^β。
+- [命题 4.3.2.A23](../../../../../long_paper.md#a-Data-Pair-log_norm_map_norm_sq_trivialLift) `log_norm_map_norm_sq_trivialLift` — 对权重为 −c 且 |n| = 2z ≥ 4 的可容许配对，log|σ(‖Ξ_p(1)‖²)| = c₀ + ρ + Σ_τ st(c(τ) − z)，其中 c₀ 固定，ρ ≥ −4f，且若 p 在 n 上平坦，则 ρ ≤ 4f。
+- [命题 4.3.2.A24](../../../../../long_paper.md#a-LValueData-map_trivialLift) `map_trivialLift` — 对满足所述伽罗瓦关系的提升数据 X, Y，σ(per^D·Ξ_X(h)_i) = t^D·l·b_Y(u)·m_σ(h)·Ξ_Y(h)_{π_σ i}，其中 |t| = Ω^{−1/2} 且 l ≠ 0。
+- [命题 4.3.2.A26](../../../../../long_paper.md#a-LValueData-inner_trivialLift_self_eq_L) `inner_trivialLift_self_eq_L` — 对来自 U(1) 的秩 2k ≥ 4 的提升，⟨Ξ_X, Ξ_X⟩ = C_{M,Q}·h(κ)·#WeylIndex(n, κ)·L^S(k, μ⁻¹)，其中 C_{M,Q} ≠ 0 仅依赖于 k, M, Q。
+- [命题 4.3.2.A33](../../../../../long_paper.md#a-Data-Pair-isIntegralMeasure_intAlgPart) `isIntegralMeasure_intAlgPart` — 对秩为 2z ≥ 4 的配对 p，所有模为 Q 的驯特征 ϑ′ 均满足 A_p(ϑ′) = Σ_a c_a·ϑ′(u_a)，其中 u_a ∈ U(1)(𝔸) 仅有有限个，且 c_a 在 ℓ ∤ Nm(Q) 处为整。
+
+**引理 (44)**
+
+本节用到 44 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 2.2.1.1.A14](../../../../../long_paper.md#a-Parameters-placePerm_spec) · [引理 2.2.A4](../../../../../long_paper.md#a-Data-jetSize_le_add) · [引理 2.2.A6](../../../../../long_paper.md#a-Data-norm_map_star_piG_sq) · [引理 2.3.2.A4](../../../../../long_paper.md#a-Data-norm_star_piG_le_one) · [引理 4.1.2.A11](../../../../../long_paper.md#a-Data-TameChar-IsIntegralMeasure-norm_apply_one_le) · [引理 4.1.3.A6](../../../../../long_paper.md#a-Data-card_classAut_dvd_chosenGroupOrder) · [引理 4.2.1.A7](../../../../../long_paper.md#a-Data-chi_hasWeight) · [引理 4.2.1.A13](../../../../../long_paper.md#a-Data-omega_eq_one_of_not_isChosen) · [引理 4.2.A12](../../../../../long_paper.md#a-Data-omega_zpow_ne_one) · [引理 4.3.1.3.A5](../../../../../long_paper.md#a-Data-norm_mul_gProd_pow_mem_modulus) · [引理 4.3.1.A6](../../../../../long_paper.md#a-Data-prod_q_chosenPlace) · [引理 4.3.2.A1](../../../../../long_paper.md#a-HeightLe-mono) · [引理 4.3.2.1.A15](../../../../../long_paper.md#a-Parameters-exists_algEquiv_norm_eq) · [引理 4.3.2.A2](../../../../../long_paper.md#a-HeightLe-mul) · [引理 4.3.2.A3](../../../../../long_paper.md#a-HeightLe-prod) · [引理 4.3.2.A4](../../../../../long_paper.md#a-HeightLe-pow) · [引理 4.3.2.A5](../../../../../long_paper.md#a-Data-IsFitFamily-heightLe_of_eq_zpow_mul) · [引理 4.3.2.A6](../../../../../long_paper.md#a-Data-Pair-ratio_ne_zero_and_real) · [命题 4.3.2.A7](../../../../../long_paper.md#a-Data-Pair-ratio_eq_intAlgPart_div) (**AI 测试中提供**) · [引理 4.3.2.A8](../../../../../long_paper.md#a-Data-Pair-intAlgPart_ne_zero) · [引理 4.3.2.A9](../../../../../long_paper.md#a-Data-Pair-trivialLift_ne_zero) · [引理 4.3.2.A10](../../../../../long_paper.md#a-Data-Pair-lValueProd_eq) · [引理 4.3.2.A12](../../../../../long_paper.md#a-Data-classAut_eq_bot_of_le_chosenLevel) · [引理 4.3.2.A13](../../../../../long_paper.md#a-exists_twisted_classSum_ge) · [命题 4.3.2.A14](../../../../../long_paper.md#a-Data-exists_factorisation_le) (**AI 测试中提供**) · [引理 4.3.2.A15](../../../../../long_paper.md#a-Data-exists_isFlat) · [引理 4.3.2.A16](../../../../../long_paper.md#a-Data-nominalWeight_le_w_sub) · [引理 4.3.2.A17](../../../../../long_paper.md#a-Data-w_le_nominalWeight_add) · [引理 4.3.2.A18](../../../../../long_paper.md#a-Data-primeSum_eq_sum_localAsk) · [命题 4.3.2.A19](../../../../../long_paper.md#a-Data-Pair-norm_conj_intAlgPart_le) (**AI 测试中提供**) · [引理 4.3.2.A20](../../../../../long_paper.md#a-LValueData-theta_eq_inner_kernelForm) · [引理 4.3.2.A21](../../../../../long_paper.md#a-LValueData-inner_trivialLift) · [命题 4.3.2.A22](../../../../../long_paper.md#a-DenominatorLe-rank_one_bound) (**AI 测试中提供**) · [引理 4.3.2.A25](../../../../../long_paper.md#a-LValueData-trivialLift_eq_stdClassSum_translate) · [引理 4.3.2.A27](../../../../../long_paper.md#a-AuxPair-levelIndicator_support_and_normSq) · [引理 4.3.2.A28](../../../../../long_paper.md#a-AuxPair-lift_auxDatum_eq_lift_modDatum) · [引理 4.3.2.A29](../../../../../long_paper.md#a-LevelPlaces-LevelForm-inner_eq_petersson) · [引理 4.3.2.A30](../../../../../long_paper.md#a-LevelPlaces-card_levelModulus_resRing) · [引理 4.3.2.A31](../../../../../long_paper.md#a-LevelPlaces-card_GL_levelModulus) · [引理 4.3.2.A32](../../../../../long_paper.md#a-LValueData-hookNumber_eq_prod_factorial) · [引理 4.3.2.A34](../../../../../long_paper.md#a-Data-Pair-trivialLift_apply) · [引理 4.3.2.A35](../../../../../long_paper.md#a-Data-Pair-weylGauge_pointKernel_le_one) · [引理 4.4.A22](../../../../../long_paper.md#a-Parameters-smul_vacuumDatum_mem_standardData) · [引理 4.4.A23](../../../../../long_paper.md#a-Parameters-mem_raises_of_dvd)
+
+[打开附录 A](../../../../../long_paper.md#app-5-3-2)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 - [support/](support) — original Lean declarations (definitions, library lemmas, bookkeeping) used only by this theorem and the theorems below it, placed here as their most specific common section; verbatim.
@@ -45,11 +118,11 @@ Rallis 内积公式给出 1/ρ_p(ϑ) = Nm(Q)^{2z−1}·‖Ξ_p(1)‖²/‖Ξ_p(�
 
 Other declarations of the own layer: 4 (see [index.tsv](../../../../../index.tsv)).
 
-**Parent:** [Theorem 4.3: The cost of one lift](../)
+**Parent:** [Theorem 4.3 · The cost of one lift](../)
 
 **Theorems below it:**
 
-- [Theorem 4.3.2.1: Some jet is no more divisible than predicted: for degrees n_σ near the nominal …](4.3.2.1_some-jet-is-no-more-divisible/)
-- [Theorem 4.3.2.2: Block test forms](4.3.2.2_block-test-forms/)
+- [Theorem 4.3.2.1 · Some jet is no more divisible than predicted: for degrees n_σ near the nominal …](4.3.2.1_some-jet-is-no-more-divisible/)
+- [Theorem 4.3.2.2 · Block test forms](4.3.2.2_block-test-forms/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions`.

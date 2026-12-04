@@ -1,4 +1,4 @@
-<!-- Theorem 4.1.3.2.2 (§4.1.3.2.2): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../long_paper.md -->
+<!-- Theorem 4.1.3.2.2 (§4.1.3.2.2): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-1-3-2-2-1"></a>
 
@@ -6,7 +6,7 @@
 
 **What this section proves.** Fix a group G with a family of representations u_x : G → M_n(O) and a representation ρ : G → M_d(O). Restrict to a local Galois group Γ along η : Γ → G, and assume that all the resulting lattices lie in one local class 𝒬. Consider the mod-ℓ^m cocycles c of ρ that obey every linear relation holding among the matrices u_x(g) − 1. We show that the failure of c∘η to obey the linear relations of the crystalline cocycles of L = O^d[ρ∘η] is bounded by a dual quantity. That quantity is the length of the crystalline cocycles of the Tate dual L^∨(1) modulo those that are cup-orthogonal to every lattice of 𝒬.
 
-**Idea.** Local Tate duality for crystalline conditions ([Theorem 4.1.3.2.2.A1](../../../../../../../long_paper.md#a-IsPotCrys-relIndex_dvd_of_orthogonal)) bounds the index of τ(Z_f(L)) inside a group S of continuous cocycles with values in V = L/ℓ^m L. It applies once every element of S has a lift whose cup products with a given group H bound. We take H = L^{⊥𝒬}.
+**Idea.** Local Tate duality for crystalline conditions ([Lemma 4.1.3.2.2.A1](../../../../../../../long_paper.md#a-IsPotCrys-relIndex_dvd_of_orthogonal)) bounds the index of τ(Z_f(L)) inside a group S of continuous cocycles with values in V = L/ℓ^m L. It applies once every element of S has a lift whose cup products with a given group H bound. We take H = L^{⊥𝒬}.
 
 **Where the depth lies.** An element of S is not a priori the reduction of a crystalline cocycle of L, so its cup products with L^{⊥𝒬} are not controlled directly. The key observation is the graph lemma, [Proposition 4.1.3.2.2.A2](../../../../../../../long_paper.md#a-obeyingCocycles-exists_graph_subrepresentation), which rests on Artin–Rees. A cocycle obeying the relations of the family is the image, under an equivariant map t : Y → V, of a genuine crystalline cocycle of an auxiliary lattice Y. This Y is a sublattice of ⊕_x M_n(O) × V, hence lies in 𝒬. Lifting t to p : Y → L turns p into a pairing of Y and L^∨(1) modulo ℓ^m, because its equivariance defect is divisible by ℓ^m. The definition of L^{⊥𝒬} then gives exactly the required bounding.
 
@@ -85,14 +85,14 @@ This is [Theorem 4.1.3.2.2.A4](../../../../../../../long_paper.md#a-comp_mem_obe
 
 Put Z' = Z_f(L^∨(1)) and H = L^{⊥𝒬}. By [Theorem 4.1.2.1.1.1.A20](../../../../../../../long_paper.md#a-length_le_of_card_dvd_or_le), it suffices to show that #(S/(S ∩ A)) divides #(Z'/(Z' ∩ H)). Here the cardinality of an infinite set is read as 0, so the infinite cases are included.
 
-This divisibility is the conclusion of [Theorem 4.1.3.2.2.A1](../../../../../../../long_paper.md#a-IsPotCrys-relIndex_dvd_of_orthogonal). We apply it to the following data:
+This divisibility is the conclusion of [Lemma 4.1.3.2.2.A1](../../../../../../../long_paper.md#a-IsPotCrys-relIndex_dvd_of_orthogonal). We apply it to the following data:
 - the open embedding j and the lattices L and L' = L^∨(1), both potentially crystalline by §2;
 - the perfect equivariant pairing b of §2(g);
 - the finite discrete Γ-module V of §2(e), (f);
 - the surjective equivariant ℤ_ℓ-linear map τ with kernel ℓ^m L, by §2(a)–(c);
 - the groups S and H.
 
-The only hypothesis of [Theorem 4.1.3.2.2.A1](../../../../../../../long_paper.md#a-IsPotCrys-relIndex_dvd_of_orthogonal) left to verify is:
+The only hypothesis of [Lemma 4.1.3.2.2.A1](../../../../../../../long_paper.md#a-IsPotCrys-relIndex_dvd_of_orthogonal) left to verify is:
 
 (★) Every s ∈ A ∪ S is a continuous cocycle Γ → V. Moreover, s has a lift ã : Γ → L with τ∘ã = s such that, for every c ∈ H, the 2-cochain (g, h) ↦ ζ_m(b(g·c(h), ã(g)) mod ℓ^m) is a continuous 2-coboundary.
 
@@ -148,7 +148,7 @@ The right-hand side is a coboundary of (Y ⊗ L^∨(1))^∨(1), hence crystallin
 *Lift and bounding.* The lift is ã = p∘a. Let c ∈ H = L^{⊥𝒬}. Apply the definition of L^{⊥𝒬} to Y ∈ 𝒬, m' = m, the pairing P of Step 4 and a ∈ Z_f(Y). It says that the following 2-cochain is a continuous coboundary:
 (g, h) ↦ ζ_m(⟨a(g), g·c(h)⟩_P) = ζ_m(b(g·c(h), p(a(g))) mod ℓ^m) = ζ_m(b(g·c(h), ã(g)) mod ℓ^m).
 
-This proves (★). [Theorem 4.1.3.2.2.A1](../../../../../../../long_paper.md#a-IsPotCrys-relIndex_dvd_of_orthogonal) now gives the divisibility required in Step 1, which proves the theorem. ∎
+This proves (★). [Lemma 4.1.3.2.2.A1](../../../../../../../long_paper.md#a-IsPotCrys-relIndex_dvd_of_orthogonal) now gives the divisibility required in Step 1, which proves the theorem. ∎
 
 **Remarks.**
 1. The detour through Y is forced. An element of S is only known to obey the relations of the family (u_x), not to be the reduction of a crystalline cocycle of L. The graph lemma replaces L by a lattice Y that is built from the family and still lies in 𝒬, on which the cocycle becomes genuinely crystalline. This is why the bound involves orthogonality to all of 𝒬, and not only to L.

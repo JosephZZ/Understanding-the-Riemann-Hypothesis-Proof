@@ -1,40 +1,99 @@
-# 4.1.3.2.3 Local loss at one place above ℓ
+# Theorem 4.1.3.2.3 · Local loss at one place above ℓ
 
-*Theorem 4.1.3.2.3* · `U0.5.1.3.2.2.2`
+*How much does Ribet's method lose at a place above ℓ?*
 
-**Question.** How much does Ribet's method lose at a place above ℓ?
+`U0.5.1.3.2.2.2` · Journal tier: **technical**
 
-**Statement.** Local loss at one place above ℓ: for a family made of one lattice with row-type Hodge–Tate jumps and lattices with a single cyclotomic jump, the local defect at v of the row lattice is at most [E_v:ℚ_ℓ]·rank·loss_ℓ, and that of each cyclotomic lattice is at most [E_v:ℚ_ℓ]·loss_ℓ/t.
+**Statement:** At a place v of E above ℓ, the local defect of a member L of the row-plus-cyclotomic family in the local class is at most [E_v:ℚ_ℓ]·rank(L)·loss_ℓ for the row lattice and that bound divided by t for each cyclotomic lattice; the proof splits along the two alternatives for the local class, using the tame-type theorem when ℓ is a level prime with tame inertia and the crystalline defect bound in the crystalline alternative.
 
-**Summary (core idea).** At a place above a level prime, the local group is all of G_ℓ and inertia acts through a tame type, so a fixed power of ℓ that does not depend on the ramification moves every crystalline class of the Tate dual into the cup-orthogonal part, and this power is negligible against the term b₁·v_ℓ(g₀g₁) of loss_ℓ. Otherwise the family is crystalline, the jumps of the row and of the cyclotomic characters put the jumps of the class and of the dual in opposite windows (low, or far around b₁ or b₂ according as the place read is a b-place), and the Kisin-module bound for crystalline defects applies, using Teichmüller roots to read off thickness and CM sign, Behrend spacing of the b-places to rule out three thick letters on a short Frobenius arc when ℓ is small, and the few low row jumps (at most r'm/k per embedding) or the single dual jump −c−1 of a cyclotomic lattice to obtain the rank-proportional share or the 1/t-share.
+**Why it is needed:** This step keeps the cost of adding the extra pieces under control. The parent uses the estimates at each place above ℓ when it bounds the cocycles block by block for Ribet’s lemma. Without the smaller allowance for each cyclotomic block, the parent could no longer charge their combined loss at most the row’s allowance in its bound on the coefficient’s valuation.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): The row-type bounds and Tate duality give opposite low-plus-far windows, and cyclotomic splitting at tame level primes gives the full local group, so [Theorem 4.1.3.2.3.1 · Tame types: an exponent independent of the ramification index](4.1.3.2.3.1_tame-types/) supplies an annihilator whose length cost fits the level-prime budget. In the crystalline case, Teichmüller images determine the embedding when ℓ ∤ N and mark b-place occurrence when ℓ | N, where [Proposition 4.1.3.2.3.A23](../../../../../../../long_paper.md#a-cm_sign_on_b_places) gives a constant sign label agreeing at b-places, while [Proposition 4.1.3.2.3.A22](../../../../../../../long_paper.md#a-not_thick_of_short_arc) excludes triples of thick letters on short Frobenius arcs for ℓ ≤ kt via the prime-to-ℓ part of N₁. With Q = kt, [Theorem 4.1.3.2.3.2 · The crystalline defect bound](4.1.3.2.3.2_crystalline-defect-bound/) bounds the defect using the local degree and factorial loss, with sparse low row jumps controlling the multiplicity cost and the single negative cyclotomic dual jump allowing μ = 0 to give the 1/t share.
 
-Theorem 5.1.3.2 (§5.1.3.2) builds a Ribet element from twisted rows by paying separately for each cost of first-order Ribet's lemma on the block-diagonal models ψR_x ⊕ 1 ⊕ χ ⊕ … ⊕ χ^{t−1}. Theorem 5.1.3.2.3 is the per-place step of that accounting. It supplies the p-adic Hodge theoretic input that bounds the loss at a place v of E above ℓ. The previous section, Proposition 5.1.3.2.2 (§5.1.3.2.2), reduced the local failure of a cocycle to a length of crystalline cocycles of a Tate dual. This section bounds that length.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is the local defect of a member L of the family. It is the normalised length of the crystalline cocycles of the Tate dual L^∨(1), taken modulo those cocycles that are cup-orthogonal to every lattice of the local class. It measures how much Ribet's method loses at v. The theorem bounds the defect of the row lattice by [E_v:ℚ_ℓ]·rank(L)·loss, where the loss term combines b₁·v_ℓ(g₀g₁) with a factorial loss. Each cyclotomic lattice gets the same bound divided by t. Because of this division, the t cyclotomic blocks together cost no more than the row. A supporting device, Lemma 5.1.3.2.3a, places the Hodge–Tate jumps of the class and of the reflected dual set in two opposite 'low-plus-far' windows around a weight w_{j₀}.
+> **The crux** · technique: **Frobenius spacing via squared place ratios**
+>
+> At small primes, the crystalline argument hinges on ruling out three points marked as b-places on a short Frobenius arc. The defect bound requires this spacing, and the CM signs in the place ratios obstruct a direct use of the three-term condition. The spacing argument squares the place ratios to remove those signs, so the Frobenius exponents give the required relation, and the short arc keeps them within the range where the three-term condition rules out the triple.
 
-The proof splits along the two alternatives allowed for the local class. In the first, ℓ is a level prime and inertia acts through a tame type. The congruence ℓ ≡ 1 mod N forces the local Galois group to be all of G_ℓ, so there is only one window, and a fixed power of ℓ independent of the ramification index kills the defect. The term b₁·v_ℓ(g₀g₁) ≥ b₁ in the loss pays for this power. The second alternative is the full crystalline condition, and most of the work lies there, in checking hypotheses. The labels and signs must be readable from γ(ζ_O) alone. When ℓ | N, the CM sign must be constant on the b-places, which needs a separate ultrametric and congruence argument. For small ℓ, the three-term (Behrend) condition must hold; squaring the place ratios removes the signs so that the condition applies. The row and cyclotomic lattices also satisfy different alternatives of one hypothesis.
+### Depends on (16)
 
-The two subsections are the two tools, one for each case. Proposition 5.1.3.2.3.1 (§5.1.3.2.3.1) handles tame types. Applied to the Tate dual, it shows that a fixed power ℓ^H carries every crystalline cocycle into the cup-orthogonal part. A length count then turns this into the required share. Theorem 5.1.3.2.3.2 (§5.1.3.2.3.2) is the crystalline defect bound. Applied to the Tate dual of each member, with parameters matched to kt and to the loss, it yields the rank-proportional share for the row and the 1/t share for each cyclotomic lattice. We turn first to the tame case.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Sub-theorems (2)**
+
+- [Theorem 4.1.3.2.3.1 · Tame types: an exponent independent of the ramification index](4.1.3.2.3.1_tame-types/) — *Why doesn't the tame-type exponent grow with the ramification index?* — Case A (level prime, tame type): applied to M = L^∨(1) with j surjective and a single window, it gives ℓ^{3κ+150(η+W+1)}·Z_f(M) ⊂ M^{⊥(F,K,U)}.
+- [Theorem 4.1.3.2.3.2 · The crystalline defect bound](4.1.3.2.3.2_crystalline-defect-bound/) — *How far can crystalline cocycles fail to be cup-orthogonal?* — Case B (crystalline): applied to the Tate dual of each member, with Q = kt, h = h₂, G = b₂, b = b₁, μ = ⌊ρm/(kx)⌋ and y = ρ·loss_ℓ/x.
+
+**Propositions (3)**
+
+- [Proposition 4.1.3.2.3.A20](../../../../../../../long_paper.md#a-normLength_defect_le) (**given to the AI**) `Crystalline defect estimate` — For a potentially crystalline O-lattice L with j of open image, if ℓᵏ·Z_f(L) ⊂ S, the normalized length of Z_f(L)/(Z_f(L) ∩ S) is ≤ [G_ℓ : j(Γ)]·2k·rank_O L.
+- [Proposition 4.1.3.2.3.A22](../../../../../../../long_paper.md#a-not_thick_of_short_arc) (**given to the AI**) `not_thick_of_short_arc` — Spacing of b-places: if g′g⁻¹(ξ) = ξ^{ℓ^n}, g′g₁⁻¹(ξ) = ξ^{ℓ^i} with 0 < i < n ≤ 27s and σ_g, σ_{g′} induce b-places, then σ_{g₁} does not.
+- [Proposition 4.1.3.2.3.A23](../../../../../../../long_paper.md#a-cm_sign_on_b_places) (**given to the AI**) `b-place sign constancy` — If ℓ | N = N₁d and σ_g, σ_{g′} (g, g′ ∈ G_ℓ) induce b-places, then ε(σ_g) = ε(σ_{g′}).
+
+**Lemmas (11)**
+
+11 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 4.1.3.2.3.A1](../../../../../../../long_paper.md#a-Data-t_odd) · [Lemma 4.1.3.2.3.A2](../../../../../../../long_paper.md#a-IsCompletionGroup-complexEmbOf_eq_iff) · [Lemma 4.1.3.2.3.A3](../../../../../../../long_paper.md#a-IsCompletionGroup-index_eq_card_range) · [Lemma 4.1.3.2.3.A10](../../../../../../../long_paper.md#a-Parameters-N₁_mul_d_dvd_M_omega) · [Lemma 4.1.3.2.3.A11](../../../../../../../long_paper.md#a-Parameters-isPrimitiveRoot_zeta) · [Lemma 4.1.3.2.3.A12](../../../../../../../long_paper.md#a-Parameters-not_dvd_N₁_mul_d_of_modEq_one) · [Lemma 4.1.3.2.3.A15](../../../../../../../long_paper.md#a-coeffEmb_surjective) · [Lemma 4.1.3.2.3.A19](../../../../../../../long_paper.md#a-fixes_emb_of_fixes_rootsOfUnity) · [Proposition 4.1.3.2.3.A20](../../../../../../../long_paper.md#a-normLength_defect_le) (**given to the AI**) · [Lemma 4.1.3.2.3.A21](../../../../../../../long_paper.md#a-place_class_ratio) · [Proposition 4.1.3.2.3.A23](../../../../../../../long_paper.md#a-cm_sign_on_b_places) (**given to the AI**)
+
+[Open Appendix A](../../../../../../../long_paper.md#app-5-1-3-2-3)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.1.3.2.2.2>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.1.3.2.3)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../long_paper.md#u-U0-5-1-3-2-2-2))
+- Lean: `block_defect_le_at_place` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** Ribet 方法在 ℓ 上方的一个位处损失多少？
+#### 定理 4.1.3.2.3 · ℓ 上方某一位处的局部损失
 
-定理 5.1.3.2（§5.1.3.2）通过对块对角模型 ψR_x ⊕ 1 ⊕ χ ⊕ … ⊕ χ^{t−1} 上一阶 Ribet 引理的每一项代价分别计账，从扭曲行构造出一个 Ribet 元。定理 5.1.3.2.3 是这一计账中逐个位点的步骤。它提供 p 进 Hodge 理论的输入，用以控制 E 在 ℓ 上方的位点 v 处的损失。上一节命题 5.1.3.2.2（§5.1.3.2.2）已将上闭链的局部失效归结为某个 Tate 对偶的晶体上闭链的长度。本节对该长度给出上界。
+*Ribet 方法在 ℓ 上方的一个位处损失多少？*
 
-新引入的对象是族中成员 L 的局部亏量。它是 Tate 对偶 L^∨(1) 的晶体上闭链模去那些与局部类中每个格都杯积正交的上闭链之后的规范化长度。它度量 Ribet 方法在 v 处损失了多少。该定理将行格的亏量界定为 [E_v:ℚ_ℓ]·rank(L)·loss，其中损失项由 b₁·v_ℓ(g₀g₁) 与一个阶乘型损失组合而成。每个分圆格得到同样的界再除以 t。正因为这一除法，t 个分圆块合起来的代价不超过行。一个辅助工具引理 5.1.3.2.3a 把该类的 Hodge–Tate 跳跃以及反射对偶集的 Hodge–Tate 跳跃分别置于权 w_{j₀} 周围两个相反的“低端加远端”窗口中。
+期刊分档：**技术性**
 
-证明按局部类所允许的两种情形分开。在第一种情形中，ℓ 是水平素数，惰性群通过一个驯顺型作用。同余式 ℓ ≡ 1 mod N 迫使局部 Galois 群就是整个 G_ℓ，因此只有一个窗口，而一个与分歧指数无关的固定 ℓ 幂便可消灭亏量。损失中的项 b₁·v_ℓ(g₀g₁) ≥ b₁ 为这一幂付出代价。第二种情形是完整的晶体条件，大部分工作都在这里，即验证各项假设。标号与符号必须仅由 γ(ζ_O) 即可读出。当 ℓ | N 时，CM 符号必须在 b-位点上保持常值，这需要一个单独的超度量与同余论证。对于较小的 ℓ，三项（Behrend）条件必须成立；将位点比值平方可消去符号，从而使该条件适用。此外，行格与分圆格满足同一假设中的不同选项。
+**陈述：**在 E 位于 ℓ 上方的位点 v 处，局部类中“行加分圆”族的成员 L 的局部亏量，对行格至多为 [E_v:ℚ_ℓ]·rank(L)·loss_ℓ，对每个分圆格至多为该界除以 t；证明按局部类的两种情形分开：当 ℓ 是带驯顺惰性的水平素数时使用驯顺型定理，在晶体情形中使用晶体亏量界。
 
-两个小节是两件工具，每种情形各用一件。命题 5.1.3.2.3.1（§5.1.3.2.3.1）处理驯顺型。将其应用于 Tate 对偶，可知一个固定的幂 ℓ^H 把每个晶体上闭链都映入杯积正交部分。随后通过长度计数将此转化为所需的份额。定理 5.1.3.2.3.2（§5.1.3.2.3.2）是晶体亏量界。将其应用于每个成员的 Tate 对偶，并使参数与 kt 及损失相匹配，即得到行的与秩成比例的份额，以及每个分圆格的 1/t 份额。我们先讨论驯顺情形。
+**为什么需要：**这一步控制加入额外部分带来的损失。上层证明为应用 Ribet 引理而逐块估计余循环时，用到 ℓ 上方每个素位的估计。若没有给各分圆块的较小额度，上层证明在估计系数的赋值时，就无法用行块的额度控制所有分圆块的损失之和。
+
+**怎么证** (*AI 测试所用的总结原文*)：行类型界和 Tate 对偶性给出彼此相反的低位加远端窗口，而驯层素数处的分圆分裂给出整个局部群，因此 [Lift.tame_types_exponent] 提供一个零化元，其长度代价在层级素数的预算之内。在结晶情形下，当 ℓ ∤ N 时，Teichmüller 像决定嵌入，当 ℓ | N 时，它们标示 b-位点的出现。此时，[cm_sign_on_b_places] 给出在各 b-位点处一致的常值符号标签，而 [not_thick_of_short_arc] 利用 N₁ 的与 ℓ 互素的部分，在 ℓ ≤ kt 时排除短 Frobenius 弧上的厚字母三元组。取 Q = kt，[crystalline_defect_le] 利用局部次数和阶乘损失给出缺陷界，其中稀疏的低位行跳跃控制重数代价，而唯一的负分圆对偶跳跃使得取 μ = 0 即可得到 1/t 的份额。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**用素位之比的平方验证 Frobenius 间距**
+>
+> 在小素数处，晶体情形的关键是排除同一条 Frobenius 短弧上出现三个带有 b-位标记的点。缺陷上界要求这种间隔，而位之比中的 CM 符号妨碍直接应用三项条件。间隔论证把位之比平方以消去符号，使 Frobenius 指数给出所需的关系，而弧足够短，保证这些指数落在三项条件的适用范围内，从而排除三个点同时出现。
+
+#### 依赖 (16)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**子定理 (2)**
+
+- [定理 4.1.3.2.3.1 · 驯型：与分歧指数无关的指数](4.1.3.2.3.1_tame-types/) — *为何驯顺型的指数不随分歧指数增长？* — 情形 A（水平素数，驯顺型）：应用于 M = L^∨(1)，其中 j 满射且只有单个窗口，得到 ℓ^{3κ+150(η+W+1)}·Z_f(M) ⊂ M^{⊥(F,K,U)}。随后通过长度计数将亏量界定为 [G_ℓ:j(Γ)]·2E_T·ρ ≤ [G_ℓ:j(Γ)]·ρ·loss_ℓ/x。
+- [定理 4.1.3.2.3.2 · 晶体亏量界](4.1.3.2.3.2_crystalline-defect-bound/) — *晶体余圈偏离杯积正交至多多远？* — 情形 B（晶体）：应用于每个成员的 Tate 对偶，取 Q = kt、h = h₂、G = b₂、b = b₁、μ = ⌊ρm/(kx)⌋ 以及 y = ρ·loss_ℓ/x。一旦验证其条件 (C1)–(C9)，即得到行的与秩成比例的份额，以及每个分圆格的 1/t 份额。
+
+**命题 (3)**
+
+- [命题 4.1.3.2.3.A20](../../../../../../../long_paper.md#a-normLength_defect_le) (**AI 测试中提供**) `Crystalline defect estimate` — 对潜在晶体 O-格 L，若 j 的像为开且 ℓᵏ·Z_f(L) ⊂ S，则 Z_f(L)/(Z_f(L) ∩ S) 的归一化长度 ≤ [G_ℓ : j(Γ)]·2k·rank_O L。
+- [命题 4.1.3.2.3.A22](../../../../../../../long_paper.md#a-not_thick_of_short_arc) (**AI 测试中提供**) `not_thick_of_short_arc` — b-位的间隔：若 g′g⁻¹(ξ) = ξ^{ℓ^n}，g′g₁⁻¹(ξ) = ξ^{ℓ^i}，0 < i < n ≤ 27s，且 σ_g、σ_{g′} 诱导 b-位，则 σ_{g₁} 不诱导 b-位。
+- [命题 4.1.3.2.3.A23](../../../../../../../long_paper.md#a-cm_sign_on_b_places) (**AI 测试中提供**) `b-place sign constancy` — 若 ℓ | N = N₁d 且 σ_g、σ_{g′}（g, g′ ∈ G_ℓ）诱导 b-位，则 ε(σ_g) = ε(σ_{g′})。
+
+**引理 (11)**
+
+本节用到 11 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 4.1.3.2.3.A1](../../../../../../../long_paper.md#a-Data-t_odd) · [引理 4.1.3.2.3.A2](../../../../../../../long_paper.md#a-IsCompletionGroup-complexEmbOf_eq_iff) · [引理 4.1.3.2.3.A3](../../../../../../../long_paper.md#a-IsCompletionGroup-index_eq_card_range) · [引理 4.1.3.2.3.A10](../../../../../../../long_paper.md#a-Parameters-N₁_mul_d_dvd_M_omega) · [引理 4.1.3.2.3.A11](../../../../../../../long_paper.md#a-Parameters-isPrimitiveRoot_zeta) · [引理 4.1.3.2.3.A12](../../../../../../../long_paper.md#a-Parameters-not_dvd_N₁_mul_d_of_modEq_one) · [引理 4.1.3.2.3.A15](../../../../../../../long_paper.md#a-coeffEmb_surjective) · [引理 4.1.3.2.3.A19](../../../../../../../long_paper.md#a-fixes_emb_of_fixes_rootsOfUnity) · [命题 4.1.3.2.3.A20](../../../../../../../long_paper.md#a-normLength_defect_le) (**AI 测试中提供**) · [引理 4.1.3.2.3.A21](../../../../../../../long_paper.md#a-place_class_ratio) · [命题 4.1.3.2.3.A23](../../../../../../../long_paper.md#a-cm_sign_on_b_places) (**AI 测试中提供**)
+
+[打开附录 A](../../../../../../../long_paper.md#app-5-1-3-2-3)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 - [support/](support) — original Lean declarations (definitions, library lemmas, bookkeeping) used only by this theorem and the theorems below it, placed here as their most specific common section; verbatim.
@@ -45,11 +104,11 @@ The two subsections are the two tools, one for each case. Proposition 5.1.3.2.3.
 
 Other declarations of the own layer: 1 (see [index.tsv](../../../../../../../index.tsv)).
 
-**Parent:** [Theorem 4.1.3.2: Ribet's element for twisted rows](../)
+**Parent:** [Theorem 4.1.3.2 · Ribet's element for twisted rows](../)
 
 **Theorems below it:**
 
-- [Theorem 4.1.3.2.3.1: Tame types: an exponent independent of the ramification index](4.1.3.2.3.1_tame-types/)
-- [Theorem 4.1.3.2.3.2: The crystalline defect bound](4.1.3.2.3.2_crystalline-defect-bound/)
+- [Theorem 4.1.3.2.3.1 · Tame types: an exponent independent of the ramification index](4.1.3.2.3.1_tame-types/)
+- [Theorem 4.1.3.2.3.2 · The crystalline defect bound](4.1.3.2.3.2_crystalline-defect-bound/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l`.

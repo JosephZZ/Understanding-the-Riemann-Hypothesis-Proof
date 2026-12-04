@@ -1,10 +1,10 @@
-<!-- Theorem 2.1.1.1 (§2.1.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../long_paper.md -->
+<!-- Theorem 2.1.1.1 (§2.1.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../long_paper.md -->
 
 <a id="u-U0-3-1-3-1"></a>
 
 ##### 2.1.1.1. Finite cuts with controlled cover multiplicities
 
-This section shows the following. At every stage k of the chain, the integrals of the unfolded functions can be organised as finite sums over cosets of the stage-k level. The weights in these sums (cover multiplicities) have no prime factors except those dividing the conductor norm n of the twist. Precisely, we construct a compact open subgroup A containing the image of the column level. For every twist we construct a finite set T of cosets (a cut) with three properties:
+This section shows the following. At every stage k of the chain with 0 ≤ k < m, where m is the number of lifts, the integrals of the unfolded functions can be organised as finite sums over cosets of the stage-k level. The weights in these sums (cover multiplicities) have no prime factors except those dividing the conductor norm n of the twist. Precisely, we construct a compact open subgroup A containing the image of the column level. For every twist we construct a finite set T of cosets (a cut) with three properties:
 - T is stable under the Bessel elements of A;
 - T consists of points integral away from n;
 - the cover multiplicity divides a power of n, both on T and at every point where a stage-k unfolded function is non-zero.
@@ -13,11 +13,11 @@ The proof has two parts.
 
 The first part is a group-theoretic statement ([Lemma 2.1.1.1a](#l-3-1-1-1a)). Let D be compact, and suppose the conjugates x𝒥x⁻¹ (x ∈ D) are n-power torsion modulo A. Choose one representative in each Bessel orbit meeting D, and saturate by B_k ∩ A. The result is a finite cut. Its cover multiplicity at x is an index [H : H∩A], where H = B_k ∩ x𝒥x⁻¹. This index divides the order of a finite group in which every element has order dividing a power of n. By Cauchy's theorem it therefore divides a power of n.
 
-The second part supplies D. At stage 0 we take D = K(g), and everything follows from the support of the Poincaré series. At stages k ≥ 1 lies the depth of the section. By the support theorem for unfolded functions ([Theorem 2.1.1.1.1](2.1.1.1.1_support-unfolded-functions/paper.md)), a point in the support has string valuations within k of their reference values at the places of Q ∪ Q̄, and equal to them at all other places. The string valuations determine the Bessel·K_f-orbit ([Proposition 2.1.1.1.A26](../../../../../../long_paper.md#a-Grading-IsAdaptedAt-exists_mem_besselFin)). Hence the support lies in B_k·Z·K_f, where Z is a finite set of centres supported on Q ∪ Q̄, indexed by a box of valuation vectors. At such a centre, the n-power-torsion condition comes from lifting the exponent in the congruence subgroups at the places of Q.
+The second part supplies D. At stage 0 we take D = K(g), and everything follows from the support of the Poincaré series. At stages 1 ≤ k < m lies the depth of the section. By the support theorem for unfolded functions ([Theorem 2.1.1.1.1](2.1.1.1.1_support-unfolded-functions/paper.md)), a point in the support has string valuations within k of their reference values at the places of Q ∪ Q̄, and equal to them at all other places. The string valuations determine the Bessel·K_f-orbit ([Proposition 2.1.1.1.A26](../../../../../../long_paper.md#a-Grading-IsAdaptedAt-exists_mem_besselFin)). Hence the support lies in B_k·Z·K_f, where Z is a finite set of centres supported on Q ∪ Q̄, indexed by a box of valuation vectors. At such a centre, the n-power-torsion condition comes from lifting the exponent in the congruence subgroups at the places of Q.
 
 **0. Setting and notation**
 
-Fix a stage k of the chain and put G = U(Y_k)(𝔸_f). For a finite place w of E we use the following notation:
+Fix a stage k of the chain with 0 ≤ k < m and put G = U(Y_k)(𝔸_f). For a finite place w of E we use the following notation:
 - G_w is the local group;
 - x_w is the w-component of x ∈ G;
 - 𝔭_w is the maximal ideal of O_w;
@@ -58,7 +58,7 @@ We say x lies near the lines with tolerance ℓ for Q if some adapted pair (b, �
 
 **Theorem 2.1.1.1.1 (support of the unfolded functions).** Let φ be a ramified column and y₀ ∈ K(g). If P_k(φ; ξ, y)(g, x) ≠ 0, then x lies near the lines of the grading of Y_k with tolerance k for Q, the reference ideles being taken with exponent e_k.
 
-**Theorem 2.1.1.1.** There is a level A ⊆ G with ι(K_k) ⊆ A such that for every twist ϑ there is a finite set T ⊆ G/𝒥 with the following properties.
+**Theorem 2.1.1.1.** For 0 ≤ k < m, there is a level A ⊆ G with ι(K_k) ⊆ A such that for every twist ϑ there is a finite set T ⊆ G/𝒥 with the following properties.
 (i) For every p ∈ B_k ∩ A and every t: t ∈ T ⟺ pt ∈ T.
 (ii) If x𝒥 ∈ T, then x ∈ G^{(n)}. If moreover k = 0, then x ∈ K(g).
 (iii) Let x ∈ G satisfy x𝒥 ∈ T, or P_k(φ; ξ, y)(g, x) ≠ 0 for some ramified column φ, some ξ, y with y₀ ∈ K(g), and some g ∈ G_∞. Then c_{A,T}(x𝒥) divides a power of n.
@@ -135,7 +135,7 @@ We check the hypotheses.
 
 [Lemma 2.1.1.1a](#l-3-1-1-1a) gives T. Properties (i) and (iii) of the theorem are (i) and (iii) of [Lemma 2.1.1.1a](#l-3-1-1-1a). Property (ii) follows from [Lemma 2.1.1.1a](#l-3-1-1-1a)(ii), since R = G^{(n)} ∩ K(g).
 
-**3. Stages k ≥ 1**
+**3. Stages 1 ≤ k < m**
 
 **3.1 The group A**
 
@@ -201,7 +201,7 @@ All hypotheses of [Lemma 2.1.1.1a](#l-3-1-1-1a) are satisfied. The resulting fin
 
 2. In Section 3.2 the choice of d_v for unattained vectors v is irrelevant. Every z_v is supported on Q ∪ Q̄ whatever d_v is, so Section 3.3 applies to all of D. The orbit argument of Section 3.4 only uses attained vectors.
 
-3. At stages k ≥ 1 one cannot use a congruence level at Q as A. The centres z_v have bounded but non-zero denominators at Q ∪ Q̄, and one only has x𝒥x⁻¹ ⊆ K_f after raising to an n-power. This is why A = K_f, and why the multiplicities are controlled only up to powers of n.
+3. At stages 1 ≤ k < m one cannot use a congruence level at Q as A. The centres z_v have bounded but non-zero denominators at Q ∪ Q̄, and one only has x𝒥x⁻¹ ⊆ K_f after raising to an n-power. This is why A = K_f, and why the multiplicities are controlled only up to powers of n.
 
 *Sub-results:* [Theorem 2.1.1.1.1](2.1.1.1.1_support-unfolded-functions/paper.md).
 

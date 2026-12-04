@@ -1,10 +1,10 @@
-<!-- Theorem 4.1.3.2.3.2.1.2 (§4.1.3.2.3.2.1.2): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../../../long_paper.md -->
+<!-- Theorem 4.1.3.2.3.2.1.2 (§4.1.3.2.3.2.1.2): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-1-3-2-2-2-2-1-2"></a>
 
 ###### 4.1.3.2.3.2.1.2. The safe move
 
-This section proves that two kernel elements w, y of paired sides become *safe* (their pairing, multiplied by ℓ^κ, lies in the small part 𝒮 = W(𝔪^♭)·(1⊗1)) after one of them is multiplied by the unit δ = zτ, provided the third side of the pairing has a point over ℓ^κ whose exponents, together with those of w and y, are positive. The idea is to use the third side as a bookkeeping device. The third pairing β of the third side with Y ⊗ L reduces modulo ℓ^m to the side pairing, weighted by the image of the third-side element in its trivial part. A point over ℓ^κ therefore turns ⟨w, y⟩ into ℓ^κ⟨w, y⟩. On the other hand, β is an equivariant pairing into O(1), and exponents add under equivariant pairings. The positivity hypothesis says precisely that the exponents add up to the standard exponents of O(1). These standard exponents are cleared by one factor τ, so τ·β(φ^l n, w⊗y) lies in A_inf⊗O(1). Finally, the factor z = [ϖ^♭] is a Teichmüller lift of a non-unit and sends A_inf⊗O(1) into W(𝔪^♭). The depth is all in the exponent calculus ([Proposition 4.1.3.2.3.2.1.2.A3](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-wittPairing_mem_withExponents)) and in the frame theorem behind [Lemma 4.1.3.2.3.2.1.2.A2](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-tau_pow_smul_mem_ainfLattice_of_chi). The argument here is the observation that the third side converts a safety statement into an exponent statement.
+This section proves that for two kernel elements w, y of paired sides at the letter i with exponents o, o′, both pairs (δw, y) and (w, δy) are *safe* (their pairings, multiplied by ℓ^κ, lie in the small part 𝒮 = W(𝔪^♭)·(1⊗1)), where δ = zτ is the unit of the Kummer chart, provided the third side of the pairing has a point over ℓ^κ·1 at the letter σ^{−l}i (l ≥ 0) with exponents o₂ nonincreasing on ℤ at every step, and o(a,u) + o′(a,u′) + [a ≥ l]·o₂(a − l, −u − u′ − 1) > 0 for every a ≥ 0 and all u ∈ U(σ^{−a}i) and u′ ∈ U′(σ^{−a}i) in the respective prescribed jump sets. The idea is to use the third side as a bookkeeping device. The third pairing β of the third side with Y ⊗ L reduces modulo ℓ^m to the side pairing, weighted by the image of the third-side element in its trivial part. A point over ℓ^κ therefore turns ⟨w, y⟩ into ℓ^κ⟨w, y⟩. On the other hand, β is an equivariant pairing into O(1), and exponents add under equivariant pairings. The positivity hypothesis and monotonicity show that the third pairing value satisfies the standard exponent bounds of O(1). These standard exponents are cleared by one factor τ, so τ·β(φ^l n, w⊗y) lies in A_inf⊗O(1). Finally, the factor z = [ϖ^♭] is a Teichmüller lift of a non-unit and sends A_inf⊗O(1) into W(𝔪^♭). The depth is all in the exponent calculus ([Proposition 4.1.3.2.3.2.1.2.A3](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-wittPairing_mem_withExponents)) and in the frame theorem behind [Lemma 4.1.3.2.3.2.1.2.A2](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-tau_pow_smul_mem_ainfLattice_of_chi). The argument here is the observation that the third side converts a safety statement into an exponent statement.
 
 **1. Recollections and conventions**
 
@@ -43,7 +43,7 @@ Write f₂ = τ_l^0(o₂), so f₂(a,u) = [a ≥ l]·o₂(a − l, u). By (4), u
 
 **3. Proof**
 
-**Step 1 (passing to the kernels).** By [Lemma 4.1.3.2.3.2.3.1.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_inclKer_eq_of_projTriv_eq_zero) (strictness), applied to w and to y, there are w′ ∈ M^Y_i(o) ⊂ W(C^♭)⊗Y and y′ ∈ M^L_i(o′) ⊂ W(C^♭)⊗L with w = ι(w′) and y = ι′(y′). Since pr_Y∘ι = id, we have pr_Y(δw) = δw′, pr_Y(w) = w′, and similarly for y. Because ⟨ , ⟩_P is W(C^♭)-bilinear,
+**Step 1 (passing to the kernels).** By [Proposition 4.1.3.2.3.2.3.1.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_inclKer_eq_of_projTriv_eq_zero) (strictness), applied to w and to y, there are w′ ∈ M^Y_i(o) ⊂ W(C^♭)⊗Y and y′ ∈ M^L_i(o′) ⊂ W(C^♭)⊗L with w = ι(w′) and y = ι′(y′). Since pr_Y∘ι = id, we have pr_Y(δw) = δw′, pr_Y(w) = w′, and similarly for y. Because ⟨ , ⟩_P is W(C^♭)-bilinear,
 
 ℓ^κ⟨pr_Y(δw), pr_L(y)⟩_P = ℓ^κ δ⟨w′, y′⟩_P = ℓ^κ⟨pr_Y(w), pr_L(δy)⟩_P.
 
@@ -51,7 +51,7 @@ So both assertions amount to the single claim
 
 (★) ℓ^κ zτ⟨w′, y′⟩_P ∈ 𝒮.
 
-**Step 2 (transporting the third point).** By [Lemma 4.1.3.2.3.2.3.A5](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver), N := φ^l n is a point of S₃ over ℓ^κ·1 at the letter i with exponents τ_l^0(o₂) = f₂ (and depth τ_l^1(o₃)). We use two of its properties:
+**Step 2 (transporting the third point).** By [Proposition 4.1.3.2.3.2.3.A5](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver), N := φ^l n is a point of S₃ over ℓ^κ·1 at the letter i with exponents τ_l^0(o₂) = f₂ (and depth τ_l^1(o₃)). We use two of its properties:
 
 (N1) π₃(N) = ℓ^κ·1_i, where 1_i = π_i(1⊗1) ∈ W(C^♭)⊗O is the constant at i of the class 1;
 (N2) N ∈ M̃₃,_i(f₂), the exponent lattice of the extension lattice T̃₃ with the jump sets U₃.
@@ -89,7 +89,7 @@ The element ϖ^♭ is not a unit of O_{C^♭}. Indeed, if ϖ^♭ had an inverse 
 **4. Remarks**
 
 1. The depth o₃ of the third point and its membership in the localized Breuil–Kisin module are not used. Only the image of the point in the trivial part and its exponent profile enter.
-2. Monotonicity (4) is used twice. In Step 3 it absorbs the slack between the actual jump v of the tensor lattice and the sum u + u′. In Step 4 it absorbs the slack between a jump u of the third side and −u′ − 1.
+2. Monotonicity (4) is used twice. In Step 3 it absorbs the slack between the index v in the tensor lattice’s jump set and the sum u + u′. In Step 4 it absorbs the slack between a jump u of the third side and −u′ − 1.
 3. Of the factor δ = zτ, the factor τ makes β(N, w′⊗y′) integral (Step 5) and the factor z makes it small (Step 6). Neither factor alone suffices.
 
 *Source: unit U0.5.1.3.2.2.2.2.1.2, final verified paper of run TR3.*

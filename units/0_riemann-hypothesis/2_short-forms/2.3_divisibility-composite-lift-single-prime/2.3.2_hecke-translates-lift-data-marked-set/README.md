@@ -1,40 +1,103 @@
-# 2.3.2 Hecke translates of lift data at a marked set
+# Theorem 2.3.2 · Hecke translates of lift data at a marked set
 
-*Theorem 2.3.2* · `U0.3.3.2.1`
+*How much can Hecke translation at Λ raise p-adic gauges?*
 
-**Question.** How much can Hecke translation at Λ raise p-adic gauges?
+`U0.3.3.2.1` · Journal tier: **technical**
 
-**Statement.** Translating the j-th theta datum by Hecke double cosets of depth at most 𝔯 at the primes of a marked set Λ multiplies gauges by at most p^{Σ_{l∈Λ} A_l + 𝔯·Σ_{σ∈ev(Λ)} lowColumns(j,σ) − J_p(j, ev(Λ))}: the jet divisibility J_p survives the translation, up to a cost of at most 𝔯 per column of height ≠ 1 and one unit per column of height one at the places above Λ.
+**Statement:** Translating the j-th lift datum Φ_{x,j} by Hecke double cosets of depth ≤ 𝔯 at the primes of a marked set Λ raises p-adic gauges by at most p^{Σ_{l∈Λ}A_l + 𝔯·Σ_{σ∈ev(Λ)}low_j(σ) − J_p(j,ev(Λ))}, so the jet divisibility J_p survives the translation at a cost of at most 𝔯 per column of height ≠ 1 and one per height-one column at the places above Λ.
 
-**Summary (core idea).** Each Hecke coset element is integral · diag(p on a set J_l of i_l ≤ 𝔯 coordinates) · integral, the integral factors do not change gauges, and the diagonal factor only rescales the jet variables, so the gauge bound reduces to a weighted bound for matrix (Schur) jets of theta products, which the divisibility of matrix jets at non-split primes gives with valuation J_p up to a charge on the boxes of the target filling. Charging, at places above Λ, the columns of height one whose entry lies off J_l, and, at places above the conjugates, every box whose entry lies in J, the charge exactly cancels the weights at the conjugate places, the determinant weights cancel between Λ and Λ̄ by the balance identity for marked sets, and at places above Λ what remains is one unit per column of height one (giving A_l) and, since a column has distinct entries, at most #J_l ≤ 𝔯 per other column.
+**Why it is needed:** This step limits how much is lost when the proof adjusts one link in the chain. At a served non-split prime, the parent applies scaled Hecke operators at a full mark and uses this estimate to control the loss of jet divisibility on an individual lift datum. The induction needs that control to carry the gauge bound along the lift chain.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Cartan decomposition isolates diagonal scaling by p on selected indices at marked primes, and [Proposition 2.3.2.A6](../../../../../long_paper.md#a-Parameters-mem_raises_of_jet_bound) absorbs the integral factors and reduces the gauge bound to weighted Schur jets. [Proposition 2.3.2.A7](../../../../../long_paper.md#a-Parameters-norm_jetSeries_le) reduces the estimate to theta products of scale |ι(π̄_G s₁)| ≤ 1, whose null-cone integrality from [Theorem 4.3.2.1.3.1 · Normal form of theta products at a nonsplit prime](../../../4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.1_some-jet-is-no-more-divisible/4.3.2.1.3_paired-derivatives-theta-product-nonsplit-prime/4.3.2.1.3.1_normal-form-theta-products-nonsplit-prime/) lets [Theorem 2.3.2.1 · Divisibility of Schur jets at a non-split prime](2.3.2.1_divisibility-schur-jets-non-split-prime/) bound jet valuations below by J_p minus the total charge on unselected entries in height-one columns above marked primes and selected entries at every height above their conjugates, covering the required couplings because they pair conjugate primes when Λ is nonempty and the charge condition is vacuous when Λ is empty. The charge cancels the conjugate box weights and [Proposition 2.3.3.A3](../../../../../long_paper.md#a-Data-IsMarked-sum_inducedPlace_sub_star_eq_zero) cancels the determinant weights, leaving one unit per height-one column above marked primes and at most the local Hecke depth per other column below full height because its entries are distinct.
 
-Theorem 3.3 (§3.3) proves that the composite lift B is divisible by p^β at each prime p. At a served non-split prime it does this by precomposing with the m-th power Y_Λ^m of scaled Hecke operators at a full mark Λ. When Y is moved onto the lift datum, Hecke translates of that datum appear, and the parent needs to know how large each translate is p-adically. Proposition 3.3.2 (§3.3.2) supplies this. It is the base case and the input bound for the induction in Step 1 of the parent. The difficulty is that the jet exponent J_p, which controls untranslated theta products, must stay available after translation. Translation rescales the Schur-jet variables by p at places above Λ and by p^{−1} at places above Λ̄, so a priori it could destroy that divisibility.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new ingredient is a charge γ on the boxes of target fillings, chosen to feed the Schur-jet divisibility theorem. Let J_l be the set of indices i_l ≤ 𝔯 at which the Cartan diagonal t_l has entry p. A box at place τ, of height h and entry b, gets charge 1 in two cases: when l(τ) ∈ Λ, h = 1 and b ∉ J_{l(τ)}; or when l̄(τ) ∈ Λ and b ∈ J_{l̄(τ)}. The charge does two jobs. It makes the coupling condition of Proposition 3.3.2.1 hold. It is also matched against the diagonal rescaling of the jet variables. The resulting bound says that a Hecke translate of depth ≤ 𝔯 at Λ raises gauges by at most p^{Σ A_l + 𝔯·Σ low_j(σ) − J_p(j, ev(Λ))}.
+> **The crux** · technique: **Matching the box charge to diagonal rescaling**
+>
+> The proof hinges on choosing a box charge that covers every required Frobenius coupling while keeping the loss of jet divisibility within the column budget. Leaving a pair uncovered blocks the jet estimate, and excess charge eats into divisibility box by box. Since the couplings pair conjugate primes, matching the charge to the diagonal rescaling means charging shrinking boxes and unscaled single-box columns above marked primes. Shrinkage exactly offsets the charge on shrinking boxes, and each single-box column above a marked prime pays once.
 
-By the Cartan decomposition, g_l = a_l·t_l·b_l with a_l and b_l integral and t_l diagonal. The integral factors leave gauges unchanged, so only t_l matters. Above Λ̄, the charge exactly cancels the p^{−1} shrinkage of boxes with entry in J, so translation costs nothing there. Above Λ, the charge on height-one boxes outside J, together with the growth by p on boxes inside J, costs one per height-one column and at most 𝔯 per other column. The determinant exponent is killed by the balance identity for marked sets. Two points need care. The first is place bookkeeping: because the weight embedding is ι∘τ∘(complex conjugation), the image of t at τ is governed by the conjugate prime l̄(τ). The second is the coupling condition. A nonempty marked set makes p served, so χ_K(p) = −1 and only odd e occur. For such e the coupling σ ↔ σ_{−p^e}σ swaps l(σ) and l̄(σ). The paper notes that the charge cannot be dropped: the coupling condition requires non-zero charge at one end of every coupling touching ev(Λ). The argument also rests on the normal form of theta products at non-split primes, Proposition 5.3.2.1.3.1.
+### Depends on (16)
 
-The single subsection, Proposition 3.3.2.1 (§3.3.2.1), provides the engine. It bounds each Schur jet of a theta product that is integral on the null cone of the Frobenius couplings. The bound is p raised to the total charge of the target filling minus J_p. Applied with the charge γ above, it yields the jet bound from which this section's estimate follows. The next sibling then carries Hecke operators through the chain itself.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+Also given to the AI: [Theorem 4.3.2.1.3.1 · Normal form of theta products at a nonsplit prime](../../../4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.1_some-jet-is-no-more-divisible/4.3.2.1.3_paired-derivatives-theta-product-nonsplit-prime/4.3.2.1.3.1_normal-form-theta-products-nonsplit-prime/)
+
+**Sub-theorems (1)**
+
+- [Theorem 2.3.2.1 · Divisibility of Schur jets at a non-split prime](2.3.2.1_divisibility-schur-jets-non-split-prime/) — *How small does null-cone integrality force each Schur jet of Θ?* — Theorem 2.3.2.1: bounds each Schur jet of a theta product that is integral on the null cone by p^{m(i′) − J_p}, where m(i′) is the total charge γ of the target filling.
+
+**Propositions (4)**
+
+- [Proposition 2.3.3.A3](../../../../../long_paper.md#a-Data-IsMarked-sum_inducedPlace_sub_star_eq_zero) (**given to the AI**) `marked-set balance identity` — For a marked set Λ at p and G vanishing off Λ, Σ_τ [l(τ)∈Λ]·G(w_e(τ), l(τ)) = Σ_τ [l̄(τ)∈Λ]·G(w_e(τ), l̄(τ)) over infinite places τ.
+- [Proposition 2.3.2.A6](../../../../../long_paper.md#a-Parameters-mem_raises_of_jet_bound) (**given to the AI**) `Weighted jet gauge criterion` — If the weighted Schur jets of standard data are bounded by B, then ω(1, x·d·y)Ψ raises k-gauges from 1 to 1 by at most max(B, 0).
+- [Proposition 4.3.2.1.A19](../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one) (**given to the AI**) `Period factor unit criterion` — If p ∤ N₁, then |ι(s₁)|_p = 1 for every ring homomorphism ι from ℂ to ℂ_p.
+- [Proposition 2.3.2.A7](../../../../../long_paper.md#a-Parameters-norm_jetSeries_le) (**given to the AI**) `Tight-frame jet reduction` — If |ι L(Θ)| ≤ r for every Θ whose ι-image is a theta product of scale |ι(c·s₁)| for δ, then |ι L(T_{c·s}F)| ≤ r for standard F.
+
+**Lemmas (11)**
+
+11 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 2.2.A3](../../../../../long_paper.md#a-Data-isLiftWeight_kappa) · [Lemma 2.3.2.A1](../../../../../long_paper.md#a-Data-IsGoodDatum-translateDatum_mem_standardData) · [Lemma 2.3.2.A2](../../../../../long_paper.md#a-Data-IsMarked-not_dvd_gProd_mul_N) · [Lemma 2.3.2.A3](../../../../../long_paper.md#a-Data-IsMarked-star_notMem) · [Lemma 2.3.2.A4](../../../../../long_paper.md#a-Data-norm_star_piG_le_one) · [Proposition 2.3.2.A6](../../../../../long_paper.md#a-Parameters-mem_raises_of_jet_bound) (**given to the AI**) · [Proposition 2.3.2.A7](../../../../../long_paper.md#a-Parameters-norm_jetSeries_le) (**given to the AI**) · [Proposition 2.3.3.A3](../../../../../long_paper.md#a-Data-IsMarked-sum_inducedPlace_sub_star_eq_zero) (**given to the AI**) · [Lemma 2.3.4.A10](../../../../../long_paper.md#a-Data-IsMarked-valuation_p) · [Lemma 4.3.2.1.A13](../../../../../long_paper.md#a-Parameters-chiK_eq_one_of_dvd) · [Proposition 4.3.2.1.A19](../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one) (**given to the AI**)
+
+[Open Appendix A](../../../../../long_paper.md#app-3-3-2)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.3.3.2.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-2.3.2)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../long_paper.md#u-U0-3-3-2-1))
+- Lean: `Data.IsGoodDatum.mem_raises` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** Λ 处 Hecke 平移至多使 p 进规范增大多少？
+#### 定理 2.3.2 · 标记集处提升数据的 Hecke 平移
 
-定理 3.3（§3.3）证明了复合提升 B 在每个素数 p 处都能被 p^β 整除。在受服务的（served）非分裂素数处，其做法是先复合上完全标记 Λ 处缩放 Hecke 算子的 m 次幂 Y_Λ^m。当把 Y 移到提升数据上时，会出现该数据的 Hecke 平移，而上级定理需要知道每个平移在 p 进意义下有多大。命题 3.3.2（§3.3.2）提供了这一信息。它是上级定理第 1 步中归纳法的基础情形和输入界。困难在于：控制未平移 theta 乘积的喷指数 J_p 在平移之后必须仍然可用。平移会在 Λ 上方的位处把 Schur 喷变量缩放 p 倍，在 Λ̄ 上方的位处缩放 p^{−1} 倍，因此先验地看，它可能破坏这一整除性。
+*Λ 处 Hecke 平移至多使 p 进规范增大多少？*
 
-新的要素是目标填充的格子上的一个荷 γ，其选取是为了给 Schur 喷整除性定理提供输入。设 J_l 为 Cartan 对角元 t_l 的分量等于 p 的那些指标 i_l ≤ 𝔯 构成的集合。位于位 τ、高度为 h、填入值为 b 的格子在以下两种情形下得到荷 1：当 l(τ) ∈ Λ、h = 1 且 b ∉ J_{l(τ)} 时；或当 l̄(τ) ∈ Λ 且 b ∈ J_{l̄(τ)} 时。这个荷承担两项任务。它使命题 3.3.2.1 的耦合条件成立。它还与喷变量的对角缩放相抵配。由此得到的界表明：Λ 处深度 ≤ 𝔯 的 Hecke 平移至多使规度增大 p^{Σ A_l + 𝔯·Σ low_j(σ) − J_p(j, ev(Λ))}。
+期刊分档：**技术性**
 
-由 Cartan 分解，g_l = a_l·t_l·b_l，其中 a_l 与 b_l 是整的，t_l 是对角的。整因子不改变规度，因此只有 t_l 起作用。在 Λ̄ 上方，荷恰好抵消填入值属于 J 的格子所受的 p^{−1} 收缩，因此平移在那里不付出任何代价。在 Λ 上方，J 之外的高度为一的格子上的荷，连同 J 之内的格子按 p 的增长，对每个高度为一的列代价为一，对其他每列代价至多为 𝔯。行列式指数被标记集的平衡恒等式消去。有两点需要小心。第一是位的记账：由于权嵌入是 ι∘τ∘（复共轭），t 在 τ 处的像由共轭素数 l̄(τ) 决定。第二是耦合条件。非空标记集使 p 成为受服务的素数，因此 χ_K(p) = −1，且只出现奇数 e。对这样的 e，耦合 σ ↔ σ_{−p^e}σ 交换 l(σ) 与 l̄(σ)。论文指出荷不能省去：耦合条件要求每个触及 ev(Λ) 的耦合在其某一端具有非零荷。论证还依赖于非分裂素数处 theta 乘积的标准形，即命题 5.3.2.1.3.1。
+**陈述：**用标记集 Λ 中素数处深度 ≤ 𝔯 的 Hecke 双陪集平移第 j 个提升数据 Φ_{x,j}，至多使 p 进规度增大 p^{Σ_{l∈Λ}A_l + 𝔯·Σ_{σ∈ev(Λ)}low_j(σ) − J_p(j,ev(Λ))}，因此喷整除性 J_p 在平移后得以保留，代价是在 Λ 上方的位处，每个高度 ≠ 1 的列至多为 𝔯，每个高度为一的列为一。
 
-唯一的小节，命题 3.3.2.1（§3.3.2.1），提供了核心引擎。它对在 Frobenius 耦合零锥上为整的 theta 乘积的每个 Schur 喷给出界。该界为 p 的幂，指数是目标填充的总荷减去 J_p。将其应用于上述荷 γ，便得到喷界，本节的估计由此推出。下一个同级小节则将 Hecke 算子沿链本身传递。
+**为什么需要：**这一步把调整链条中一环所带来的损失控制在一定范围内。对于可用标记的非分裂素数，父节点在完整标记处施加缩放后的 Hecke 算子，并用这里的估计控制单步提升数据损失多少喷射整除性。沿提升链传递量规上界的归纳需要这一估计。
+
+**怎么证** (*AI 测试所用的总结原文*)：Cartan 分解分离出在标记素位处对选定指标按 p 进行的对角缩放，而 [Parameters.mem_raises_of_jet_bound] 吸收整因子，将规范界归结为加权 Schur 射流。[Parameters.norm_jetSeries_le] 将估计归结为尺度满足 |ι(π̄_G s₁)| ≤ 1 的 theta 乘积。由 [Parameters.thetaProducts_normal_form] 得到的这些乘积在零锥上的整性，使 [norm_schurJet_le] 能将射流赋值从下方界定为 J_p 减去下列条目的总荷量：标记素位之上高度为一的列中的未选条目，以及其共轭素位之上各个高度的选定条目。这就涵盖了所需的耦合，因为 Λ 非空时这些耦合将共轭素位配对，而 Λ 为空时荷量条件自动成立。荷量抵消共轭方格的权重，[Data.IsMarked.sum_inducedPlace_sub_star_eq_zero] 抵消行列式权重，因此标记素位之上每个高度为一的列剩下一个单位，其余未达满高的列则因条目互异而每列至多剩下局部 Hecke 深度那么多单位。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**使格子的荷与对角缩放相匹配**
+>
+> 证明的关键是选好方格的荷，既让每一组需要考虑的弗罗贝尼乌斯耦合至少有一端带荷，又把喷射整除性的损失控制在逐列限额内。漏掉一组耦合，喷射估计就无法使用，而多赋的荷会逐格削弱整除性。由于耦合两端位于共轭素点上方，可以让荷与对角缩放相配，给缩小的方格和标记素点上方未缩放的单格列赋荷。缩小恰好抵消这些方格的荷，而标记素点上方的单格列各只付出一次代价。
+
+#### 依赖 (16)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+AI 测试中还提供了：[定理 4.3.2.1.3.1 · 非分裂素数处 theta 乘积的标准形](../../../4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.1_some-jet-is-no-more-divisible/4.3.2.1.3_paired-derivatives-theta-product-nonsplit-prime/4.3.2.1.3.1_normal-form-theta-products-nonsplit-prime/)
+
+**子定理 (1)**
+
+- [定理 2.3.2.1 · 非分裂素数处 Schur 喷射的整除性](2.3.2.1_divisibility-schur-jets-non-split-prime/) — *零锥整性迫使 Θ 的每个 Schur 射流小到何种程度？* — 定理 2.3.2.1：对在零锥上为整的 theta 乘积的每个 Schur 喷给出界 p^{m(i′) − J_p}，其中 m(i′) 是目标填充的总荷 γ。取 ρ = ρ_p、ω = (χ_K(p)−1)/2 及 S = S_B 应用该定理，即得喷界 (∗∗)。
+
+**命题 (4)**
+
+- [命题 2.3.3.A3](../../../../../long_paper.md#a-Data-IsMarked-sum_inducedPlace_sub_star_eq_zero) (**AI 测试中提供**) `marked-set balance identity` — 对 p 处的标记集 Λ 及在 Λ 外为零的 G，对无穷位 τ 求和有 Σ_τ [l(τ)∈Λ]·G(w_e(τ), l(τ)) = Σ_τ [l̄(τ)∈Λ]·G(w_e(τ), l̄(τ))。
+- [命题 2.3.2.A6](../../../../../long_paper.md#a-Parameters-mem_raises_of_jet_bound) (**AI 测试中提供**) `Weighted jet gauge criterion` — 若标准数据的加权 Schur 喷射以 B 为上界，则 ω(1, x·d·y)Ψ 将 k-量规从 1 提升到 1 的幅度至多为 max(B, 0)。
+- [命题 4.3.2.1.A19](../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one) (**AI 测试中提供**) `Period factor unit criterion` — 若 p ∤ N₁，则对每个从 ℂ 到 ℂ_p 的环同态 ι，都有 |ι(s₁)|_p = 1。
+- [命题 2.3.2.A7](../../../../../long_paper.md#a-Parameters-norm_jetSeries_le) (**AI 测试中提供**) `Tight-frame jet reduction` — 若对每个 ι-像为 δ 对应的尺度 |ι(c·s₁)| 的 theta 乘积的 Θ，均有 |ι L(Θ)| ≤ r，则对标准数据 F 有 |ι L(T_{c·s}F)| ≤ r。
+
+**引理 (11)**
+
+本节用到 11 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 2.2.A3](../../../../../long_paper.md#a-Data-isLiftWeight_kappa) · [引理 2.3.2.A1](../../../../../long_paper.md#a-Data-IsGoodDatum-translateDatum_mem_standardData) · [引理 2.3.2.A2](../../../../../long_paper.md#a-Data-IsMarked-not_dvd_gProd_mul_N) · [引理 2.3.2.A3](../../../../../long_paper.md#a-Data-IsMarked-star_notMem) · [引理 2.3.2.A4](../../../../../long_paper.md#a-Data-norm_star_piG_le_one) · [命题 2.3.2.A6](../../../../../long_paper.md#a-Parameters-mem_raises_of_jet_bound) (**AI 测试中提供**) · [命题 2.3.2.A7](../../../../../long_paper.md#a-Parameters-norm_jetSeries_le) (**AI 测试中提供**) · [命题 2.3.3.A3](../../../../../long_paper.md#a-Data-IsMarked-sum_inducedPlace_sub_star_eq_zero) (**AI 测试中提供**) · [引理 2.3.4.A10](../../../../../long_paper.md#a-Data-IsMarked-valuation_p) · [引理 4.3.2.1.A13](../../../../../long_paper.md#a-Parameters-chiK_eq_one_of_dvd) · [命题 4.3.2.1.A19](../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one) (**AI 测试中提供**)
+
+[打开附录 A](../../../../../long_paper.md#app-3-3-2)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,10 +105,10 @@ The single subsection, Proposition 3.3.2.1 (§3.3.2.1), provides the engine. It 
 
 - `Data.IsGoodDatum.mem_raises` — [units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.2_hecke-translates-lift-data-marked-set/Proof.lean:364](Proof.lean#L364)
 
-**Parent:** [Theorem 2.3: Divisibility of the composite lift at a single prime](../)
+**Parent:** [Theorem 2.3 · Divisibility of the composite lift at a single prime](../)
 
 **Theorems below it:**
 
-- [Theorem 2.3.2.1: Divisibility of Schur jets at a non-split prime](2.3.2.1_divisibility-schur-jets-non-split-prime/)
+- [Theorem 2.3.2.1 · Divisibility of Schur jets at a non-split prime](2.3.2.1_divisibility-schur-jets-non-split-prime/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.2_hecke-translates-lift-data-marked-set`.

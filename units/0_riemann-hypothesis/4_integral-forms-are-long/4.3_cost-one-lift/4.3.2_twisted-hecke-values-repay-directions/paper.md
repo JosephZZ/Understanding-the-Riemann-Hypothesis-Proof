@@ -1,4 +1,4 @@
-<!-- Theorem 4.3.2 (§4.3.2): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../long_paper.md -->
+<!-- Theorem 4.3.2 (§4.3.2): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../long_paper.md -->
 
 <a id="u-U0-5-3-2"></a>
 
@@ -13,13 +13,13 @@ Fix admissible data and a regular family θ = (θ_ι) of m-fold twists. For each
 - The remaining k/2 points 7m/2 < n ≤ z₀ of the main line are ramified as well. They also have rank one, and for them we use the much stronger bound of [Claim 4.3.2a](#l-5-3-2a): 1/ρ_p(θ_ι^j) has height at most 6B₀ − U.
 Squaring doubles the total 5m·x^999 + (k/2)(6B₀ − U), which gives the theorem.
 
-*Where the depth lies: [Claim 4.3.2a](#l-5-3-2a).* For a rank-one pair p, the ratio ρ_p(ϑ) is the ratio A_p(ϑ)/A_p(1) of the normalised squared norms of the lift Ξ_p(ϑ) of the trivial character from U(1) (Rallis inner product formula). The numerator ‖Ξ_p(1)‖² is small by Theorem S. The denominator ‖Ξ_p(ϑ)‖² must be shown to be ℓ-adically large for all ℓ simultaneously, and this proceeds in four steps.
+*Where the depth lies: [Claim 4.3.2a](#l-5-3-2a).* For a rank-one pair p, the ratio ρ_p(ϑ) is the ratio A_p(ϑ)/A_p(1) of the normalised squared norms of the lift Ξ_p(ϑ) of the trivial character from U(1) (Rallis inner product formula). The numerator ‖Ξ_p(1)‖² is small by [Claim 4.3.2c](#l-5-3-2c) (part 3.6). The denominator ‖Ξ_p(ϑ)‖² must be shown to be ℓ-adically large for all ℓ simultaneously, and this proceeds in four steps.
 1. Pair Ξ_p(ϑ) with an integral test form Ξ. The denominator bound γ_ℓ from regularity controls the orthogonal projection onto ℂΞ_p(ϑ), so a large pairing ⟨Ξ, Ξ_p(ϑ)⟩ forces ‖Ξ_p(ϑ)‖² to be large.
 2. The test form comes from a block decomposition of rank 2z = (2z − 20) + 4 + 4 + 12 ([Theorem 4.3.2.2](4.3.2.2_block-test-forms/paper.md)). The pairing unfolds into a class sum over U(1) of the product of three algebraic parts of auxiliary flat pairs and a rank-12 theta jet.
 3. The class sum carries a character ψ. By character orthogonality, some ψ gives a class average at least as large as the jet itself. That ψ must then be split as the product of the untwisted splitting characters of two auxiliary flat pairs. To keep the archimedean size of their algebraic parts under control uniformly in ℓ, we fix one algebraic number V with V^{|G|} = ∏_χ (…) and use a multiplicative pigeonhole principle.
 4. [Theorem 4.3.2.1](4.3.2.1_some-jet-is-no-more-divisible/paper.md) shows that some jet is no more divisible than ℓ^{F(ℓ)}. Summed over ℓ, these losses give exactly the prime sum, which is the gain −U.
 
-The results proved elsewhere and used here are Theorem S (the untwisted rank-one lift is short), [Theorem 4.3.2.1](4.3.2.1_some-jet-is-no-more-divisible/paper.md) (some jet is no more divisible than predicted) and [Theorem 4.3.2.2](4.3.2.2_block-test-forms/paper.md) (block test forms). [Lemma 4.3.2.A1](../../../../../long_paper.md#a-HeightLe-mono), [Lemma 4.3.2.A2](../../../../../long_paper.md#a-HeightLe-mul), [Lemma 4.3.2.A3](../../../../../long_paper.md#a-HeightLe-prod), [Lemma 4.3.2.A4](../../../../../long_paper.md#a-HeightLe-pow), [Lemma 4.3.2.A5](../../../../../long_paper.md#a-Data-IsFitFamily-heightLe_of_eq_zpow_mul), [Lemma 4.3.2.A6](../../../../../long_paper.md#a-Data-Pair-ratio_ne_zero_and_real), [Lemma 4.3.2.A7](../../../../../long_paper.md#a-Data-Pair-ratio_eq_intAlgPart_div), [Lemma 4.3.2.A8](../../../../../long_paper.md#a-Data-Pair-intAlgPart_ne_zero), [Lemma 4.3.2.A9](../../../../../long_paper.md#a-Data-Pair-trivialLift_ne_zero), [Lemma 4.3.2.A10](../../../../../long_paper.md#a-Data-Pair-lValueProd_eq), [Lemma 4.2.1.A7](../../../../../long_paper.md#a-Data-chi_hasWeight), [Lemma 4.2.1.A13](../../../../../long_paper.md#a-Data-omega_eq_one_of_not_isChosen), [Lemma 4.2.A12](../../../../../long_paper.md#a-Data-omega_zpow_ne_one), [Theorem 4.3.2.A11](../../../../../long_paper.md#a-AutChar-finite_tameChars), [Theorem 2.3.4.A16](../../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel), [Lemma 4.3.2.A12](../../../../../long_paper.md#a-Data-classAut_eq_bot_of_le_chosenLevel), [Lemma 4.3.2.A13](../../../../../long_paper.md#a-exists_twisted_classSum_ge), [Lemma 4.3.2.A14](../../../../../long_paper.md#a-Data-exists_factorisation_le), [Lemma 4.3.2.A15](../../../../../long_paper.md#a-Data-exists_isFlat), [Lemma 4.3.2.A16](../../../../../long_paper.md#a-Data-nominalWeight_le_w_sub), [Lemma 4.3.2.A17](../../../../../long_paper.md#a-Data-w_le_nominalWeight_add), [Lemma 4.3.2.A18](../../../../../long_paper.md#a-Data-primeSum_eq_sum_localAsk), [Lemma 4.3.2.A19](../../../../../long_paper.md#a-Data-Pair-norm_conj_intAlgPart_le), [Lemma 4.3.2.A20](../../../../../long_paper.md#a-LValueData-theta_eq_inner_kernelForm), [Lemma 4.3.2.A21](../../../../../long_paper.md#a-LValueData-inner_trivialLift) and [Lemma 4.3.2.A22](../../../../../long_paper.md#a-DenominatorLe-rank_one_bound) are in the appendix.
+The results proved elsewhere and used here are [Theorem 4.3.2.1](4.3.2.1_some-jet-is-no-more-divisible/paper.md) (some jet is no more divisible than predicted) and [Theorem 4.3.2.2](4.3.2.2_block-test-forms/paper.md) (block test forms). [Claim 4.3.2c](#l-5-3-2c) (the untwisted rank-one lift is short) is stated and proved in part 3.6 of this section. [Lemma 4.3.2.A1](../../../../../long_paper.md#a-HeightLe-mono), [Lemma 4.3.2.A2](../../../../../long_paper.md#a-HeightLe-mul), [Lemma 4.3.2.A3](../../../../../long_paper.md#a-HeightLe-prod), [Lemma 4.3.2.A4](../../../../../long_paper.md#a-HeightLe-pow), [Lemma 4.3.2.A5](../../../../../long_paper.md#a-Data-IsFitFamily-heightLe_of_eq_zpow_mul), [Lemma 4.3.2.A6](../../../../../long_paper.md#a-Data-Pair-ratio_ne_zero_and_real), [Proposition 4.3.2.A7](../../../../../long_paper.md#a-Data-Pair-ratio_eq_intAlgPart_div), [Lemma 4.3.2.A8](../../../../../long_paper.md#a-Data-Pair-intAlgPart_ne_zero), [Lemma 4.3.2.A9](../../../../../long_paper.md#a-Data-Pair-trivialLift_ne_zero), [Lemma 4.3.2.A10](../../../../../long_paper.md#a-Data-Pair-lValueProd_eq), [Lemma 4.2.1.A7](../../../../../long_paper.md#a-Data-chi_hasWeight), [Lemma 4.2.1.A13](../../../../../long_paper.md#a-Data-omega_eq_one_of_not_isChosen), [Lemma 4.2.A12](../../../../../long_paper.md#a-Data-omega_zpow_ne_one), [Theorem 4.3.2.A11](../../../../../long_paper.md#a-AutChar-finite_tameChars), [Theorem 2.3.4.A16](../../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel), [Lemma 4.3.2.A12](../../../../../long_paper.md#a-Data-classAut_eq_bot_of_le_chosenLevel), [Lemma 4.3.2.A13](../../../../../long_paper.md#a-exists_twisted_classSum_ge), [Proposition 4.3.2.A14](../../../../../long_paper.md#a-Data-exists_factorisation_le), [Lemma 4.3.2.A15](../../../../../long_paper.md#a-Data-exists_isFlat), [Lemma 4.3.2.A16](../../../../../long_paper.md#a-Data-nominalWeight_le_w_sub), [Lemma 4.3.2.A17](../../../../../long_paper.md#a-Data-w_le_nominalWeight_add), [Lemma 4.3.2.A18](../../../../../long_paper.md#a-Data-primeSum_eq_sum_localAsk), [Proposition 4.3.2.A19](../../../../../long_paper.md#a-Data-Pair-norm_conj_intAlgPart_le), [Lemma 4.3.2.A20](../../../../../long_paper.md#a-LValueData-theta_eq_inner_kernelForm), [Lemma 4.3.2.A21](../../../../../long_paper.md#a-LValueData-inner_trivialLift) and [Proposition 4.3.2.A22](../../../../../long_paper.md#a-DenominatorLe-rank_one_bound) are in the appendix.
 
 **Theorem 4.3.2.** Let θ be a regular family of twists and 1 ≤ j ≤ m. Then the family ι ↦ Γ_j(1)/Γ_j(θ_ι^j) has height at most 10m·x^999 + k(6B₀ − U).
 <a id="l-5-3-2a"></a>
@@ -144,9 +144,9 @@ All algebraic parts A_{q_χ}(1), A_{r_χ}(1), A_{q₂}(1) are non-zero ([Lemma 4
 V^{|G|} = ∏_{χ∈G} A_{r_χ}(1)·(A_{q_χ}(1)·η·A_{q₂}(1)).   (3.2)
 In particular V ≠ 0.
 
-*Archimedean size.* Let σ ∈ Aut ℂ. [Lemma 4.3.2.A14](../../../../../long_paper.md#a-Data-exists_factorisation_le), applied to σ, to (3.2) with a(χ) = A_{r_χ}(1) and b(χ) = A_{q_χ}(1)·η·A_{q₂}(1), and to the element ψ = 1, gives φ, χ ∈ G with
+*Archimedean size.* Let σ ∈ Aut ℂ. [Proposition 4.3.2.A14](../../../../../long_paper.md#a-Data-exists_factorisation_le), applied to σ, to (3.2) with a(χ) = A_{r_χ}(1) and b(χ) = A_{q_χ}(1)·η·A_{q₂}(1), and to the element ψ = 1, gives φ, χ ∈ G with
 |σV| ≤ |σA_{r_φ}(1)|·|σA_{q_χ}(1)|·|ση|·|σA_{q₂}(1)|.
-By [Lemma 4.3.2.A19](../../../../../long_paper.md#a-Data-Pair-norm_conj_intAlgPart_le) (all three pairs are flat) and [Theorem 4.3.2.1](4.3.2.1_some-jet-is-no-more-divisible/paper.md), the right-hand side is at most exp(3x^34 + f·m·b/k). Since a ≥ x·b, m ≤ 2√x, k ≤ r ≤ 3x⁵ and log b ≥ 10¹² log x, this is at most e^{B₀}. Hence
+By [Proposition 4.3.2.A19](../../../../../long_paper.md#a-Data-Pair-norm_conj_intAlgPart_le) (all three pairs are flat) and [Theorem 4.3.2.1](4.3.2.1_some-jet-is-no-more-divisible/paper.md), the right-hand side is at most exp(3x^34 + f·m·b/k). Since a ≥ x·b, m ≤ 2√x, k ≤ r ≤ 3x⁵ and log b ≥ 10¹² log x, this is at most e^{B₀}. Hence
 |σV| ≤ e^{B₀} for all σ ∈ Aut ℂ.   (3.3)
 
 **3.4. The key local inequality.**
@@ -164,7 +164,7 @@ the value of the rank-12 theta kernel with splitting characters 1, β, datum δ_
 |ι s(1)| ≤ |ι((1/N)·Σ_u ψ(u z₁)·s(u z₁))|,   (3.4)
 the sum running over the classes u of U(1) at the chosen level.
 
-(iii) *Splitting ψ.* [Lemma 4.3.2.A14](../../../../../long_paper.md#a-Data-exists_factorisation_le), applied to ι, (3.2) and this ψ, gives ψ₃, ψ₁ ∈ G with ψ₃ψ₁ = ψ and
+(iii) *Splitting ψ.* [Proposition 4.3.2.A14](../../../../../long_paper.md#a-Data-exists_factorisation_le), applied to ι, (3.2) and this ψ, gives ψ₃, ψ₁ ∈ G with ψ₃ψ₁ = ψ and
 |ιV| ≤ |ι(A_{r_{ψ₃}}(1)·A_{q_{ψ₁}}(1)·η·A_{q₂}(1))|.   (3.5)
 
 (iv) *The test form.* Apply [Theorem 4.3.2.2](4.3.2.2_block-test-forms/paper.md) to the following data:
@@ -187,7 +187,7 @@ The pairing is linear in its second slot, so by (3.6) and (v),
 N²·⟨Ξ, Ξ_p(ϑ)⟩ = N²κ₀^{2z}(π̄·per)^{D_p}·Σ_u ⟨Ξ, 𝒦_ϑ(u z₁)⟩
 = κ₀^{12}(π̄·per)^{D_p}·(∏_τ m_τ!/α!)·A_q(1)A_{q₃}(1)A_{q₂}(ϑ)·(1/N)·Σ_u ψ(u z₁)s(u z₁).
 
-(vii) *Dividing by ρ_{q₂}(ϑ) and comparing.* By [Lemma 4.3.2.A7](../../../../../long_paper.md#a-Data-Pair-ratio_eq_intAlgPart_div), ρ_{q₂}(ϑ) = A_{q₂}(ϑ)/A_{q₂}(1), so dividing by ρ_{q₂}(ϑ) replaces A_{q₂}(ϑ) by A_{q₂}(1). At (g; 1, 1) = (1; 1, 1) the theta kernel does not depend on the splitting characters: s(1) is the value at the origin of the derivative x^α of the rank-12 theta function of δ_{x₀}⊗vac. By definition of the jet series at scale π̄·per,
+(vii) *Dividing by ρ_{q₂}(ϑ) and comparing.* By [Proposition 4.3.2.A7](../../../../../long_paper.md#a-Data-Pair-ratio_eq_intAlgPart_div), ρ_{q₂}(ϑ) = A_{q₂}(ϑ)/A_{q₂}(1), so dividing by ρ_{q₂}(ϑ) replaces A_{q₂}(ϑ) by A_{q₂}(1). At (g; 1, 1) = (1; 1, 1) the theta kernel does not depend on the splitting characters: s(1) is the value at the origin of the derivative x^α of the rank-12 theta function of δ_{x₀}⊗vac. By definition of the jet series at scale π̄·per,
 c_α = (π̄·per)^{|α|}·s(1)/α!.
 The total degree |α| = Σ_τ Σ_i α(τ, i) is the sum over the places τ of the prescribed local degrees m_τ, so it equals D_p. Therefore the power of the jet scale in (vi) is exactly the one in c_α, and
 κ₀^{12}(π̄·per)^{D_p}·(∏_τ m_τ!/α!)·s(1) = κ₀^{12}·∏_τ m_τ!·c_α.
@@ -200,7 +200,7 @@ Combining (vi), (3.4), (3.5) and (3.1):
 
 We build the bound for 1/ρ_p(θ_ι^j) as a product of three families. Fix ι over ℓ and put ϑ = θ_ι^j.
 
-(1) By Theorem S, the constant family ‖Ξ_p(1)‖² has height at most B₀ − Σ_τ st(w₀(τ)).
+(1) By [Claim 4.3.2c](#l-5-3-2c) (part 3.6), the constant family ‖Ξ_p(1)‖² has height at most B₀ − Σ_τ st(w₀(τ)).
 
 (2) Since q₂ is ramified (3.2), regularity (c) and [Lemma 4.3.2.A4](../../../../../long_paper.md#a-HeightLe-pow) show that ι ↦ ρ_{q₂}(ϑ)^{−2} has height at most 2x^999.
 
@@ -213,7 +213,7 @@ with γ from regularity (b) for this j. These satisfy the three conditions of 1.
 |ι(V V̄)|·ℓ^{−2F(ℓ)} ≤ |ι(N⁴⟨Ξ, Ξ_p(ϑ)⟩⟨Ξ_p(ϑ), Ξ′⟩/ρ_{q₂}(ϑ)²)|.
 Now use the projection onto the line. Ξ_p(ϑ) ≠ 0 ([Lemma 4.3.2.A9](../../../../../long_paper.md#a-Data-Pair-trivialLift_ne_zero)), and it is a non-zero multiple of X_p(ϑ), so ℂΞ_p(ϑ) = ℂX_p(ϑ). The orthogonal projection onto this line is pr(y) = (⟨Ξ_p(ϑ), y⟩/‖Ξ_p(ϑ)‖²)·Ξ_p(ϑ), where ‖Ξ_p(ϑ)‖² is the real squared norm viewed as a complex number. Hence
 N⁴⟨Ξ, Ξ_p(ϑ)⟩⟨Ξ_p(ϑ), Ξ′⟩ = N⟨Ξ, pr Ξ′⟩·N³‖Ξ_p(ϑ)‖².
-By regularity (b) the line ℂX_p(ϑ) has ι-adic denominator at most γ_ℓ, and Ξ, Ξ′ are integral test forms at ℓ. [Lemma 4.3.2.A22](../../../../../long_paper.md#a-DenominatorLe-rank_one_bound) therefore gives |ι(N⟨Ξ, pr Ξ′⟩)| ≤ e^{γ_ℓ}. Since ρ_{q₂}(ϑ) ≠ 0, we conclude
+By regularity (b) the line ℂX_p(ϑ) has ι-adic denominator at most γ_ℓ, and Ξ, Ξ′ are integral test forms at ℓ. [Proposition 4.3.2.A22](../../../../../long_paper.md#a-DenominatorLe-rank_one_bound) therefore gives |ι(N⟨Ξ, pr Ξ′⟩)| ≤ e^{γ_ℓ}. Since ρ_{q₂}(ϑ) ≠ 0, we conclude
 |ι(V V̄ · y″_ι)| ≤ e^{γ_ℓ}·ℓ^{2F(ℓ)} = e^{e_ℓ}.
 - *Sum condition.* Let M ≥ ⌈x₁⌉. Then Σ_{ℓ<M} γ_ℓ ≤ B₀. By [Lemma 4.3.2.A18](../../../../../long_paper.md#a-Data-primeSum_eq_sum_localAsk) with y = w(σ) ≤ a, exchanging the sums over ℓ and σ gives Σ_{ℓ<M} 2F(ℓ) log ℓ = Σ_σ Ask(w(σ), σ). Hence
 α + Σ_{ℓ<M} e_ℓ ≤ 3B₀ + Σ_σ Ask(w(σ), σ).
@@ -223,17 +223,66 @@ This proves the claim.
 (B₀ − Σ_τ st(w₀(τ))) + 2x^999 + 3B₀ + Σ_σ Ask(w(σ), σ) ≤ 6B₀ − U,
 using x^999 ≤ B₀ (a size comparison for admissible data).
 
-Finally compare with 1/ρ_p(ϑ). By [Lemma 4.3.2.A7](../../../../../long_paper.md#a-Data-Pair-ratio_eq_intAlgPart_div) and the definition of A_p (with Nm(∅) = 1, and M_k, den_p cancelling),
+Finally compare with 1/ρ_p(ϑ). By [Proposition 4.3.2.A7](../../../../../long_paper.md#a-Data-Pair-ratio_eq_intAlgPart_div) and the definition of A_p (with Nm(∅) = 1, and M_k, den_p cancelling),
 1/ρ_p(ϑ) = A_p(1)/A_p(ϑ) = Nm(Q(ϑ))^{2z−1}·‖Ξ_p(1)‖²/‖Ξ_p(ϑ)‖².
 Since Nm(Q(ϑ)) and N are positive integers, |ι Nm(Q(ϑ))|^{2z−1} ≤ 1 ≤ |ιN|^{−3}. Hence
 |ι(1/ρ_p(ϑ))| ≤ |ι(‖Ξ_p(1)‖²/(N³‖Ξ_p(ϑ)‖²))|,
 and [Lemma 4.3.2.A1](../../../../../long_paper.md#a-HeightLe-mono) gives the height bound 6B₀ − U for ι ↦ 1/ρ_p(θ_ι^j). ∎
 
+**3.6. Proof of [Claim 4.3.2c](#l-5-3-2c).**
+<a id="l-5-3-2c"></a>
+**Claim 4.3.2c (the untwisted rank-one lift is short).** Let 1 ≤ j ≤ m and let p = (ν, z) be a pair of rank one for j, of weight −c. Then the constant family ι ↦ ‖Ξ_p(1)‖² has height at most B₀ − Σ_τ st(w₀(τ)). The lift Ξ_p(1) uses jets taken at scale π̄·per and includes the vacuum factor κ₀^{2z}, as in 1.4. Here w₀ is the weight of lift index 0, that is, w₀(τ) = b_τ + h₂, and the sum runs over the f infinite places τ of E.
+
+*Inputs.* Besides Lemmas [4.3.2.A8](../../../../../long_paper.md#a-Data-Pair-intAlgPart_ne_zero), [4.3.2.A9](../../../../../long_paper.md#a-Data-Pair-trivialLift_ne_zero) and [4.3.2.A15](../../../../../long_paper.md#a-Data-exists_isFlat) we use the following.
+- (S1) *Integrality of the untwisted algebraic part* ([Proposition 4.3.2.A33](../../../../../long_paper.md#a-Data-Pair-isIntegralMeasure_intAlgPart) with [Lemma 4.1.2.A11](../../../../../long_paper.md#a-Data-TameChar-IsIntegralMeasure-norm_apply_one_le)). For a pair q attached to the definite space of rank 2z, |ι(A_q(1))| ≤ 1 for every prime ℓ and every ι over ℓ.
+- (S2) *Conjugates of the norm of the untwisted lift* ([Proposition 4.3.2.A23](../../../../../long_paper.md#a-Data-Pair-log_norm_map_norm_sq_trivialLift)). Fix an even rank 2z ≥ 4 and an automorphism σ′ of ℂ fixing K. There is a real constant c₀, depending only on σ′ and the rank, such that for every pair p′ = (ν′, z) attached to the space of rank 2z, of weight −c′,
+  log|σ′(‖Ξ_{p′}(1)‖²)| = c₀ + ρ + Σ_τ st(c′(τ) − z)
+  for some real ρ with ρ ≥ −4f, and ρ ≤ 4f if p′ is flat.
+- (S3) *Ω ≤ g₀g₁, and st is non-decreasing* ([Lemma 2.2.A4](../../../../../long_paper.md#a-Data-jetSize_le_add)).
+- (S4) *The chosen places* ([Lemma 4.3.1.A6](../../../../../long_paper.md#a-Data-prod_q_chosenPlace)). ∏_w Nw = g^f, the product over the chosen places w, where g = g₀g₁.
+
+*Proof.* Write g = g₀g₁.
+
+**Step 0 (ranks and jet degrees).** Since p has rank one for j, m < z ≤ r. Hence 4 ≤ 2z ≤ 2r ≤ t, because m ≥ 2 and t = 5r. Moreover c(τ) − z ≥ w₀(τ) at every τ. Indeed, c(τ) ≥ w_j(τ) + r − t and z ≤ r give c(τ) − z ≥ w_j(τ) − t = w₀(τ) + j·h − t. This is at least w₀(τ), because j ≥ 1 and h = 2r⁸ ≥ 5r = t. In particular each c(τ) − z is a non-negative integer.
+
+**Step 1 (an auxiliary flat pair).** Apply [Lemma 4.3.2.A15](../../../../../long_paper.md#a-Data-exists_isFlat) to the rank 2z and the trivial character. It gives a flat pair q = (ν_q, z) attached to the space of rank 2z, of parallel weight −z. So D_q = 0, den_q = g^{4fz}, and, since the trivial twist has empty modulus,
+  A := A_q(1) = M_k·g^{8fz}·‖Ξ_q(1)‖².
+
+**Step 2 (the multiplier).** A ≠ 0 by [Lemma 4.3.2.A8](../../../../../long_paper.md#a-Data-Pair-intAlgPart_ne_zero), and ‖Ξ_p(1)‖² ≠ 0 by [Lemma 4.3.2.A9](../../../../../long_paper.md#a-Data-Pair-trivialLift_ne_zero). Put
+  H := A/‖Ξ_p(1)‖² ≠ 0,
+so that H·‖Ξ_p(1)‖² = A.
+
+**Step 3 (finite places).** By (S1), |ι(H·‖Ξ_p(1)‖²)| = |ι(A)| ≤ 1 = e⁰ for every ι over every prime ℓ. Take e_ℓ = 0 for all ℓ.
+
+**Step 4 (archimedean places).** Let σ ∈ Aut ℂ. Then σ maps K to itself and restricts to the identity or to complex conjugation c on K. Put σ′ = σ in the first case and σ′ = c∘σ in the second. Then σ′ fixes K and |σ′(w)| = |σ(w)| for all w ∈ ℂ ([Lemma 4.3.2.1.A15](../../../../../long_paper.md#a-Parameters-exists_algEquiv_norm_eq)). Apply (S2) to σ′ and the rank 2z, once for q and once for p:
+- For q, c_q(τ) − z = 0 and st(0) = 0. Since q is flat, log|σ′(‖Ξ_q(1)‖²)| ≤ c₀ + 4f.
+- For p, log|σ′(‖Ξ_p(1)‖²)| ≥ c₀ − 4f + Σ_τ st(c(τ) − z).
+The integers M_k and g are fixed by σ′. Hence
+  log|σ(H)| = log M_k + 8fz·log g + log|σ′(‖Ξ_q(1)‖²)| − log|σ′(‖Ξ_p(1)‖²)| ≤ log M_k + 8fz·log g + 8f − Σ_τ st(c(τ) − z).
+The constant c₀ cancels. This is why q was chosen of the same rank as p.
+
+**Step 5 (monotonicity of the jet size).** For integers 0 ≤ l ≤ n,
+  st(n) − st(l) = Σ_{l<i≤n} (log i − log(Ω/g)) ≥ 0,
+since log i ≥ 0 and Ω/g ≤ 1 by (S3) (this is the monotonicity of [Lemma 2.2.A4](../../../../../long_paper.md#a-Data-jetSize_le_add)). By Step 0, st(c(τ) − z) ≥ st(w₀(τ)) for every τ. Therefore |σ(H)| ≤ e^α for every σ ∈ Aut ℂ, where
+  α := log M_k + f·(8z·log g + 8) − Σ_τ st(w₀(τ))
+does not depend on σ.
+
+**Step 6 (budget).** With e_ℓ = 0 the sum condition of 1.5 reads α ≤ B₀ − Σ_τ st(w₀(τ)), that is,
+  log M_k + f·(8z·log g + 8) ≤ B₀.   (3.7)
+We check (3.7) by a size comparison.
+- *Left side.* |GL_n(𝔽_q)| ≤ q^{n²}, so by (S4) log M_k ≤ (rt)²·f·log g = 25r⁴·f·log g. With z ≤ r, log g ≥ 1 and r ≥ 2, the left side of (3.7) is at most 34r⁴·f·log g. Now g₀, g₁ ≤ b^{11}, so log g ≤ 22 log b, and r ≤ 3x⁵. Hence the left side is at most 34·81·22·f·x^{20}·log b < 7·10⁴·f·x^{20}·log b.
+- *Right side.* B₀ = f·a·(log b)³/(m·k) with a ≥ x·b, m ≤ 2√x and k ≤ r ≤ 3x⁵. So B₀ ≥ f·b·(log b)³/(6x^{4.5}).
+- *Comparison.* (3.7) therefore follows from 4.2·10⁵·x^{24.5} ≤ b·(log b)². This holds because log b ≥ 10^{12}·log x, so b ≥ x^{10^{12}}.
+
+So H, α and e_ℓ = 0 witness the height bound B₀ − Σ_τ st(w₀(τ)) for the constant family ‖Ξ_p(1)‖². ∎
+
+*Lean:* `Data.heightLe_norm_trivialLift_sq` (units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/Proof.lean). Lean carries out the size comparison of Step 6 by its logarithmic size calculus (`Data.le_of_hasLogBound`). The explicit constants above are a direct check of the same inequality.
+
 **4. Remarks.**
 
-(a) The normalising factors M_k and den_p in A_p cancel in every ratio A_p(ϑ)/A_p(1). They enter only the archimedean estimate of [Lemma 4.3.2.A19](../../../../../long_paper.md#a-Data-Pair-norm_conj_intAlgPart_le). There M_k ≤ ∏_w Nw^{(rt)²} over the chosen places is part of the size count.
+(a) The normalising factors M_k and den_p in A_p cancel in every ratio A_p(ϑ)/A_p(1). They enter only the archimedean estimate of [Proposition 4.3.2.A19](../../../../../long_paper.md#a-Data-Pair-norm_conj_intAlgPart_le). There M_k ≤ ∏_w Nw^{(rt)²} over the chosen places is part of the size count.
 
-(b) The single number V is what makes the argument uniform in ℓ. The character ψ produced in [Lemma 4.3.2b](#l-5-3-2b) depends on ℓ and ι, but every factorisation ψ = ψ₃ψ₁ supplied by [Lemma 4.3.2.A14](../../../../../long_paper.md#a-Data-exists_factorisation_le) is dominated by V, whose archimedean size (3.3) is fixed once and for all.
+(b) The single number V is what makes the argument uniform in ℓ. The character ψ produced in [Lemma 4.3.2b](#l-5-3-2b) depends on ℓ and ι, but every factorisation ψ = ψ₃ψ₁ supplied by [Proposition 4.3.2.A14](../../../../../long_paper.md#a-Data-exists_factorisation_le) is dominated by V, whose archimedean size (3.3) is fixed once and for all.
 
 (c) Only the points 7m/2 < n ≤ z₀ of the main line use [Claim 4.3.2a](#l-5-3-2a). All other points use the much weaker regularity bound x^999. The total cost 10m·x^999 is negligible against B₀.
 

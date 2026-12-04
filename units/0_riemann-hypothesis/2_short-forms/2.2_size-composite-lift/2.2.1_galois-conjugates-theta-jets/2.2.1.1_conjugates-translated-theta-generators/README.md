@@ -1,40 +1,85 @@
-# 2.2.1.1 Conjugates of translated theta generators
+# Theorem 2.2.1.1 · Conjugates of translated theta generators
 
-*Theorem 2.2.1.1* · `U0.3.2.1.1.1`
+*How to build a generator whose σ-conjugate jets are again theta jets?*
 
-**Question.** How to build a generator whose σ-conjugate jets are again theta jets?
+`U0.3.2.1.1.1` · Journal tier: **key idea**
 
-**Statement.** Conjugates of translated generators: there is a datum F generating the finite part under finite Heisenberg translations such that, for every automorphism σ of ℂ fixing K, σ applied to the Taylor series at the standard scale of each translate ϱ(αx)F is the Taylor series, at a period t with |t|² = 1/Ω and with the infinite places permuted by σ, of the translate ϱ(αb_σx)F′ of a second datum F′ of the finite part; moreover a fixed nonzero multiple of the vacuum has p-adically integral values at finite points, with all conjugates at most exp(C·N₁²) per coordinate.
+**Statement:** Using the tight frame of N-th roots of unity and the theta function of the CM curve C₀ = ℂ/Ω₀𝒪_K, one builds a generator F of the finite part whose translates have σ-conjugate Taylor series equal to Taylor series of translates of a second datum F′ at a period t with |t|² = 1/Ω, and a nonzero multiple c·vac of the vacuum whose values are p-adically integral with all conjugates bounded by exp(CN²)^r.
 
-**Summary (core idea).** Build F so that, at global points γ, the Taylor series of the translate ϱ(αγ)F is a product, along a tight frame of roots of unity, of one-variable Taylor series of CM theta functions of a fixed lattice Λ translated to torsion points; Shimura's reciprocity law sends σ of each factor to the corresponding factor for the conjugate lattice σΛ at the torsion point moved by the idele β_σ, with the variable rescaled by a period Ω_σ, and these reassemble into the Taylor series of ϱ(αβ_σγ)F′ for the analogous datum F′ built from σΛ, at a period t with |t|² = 1/Ω by the Chowla–Selberg formula, after which density of global points and local constancy give all x. The vacuum expansion attached to F writes a nonzero multiple of the vacuum as a finite combination of translates of F, so vacuum values at finite points are sums of values of F, which are p-adically integral and, at every conjugate, products of theta values of the finitely many conjugate lattices, hence uniformly bounded.
+**Why it is needed:** This step lets the proof carry the same calculation over to every case it needs to check. The parent defines L by matching conjugated Taylor series at the new period on a spanning family of translates, using the fact that a Taylor series determines the finite datum. Without that match the parent could not construct L, and without the conjugate bounds for the scaled vacuum on the standard line it could not control the scalar in the vacuum formula.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Apply [Theorem 2.2.1.1.1 · Tight frames give integral theta data](2.2.1.1.1_tight-frames-give-integral-theta-data/) with each N-th root repeated N times, normalized weight-one sections, and marked point and denominator pairs (Ω₀,N) and (e_σΩ_σ,Ne_σ), so zero shift gives θ(F)=1. [Theorem 2.2.1.1.A2](../../../../../../long_paper.md#a-CMLattice-complex_multiplication_theta) matches the torsion jet factors using a common global approximation to the reciprocity idele and inverse place renaming at t=σ(s₁)A/Ω_σ, whose squared modulus is 1/Ω by [Theorem 2.2.1.1.A1](../../../../../../long_paper.md#a-CMLattice-chowla_selberg) and [Lemma 2.2.1.1.A13](../../../../../../long_paper.md#a-Parameters-norm_gal_vacuumRoot), and local constancy and density extend the match adelically. Testing the vacuum expansion with θ and then a translated vacuum pairing expresses a nonzero vacuum multiple in integral translates with unit character coefficients, giving spanning and p-adic integrality, while compactness uniformly bounds the N²n theta factors in each conjugated jet constant on the finitely many lattices indexed by conjugates of the p-adically integral, hence algebraic, a₁, yielding exp(CN²)^n with at most N^{4fn} summands and f≤N.
 
-Theorem 3.2.1 (§3.2.1) builds, for each automorphism σ of ℂ fixing K, a σ-semilinear operator L on theta data. It does so by matching σ-conjugated jets of translates of one generator F with jets of translates of a second datum F′. Since jets determine data, L is then well defined. This section, Theorem 3.2.1.1 (§3.2.1.1), supplies these ingredients. It gives a generator F whose translates span the finite part 𝒲_f, the conjugate datum F′, a multiplier b_σ and a period t with |t|² = 1/Ω satisfying the jet relation. It also gives a nonzero multiple c·vac of the vacuum whose values are p-adically integral, with all conjugates bounded by exp(CN²)^r. That bound feeds the parent's uniform estimate on translated integral vacua.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is the theta generator F. It is built from the frame of N-th roots of unity ζ^j, 0 ≤ j < N, each taken N times, together with the weight-one theta function θ_{C₀} of the CM curve C₀ = ℂ/Ω₀𝒪_K. For every global vector γ ∈ Eⁿ, the Taylor series of the translate ϱ(γ♭)F factors as a product of N²r one-variable Taylor series. Each factor is a twisted translate of θ_{C₀} at a point Ω₀tₖⱼ, where tₖⱼ = −Tr_{E/K}(γₖζ̄^j)/N lies in K. Thus theta values of a rank-r hermitian space become products of values of a single CM theta function at K-rational multiples of its period.
+> **The crux** · technique: **Factorwise Shimura reciprocity**
+>
+> For each conjugation, one adelic multiplier must match every translated Taylor series at a period of prescribed absolute value. Shimura’s approximation depends on the finite set of shifts, so the factor identities alone leave the multiplier tied to the chosen translate. Factorwise Shimura reciprocity uses one approximation for all factors of each product, and local constancy makes that approximation act exactly like the fixed idele. The Chowla–Selberg normalization cancels the effect of the conjugate lattice’s area on the period’s absolute value.
 
-The point of this factorisation is that a direct treatment would face multivariable, higher-rank objects. For one-variable CM theta functions, by contrast, Shimura's reciprocity law (Theorem 3.2.1.1.A2) states exactly how σ acts. It turns each factor into the corresponding factor for C₀^σ. Building F′ the same way from C₀^σ then gives a factor-by-factor match. The subtle point is that the law involves elements a_σ(S) ∈ K that depend on a finite set S; only their cluster point β_σ is canonical. The proof first reduces to global vectors by local constancy and strong approximation, then picks S containing all tₖⱼ with a_σ(S) close to β_σ. The period is normalised as s₁A/Ω₀, where s₁ is the vacuum root divided by the Chowla–Selberg unit. This normalisation makes |t_σ|² = 1/Ω for every σ. Finally, the vacuum expansion writes c·vac as a combination of translates of F with unimodular coefficients. Integrality and the bound therefore pass from the finitely many conjugates of θ_{C₀}, which are finite in number because a₁(C₀) is algebraic.
+### Depends on (10)
 
-The single subsection, Theorem 3.2.1.1.1 (§3.2.1.1.1), provides the machine behind both F and F′. From a tight frame and a CM lattice of suitably normalised area, it produces a datum of the finite part whose global translates factor into translated CM monomials. That datum is p-adically integral at every finite adelic point and admits a vacuum expansion. Applied once to C₀ and once to C₀^σ, it yields F and F′, to which we now turn.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Sub-theorems (1)**
+
+- [Theorem 2.2.1.1.1 · Tight frames give integral theta data](2.2.1.1.1_tight-frames-give-integral-theta-data/) — *How to build an integral theta datum from a tight frame?* — This is the tight-frame theorem (Theorem 2.2.1.1.1).
+
+**Lemmas (9)**
+
+9 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 2.2.1.1.A11](../../../../../../long_paper.md#a-Parameters-coe_trace_eq_sum) · [Lemma 2.2.1.1.A12](../../../../../../long_paper.md#a-Parameters-isTightFrame_zeta_pow) · [Lemma 2.2.1.1.A13](../../../../../../long_paper.md#a-Parameters-norm_gal_vacuumRoot) · [Lemma 2.2.1.1.A14](../../../../../../long_paper.md#a-Parameters-placePerm_spec) · [Lemma 2.2.1.1.A15](../../../../../../long_paper.md#a-Parameters-star_ζ) · [Lemma 4.2.3.A7](../../../../../../long_paper.md#a-Parameters-card_infinitePlace_E) · [Lemma 4.3.2.1.A17](../../../../../../long_paper.md#a-Parameters-latticeModule_cmCurve) · [Lemma 4.3.2.1.A20](../../../../../../long_paper.md#a-Parameters-norm_map_psi₀) · [Lemma 4.3.2.1.A22](../../../../../../long_paper.md#a-Parameters-omega₀_mem_cmCurve_lattice)
+
+[Open Appendix A](../../../../../../long_paper.md#app-3-2-1-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.3.2.1.1.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-2.2.1.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../long_paper.md#u-U0-3-2-1-1-1))
+- Lean: `Parameters.exists_isJetConjugate_generator` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 如何构造σ共轭后 jet 仍为 theta jet 的生成元？
+#### 定理 2.2.1.1 · 平移 theta 生成元的共轭
 
-定理 3.2.1（§3.2.1）对 ℂ 的每个固定 K 的自同构 σ，在 theta 数据上构造一个 σ-半线性算子 L。其做法是将一个生成元 F 的各平移的 σ-共轭 jet 与第二个数据 F′ 的各平移的 jet 相匹配。由于 jet 决定数据，L 因而是良定义的。本节，即定理 3.2.1.1（§3.2.1.1），提供这些要素。它给出一个生成元 F，其各平移张成有限部分 𝒲_f；给出共轭数据 F′、乘子 b_σ 以及满足 |t|² = 1/Ω 的周期 t，使 jet 关系成立。它还给出真空的一个非零倍数 c·vac，其取值是 p-进整的，且其所有共轭都以 exp(CN²)^r 为界。这一界被用于上一级定理中关于平移整真空的一致估计。
+*如何构造σ共轭后 jet 仍为 theta jet 的生成元？*
 
-新对象是 theta 生成元 F。它由 N 次单位根 ζ^j（0 ≤ j < N，每个取 N 次）构成的框架，以及 CM 曲线 C₀ = ℂ/Ω₀𝒪_K 的权一 theta 函数 θ_{C₀} 构造而成。对每个整体向量 γ ∈ Eⁿ，平移 ϱ(γ♭)F 的 Taylor 级数分解为 N²r 个单变量 Taylor 级数的乘积。每个因子是 θ_{C₀} 在点 Ω₀tₖⱼ 处的扭平移，其中 tₖⱼ = −Tr_{E/K}(γₖζ̄^j)/N 属于 K。于是，秩 r 埃尔米特空间的 theta 值化为单个 CM theta 函数在其周期的 K-有理倍数处取值的乘积。
+期刊分档：**关键**
 
-这一分解的意义在于：若直接处理，将面对多变量、高秩的对象。而对于单变量 CM theta 函数，Shimura 互反律（定理 3.2.1.1.A2）确切地给出了 σ 的作用方式。它把每个因子变为 C₀^σ 对应的因子。以同样方式由 C₀^σ 构造 F′，便得到逐个因子的匹配。微妙之处在于：该互反律涉及依赖于有限集 S 的元素 a_σ(S) ∈ K；只有它们的聚点 β_σ 是典范的。证明首先借助局部常值性和强逼近化归到整体向量，然后选取包含所有 tₖⱼ 的 S，使 a_σ(S) 接近 β_σ。周期被规范化为 s₁A/Ω₀，其中 s₁ 是真空根除以 Chowla–Selberg 单位。这一规范化使得对每个 σ 都有 |t_σ|² = 1/Ω。最后，真空展开将 c·vac 写成 F 的各平移以单模系数构成的组合。因此，整性与界可以从 θ_{C₀} 的有限多个共轭传递过来；这些共轭之所以只有有限多个，是因为 a₁(C₀) 是代数的。
+**陈述：**利用 N 次单位根构成的紧框架以及 CM 曲线 C₀ = ℂ/Ω₀𝒪_K 的 theta 函数，构造有限部分的一个生成元 F，使其各平移的 σ-共轭 Taylor 级数等于第二个数据 F′ 的各平移在满足 |t|² = 1/Ω 的周期 t 处的 Taylor 级数；并构造真空的一个非零倍数 c·vac，其取值是 p-进整的，且所有共轭均以 exp(CN²)^r 为界。
 
-唯一的子节，即定理 3.2.1.1.1（§3.2.1.1.1），提供了同时构造 F 和 F′ 的机制。由一个紧框架和一个面积经适当规范化的 CM 格，它产生有限部分中的一个数据，其整体平移分解为平移 CM 单项式的乘积。该数据在每个有限 adele 点处是 p-进整的，并且具有真空展开。将其分别应用于 C₀ 和 C₀^σ，即得到 F 和 F′，下面我们转向这一部分。
+**为什么需要：**这一步让证明能把同一套计算用于需要检验的各种情形。父节点在一族张成有限部分的平移项上匹配新周期下的共轭泰勒级数，并利用泰勒级数唯一确定有限数据这一事实构造 L。缺少这种匹配，父节点就无法构造 L，缺少标准直线上缩放后真空值的共轭上界，也就无法控制真空公式中的标量。
+
+**怎么证** (*AI 测试所用的总结原文*)：应用 [Parameters.exists_finitePart_of_isTightFrame]，将每个 N 次单位根重复 N 次，使用归一化的权一截面，并取标记点与分母的配对 (Ω₀,N) 和 (e_σΩ_σ,Ne_σ)，从而零平移给出 θ(F)=1。[CMLattice.complex_multiplication_theta] 利用互反 idèle 的共同全局近似，并在 t=σ(s₁)A/Ω_σ 处对各位作逆向重标记，使挠点处的射流因子相匹配。由 [CMLattice.chowla_selberg] 和 [Parameters.norm_gal_vacuumRoot]，t 的模平方为 1/Ω，而局部常值性和稠密性将这一匹配推广到 adèle 上。先用 θ 检验真空展开，再用平移后的真空配对检验，从而将真空向量的一个非零倍数写成整平移所得向量的线性组合，系数由特征取值给出且均为单位元，由此得到张成性和 p-进整性。同时，在由 a₁ 的各个共轭所标记的有限多个格上，紧性为每个共轭射流常数中的 N²n 个 theta 因子给出一致上界，其中 a₁ 是 p-进整的，因而是代数的。由此得到 exp(CN²)^n，求和项至多有 N^{4fn} 个，且 f≤N。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**逐因子应用 Shimura 互反律**
+>
+> 对每个共轭作用，必须用同一个有限伊代尔作乘子，在绝对值预先指定的周期下匹配所有平移后的泰勒级数。志村互反律给出的近似取决于平移参数的有限集合，单凭各因子的等式，乘子的选择仍取决于所考察的平移。逐因子应用志村互反律时，对每个乘积的所有因子选用同一个近似，再利用局部常值性，使这个近似与固定的有限伊代尔作用完全一致。Chowla–Selberg 归一化则消去了共轭格的面积对周期绝对值的影响。
+
+#### 依赖 (10)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**子定理 (1)**
+
+- [定理 2.2.1.1.1 · 紧框架给出整 theta 数据](2.2.1.1.1_tight-frames-give-integral-theta-data/) — *如何由紧框架构造整的 theta 数据？* — 这是紧框架定理（定理 2.2.1.1.1）。它给出 F（对应 C₀，ω = Ω₀，δ = N）和 F′_σ（对应 C₀^σ，ω = e_σΩ_σ，δ = Ne_σ），以及整体平移处 theta 值与 Taylor 级数的乘积公式、F̃(αx) 的 p-进整性，和用于通过 F 的各平移表示 c·vac 的真空展开（VE）。
+
+**引理 (9)**
+
+本节用到 9 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 2.2.1.1.A11](../../../../../../long_paper.md#a-Parameters-coe_trace_eq_sum) · [引理 2.2.1.1.A12](../../../../../../long_paper.md#a-Parameters-isTightFrame_zeta_pow) · [引理 2.2.1.1.A13](../../../../../../long_paper.md#a-Parameters-norm_gal_vacuumRoot) · [引理 2.2.1.1.A14](../../../../../../long_paper.md#a-Parameters-placePerm_spec) · [引理 2.2.1.1.A15](../../../../../../long_paper.md#a-Parameters-star_ζ) · [引理 4.2.3.A7](../../../../../../long_paper.md#a-Parameters-card_infinitePlace_E) · [引理 4.3.2.1.A17](../../../../../../long_paper.md#a-Parameters-latticeModule_cmCurve) · [引理 4.3.2.1.A20](../../../../../../long_paper.md#a-Parameters-norm_map_psi₀) · [引理 4.3.2.1.A22](../../../../../../long_paper.md#a-Parameters-omega₀_mem_cmCurve_lattice)
+
+[打开附录 A](../../../../../../long_paper.md#app-3-2-1-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,10 +87,10 @@ The single subsection, Theorem 3.2.1.1.1 (§3.2.1.1.1), provides the machine beh
 
 - `Parameters.exists_isJetConjugate_generator` — [units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift/2.2.1_galois-conjugates-theta-jets/2.2.1.1_conjugates-translated-theta-generators/Proof.lean:187](Proof.lean#L187)
 
-**Parent:** [Theorem 2.2.1: Galois conjugates of theta jets](../)
+**Parent:** [Theorem 2.2.1 · Galois conjugates of theta jets](../)
 
 **Theorems below it:**
 
-- [Theorem 2.2.1.1.1: Tight frames give integral theta data](2.2.1.1.1_tight-frames-give-integral-theta-data/)
+- [Theorem 2.2.1.1.1 · Tight frames give integral theta data](2.2.1.1.1_tight-frames-give-integral-theta-data/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift/2.2.1_galois-conjugates-theta-jets/2.2.1.1_conjugates-translated-theta-generators`.

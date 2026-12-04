@@ -1,40 +1,89 @@
-# 4.2.3 Trace transfer for good forms
+# Theorem 4.2.3 · Trace transfer for good forms
 
-*Theorem 4.2.3* · `U0.5.2.3`
+*Why are Hecke traces on good forms independent of the signs?*
 
-**Question.** Why are Hecke traces on good forms independent of the signs?
+`U0.5.2.3` · Journal tier: **technical**
 
-**Statement.** Trace transfer for good forms: on two hermitian spaces with rigid labels, every Hecke operator away from the chosen places has the same trace on the good forms.
+**Statement:** For two hermitian spaces of rank r over the CM field E that satisfy the gap condition at infinity and have rigid labels, every Hecke operator away from the chosen places has the same trace on the good forms of principal level K(g), whatever the signs at the infinite places.
 
-**Summary (core idea).** Write the trace of a Hecke operator on the good forms as a trace on all forms of principal level against the good idempotent and, one Hecke eigen-part at a time, subtract the idempotents of label families in which every primitive label is replaced by a cubic twist occurring in that eigen-part on neither space (possible since rigid labels leave at most two of the three twists to avoid): this does not change the trace, and because a cuspidal character of GL_r over a finite field agrees with its cubic twists on elements with reducible characteristic polynomial, the new test function at the chosen places is supported on elements with irreducible characteristic polynomial at some chosen place. For such test functions, with a discrete-series cusp kernel of large gap at infinity, the simple trace formula has only elliptic terms and gives the same trace on all unitary groups that differ only at the real places.
+**Why it is needed:** This step moves each calculation from the chain to the corresponding single step. The parent uses it to match the traces of all powers of the same Hecke operator on the target forms and on the good forms of the auxiliary group, then uses Newton’s identities to match the determinants. Without the trace comparison, the parent could not identify the chain factor with the corresponding single-lift determinant.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Use common Hecke projectors to split the principal-level trace against the good idempotent by eigensystem, then subtract the tensor idempotents obtained by replacing primitive labels with cubic twists absent on both eigenparts, leaving both traces unchanged. Under rigidity, [Proposition 4.2.3.A9](../../../../../long_paper.md#a-exists_labelIdem_eq_off_irreducible) supplies those twists with matching local coefficients on reducible characteristic polynomials, so the subtraction leaves support only on tuples with irreducible characteristic polynomial at some chosen place. Irreducible reduction makes every element of each contributing principal-level coset elliptic at that place, and [Theorem 4.2.3.A8](../../../../../long_paper.md#a-Space-exists_trace_eq) equates the coset traces across the two signatures.
 
-Theorem 5.2 (§5.2) computes the determinant of a chain of theta lifts. It identifies the j-th factor with a single-lift determinant λ_j by showing that the Hecke operator p_{j−1} has the same determinant on the good forms of W_j and on the target forms of Y₀. Equal traces of all Hecke operators, powers of p_{j−1} included, give this. With p = 1 they give equal dimensions, and through Newton's identities they give equal characteristic polynomials. Theorem 5.2.3 (§5.2.3) supplies exactly this trace equality. Take two hermitian spaces of rank r over the CM field E that satisfy the gap condition at infinity and have rigid labels. Then every Hecke operator away from the chosen places has the same trace on the good forms of principal level K(g), whatever the signs at the infinite places. Rigid labels, which Theorem 5.2 (§5.2) obtains from attached Galois representations, are the hypothesis that makes the transfer to good forms possible.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The good forms are cut out by the good idempotent e₀ = Σ_{c∈𝒢} e_c. This idempotent lives in the group algebra of the finite group 𝖦 = ∏_w GL_r(k_w). The natural tool is a comparison of simple trace formulas for unitary groups that differ only at the real places. That comparison cannot be applied to e₀ itself, because e₀ has mass on non-elliptic elements of 𝖦.
+> **The crux** · technique: **Correction by cubic twists**
+>
+> For each Hecke eigensystem, the same correction must preserve the good projector’s action on both spaces and leave only elliptic cosets. Simply dropping cosets the trace formula cannot compare could change the trace on good forms. Correction by cubic twists subtracts projectors with primitive labels absent from both eigenspaces. On matrices with reducible characteristic polynomial, cuspidal characters contribute only when the determinant is a cube, so the twist preserves those local coefficients and the subtraction cancels terms that are reducible at every chosen place.
 
-This section therefore corrects e₀ separately for each Hecke eigensystem q. The q-corrected good idempotent is e₀ minus Σ_{c∈𝒢} e_{Q_q(c)}. Here each label of a good family is replaced by a cubic twist ξ·c, whose roots are multiplied by a cube root of unity ξ. The twist is chosen so that the new primitive label occurs in the q-part of neither space. The subtracted projector then kills the q-part, so on the q-part the corrected element acts exactly like e₀. Unlike e₀, however, it is supported only on elements with at least one component whose characteristic polynomial is irreducible.
+### Depends on (10)
 
-At most two primitive labels occur in the q-part of V or V′, and there are three distinct twists, so one twist always avoids them. Three facts drive the support claim: r is a power of 3, 9 divides |k_w| − 1, and cuspidal characters vanish away from powers of an irreducible polynomial. Together they force the twist factor χ_ξ(det γ) to equal 1 wherever the characteristic polynomial is reducible. The lifted cosets kγ̃K(g) that survive are then elliptic at a chosen place. Each term τ_W(kγ̃) is therefore covered by the comparison of Labesse and Arthur–Clozel and is independent of the signs. The subtle point is that the correction depends on q and on both spaces at once. The eigensystems must first be separated by Hecke projectors π_q, built by Lagrange interpolation, so that one group-algebra element acts on both spaces. Within the cubic-twist lemma, showing that det γ is a cube uses that r is odd and that the relevant exponent j satisfies 3 | j, where j | r and r is a power of 3. Distinctness of the three twists, and the fact that ξα still generates 𝔽_{q^r}^×, use 9 | q − 1.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+Also given to the AI: [Theorem 4.2.3.A8](../../../../../long_paper.md#a-Space-exists_trace_eq)
+
+**Propositions (1)**
+
+- [Proposition 4.2.3.A9](../../../../../long_paper.md#a-exists_labelIdem_eq_off_irreducible) (**given to the AI**) `exists_labelIdem_eq_off_irreducible` — Cubic-twist lemma: for each c there is P with e_P(γ) = e_c(γ) on γ with reducible characteristic polynomial; if c is a primitive label of degree r, so is P, and P ∉ S ∪ T.
+
+**Lemmas (9)**
+
+9 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 4.1.A2](../../../../../long_paper.md#a-Data-finite_eigenPart) · [Lemma 4.1.A7](../../../../../long_paper.md#a-Data-isCentralProj_e₀) · [Lemma 4.2.3.A1](../../../../../long_paper.md#a-Data-dvd_card_resField_sub_one) · [Lemma 4.2.3.A2](../../../../../long_paper.md#a-Data-exists_hecke_proj_eigenPart) · [Lemma 4.2.3.A3](../../../../../long_paper.md#a-Data-iSup_eigenPart) · [Lemma 4.2.3.A4](../../../../../long_paper.md#a-Data-isCuspKernel_paramW) · [Lemma 4.2.3.A5](../../../../../long_paper.md#a-Data-m_pow) · [Lemma 4.2.3.A6](../../../../../long_paper.md#a-Data-r_pow) · [Lemma 4.2.3.A7](../../../../../long_paper.md#a-Parameters-card_infinitePlace_E)
+
+[Open Appendix A](../../../../../long_paper.md#app-5-2-3)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.2.3>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.2.3)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../long_paper.md#u-U0-5-2-3))
+- Lean: `Data.trace_heckeOnGood_eq` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 为何好形式上的 Hecke 迹与符号无关？
+#### 定理 4.2.3 · 好形式的迹转移
 
-定理 5.2（§5.2）计算一串 theta 提升的行列式。为把第 j 个因子等同于单次提升的行列式 λ_j，它证明 Hecke 算子 p_{j−1} 在 W_j 的好形式上与在 Y₀ 的目标形式上具有相同的行列式。所有 Hecke 算子（包括 p_{j−1} 的各次幂）的迹相等即可推出这一点：取 p = 1 得到维数相等，再经由 Newton 恒等式得到特征多项式相等。定理 5.2.3（§5.2.3）恰好提供这一迹等式。设 CM 域 E 上两个秩为 r 的 hermitian 空间在无穷处满足间隙条件且具有刚性标签，则无论无穷位处的符号如何，选定位之外的每个 Hecke 算子在主水平 K(g) 的好形式上都具有相同的迹。刚性标签由定理 5.2（§5.2）通过附属的 Galois 表示得到，正是这一假设使得向好形式的转移成为可能。
+*为何好形式上的 Hecke 迹与符号无关？*
 
-好形式由好幂等元 e₀ = Σ_{c∈𝒢} e_c 截出。该幂等元位于有限群 𝖦 = ∏_w GL_r(k_w) 的群代数中。自然的工具是比较仅在实位处不同的酉群的简单迹公式。但这一比较无法直接应用于 e₀ 本身，因为 e₀ 在 𝖦 的非椭圆元上有质量。
+期刊分档：**技术性**
 
-因此，本节对每个 Hecke 特征系 q 分别修正 e₀。q-修正好幂等元定义为 e₀ 减去 Σ_{c∈𝒢} e_{Q_q(c)}。其中，好族的每个标签被替换为一个三次扭曲 ξ·c，即其根乘以一个三次单位根 ξ。扭曲的选取使得新的本原标签不出现在任一空间的 q-部分中。于是被减去的投影算子将 q-部分消灭，因此在 q-部分上修正后的元素的作用与 e₀ 完全相同。然而与 e₀ 不同，它仅支撑在至少有一个分量的特征多项式不可约的元素上。
+**陈述：**对 CM 域 E 上两个在无穷处满足间隙条件且具有刚性标签的秩 r hermitian 空间，无论无穷位处的符号如何，选定位之外的每个 Hecke 算子在主水平 K(g) 的好形式上都具有相同的迹。
 
-在 V 或 V′ 的 q-部分中至多出现两个本原标签，而存在三个互不相同的扭曲，因此总有一个扭曲能避开它们。支撑性论断依赖三个事实：r 是 3 的幂，9 整除 |k_w| − 1，以及尖点特征标在不可约多项式的幂之外取值为零。三者合起来迫使扭曲因子 χ_ξ(det γ) 在特征多项式可约之处等于 1。于是保留下来的提升陪集 kγ̃K(g) 在某个选定位处是椭圆的。因此每一项 τ_W(kγ̃) 都被 Labesse 与 Arthur–Clozel 的比较定理所涵盖，从而与符号无关。微妙之处在于，修正同时依赖于 q 以及两个空间。必须先用由 Lagrange 插值构造的 Hecke 投影算子 π_q 将各特征系分离开，从而使同一个群代数元素作用于两个空间。在三次扭曲引理中，证明 det γ 是立方用到 r 为奇数，以及相关指数 j 满足 3 | j，其中 j | r 且 r 是 3 的幂。三个扭曲互不相同，以及 ξα 仍生成 𝔽_{q^r}^×，这两点用到 9 | q − 1。
+**为什么需要：**这一步把提升链中每一项的计算转到相应的单步提升上。上一级证明用它比较同一个 Hecke 算子各次幂在目标形式与辅助群的好形式上的迹，再用 Newton 恒等式得到两边的行列式相等。缺少这一步迹比较，就无法把提升链中的该因子认定为相应的单步提升行列式。
+
+**怎么证** (*AI 测试所用的总结原文*)：使用共同的 Hecke 投影算子，按本征值系统分解主层级上与好幂等元配对的迹，再减去用在两个本征分量中均未出现的三次扭曲替换本原标签所得的张量幂等元，两个迹因而都保持不变。在刚性假设下，[exists_labelIdem_eq_off_irreducible] 给出这些扭曲，使相应的局部系数在特征多项式可约时相同。因此，相减后的支撑仅包含在至少一个选定的位点处具有不可约特征多项式的元组。约化后特征多项式的不可约性保证，每个有贡献的主层级陪集中的所有元素在该位点处均为椭圆元。[Space.exists_trace_eq] 给出两种符号型下相应陪集的迹相等。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**用三次扭曲修正投影**
+>
+> 对每组 Hecke 本征值，必须用同一个修正保持好形式投影在两个空间中的作用，同时让迹的展开只剩椭圆陪集。直接删去迹公式无法比较的陪集，可能改变好形式上的迹。三次扭转修正法减去带有本原标签的投影，这些标签在两边相应的本征空间中都不出现。对于特征多项式可约的矩阵，尖点特征标只有在行列式为立方时才可能非零，因此扭转保持这些局部系数，相减后便消去了在所有选定处特征多项式都可约的项。
+
+#### 依赖 (10)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+AI 测试中还提供了：[定理 4.2.3.A8](../../../../../long_paper.md#a-Space-exists_trace_eq)
+
+**命题 (1)**
+
+- [命题 4.2.3.A9](../../../../../long_paper.md#a-exists_labelIdem_eq_off_irreducible) (**AI 测试中提供**) `exists_labelIdem_eq_off_irreducible` — 三次扭引理：对每个 c 存在 P，使对特征多项式可约的 γ 有 e_P(γ) = e_c(γ)；若 c 是 r 次本原标签，则 P 亦然，且 P ∉ S ∪ T。
+
+**引理 (9)**
+
+本节用到 9 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 4.1.A2](../../../../../long_paper.md#a-Data-finite_eigenPart) · [引理 4.1.A7](../../../../../long_paper.md#a-Data-isCentralProj_e₀) · [引理 4.2.3.A1](../../../../../long_paper.md#a-Data-dvd_card_resField_sub_one) · [引理 4.2.3.A2](../../../../../long_paper.md#a-Data-exists_hecke_proj_eigenPart) · [引理 4.2.3.A3](../../../../../long_paper.md#a-Data-iSup_eigenPart) · [引理 4.2.3.A4](../../../../../long_paper.md#a-Data-isCuspKernel_paramW) · [引理 4.2.3.A5](../../../../../long_paper.md#a-Data-m_pow) · [引理 4.2.3.A6](../../../../../long_paper.md#a-Data-r_pow) · [引理 4.2.3.A7](../../../../../long_paper.md#a-Parameters-card_infinitePlace_E)
+
+[打开附录 A](../../../../../long_paper.md#app-5-2-3)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,6 +91,6 @@ At most two primitive labels occur in the q-part of V or V′, and there are thr
 
 - `Data.trace_heckeOnGood_eq` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.3_trace-transfer-good-forms/Proof.lean:664](Proof.lean#L664)
 
-**Parent:** [Theorem 4.2: The determinant of the chain of lifts on the target forms is non-zero and …](../)
+**Parent:** [Theorem 4.2 · Factorization of the chain](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.3_trace-transfer-good-forms`.

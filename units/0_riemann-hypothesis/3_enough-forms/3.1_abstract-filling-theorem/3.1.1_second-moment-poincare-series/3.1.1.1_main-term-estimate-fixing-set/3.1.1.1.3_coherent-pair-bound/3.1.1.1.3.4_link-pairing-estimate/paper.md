@@ -1,4 +1,4 @@
-<!-- Theorem 3.1.1.1.3.4 (§3.1.1.1.3.4): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../long_paper.md -->
+<!-- Theorem 3.1.1.1.3.4 (§3.1.1.1.3.4): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../long_paper.md -->
 
 <a id="u-U0-4-1-1-1-5-4"></a>
 
@@ -6,7 +6,7 @@
 
 **Overview.** We fix an admissible filling datum over a stably unramified CM field E. This section proves the link-pairing estimate, [Theorem 3.1.1.1.3.4](paper.md). Let γ be a term of level j over (c,s,c′), where s agrees and satisfies the fixing condition with norm at least x, and let γ′ ∈ G(E) be arbitrary. Then link γ splits against link γ ∩ link γ′. The part of link γ transverse to the intersection carries integral lifts whose squared discriminant, multiplied by (P(γ,γ′)·x′)², is at most G_j(γ)².
 
-The link is split into three blocks m₀ | u | y. The block m₀ is the part of the intersection killed by the z-pairing, u is a complement of it inside the intersection, and y is a complement of the intersection. The lifting lemma ([Theorem 3.1.1.1.3.3](../3.1.1.1.3.3_lifting-lemma/paper.md)) bounds the discriminant of the whole basis by the leading minor. Two explicit test vectors ([Lemma 3.1.1.1.3.4.A9](../../../../../../../../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq)) give the minor bound ([Claim 3.1.1.1.3.4a](#l-4-1-1-1-3-4a)) for the z-transverse block u, and a sublattice-index bound controls the block m₀. The notions of an agreeing element of 𝖦 and of the fixing condition with norm at least x are those of the datum; they enter only through [3.1.1.1.3.A24](../../../../../../../../long_paper.md#a-Filling-le_genIndex_det_of_fixesNormAtLeast).
+The link is split into three blocks m₀ | u | y. The block m₀ is the part of the intersection killed by the z-pairing, u is a complement of it inside the intersection, and y is a complement of the intersection. The lifting lemma ([Theorem 3.1.1.1.3.3](../3.1.1.1.3.3_lifting-lemma/paper.md)) bounds the discriminant of the whole basis by the leading minor. Two explicit test vectors ([Proposition 3.1.1.1.3.4.A9](../../../../../../../../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq)) give the minor bound ([Claim 3.1.1.1.3.4a](#l-4-1-1-1-3-4a)) for the z-transverse block u, and a sublattice-index bound controls the block m₀. The notions of an agreeing element of 𝖦 and of the fixing condition with norm at least x are those of the datum; they enter only through [3.1.1.1.3.A24](../../../../../../../../long_paper.md#a-Filling-le_genIndex_det_of_fixesNormAtLeast).
 
 **0. Notation and conventions**
 
@@ -97,7 +97,7 @@ We first construct two test vectors in the link, then prove the minor bound for 
 
 **2.1. Test vectors**
 
-**Lemma 3.1.1.1.3.4.A9.** Let γ have level j.
+**Proposition 3.1.1.1.3.4.A9.** Let γ have level j.
 
 (a) There are a₁, a₂ ∈ X₀ and u ∈ E with 𝗀(γ) = D_j·D̄_j·(1 − uū) such that ε₁ = (a₁ − z, uz) and ε₂ = (ūz, a₂ − z) lie in link γ. For every q ∈ link γ, Q₁(ε_i, q) = L(q)_i for i = 1, 2. In particular, for ε = (ε₁ ε₂),
   ε\*Q₁ε = Lε = N·(1, −ū; −u, 1),  det(Lε) = N²(1 − uū).
@@ -134,15 +134,15 @@ Since the 2×r matrix Ly has rank r, [3.1.1.1.3.4.A1](../../../../../../../../lo
 
 δ is also invertible. The rational number det((Ly)_ρ) is a nonzero element of E, so its image in 𝔸_f is a unit, with inverse the image of its reciprocal. Multiplying by det v, the determinant of an invertible adelic matrix, preserves this. Hence [δ] ≥ 1 by [3.1.1.1.3.A3](../../../../../../../../long_paper.md#a-one_le_genIndex).
 
-(b) *Comparison with the test vectors.* Take ε from [Lemma 3.1.1.1.3.4.A9](../../../../../../../../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq), matching row 1 of L (the z-row) with ε₁ and row 2 (the κz-row) with ε₂. Let ε_ρ consist of the ε_i with i in ρ. By [Lemma 3.1.1.1.3.4.A9](../../../../../../../../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq), (Ly)_ρ = ε_ρ\*Q₁y.
+(b) *Comparison with the test vectors.* Take ε from [Proposition 3.1.1.1.3.4.A9](../../../../../../../../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq), matching row 1 of L (the z-row) with ε₁ and row 2 (the κz-row) with ε₂. Let ε_ρ consist of the ε_i with i in ρ. By [Proposition 3.1.1.1.3.4.A9](../../../../../../../../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq), (Ly)_ρ = ε_ρ\*Q₁y.
 
 (c) *Liouville.* Apply [3.1.1.1.3.A23](../../../../../../../../long_paper.md#a-Filling-liouville_gram) with Q = Q₁ (positive definite by [3.1.1.1.3.A20](../../../../../../../../long_paper.md#a-Filling-linkMetric_posDef)), a = ε_ρ, b = y, the left factor 1 and the right factor v. Here det(a\*Q₁b) = det((Ly)_ρ) ≠ 0. It gives, for every 0 ≤ x₀ ≤ [δ],
   x₀² ≤ |N_{E/ℚ} det(ε_ρ\*Q₁ε_ρ)|·d(y,v).   (2.1)
 
-(d) *The test-vector factor.* By [Lemma 3.1.1.1.3.4.A9](../../../../../../../../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq), ε_ρ\*Q₁ε_ρ is the ρ×ρ block of N·(1, −ū; −u, 1). We distinguish r.
+(d) *The test-vector factor.* By [Proposition 3.1.1.1.3.4.A9](../../../../../../../../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq), ε_ρ\*Q₁ε_ρ is the ρ×ρ block of N·(1, −ū; −u, 1). We distinguish r.
 - r = 0: the determinant is 1, and Δ² ≤ (N^fΔ)² since N ≥ 1 ([3.1.1.1.1.A18](../../../../../../../../long_paper.md#a-Filling-N_prime)).
 - r = 1: the block is (N), and |N_{E/ℚ}(N)|·Δ² = N^{2f}Δ² = (N^fΔ)².
-- r = 2: then L(link γ) = E², so j = ϱ+1 by [Lemma 3.1.1.1.3.4.A9](../../../../../../../../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq)(b). Hence Δ = |N D_{ϱ+1}|/N^{2f}, and the block is the whole matrix, with determinant N²(1 − uū). Using [3.1.1.1.3.A1](../../../../../../../../long_paper.md#a-abs_norm_eq_prod_norm_sq) and 𝗀 = D_{ϱ+1}D̄_{ϱ+1}(1 − uū),
+- r = 2: then L(link γ) = E², so j = ϱ+1 by [Proposition 3.1.1.1.3.4.A9](../../../../../../../../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq)(b). Hence Δ = |N D_{ϱ+1}|/N^{2f}, and the block is the whole matrix, with determinant N²(1 − uū). Using [3.1.1.1.3.A1](../../../../../../../../long_paper.md#a-abs_norm_eq_prod_norm_sq) and 𝗀 = D_{ϱ+1}D̄_{ϱ+1}(1 − uū),
   |N_{E/ℚ}(N²(1−uū))|·Δ² = N^{4f}·|N(1−uū)|·|N D_{ϱ+1}|²/N^{4f} = |N_{E/ℚ}(𝗀(γ))| = ‖𝗀(γ)‖_∞².
 In every case |N_{E/ℚ} det(ε_ρ\*Q₁ε_ρ)|·Δ² ≤ μ².
 

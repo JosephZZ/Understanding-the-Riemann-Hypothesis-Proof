@@ -1,4 +1,4 @@
-<!-- Theorem 3.1.1.1.3.2.2 (§3.1.1.1.3.2.2): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../../long_paper.md -->
+<!-- Theorem 3.1.1.1.3.2.2 (§3.1.1.1.3.2.2): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../../long_paper.md -->
 
 <a id="u-U0-4-1-1-1-5-2-2"></a>
 
@@ -121,7 +121,7 @@ By (1a), every nonempty subset of A on which all the rows r(φ) are congruent mo
 
   Σ_{φ∈A} ι_φ(T′)^{−(k+1)} ≤ [π̄]^{1·(1+s)}.
 
-By [Lemma 3.1.1.1.3.2.2.A7](../../../../../../../../../long_paper.md#a-Filling-piBar_mul_star), [Theorem 3.1.1.1.3.2.2.A14](../../../../../../../../../long_paper.md#a-genIndex_star) and [Theorem 3.1.1.1.3.A2](../../../../../../../../../long_paper.md#a-genIndex_natCast), [π̄]² = [π̄]·[π] = [N] = N^{2f}, so [π̄] = N^f. [Lemma 3.1.1.1.3.2.2.A9](../../../../../../../../../long_paper.md#a-Filling-tsum_sublatticeDisc_inv_le) bounds the remaining sum with C = 200fk·rd_E. Hence
+By [Lemma 3.1.1.1.3.2.2.A7](../../../../../../../../../long_paper.md#a-Filling-piBar_mul_star), [Theorem 3.1.1.1.3.2.2.A14](../../../../../../../../../long_paper.md#a-genIndex_star) and [Theorem 3.1.1.1.3.A2](../../../../../../../../../long_paper.md#a-genIndex_natCast), [π̄]² = [π̄]·[π] = [N] = N^{2f}, so [π̄] = N^f. [Proposition 3.1.1.1.3.2.2.A9](../../../../../../../../../long_paper.md#a-Filling-tsum_sublatticeDisc_inv_le) bounds the remaining sum with C = 200fk·rd_E. Hence
 
   Σ_{φ∈A} F_s(c(φ)) ≤ C^{f(k+1)s} · N^{f(s+1)}.  (3.1)
 
@@ -133,7 +133,7 @@ If s > k there is no subspace of codimension s, and both sides of (3.1) are triv
 
 Both sides are nonnegative, so we may compare 1000-th powers. We use:
 
-- [Lemma 3.1.1.1.3.2.2.A8](../../../../../../../../../long_paper.md#a-Filling-size_le): C^{1000} ≤ b, so C^{1000f(k+1)s} ≤ b^{f(k+1)s};
+- [Proposition 3.1.1.1.3.2.2.A8](../../../../../../../../../long_paper.md#a-Filling-size_le): C^{1000} ≤ b, so C^{1000f(k+1)s} ≤ b^{f(k+1)s};
 - [Lemma 3.1.1.1.3.1.2.A1](../../../../../../../../../long_paper.md#a-Filling-IsAdmissible-N_le), with n = ϱ + 1: N^{1000f(s+1)} ≤ b^{60000nf(s+1)};
 - [Lemma 3.1.1.1.A12](../../../../../../../../../long_paper.md#a-Filling-tailScale_pow_four): τ^{1000(s+1)} = (τ⁴)^{250(s+1)} = b^{250kf(s+1)}.
 
@@ -141,7 +141,7 @@ Also b ≥ C^{1000} ≥ 1, since f, k ≥ 1 and rd_E ≥ 1. So it suffices to co
 
   (k+1)s + 60000n(s+1) + 1000 ≤ 250k(s+1).
 
-By [Lemma 3.1.1.1.A5](../../../../../../../../../long_paper.md#a-Filling-ϱ_le_k), 2000n ≤ k, hence 60000n ≤ 30k and k ≥ 2000. Moreover (k+1)s ≤ 2k(s+1) and 1000 ≤ k(s+1). So the left side is at most 33k(s+1) ≤ 250k(s+1). Combined with (3.1), this proves (★).
+By [Proposition 3.1.1.1.A5](../../../../../../../../../long_paper.md#a-Filling-ϱ_le_k), 2000n ≤ k, hence 60000n ≤ 30k and k ≥ 2000. Moreover (k+1)s ≤ 2k(s+1) and 1000 ≤ k(s+1). So the left side is at most 33k(s+1) ≤ 250k(s+1). Combined with (3.1), this proves (★).
 
 **Step 4: averaging over G.** First, each F_s(c) is finite. Indeed, write c = [g] and apply (★) with u = g·φ̃₀⁻¹, where φ₀ is the trivial coset. The term φ = φ₀ is then F_s([g]), and it is bounded by the finite right-hand side. So F_s defines a real-valued function g ↦ F_s([g]) on G.
 

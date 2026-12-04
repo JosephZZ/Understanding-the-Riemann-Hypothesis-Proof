@@ -1,40 +1,87 @@
-# 4.3.2.2.1.1 The tower of descents for false lifts
+# Theorem 4.3.2.2.1.1 · The tower of descents for false lifts
 
-*Theorem 4.3.2.2.1.1* · `U0.5.3.2.3.1.1`
+*Why do a false lift's theta descents vanish up the tower?*
 
-**Question.** Why do a false lift's theta descents vanish up the tower?
+`U0.5.3.2.3.1.1` · Journal tier: **technical**
 
-**Statement.** The tower of descents for false lifts: if a form Ξ on the definite space of rank n is killed by the theta lift to U(W), by the reflection sums at the chosen places and by one Hecke polynomial at a split place, then the matrix coefficients of Ξ have vanishing theta descents to U(W ⊕ ℍ^N), for all data that are the vacuum off the level places.
+**Statement:** If a form Ξ on the definite unitary group U(V), dim V = n, is killed by the theta lift θ to U(W), by the reflection sums at the chosen places and by the Hecke polynomial H_w(t_w) at a split place w, and n > 2r + 2p + 3, then every conjugated matrix coefficient Y_u of Ξ has vanishing theta descents to U(ℍ^N ⊕ W) with character aυ^p (p = |N|), for all data that are the vacuum at the places outside the level places and their conjugates.
 
-**Summary (core idea).** At the bottom of the tower, the reflection sums at the chosen places force the datum onto the vacuum there. The descents of the matrix coefficients to U(W) then reduce to lifts whose archimedean datum is the Weil representation integrated against a rapid function on the compact side. Because the archimedean datum of the pair is an edge of the real theta correspondence, every such lift of the highest-weight coefficient is a real convolution of θ(Ξ) = 0, and cyclicity of the highest vector extends the vanishing to all coefficients. One then climbs the Witt tower one hyperbolic plane at a time. The part of the descent coming from the zero term of the kernel along the new isotropic line is a lower descent, which already vanishes. On the rest, the Hecke polynomial at the split place, transferred through the theta correspondence, acts by an invertible scalar because the test value is small, so the rest vanishes too.
+**Why it is needed:** This step extends one known vanishing to all the terms needed to make a larger sum vanish. In Step 5 of the parent proof, the two theta kernels in a descent of F combine into one kernel for a direct sum, and the combined data are still vacuum outside 𝒫 ∪ 𝒫̄ after absorbing the right translation. The parent applies this result to each conjugate matrix coefficient in F, clearing the descent condition needed for the Rallis–Walls principle to make the complementary block period vanish.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Schur unfolding turns the zero theta lift into vanishing of the distinguished descent of the conjugated highest-weight coefficient, and the fitted parameter makes the distinguished Fock vector a half-edge for the swapped correspondence, so the real type’s reproducing property expresses polynomial descents of that coefficient with the auxiliary finite datum as real convolutions of the distinguished descent. Moving real translations into the polynomial data, removing the target determinant twist, and using highest-vector cyclicity give vanishing for every coefficient, including with integrated polynomial data, so [Theorem 4.3.2.2.1.1.1 · Vanishing of descents from reflection sums and the auxiliary datum](4.3.2.2.1.1.1_vanishing-descents-from-reflection-sums-auxiliary/) uses reflection sums and twist-place nontriviality to give vanishing for all descents to U(W) with data vacuum off the level. Conjugate-linearity transfers Hecke annihilation to the conjugated test value with unchanged modulus, and the off-level condition, sphericity at w, unramified base change at w̄, and the rank bound let [Theorem 4.3.2.2.1.1.2 · Descents up a tower of hyperbolic planes](4.3.2.2.1.1.2_descents-up-tower-hyperbolic-planes/) propagate vanishing up the hyperbolic tower.
 
-The parent result, Theorem 5.3.2.2.1 (§5.3.2.2.1), shows that theta periods of a false lift Ξ vanish. It rewrites a class sum as a period over a block U(I_l) of a function F built from theta kernels and conjugate matrix coefficients of Ξ. The Rallis–Walls principle kills that period, but only once every descent of F to U(ℍ^N) vanishes. Through the block factorisation of the theta kernel, this reduces to the vanishing of all theta descents of the matrix coefficients of Ξ to U(ℍ^N ⊕ W), which is what this section supplies.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-A false lift is a form Ξ on the definite group U(V), dim V = n, whose theta lift θΞ to U(W) vanishes, and which is also killed by reflection sums at chosen places and by a Hecke polynomial H_w(t_w) at a split place w. Let Y_u be the conjugate matrix coefficient of Ξ along u in the archimedean type V_κ. Let D(W′, a′, S, Y) say that the descent of Y to U(W′) with character a′ vanishes for every datum that is the vacuum off S ∪ S̄. Theorem 5.3.2.2.1.1 asserts D(ℍ^N ⊕ W, aυ^p, S, Y_u) for every u, where p = |N|, provided n > 2r + 2p + 3. The difficulty is the gap between hypothesis and conclusion. The hypothesis θΞ = 0 is a single descent: one coefficient, one distinguished Fock vector P_{v⁺}, one auxiliary finite datum Υ, and the target is U(W) only.
+> **The crux** · technique: **Li’s reproducing property at the real places**
+>
+> The proof hinges on extending one vanishing descent to every polynomial test vector and every conjugate matrix coefficient. The hypothesis tests a single pair of inputs, while starting the tower requires the whole family. Swapping the groups matches the distinguished vector to the conjugate type, so Li’s reproducing property at the real places writes descents with other polynomials as convolutions of the zero descent. Moving coefficient translations into the test data preserves polynomiality, and the highest-weight orbit spans the representation.
 
-Proposition 5.3.2.2.1.1a closes the archimedean part of this gap. Up to a nonzero constant, θΞ = 0 says that the descent of conj F_Ξ = Y_{v⁺} with datum v_{P_{v⁺}} ⊗ Υ vanishes. Because P_{v⁺} is an edge, Li's reproducing property writes the descent with any polynomial Fock vector as a convolution of this distinguished descent, so those vanish too. Real translations keep polynomial vectors polynomial, and v⁺ is cyclic in V_κ, so every Y_u inherits the vanishing. The subtle point is a switch of viewpoint. The reproducing property is applied with the two groups exchanged, to a form of conjugate type, and this requires knowing the type of conj F_Ξ. One must also pass between the characters (a, b) and (a, 1), which differ by the factor b(det g).
+### Depends on (6)
 
-Two subsections finish the argument. Proposition 5.3.2.2.1.1.1 (§5.3.2.2.1.1.1) is applied with y = Ξ and the functional ⟨u,·⟩. It combines the reflection sums, the nontrivial twist characters and the output of Proposition 5.3.2.2.1.1a to remove Υ, which yields D(W, a, S, Y_u), the base of the tower. Proposition 5.3.2.2.1.1.2 (§5.3.2.2.1.1.2) then climbs from W to ℍ^N ⊕ W with character aυ^p. Its hypotheses are checked here with X = conj t_w: sphericity at w, unramifiedness of a at w̄, the size of |X|, H_w(conj t_w)Y_u = 0, and the dimension bound. Because the Hecke step is semilinear, the test value is conj t_w rather than t_w. We take the base first and then the climb.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Sub-theorems (2)**
+
+- [Theorem 4.3.2.2.1.1.1 · Vanishing of descents from reflection sums and the auxiliary datum](4.3.2.2.1.1.1_vanishing-descents-from-reflection-sums-auxiliary/) — *Why does vanishing for Υ extend to all level data?* — Applied with y = Ξ and L = ⟨u,·⟩.
+- [Theorem 4.3.2.2.1.1.2 · Descents up a tower of hyperbolic planes](4.3.2.2.1.1.2_descents-up-tower-hyperbolic-planes/) — *Why does vanishing of descents propagate up the hyperbolic tower?* — Applied with W' = ℍ^N ⊕ W, a' = a, Y = Y_u and X = conj t_w.
+
+**Lemmas (4)**
+
+4 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 4.3.2.2.1.A1](../../../../../../../../long_paper.md#a-AuxPair-isAutomorphic_star_algFormCoeff) · [Lemma 4.3.2.2.1.1.A1](../../../../../../../../long_paper.md#a-AuxPair-FitsParams-isEdge) · [Lemma 4.3.2.2.1.1.A2](../../../../../../../../long_paper.md#a-AuxPair-isHCParam_paramV) · [Lemma 4.3.2.2.1.1.A3](../../../../../../../../long_paper.md#a-AuxPair-theta_eq_smul_star_lift_swap)
+
+[Open Appendix A](../../../../../../../../long_paper.md#app-5-3-2-2-1-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.3.2.3.1.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.3.2.2.1.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../../long_paper.md#u-U0-5-3-2-3-1-1))
+- Lean: `descentsVanish_hypSum` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 为何伪提升的 theta 下降沿塔全部消失？
+#### 定理 4.3.2.2.1.1 · 伪提升的下降塔
 
-上级结果定理 5.3.2.2.1（§5.3.2.2.1）证明伪提升 Ξ 的 theta 周期为零。它把一个类和改写为函数 F 在分块 U(I_l) 上的周期，其中 F 由 theta 核与 Ξ 的共轭矩阵系数构造而成。Rallis–Walls 原理可消去该周期，但前提是 F 到 U(ℍ^N) 的每个下降都为零。借助 theta 核的分块分解，这归结为 Ξ 的矩阵系数到 U(ℍ^N ⊕ W) 的所有 theta 下降均为零，而这正是本节所提供的结果。
+*为何伪提升的 theta 下降沿塔全部消失？*
 
-所谓伪提升，是指定酉群 U(V)（dim V = n）上的形式 Ξ，它到 U(W) 的 theta 提升 θΞ 为零，并且它还被选定位处的反射和以及某分裂位 w 处的 Hecke 多项式 H_w(t_w) 零化。设 Y_u 为 Ξ 在阿基米德型 V_κ 中沿 u 的共轭矩阵系数。令 D(W′, a′, S, Y) 表示：对于在 S ∪ S̄ 之外为真空向量的每个数据，Y 以特征 a′ 到 U(W′) 的下降为零。定理 5.3.2.2.1.1 断言：只要 n > 2r + 2p + 3，则对每个 u，D(ℍ^N ⊕ W, aυ^p, S, Y_u) 成立，其中 p = |N|。困难在于假设与结论之间的差距。假设 θΞ = 0 只是单个下降：一个系数、一个特殊的 Fock 向量 P_{v⁺}、一个辅助有限数据 Υ，且目标仅为 U(W)。
+期刊分档：**技术性**
 
-命题 5.3.2.2.1.1a 弥合了这一差距的阿基米德部分。在相差一个非零常数的意义下，θΞ = 0 意味着 conj F_Ξ = Y_{v⁺} 以数据 v_{P_{v⁺}} ⊗ Υ 的下降为零。由于 P_{v⁺} 是一条边，Li 的再生性质把以任意多项式 Fock 向量为数据的下降写成这一特殊下降的卷积，因此这些下降也为零。实平移把多项式向量仍映为多项式向量，且 v⁺ 在 V_κ 中是循环向量，故每个 Y_u 都继承这一消没性。微妙之处在于视角的转换：再生性质是在交换两个群的角色后、对共轭型的形式应用的，这需要知道 conj F_Ξ 的型。此外还须在特征 (a, b) 与 (a, 1) 之间转换，二者相差因子 b(det g)。
+**陈述：**若定酉群 U(V)（dim V = n）上的形式 Ξ 被到 U(W) 的 theta 提升 θ、选定位处的反射和以及分裂位 w 处的 Hecke 多项式 H_w(t_w) 零化，且 n > 2r + 2p + 3，则对于在水平位及其共轭之外的位处均为真空向量的所有数据，Ξ 的每个共轭矩阵系数 Y_u 以特征 aυ^p（p = |N|）到 U(ℍ^N ⊕ W) 的 theta 下降均为零。
 
-两个小节完成论证。命题 5.3.2.2.1.1.1（§5.3.2.2.1.1.1）以 y = Ξ 及泛函 ⟨u,·⟩ 应用。它结合反射和、非平凡的扭特征以及命题 5.3.2.2.1.1a 的结论来去掉 Υ，从而得到 D(W, a, S, Y_u)，即塔的基础。随后命题 5.3.2.2.1.1.2（§5.3.2.2.1.1.2）以特征 aυ^p 从 W 攀升到 ℍ^N ⊕ W。其假设在此以 X = conj t_w 逐一验证：在 w 处的球性、a 在 w̄ 处的非分歧性、|X| 的大小、H_w(conj t_w)Y_u = 0，以及维数界。由于 Hecke 步骤是半线性的，检验值是 conj t_w 而非 t_w。我们先处理基础，再处理攀升。
+**为什么需要：**这一步从一个已知为零的量出发，证明更大的和式中需要处理的各项都为零。上一级证明的第 5 步把 F 的 theta 下降中的两个核合并成直和空间上的一个核，合并后的数据在吸收右平移后，在 𝒫 ∪ 𝒫̄ 之外仍为真空。上一级对 F 中的每个共轭矩阵系数应用本结果，从而满足 Rallis–Walls 原理所需的下降消失条件，进而得到互补块上的周期为零。
+
+**怎么证** (*AI 测试所用的总结原文*)：Schur 展开将 theta 提升为零转化为取共轭后的最高权系数的特选下降消失，而选配的参数使特选 Fock 向量成为交换后的对应中的一条半边，因此实型的再生性质将该系数带辅助有限数据的多项式下降表示为特选下降的实卷积。将实平移移入多项式数据，去掉目标端的行列式扭曲，并利用最高权向量的循环性，可得每个系数都消失，包括使用积分后的多项式数据所得的系数。因此，[AuxPair.descentsVanish_of_reflectionSum] 利用反射求和及扭曲处的非平凡性，证明对在级别外各处取真空的数据，所有到 U(W) 的下降都消失。共轭线性将 Hecke 零化关系传递给取共轭后的测试值，且模保持不变。级别外条件、w 处的球性、w̄ 处的非分歧基变换和秩界使 [descentsVanish_add_planes] 能沿双曲塔向上传递消失性。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**Li 在实位的再生性质**
+>
+> 证明的关键是从一个下降的消失出发，推出任意多项式测试向量与任意共轭矩阵系数所给出的下降都消失。假设只检验了一对输入，而要启动塔上的递推，必须先让整族下降都消失。交换两个群后，特选向量与共轭类型相匹配，于是李建书在实处的再生性质把更换多项式后得到的下降写成已知为零的下降的卷积。把矩阵系数的平移转移到测试数据上，数据仍是多项式型的，而最高权向量的轨道张成整个表示空间。
+
+#### 依赖 (6)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**子定理 (2)**
+
+- [定理 4.3.2.2.1.1.1 · 由反射和与辅助数据导出的下降消没](4.3.2.2.1.1.1_vanishing-descents-from-reflection-sums-auxiliary/) — *为何对 Υ 成立的消失性可推广到所有水平数据？* — 以 y = Ξ 和 L = ⟨u,·⟩ 应用。由假设 (i)、(ii) 及断言 4.3.2.2.1.1a 得到 D(W, a, S, Y_u)：对于在水平位之外为真空向量的数据，Y_u 到 U(W) 的所有下降均为零（第 1 步）。
+- [定理 4.3.2.2.1.1.2 · 沿双曲平面塔的下降](4.3.2.2.1.1.2_descents-up-tower-hyperbolic-planes/) — *为何下降的消失能沿双曲平面塔向上传递？* — 以 W' = ℍ^N ⊕ W、a' = a、Y = Y_u 和 X = conj t_w 应用。一旦验证其假设（自守性、w̄ ∈ S、非分歧性、在 w 处的球性、|X|、H_w(X)Y_u = 0、n > 2r+2p+3），它便把 D(W, a, S, Y_u) 转化为 D(ℍ^N ⊕ W, aυ^p, S, Y_u)（第 2 步）。
+
+**引理 (4)**
+
+本节用到 4 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 4.3.2.2.1.A1](../../../../../../../../long_paper.md#a-AuxPair-isAutomorphic_star_algFormCoeff) · [引理 4.3.2.2.1.1.A1](../../../../../../../../long_paper.md#a-AuxPair-FitsParams-isEdge) · [引理 4.3.2.2.1.1.A2](../../../../../../../../long_paper.md#a-AuxPair-isHCParam_paramV) · [引理 4.3.2.2.1.1.A3](../../../../../../../../long_paper.md#a-AuxPair-theta_eq_smul_star_lift_swap)
+
+[打开附录 A](../../../../../../../../long_paper.md#app-5-3-2-2-1-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,11 +89,11 @@ Two subsections finish the argument. Proposition 5.3.2.2.1.1.1 (§5.3.2.2.1.1.1)
 
 - `descentsVanish_hypSum` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.2_block-test-forms/4.3.2.2.1_theta-periods-false-lifts-vanish/4.3.2.2.1.1_tower-descents-false-lifts/Proof.lean:384](Proof.lean#L384)
 
-**Parent:** [Theorem 4.3.2.2.1: Theta periods of false lifts vanish: if a form Ξ on the definite space of rank …](../)
+**Parent:** [Theorem 4.3.2.2.1 · Theta periods of false lifts vanish: if a form Ξ on the definite space of rank …](../)
 
 **Theorems below it:**
 
-- [Theorem 4.3.2.2.1.1.1: Vanishing of descents from reflection sums and the auxiliary datum](4.3.2.2.1.1.1_vanishing-descents-from-reflection-sums-auxiliary/)
-- [Theorem 4.3.2.2.1.1.2: Descents up a tower of hyperbolic planes](4.3.2.2.1.1.2_descents-up-tower-hyperbolic-planes/)
+- [Theorem 4.3.2.2.1.1.1 · Vanishing of descents from reflection sums and the auxiliary datum](4.3.2.2.1.1.1_vanishing-descents-from-reflection-sums-auxiliary/)
+- [Theorem 4.3.2.2.1.1.2 · Descents up a tower of hyperbolic planes](4.3.2.2.1.1.2_descents-up-tower-hyperbolic-planes/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.2_block-test-forms/4.3.2.2.1_theta-periods-false-lifts-vanish/4.3.2.2.1.1_tower-descents-false-lifts`.

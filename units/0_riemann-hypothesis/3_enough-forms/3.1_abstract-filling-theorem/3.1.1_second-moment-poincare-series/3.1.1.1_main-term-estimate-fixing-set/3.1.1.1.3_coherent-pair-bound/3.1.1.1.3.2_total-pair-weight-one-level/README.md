@@ -1,40 +1,97 @@
-# 3.1.1.1.3.2 Total pair weight at one level
+# Theorem 3.1.1.1.3.2 · Total pair weight at one level
 
-*Theorem 3.1.1.1.3.2* · `U0.4.1.1.1.5.2`
+*How is the total pair weight at one level bounded?*
 
-**Question.** How is the total pair weight at one level bounded?
+`U0.4.1.1.1.5.2` · Journal tier: **key idea**
 
-**Statement.** Total pair weight: for each level j, the pair weights summed over all classes c, c′ and all pairs of terms are at most 2τ², where τ = b^{kf/4}.
+**Statement:** At a fixed level j, the pair weights 𝔴_j(c, c′; γ, γ′), summed over all pairs of classes and all pairs of rational elements, total at most 2τ² with τ = b^{kf/4}; the bound comes from layering the pairs by the codimension m of their common link and showing each layer contributes at most 2^{−m}τ².
 
-**Summary (core idea).** Group the pairs by the common link T° of codimension i. Once γ is fixed, the partner γ′ moves the vectors of T° orthogonal to the frame of γ only along the isotropic frame, so its frame values there are controlled by its saturation index; counting γ′ and then γ as integral points on Gram sections therefore costs only a power of b that is small against τ. Here the lattice-point count (Theorem A, [Filling.tsum_invPowWeight_le_of_codim_le]) needs the frame-value index taken with the idele g, while the pair weight carries it taken with the idele 1; the factor [Ô^r : gÔ^r], r = min(j, ϱ), is what bridges the two: by the tower law o(γ; T°) with g divides o(γ; T°) with 1 times [M′ : gM′], M′ the span of the first ϱ conjugated frame rows, and since a term of level j has finite row index i_j ≥ 1 ([Filling.one_le_xRowsIndex_and_saturationIndex]), scaling by g gives [M′ : gM′] = [N_j : gN_j] for the span N_j of the first r rows ([Filling.submoduleIndex_gIdele_smul]), which divides [Ô^r : gÔ^r]. The sublattice-discriminant (zeta-type) bound, summed over classes and subspaces, gives at most |S̄|·#{classes}·N^{−kf}·τ^{i+1}; against the count weight M_i this leaves 2^{−i}τ², a geometric series in i.
+**Why it is needed:** This step keeps many small errors from adding up to a large one. In the parent’s energy estimate, each remaining product of class sizes is bounded by a small factor times the sum of the two ordered pair weights. The bound on their total is what turns those individual comparisons into a normalized error of at most 4C/τ.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Group contributing pairs by first class, shared label and common link \(T^\circ\) of codimension \(i\), then cut to \(L=T^\circ\cap(\gamma f)^\perp\) of codimension at most \(i+\varrho+1\), where isotropy from [Proposition 3.1.1.1.3.A19](../../../../../../../../long_paper.md#a-mem_link_iff_orthogonal) and definiteness on \(X_0\) give \((\gamma'\gamma^{-1}-1)x\in X+\gamma'X\) for \(x\in L\). In adapted coordinates, congruence gives each integral cut vector \(y\) the lift \(-g^{-1}(\kappa'\kappa^{-1}-1)y\) in the partner’s saturation lattice, whose frame values multiplied by \(g\) equal those of \(y\), so the partner’s index at \(g\) divides its saturation index, while finite-index row truncation makes the first term’s index at \(g\) divide its unscaled index times the row multiplier. Apply [Theorem 3.1.1.1.3.2.1 · Lattice-point count of labelled terms](3.1.1.1.3.2.1_lattice-point-count-labelled-terms/) to partners on \(L\) and first terms on \(T^\circ\), bound the product by \(\tau^{i+1}\) using [Proposition 3.1.1.1.3.A9](../../../../../../../../long_paper.md#a-Filling-pow_le_tailScale), then sum over labels, apply [Theorem 3.1.1.1.3.2.2 · Averaged sublattice discriminants of the class lattices](3.1.1.1.3.2.2_averaged-sublattice-discriminants-class-lattices/) and divide by the count weight to get \(2^{-i}\tau^2\) per layer and at most \(2\tau^2\) overall.
 
-Proposition 4.1.1.1.3 (§4.1.1.1.3) expands the energy of the cut amplitude sums at a level j as a double sum over pairs of terms with the same reduction. The diagonal pairs give the link energy. Each remaining product of class sizes of two congruent near representatives is bounded by (C/τ³)(𝔴_j(γ,γ′)+𝔴_j(γ′,γ)). Turning this pointwise bound into the total off-diagonal bound 4Cν²/τ needs one more input: the pair weights must total at most 2τ², with τ = b^{kf/4}. This section supplies that total, so the expansion costs at most a fixed power of τ.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The pair weight 𝔴_j(c,c′;γ,γ′) is nonzero only when γ and γ′ are congruent terms for (c,c′) and both are near class representatives of level j. It is built from their common link T ⊂ X₀. This is the subspace of those x for which some (x,x′) lies in both links. Put m = k − dim T. The weight is then a product of four factors: an inverse count weight M_m⁻¹ containing (2τ²)^m, a discriminant factor disc(L_c ∩ T)^{−(k+1)}, a frame-value index of γ relative to T raised to the power −k, and the saturation index 𝔡(κ′)^{−k} of γ′.
+> **The crux** · technique: **Orthogonal cut for the partner count**
+>
+> The partner sum hinges on finding a single cut on which each partner’s frame-value index divides its saturation index. The lattice-point count needs that divisibility to use the given weights, and each dimension lost weakens its bound. The orthogonal cut imposes just the first term’s frame conditions, so the same cut serves every partner. On it, link geometry puts the difference in the partner’s frame span, and congruence lets us divide by g to obtain integral lifts in its saturation lattice.
 
-The pairs are sorted by their common link and by γ as a labelled term. The total then becomes a geometric series in the codimension m, and each layer contributes at most 2^{−m}τ². The depth lies in the partner sum over γ′. To count the partners as integral points, the frame-value index of γ′ relative to a subspace of controlled codimension must divide 𝔡(γ′). Lemma 4.1.1.1.3.2c proves this on T′ = T ∩ (γf)^⊥, and this is the only place where the two terms of a pair interact. The link is maximally isotropic and the form on X₀ is definite, so γ′γ⁻¹ − 1 maps T′ into the frame span (e_a, γ′e_a). The principal level gives u = κ′κ⁻¹ ≡ 1 mod g, so every frame value of L_c ∩ T′ equals g·ψ_{κ′}(v) for an integral v in the saturation lattice of γ′. Two further points need tracking. The counting uses an index with the idele g, while the weight carries the index with 1; the factor [Ô^r : gÔ^r] of Theorem 4.1.1.1.3.2.A4 bridges this gap. Also, the constant 2000n⁶ must be absorbed by 10⁵n⁹.
+### Depends on (13)
 
-Two counting results finish the argument. Proposition 4.1.1.1.3.2.1 (§4.1.1.1.3.2.1), the lattice-point count of labelled terms, is applied twice. Applied to γ on T, it gives a bound B_m. Applied to the partners on T′, whose codimension is at most m + ϱ + 1, with weight 𝔡, it gives B′_m. Together they satisfy B_m·B′_m ≤ τ^{m+1}. Proposition 4.1.1.1.3.2.2 (§4.1.1.1.3.2.2) averages disc(L_c ∩ T)^{−(k+1)} over classes and subspaces. This cancels M_m down to τ^{m+1}/(2τ²)^m, so each layer contributes at most 2^{−m}τ².
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Sub-theorems (2)**
+
+- [Theorem 3.1.1.1.3.2.1 · Lattice-point count of labelled terms](3.1.1.1.3.2.1_lattice-point-count-labelled-terms/) — *Why is the index-weighted count of labelled terms bounded?* — Theorem 3.1.1.1.3.2.1, the lattice-point count of labelled terms, is applied twice.
+- [Theorem 3.1.1.1.3.2.2 · Averaged sublattice discriminants of the class lattices](3.1.1.1.3.2.2_averaged-sublattice-discriminants-class-lattices/) — *Why does averaging over classes save a power of N?* — Theorem 3.1.1.1.3.2.2, the class-averaged discriminant bound, sums disc(L_c ∩ T)^{−(k+1)} over classes c and common links T of codimension m.
+
+**Propositions (2)**
+
+- [Proposition 3.1.1.1.3.A9](../../../../../../../../long_paper.md#a-Filling-pow_le_tailScale) (**given to the AI**) `Tail scale power bound` — If e ≤ 10⁵·n⁹·f, then b^e ≤ τ.
+- [Proposition 3.1.1.1.3.A19](../../../../../../../../long_paper.md#a-mem_link_iff_orthogonal) (**given to the AI**) `maximal isotropy of links` — A vector of W ⊕ W lies in link γ iff it is F-orthogonal to link γ; i.e. link γ is a maximal isotropic subspace for F.
+
+**Lemmas (9)**
+
+9 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 3.1.1.1.1.A18](../../../../../../../../long_paper.md#a-Filling-N_prime) · [Lemma 3.1.1.1.3.2.A1](../../../../../../../../long_paper.md#a-Filling-classCoord_gram) · [Lemma 3.1.1.1.3.2.A2](../../../../../../../../long_paper.md#a-Filling-eq_zero_of_ratMiddle_form_eq_zero) · [Lemma 3.1.1.1.3.2.A5](../../../../../../../../long_paper.md#a-Filling-submoduleIndex_gIdele_smul) · [Proposition 3.1.1.1.3.A9](../../../../../../../../long_paper.md#a-Filling-pow_le_tailScale) (**given to the AI**) · [Lemma 3.1.1.1.3.A13](../../../../../../../../long_paper.md#a-Filling-principalLevel_eq_unitaryLevel) · [Lemma 3.1.1.1.3.A16](../../../../../../../../long_paper.md#a-Filling-gram_classCoordX₀) · [Proposition 3.1.1.1.3.A19](../../../../../../../../long_paper.md#a-mem_link_iff_orthogonal) (**given to the AI**) · [Lemma 3.1.1.1.3.A22](../../../../../../../../long_paper.md#a-Filling-one_le_xRowsIndex_and_saturationIndex)
+
+[Open Appendix A](../../../../../../../../long_paper.md#app-4-1-1-1-3-2)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.4.1.1.1.5.2>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-3.1.1.1.3.2)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../../long_paper.md#u-U0-4-1-1-1-5-2))
+- Lean: `Filling.sum_pairWeight_le` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 单一层级上的配对权重总和如何得到上界？
+#### 定理 3.1.1.1.3.2 · 单层的总对权重
 
-命题 4.1.1.1.3（§4.1.1.1.3）将第 j 层截断振幅和的能量展开为对具有相同约化的项对的二重求和。对角项对给出链接能量。其余每个乘积，即两个同余近代表元的类大小之积，都被 (C/τ³)(𝔴_j(γ,γ′)+𝔴_j(γ′,γ)) 所界。要把这一逐点界转化为整体的非对角界 4Cν²/τ，还需要一个输入：对权重的总和至多为 2τ²，其中 τ = b^{kf/4}。本节给出这一总和的界，从而该展开的代价至多是 τ 的一个固定幂次。
+*单一层级上的配对权重总和如何得到上界？*
 
-对权重 𝔴_j(c,c′;γ,γ′) 仅当 γ 与 γ′ 是关于 (c,c′) 的同余项、且二者都是第 j 层的近类代表元时才非零。它由二者的公共链接 T ⊂ X₀ 构造而来，T 是由满足以下条件的 x 构成的子空间：存在某个 (x,x′) 同时属于两个链接。令 m = k − dim T。于是该权重是四个因子之积：含有 (2τ²)^m 的逆计数权重 M_m⁻¹，判别式因子 disc(L_c ∩ T)^{−(k+1)}，γ 相对于 T 的标架值指标的 −k 次幂，以及 γ′ 的饱和指标 𝔡(κ′)^{−k}。
+期刊分档：**关键**
 
-将项对按其公共链接以及作为带标记项的 γ 进行分类。总和于是成为关于余维数 m 的几何级数，且每一层的贡献至多为 2^{−m}τ²。难点在于对 γ′ 的伙伴求和。为了将伙伴作为整点来计数，γ′ 相对于某个余维数受控的子空间的标架值指标必须整除 𝔡(γ′)。引理 4.1.1.1.3.2c 在 T′ = T ∩ (γf)^⊥ 上证明了这一点，而这也是项对中两项发生相互作用的唯一之处。由于链接是极大迷向的，且 X₀ 上的形式是定的，γ′γ⁻¹ − 1 将 T′ 映入标架张成 (e_a, γ′e_a)。主水平给出 u = κ′κ⁻¹ ≡ 1 mod g，因此 L_c ∩ T′ 的每个标架值都等于 g·ψ_{κ′}(v)，其中 v 是 γ′ 的饱和格中的某个整向量。另有两点需要留意。计数使用的是关于 idele g 的指标，而权重带有的是关于 1 的指标；定理 4.1.1.1.3.2.A4 中的因子 [Ô^r : gÔ^r] 弥合了这一差距。此外，常数 2000n⁶ 必须被 10⁵n⁹ 吸收。
+**陈述：**在固定的第 j 层，对权重 𝔴_j(c, c′; γ, γ′) 对所有类对和所有有理元对求和，总和至多为 2τ²，其中 τ = b^{kf/4}；该界来自按公共链接的余维数 m 对项对分层，并证明每一层的贡献至多为 2^{−m}τ²。
 
-两个计数结果完成论证。命题 4.1.1.1.3.2.1（§4.1.1.1.3.2.1），即带标记项的格点计数，被使用两次。将其应用于 T 上的 γ，得到界 B_m。将其以权重 𝔡 应用于 T′ 上的伙伴（T′ 的余维数至多为 m + ϱ + 1），得到 B′_m。二者合起来满足 B_m·B′_m ≤ τ^{m+1}。命题 4.1.1.1.3.2.2（§4.1.1.1.3.2.2）对类和子空间平均 disc(L_c ∩ T)^{−(k+1)}。这将 M_m 抵消为 τ^{m+1}/(2τ²)^m，从而每一层的贡献至多为 2^{−m}τ²。
+**为什么需要：**这一步防止许多小误差累积成过大的误差。上一步估计能量时，用两个次序的配对权重之和乘以一个小因子，来控制每个剩余的类大小乘积。控制这些权重的总和，才能由逐项估计得到至多为 4C/τ 的归一化误差。
+
+**怎么证** (*AI 测试所用的总结原文*)：按第一项的类、共享标签以及余维为 \(i\) 的公共链接 \(T^\circ\) 对有贡献的配对分组，然后截取余维至多为 \(i+\varrho+1\) 的 \(L=T^\circ\cap(\gamma f)^\perp\)。由 [mem_link_iff_orthogonal] 给出的各向同性和 \(X_0\) 上的定号性可知，对 \(x\in L\) 有 \((\gamma'\gamma^{-1}-1)x\in X+\gamma'X\)。在适配坐标中，同余关系为截取子空间中的每个整向量 \(y\) 给出它在配对项的饱和格中的提升 \(-g^{-1}(\kappa'\kappa^{-1}-1)y\)，该提升的标架值乘以 \(g\) 后等于 \(y\) 的标架值，因此配对项在 \(g\) 处的指数整除其饱和指数，而有限指数的行截断使第一项在 \(g\) 处的指数整除其未缩放指数与行乘数之积。对 \(L\) 上的配对项和 \(T^\circ\) 上的第一项应用 [Filling.tsum_invPowWeight_le_of_codim_le]，用 [Filling.pow_le_tailScale] 将乘积控制在 \(\tau^{i+1}\) 以内，然后对标签求和，应用 [Filling.sum_latticeDisc_inv_le] 并除以计数权重，得到每层的界 \(2^{-i}\tau^2\) 和至多为 \(2\tau^2\) 的总界。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**用正交截面计数配对项**
+>
+> 配对项求和的关键是找到同一个截面，使每个配对项的标架取值指数都整除其饱和指数。格点计数要用原有权重，就必须有这一整除关系，而截面每少一维，计数上界就会变差。正交截取只施加首项标架给出的正交条件，因此同一截面适用于所有配对项。在这个截面上，链接的几何性质使差向量落在配对项对应的标架张成空间内，而同余条件保证除以 g 后得到的提升仍是其饱和格中的整向量。
+
+#### 依赖 (13)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**子定理 (2)**
+
+- [定理 3.1.1.1.3.2.1 · 带标签项的格点计数](3.1.1.1.3.2.1_lattice-point-count-labelled-terms/) — *为何指数加权的标记项计数有界？* — 定理 3.1.1.1.3.2.1，即带标记项的格点计数，被使用两次。一次以权重 𝔡 应用于 T′ = T ∩ (γf)^⊥（余维数 ≤ m + ϱ + 1）上的伙伴 γ′，得到 B′_m。一次以权重 [Ô^r : gÔ^r]·o(c, κ, 1, T) 应用于 T（余维数 m）上的 γ，得到 B_m。
+- [定理 3.1.1.1.3.2.2 · 类格的平均子格判别式](3.1.1.1.3.2.2_averaged-sublattice-discriminants-class-lattices/) — *为何对类取平均能省出 N 的幂次？* — 定理 3.1.1.1.3.2.2，即类平均判别式界，将 disc(L_c ∩ T)^{−(k+1)} 对类 c 和余维数为 m 的公共链接 T 求和。它给出 #classes·N^{−kf}·τ^{m+1}，从而将计数权重 M_m 抵消为 τ^{m+1}/(2τ²)^m。
+
+**命题 (2)**
+
+- [命题 3.1.1.1.3.A9](../../../../../../../../long_paper.md#a-Filling-pow_le_tailScale) (**AI 测试中提供**) `Tail scale power bound` — 若 e ≤ 10⁵·n⁹·f，则 b^e ≤ τ。
+- [命题 3.1.1.1.3.A19](../../../../../../../../long_paper.md#a-mem_link_iff_orthogonal) (**AI 测试中提供**) `maximal isotropy of links` — W ⊕ W 中的向量属于 link γ 当且仅当它与 link γ 关于 F 正交；即 link γ 是 F 的极大迷向子空间。
+
+**引理 (9)**
+
+本节用到 9 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 3.1.1.1.1.A18](../../../../../../../../long_paper.md#a-Filling-N_prime) · [引理 3.1.1.1.3.2.A1](../../../../../../../../long_paper.md#a-Filling-classCoord_gram) · [引理 3.1.1.1.3.2.A2](../../../../../../../../long_paper.md#a-Filling-eq_zero_of_ratMiddle_form_eq_zero) · [引理 3.1.1.1.3.2.A5](../../../../../../../../long_paper.md#a-Filling-submoduleIndex_gIdele_smul) · [命题 3.1.1.1.3.A9](../../../../../../../../long_paper.md#a-Filling-pow_le_tailScale) (**AI 测试中提供**) · [引理 3.1.1.1.3.A13](../../../../../../../../long_paper.md#a-Filling-principalLevel_eq_unitaryLevel) · [引理 3.1.1.1.3.A16](../../../../../../../../long_paper.md#a-Filling-gram_classCoordX₀) · [命题 3.1.1.1.3.A19](../../../../../../../../long_paper.md#a-mem_link_iff_orthogonal) (**AI 测试中提供**) · [引理 3.1.1.1.3.A22](../../../../../../../../long_paper.md#a-Filling-one_le_xRowsIndex_and_saturationIndex)
+
+[打开附录 A](../../../../../../../../long_paper.md#app-4-1-1-1-3-2)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 - [support/](support) — original Lean declarations (definitions, library lemmas, bookkeeping) used only by this theorem and the theorems below it, placed here as their most specific common section; verbatim.
@@ -43,11 +100,11 @@ Two counting results finish the argument. Proposition 4.1.1.1.3.2.1 (§4.1.1.1.3
 
 - `Filling.sum_pairWeight_le` — [units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/Proof.lean:146](Proof.lean#L146)
 
-**Parent:** [Theorem 3.1.1.1.3: Coherent-pair bound: for a stable set of terms all of one level j, the energy …](../)
+**Parent:** [Theorem 3.1.1.1.3 · Crude reduction: the energy of the cut amplitude sums exceeds the link energy by a small error (Theorem 1)](../)
 
 **Theorems below it:**
 
-- [Theorem 3.1.1.1.3.2.1: Lattice-point count of labelled terms](3.1.1.1.3.2.1_lattice-point-count-labelled-terms/)
-- [Theorem 3.1.1.1.3.2.2: Averaged sublattice discriminants of the class lattices](3.1.1.1.3.2.2_averaged-sublattice-discriminants-class-lattices/)
+- [Theorem 3.1.1.1.3.2.1 · Lattice-point count of labelled terms](3.1.1.1.3.2.1_lattice-point-count-labelled-terms/)
+- [Theorem 3.1.1.1.3.2.2 · Averaged sublattice discriminants of the class lattices](3.1.1.1.3.2.2_averaged-sublattice-discriminants-class-lattices/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level`.

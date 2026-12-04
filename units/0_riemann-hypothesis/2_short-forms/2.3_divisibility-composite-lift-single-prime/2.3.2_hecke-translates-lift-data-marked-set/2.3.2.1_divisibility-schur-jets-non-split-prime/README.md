@@ -1,40 +1,69 @@
-# 2.3.2.1 Divisibility of Schur jets at a non-split prime
+# Theorem 2.3.2.1 · Divisibility of Schur jets at a non-split prime
 
-*Theorem 2.3.2.1* · `U0.3.3.2.1.1`
+*How small does null-cone integrality force each Schur jet of Θ?*
 
-**Question.** How small does null-cone integrality force each Schur jet of Θ?
+`U0.3.3.2.1.1` · Journal tier: **key idea**
 
-**Statement.** Divisibility of matrix jets at non-split primes: a power series that is integral on the null cone of the Frobenius couplings has Schur jets of p-adic valuation at least (1/(p−1) − ρ)·(boxes) + ω·(coupling counts) − (a logarithmic error), less the total charge of the boxes of the target filling. This requires the charge to be nonzero at one end of every coupling that the exempt places do not already pay for.
+**Statement:** If a p-adic power series Θ in the entries of matrices x_τ has integral Taylor coefficients up to degree B after substituting ϖZ for every integral family Z on the null cone of the Frobenius couplings, then each jet of Θ along an entry of the Schur matrix S_κ(x) satisfies |J_{i'i}| ≤ p^{m}·p^{−B/(p−1)}·|ϖ|^{−B}·|θ|^{−Σc}·p^{|Φ|N³(⌊log_p B⌋+1)}.
 
-**Summary (core idea).** Expanding a row of the Schur matrix in the basis of minor products reduces the bound, through a point of the unit polydisc that attains the Gauss norm, to the jet of Θ along one product of minors of z·y. By the chain rule, this jet equals, up to a constant, the jet of Θ(ϖZ) along a product of determinants of new variables, where Z is built from frames that kill every Frobenius coupling modulo p and θ. The frames pay each coupling on the cheaper side, at a determinant cost of |θ| to the power of the coupling count, and the charges p^g kill the exempt couplings. The null-cone hypothesis then makes the coefficients integral, and Legendre's formula for the factorials in jets of monomials yields the gain B/(p−1) up to the logarithmic error.
+**Why it is needed:** This step shows how much of an earlier gain the proof can keep after making an adjustment. Once the Cartan decomposition isolates the diagonal factor, the parent uses the integrality supplied by the normal form of theta products to bound the Schur jets with the diagonal weights. With the parent’s choice of box charges, the jet bound has exponent equal to the total charge of the target filling minus J_p. The gauge criterion needs this estimate to retain the divisibility measured by J_p after Hecke translation.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): [Theorem 2.3.2.1.A8](../../../../../../long_paper.md#a-sum_schur_smul_nablaBasis) identifies the Schur row as coordinates of the target minor product in the determinant-weighted source basis, [Theorem 2.3.2.1.A1](../../../../../../long_paper.md#a-PolyRep-coord_mem_of_coeff_mem) bounds the coordinate jets by the coefficient jets, and [Theorem 2.3.2.1.A3](../../../../../../long_paper.md#a-exists_val_coeff_le_val_eval) reduces the estimate to one integral specialization. Build a linear substitution using heightwise frames from [Proposition 2.3.2.1.A2](../../../../../../long_paper.md#a-exists_null_coupling_frames) to kill nonexceptional Frobenius couplings modulo (p, θ) at the determinant cost encoded by the coupling count, and use charge powers of p to kill the remaining couplings. The transposed substitution sends a matching determinant product to the specialized minor product times a scalar D carrying the frame, scaling and charge factors, so [Theorem 2.3.2.1.A5](../../../../../../long_paper.md#a-jet_subst_linearSeries) and [Theorem 2.3.2.1.A4](../../../../../../long_paper.md#a-jet_monomial) express the scaled jet as a sum of signed factorials times integral degree-B coefficients, and [Theorem 2.3.2.1.A7](../../../../../../long_paper.md#a-padicValNat_factorial_mem_Icc) gives a valuation gain of B/(p−1) up to logarithmic error before dividing the absolute-value bound by |D|.
 
-Proposition 3.3.2 (§3.3.2) studies how translating the j-th lift datum by Hecke double cosets at the primes of a marked set Λ changes its p-adic gauges. In the Cartan decomposition the diagonal factor rescales the jet variables by p or p^{−1}, and that rescaling has to be paid for column by column. Proposition 3.3.2.1 (§3.3.2.1) supplies the payment mechanism. It is a general divisibility bound for Schur jets, and the parent applies it with a charge equal to 1 exactly on the boxes shrunk by p^{−1} and on the height-one boxes not rescaled at Λ. With this charge the subtracted quantity in the bound is precisely the jet exponent J_p, which is the divisibility that survives translation.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The object is the Schur jet J_{i′i} = ⟨S_κ(x)_{i′i}, Θ⟩, the value at 0 of the constant-coefficient operator S_κ(∂)_{i′i} applied to a p-adic power series Θ. Here S_κ(x) is the matrix of the substitution Y ↦ xY on minor products of standard fillings. The hypothesis is null-cone integrality: Θ(ϖZ) has integral coefficients up to degree B for every integral family Z without constant term whose Frobenius couplings Σ Z^{p^e} Z_{pr_e} vanish modulo (p, θ). The conclusion carries two pieces of bookkeeping. A coupling count Σc, built from minima of the column statistics t, r, D, prices the couplings. A charge on boxes pays for the couplings that cannot otherwise be killed, and its total is m.
+> **The crux** · technique: **Constructing frames with controlled determinants**
+>
+> The proof hinges on killing the Frobenius couplings while keeping the frame determinants large enough p-adically. A surviving coupling can put the substitution outside the null cone, and dividing by small determinants can erase the divisibility gained from factorials. The proof constructs frames with controlled determinants by imposing congruences on the cheaper side where possible, then applies charge factors to the linear substitution to kill exceptional couplings modulo p. Each frame acts by matrix multiplication inside a minor, so it contributes only its determinant to the final divisor.
 
-The difficulty is that the hypothesis only concerns one restricted class of substitutions, those on the null cone. From it one must extract a quantitative gain of p^{−B/(p−1)} for every coordinate of the Schur matrix at once. The losses must be explicit: |θ|^{−Σc} for the couplings, p^{m} for the charges, and only a logarithmic factorial loss.
+### Depends on (1)
 
-The Gauss norm lemma and the unitriangularity of standard bases show that a single integral specialisation Y = y₀ controls every Schur coordinate. One then builds an explicit linear family Z(w) on the null cone. Frames kill the Frobenius couplings modulo (p, θ) at determinant cost at least |θ|^{Σc}, and charge powers p^{g} handle the rest. Because the frames enter only through their determinants, the pullback of a product of determinants is exactly a constant D times b′_{i′}(xy₀). The chain rule then rewrites D·⟨b′_{i′}(xy₀), Θ⟩, which controls the jet, as a signed sum of terms d!·Θ(ϖZ)_d with |d| = B, and Legendre's formula bounds |d!|. The subtle point is the choice of frames. Each coupling can be killed on the Frobenius side modulo θ^{1/p^e}, on the partner side modulo θ, or by a congruence against a height-one column, and taking the cheapest option yields the three minima in the count. Couplings at exempt height-one places cannot be killed this way, so a nonzero charge at one end makes them divisible by p at price p^{m}. Columns of height at least N are excluded.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Propositions (1)**
+
+- [Proposition 2.3.2.1.A2](../../../../../../long_paper.md#a-exists_null_coupling_frames) (**given to the AI**) `exists_null_coupling_frames` — There are M_{σ,h} ∈ M_h(𝔬) with ∏|det M_{σ,h}|^{κ_σ(h)} ≥ |θ|^{ΣΣ c(σ, pr_e σ, e)} and coupling sums Σ_a m_a^{p^e} m′_a ∈ p𝔬 + θ𝔬 (outside excluded cases).
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.3.3.2.1.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-2.3.2.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../long_paper.md#u-U0-3-3-2-1-1))
+- Lean: `norm_schurJet_le` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 零锥整性迫使 Θ 的每个 Schur 射流小到何种程度？
+#### 定理 2.3.2.1 · 非分裂素数处 Schur 喷射的整除性
 
-命题 3.3.2（§3.3.2）研究：在标记集 Λ 中的素数处用 Hecke 双陪集平移第 j 个提升数据时，其 p 进规度如何变化。在 Cartan 分解中，对角因子把射流变量按 p 或 p^{−1} 伸缩，而这种伸缩必须逐列付出代价。命题 3.3.2.1（§3.3.2.1）提供了支付机制。它是关于 Schur 射流的一个一般整除性界，上层结果应用它时所取的费用恰好在被 p^{−1} 压缩的格子上以及在 Λ 处未被伸缩的高度为一的格子上等于 1。取此费用时，界中被减去的量恰好是射流指数 J_p，这正是在平移下得以保留的整除性。
+*零锥整性迫使 Θ 的每个 Schur 射流小到何种程度？*
 
-研究对象是 Schur 射流 J_{i′i} = ⟨S_κ(x)_{i′i}, Θ⟩，即常系数算子 S_κ(∂)_{i′i} 作用于 p 进幂级数 Θ 后在 0 处的值。这里 S_κ(x) 是代换 Y ↦ xY 在标准填充的子式乘积上的矩阵。假设是零锥整性：对每个无常数项、且其 Frobenius 耦合 Σ Z^{p^e} Z_{pr_e} 模 (p, θ) 为零的整族 Z，Θ(ϖZ) 直到 B 次的系数都是整的。结论附带两项记账。由列统计量 t、r、D 的最小值构成的耦合计数 Σc 为耦合定价。格子上的费用为那些无法以其他方式消去的耦合付账，其总和为 m。
+期刊分档：**关键**
 
-难点在于假设只涉及一类受限的代换，即零锥上的代换。由此必须对 Schur 矩阵的每个坐标同时提取出 p^{−B/(p−1)} 的定量增益。损失必须是显式的：耦合带来 |θ|^{−Σc}，费用带来 p^{m}，阶乘只带来对数级的损失。
+**陈述：**若矩阵 x_τ 的元素的 p 进幂级数 Θ 满足：对 Frobenius 耦合零锥上的每个整族 Z，代入 ϖZ 后其直到 B 次的 Taylor 系数都是整的，则 Θ 沿 Schur 矩阵 S_κ(x) 的每个元素的射流满足 |J_{i'i}| ≤ p^{m}·p^{−B/(p−1)}·|ϖ|^{−B}·|θ|^{−Σc}·p^{|Φ|N³(⌊log_p B⌋+1)}。
 
-Gauss 范数引理与标准基的单位三角性表明，单个整特殊化 Y = y₀ 即可控制所有 Schur 坐标。接着在零锥上构造一个显式的线性族 Z(w)。标架以至少 |θ|^{Σc} 的行列式代价把 Frobenius 耦合模 (p, θ) 消去，其余部分由费用幂 p^{g} 处理。由于标架只通过其行列式进入，行列式乘积的拉回恰好是常数 D 乘以 b′_{i′}(xy₀)。链式法则随后把控制射流的 D·⟨b′_{i′}(xy₀), Θ⟩ 改写为满足 |d| = B 的项 d!·Θ(ϖZ)_d 的带符号和，而 Legendre 公式给出 |d!| 的界。微妙之处在于标架的选取。每个耦合可以在 Frobenius 一侧模 θ^{1/p^e} 消去，也可以在配对一侧模 θ 消去，或者通过与一个高度为一的列的同余消去；取最便宜的选择就得到计数中的三个最小值。豁免的高度为一位置上的耦合无法以这种方式消去，因此在一端放置非零费用，使其以 p^{m} 的代价被 p 整除。高度至少为 N 的列被排除在外。
+**为什么需要：**这一步确定了证明在一次调整之后还能保住多少先前取得的增益。Cartan 分解分离出对角因子后，父节点利用 theta 乘积的标准形所给出的整性，估计带对角权重的 Schur 喷射。按父节点给格子赋荷的方式，喷射上界的指数就是目标填表的总荷减去 J_p。量规判据需要这一估计，才能在 Hecke 平移后保住 J_p 所衡量的整除性。
+
+**怎么证** (*AI 测试所用的总结原文*)：[sum_schur_smul_nablaBasis] 表明 Schur 行给出目标子式乘积在行列式加权的源基下的坐标，[PolyRep.coord_mem_of_coeff_mem] 用系数的 jet 约束坐标的 jet，而 [exists_val_coeff_le_val_eval] 将估计归结为一次整特化。利用 [exists_null_coupling_frames] 给出的各高度的标架构造线性代换，以耦合数所刻画的行列式代价消去模 (p, θ) 的非例外 Frobenius 耦合，并用由荷决定的 p 的幂消去其余耦合。转置代换将一个匹配的行列式乘积映为特化后的子式乘积与标量 D 的乘积，其中 D 包含标架、缩放和荷的因子。因此，[jet_subst_linearSeries] 和 [jet_monomial] 将缩放后的 jet 表示为带符号的阶乘与 B 次项的整系数的乘积之和，而 [padicValNat_factorial_mem_Icc] 给出 B/(p−1) 的赋值增益，误差至多为对数级，随后将绝对值上界除以 |D|。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**构造行列式大小可控的标架**
+>
+> 证明的难点在于消去 Frobenius 耦合，同时让标架行列式的 p 进绝对值足够大。残留的耦合可能使代换落在零锥之外，而除以过小的行列式则可能抵消阶乘带来的整除性增益。为控制标架的行列式，构造标架时只要两侧都可施加同余条件，就选代价较小的一侧，再在线性代换中乘入荷数给出的 p 的幂，使例外耦合模 p 消失。每个标架都以矩阵乘法作用在子式内部，因此它只通过自身的行列式影响最终的除数。
+
+#### 依赖 (1)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**命题 (1)**
+
+- [命题 2.3.2.1.A2](../../../../../../long_paper.md#a-exists_null_coupling_frames) (**AI 测试中提供**) `exists_null_coupling_frames` — 存在 M_{σ,h} ∈ M_h(𝔬)，使 ∏|det M_{σ,h}|^{κ_σ(h)} ≥ |θ|^{ΣΣ c(σ, pr_e σ, e)}，且（除排除情形外）耦合和 Σ_a m_a^{p^e} m′_a ∈ p𝔬 + θ𝔬。
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -44,6 +73,6 @@ Gauss 范数引理与标准基的单位三角性表明，单个整特殊化 Y = 
 
 Other declarations of the own layer: 1 (see [index.tsv](../../../../../../index.tsv)).
 
-**Parent:** [Theorem 2.3.2: Hecke translates of lift data at a marked set](../)
+**Parent:** [Theorem 2.3.2 · Hecke translates of lift data at a marked set](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.2_hecke-translates-lift-data-marked-set/2.3.2.1_divisibility-schur-jets-non-split-prime`.

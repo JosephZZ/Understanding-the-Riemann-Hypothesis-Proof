@@ -1,6 +1,6 @@
 # Propositions, lemmas and cited results
 
-The results that the theorems' proofs use without a section of their own (Appendix A of the [Full Proof](../long_paper.md#appendix)): propositions, lemmas and cited results. For each entry: its label in the Full Proof, the Lean name, the statement in words, where its original code is in this repository, and the theorems that use it.
+The results that the theorems' proofs use without a section of their own (Appendix A of the [Detailed Proof](../long_paper.md#appendix)): propositions, lemmas and cited results. For each entry: its label in the Detailed Proof, the Lean name, the statement in words, where its original code is in this repository, and the theorems that use it.
 
 ### [Lemma 0.A1](../long_paper.md#a-Data-abs_mainHeight_add_remainder_le) — `Data.abs_mainHeight_add_remainder_le`
 
@@ -132,7 +132,7 @@ Code: [units/0_riemann-hypothesis/support/Seesaw/NamesAtSplitLevel.lean:516](../
 
 Named data are combinations of translated vacua: if g·q lies in the ideal of a modulus 𝔪, Ψ is a function modulo 𝔪 with values integral away from q (and, under a switch p, Σ_x |σΨ(x)| ≤ B for every σ), and v is the projection of u onto the vectors of level 𝔪, then the datum named by Ψ on u is a combination of the Heisenberg translates ϱ_f(x)v, with ḡ x integral away from q, of denominator N(g)^{dim} and (under p) size B.
 
-Code: [units/0_riemann-hypothesis/support/Curve/IntegralVacuum.lean:276](../units/0_riemann-hypothesis/support/Curve/IntegralVacuum.lean#L276). Used in: [Theorem 2.1.1.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities/2.1.1.1.1_support-unfolded-functions).
+Code: [units/0_riemann-hypothesis/support/Curve/IntegralVacuum.lean:276](../units/0_riemann-hypothesis/support/Curve/IntegralVacuum.lean#L276). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity), [Theorem 2.1.1.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities/2.1.1.1.1_support-unfolded-functions), [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime), [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
 
 ### [Theorem 2.1.1.1.1.A18](../long_paper.md#a-isVacuum_realVac) — `isVacuum_realVac`
 
@@ -232,13 +232,13 @@ Code: [Lib/General/LinearAlgebra/PartialDerivComm.lean:148](../Lib/General/Linea
 
 The basis given by the grading of Y_k spans the standard lattice of Y_k.
 
-Code: [units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean:566](../units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean#L566). Used in: [Theorem 2.1.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities), [Theorem 2.1.1.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities/2.1.1.1.1_support-unfolded-functions).
+Code: [units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean:566](../units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean#L566). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity), [Theorem 2.1.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities), [Theorem 2.1.1.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities/2.1.1.1.1_support-unfolded-functions).
 
 ### [Lemma 2.1.1.1.A11](../long_paper.md#a-Data-piIdele_spec) — `Data.piIdele_spec`
 
 The idele attached to π_N is a unit at every place not above N. At the places above N it is π_N up to a unit.
 
-Code: [units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean:398](../units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean#L398). Used in: [Theorem 2.1.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities), [Theorem 2.1.1.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities/2.1.1.1.1_support-unfolded-functions).
+Code: [units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean:398](../units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean#L398). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity), [Theorem 2.1.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities), [Theorem 2.1.1.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities/2.1.1.1.1_support-unfolded-functions).
 
 ### [Lemma 2.1.1.1.A12](../long_paper.md#a-Grading-inclXFin_mem_Kf) — `Grading.inclXFin_mem_Kf`
 
@@ -274,7 +274,7 @@ Code: [units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/support/Sees
 
 Let w be a place of the conductor set Q of a twist or of its conjugate. Then w divides n = ∏_{v∈Q} N(v), and w does not divide the level prime N.
 
-Code: [units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean:368](../units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean#L368). Used in: [Theorem 2.1.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities), [Theorem 2.3.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.3_hecke-transfer-through-chain-marked-prime), [Theorem 4.3.2.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.2_block-test-forms).
+Code: [units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean:368](../units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean#L368). Used in: [Theorem 2.1.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities), [Theorem 2.3.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.3_hecke-transfer-through-chain-marked-prime), [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms), [Theorem 4.3.2.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.2_block-test-forms).
 
 ### [Theorem 2.1.1.1.A18](../long_paper.md#a-Gf-atPlace_componentOn) — `Gf.atPlace_componentOn`
 
@@ -352,19 +352,19 @@ Code: [units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/support/Fill
 
 For filling data that fit Y₀, an element lies in the standard principal level exactly when its image under the identification of the filling lies in the chosen level K(g).
 
-Code: [units/0_riemann-hypothesis/support/Filling/PoincareSeries.lean:447](../units/0_riemann-hypothesis/support/Filling/PoincareSeries.lean#L447). Used in: [Theorem 2.1.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities).
+Code: [units/0_riemann-hypothesis/support/Filling/PoincareSeries.lean:447](../units/0_riemann-hypothesis/support/Filling/PoincareSeries.lean#L447). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity), [Theorem 2.1.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities).
 
 ### [Lemma 2.1.1.1.A6](../long_paper.md#a-Data-columnLevel_zero_eq_comap) — `Data.columnLevel_zero_eq_comap`
 
 The column level of stage 0 is the preimage, under the inclusion of U(X₀)(𝔸_f) into U(Y₀)(𝔸_f), of the standard principal level of Y₀.
 
-Code: [units/0_riemann-hypothesis/support/Filling/FillingData.lean:526](../units/0_riemann-hypothesis/support/Filling/FillingData.lean#L526). Used in: [Theorem 2.1.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities).
+Code: [units/0_riemann-hypothesis/support/Filling/FillingData.lean:526](../units/0_riemann-hypothesis/support/Filling/FillingData.lean#L526). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity), [Theorem 2.1.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities).
 
 ### [Lemma 2.1.1.1.A7](../long_paper.md#a-Data-levelY_le_chosenLevel) — `Data.levelY_le_chosenLevel`
 
 The level K_Y(ϑ, j) of the forms on Y_j is contained in the chosen level, for every twist ϑ and every j.
 
-Code: [units/0_riemann-hypothesis/support/Seesaw/GradingsOfY_2.lean:364](../units/0_riemann-hypothesis/support/Seesaw/GradingsOfY_2.lean#L364). Used in: [Theorem 2.1.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities), [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows), [Theorem 4.4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0).
+Code: [units/0_riemann-hypothesis/support/Seesaw/GradingsOfY_2.lean:364](../units/0_riemann-hypothesis/support/Seesaw/GradingsOfY_2.lean#L364). Used in: [Theorem 2.1.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities), [Theorem 4](../units/0_riemann-hypothesis/4_integral-forms-are-long), [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows), [Theorem 4.4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0).
 
 ### [Theorem 2.1.1.1.A8](../long_paper.md#a-Kf_le_localLevel) — `Kf_le_localLevel`
 
@@ -412,7 +412,7 @@ Code: [Lib/Weil/Periods/UnfoldingStep.lean:353](../Lib/Weil/Periods/UnfoldingSte
 
 A vector equal to a root of unity times one of the vectors v(x) is an admissible combination of them with size bound 1.
 
-Code: [units/0_riemann-hypothesis/support/Seesaw/AdmissibleComb.lean:163](../units/0_riemann-hypothesis/support/Seesaw/AdmissibleComb.lean#L163). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
+Code: [units/0_riemann-hypothesis/support/Seesaw/AdmissibleComb.lean:163](../units/0_riemann-hypothesis/support/Seesaw/AdmissibleComb.lean#L163). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity), [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
 ### [Lemma 2.1.1.A15](../long_paper.md#a-IsAdmissibleComb-of_sum) — `IsAdmissibleComb.of_sum`
 
@@ -436,7 +436,7 @@ Code: [units/0_riemann-hypothesis/support/Seesaw/IntegralAsCosetSum.lean:112](..
 
 If c is a nonzero integer dividing a power of the modulus n, then 1/c is integral away from n.
 
-Code: [units/0_riemann-hypothesis/support/Seesaw/IntegralAway.lean:111](../units/0_riemann-hypothesis/support/Seesaw/IntegralAway.lean#L111). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
+Code: [units/0_riemann-hypothesis/support/Seesaw/IntegralAway.lean:111](../units/0_riemann-hypothesis/support/Seesaw/IntegralAway.lean#L111). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity), [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
 ### [Theorem 2.1.1.A19](../long_paper.md#a-relIndex_ne_zero_of_isLevel) — `relIndex_ne_zero_of_isLevel`
 
@@ -448,7 +448,7 @@ Code: [Lib/Adelic/Unitary/CongruenceLevel.lean:144](../Lib/Adelic/Unitary/Congru
 
 An explicit bound for the size of the spaces Y_j of the data in terms of the scales. It is used to check that the principal level at the chosen places is deep compared with these spaces, so that class stabilisers are trivial.
 
-Code: [units/0_riemann-hypothesis/support/Exchange/AlgebraicPartDefs.lean:358](../units/0_riemann-hypothesis/support/Exchange/AlgebraicPartDefs.lean#L358). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
+Code: [units/0_riemann-hypothesis/support/Exchange/AlgebraicPartDefs.lean:358](../units/0_riemann-hypothesis/support/Exchange/AlgebraicPartDefs.lean#L358). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity), [Theorem 4](../units/0_riemann-hypothesis/4_integral-forms-are-long).
 
 ### [Theorem 2.1.1.A20](../long_paper.md#a-relIndex_principalLevel_le) — `relIndex_principalLevel_le`
 
@@ -456,13 +456,41 @@ The index of the principal congruence subgroup of level 𝔞 in the standard max
 
 Code: [Lib/Adelic/Unitary/CongruenceLevel.lean:394](../Lib/Adelic/Unitary/CongruenceLevel.lean#L394). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
+### [Lemma 2.1.1.A21](../long_paper.md#a-Data-hasGap_signsY_paramW) — `Data.hasGap_signsY_paramW`
+
+Code: [units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean:479](../units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean#L479). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity), [Theorem 3](../units/0_riemann-hypothesis/3_enough-forms).
+
+### [Lemma 2.1.1.A22](../long_paper.md#a-Data-exists_spaceY) — `Data.exists_spaceY`
+
+Code: [units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean:411](../units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean#L411). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
+
+### [Lemma 2.1.1.A23](../long_paper.md#a-Filling-Fits-reduction_finiteEquiv_iff) — `Filling.Fits.reduction_finiteEquiv_iff`
+
+Code: [units/0_riemann-hypothesis/support/Filling/PoincareSeries.lean:438](../units/0_riemann-hypothesis/support/Filling/PoincareSeries.lean#L438). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
+
+### [Lemma 2.1.1.A24](../long_paper.md#a-Data-log_filling_besselDegree_mem_Icc) — `Data.log_filling_besselDegree_mem_Icc`
+
+Code: [units/0_riemann-hypothesis/support/Filling/DegreeBounds.lean:438](../units/0_riemann-hypothesis/support/Filling/DegreeBounds.lean#L438). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
+
+### [Lemma 2.1.1.A25](../long_paper.md#a-Data-card_besselCoord_mul_factorial_le) — `Data.card_besselCoord_mul_factorial_le`
+
+Code: [units/0_riemann-hypothesis/support/Filling/DegreeBounds.lean:422](../units/0_riemann-hypothesis/support/Filling/DegreeBounds.lean#L422). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
+
+### [Lemma 2.1.1.A26](../long_paper.md#a-Data-relIndex_latStabilizer) — `Data.relIndex_latStabilizer`
+
+Code: [units/0_riemann-hypothesis/support/Filling/FillingAdmissible.lean:444](../units/0_riemann-hypothesis/support/Filling/FillingAdmissible.lean#L444). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
+
+### [Lemma 2.1.1.A27](../long_paper.md#a-Data-card_classes_filling) — `Data.card_classes_filling`
+
+Code: [units/0_riemann-hypothesis/support/Filling/FillingAdmissible.lean:461](../units/0_riemann-hypothesis/support/Filling/FillingAdmissible.lean#L461). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
+
 ### [Lemma 2.1.1.A3](../long_paper.md#a-Data-chosenLevel_inf_trivialOn_le) — `Data.chosenLevel_inf_trivialOn_le`
 
 An element of the chosen level that is trivial at the places of the twist lies in the level of Y_{k+1}.
 
 Code: [units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean:569](../units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean#L569). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
-### [Lemma 2.1.1.A4](../long_paper.md#a-Data-filling_fits) — `Data.filling_fits`
+### [Proposition 2.1.1.A4](../long_paper.md#a-Data-filling_fits) — `Data.filling_fits`
 
 The filling data attached to admissible data fit the space Y₀ with its lattice, in the following sense. The Bessel systems at the real places have the prescribed types, and the indexing is standard. The type kernel is idempotent. The base point is the product of an idele, a central element, a lattice basis and an integral matrix that is ≡ 1 at the chosen places. The central element commutes with the whole group.
 
@@ -474,13 +502,13 @@ The filling datum attached to admissible data is admissible: its Bessel systems 
 
 Code: [units/0_riemann-hypothesis/support/Filling/FillingAdmissible.lean:470](../units/0_riemann-hypothesis/support/Filling/FillingAdmissible.lean#L470). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
-### [Lemma 2.1.1.A6](../long_paper.md#a-Data-isArrow_datumY) — `Data.isArrow_datumY`
+### [Proposition 2.1.1.A6](../long_paper.md#a-Data-isArrow_datumY) — `Data.isArrow_datumY`
 
 The theta datum of the lift Y_k → Y_{k+1} with the character of the chain lifts forms of the type of Y_k to forms of the type of Y_{k+1}, and transposes back to forms of the right type.
 
 Code: [units/0_riemann-hypothesis/support/Seesaw/GradingsOfY_2.lean:415](../units/0_riemann-hypothesis/support/Seesaw/GradingsOfY_2.lean#L415). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
-### [Lemma 2.1.1.A7](../long_paper.md#a-Data-isGeneric_unfoldStage) — `Data.isGeneric_unfoldStage`
+### [Proposition 2.1.1.A7](../long_paper.md#a-Data-isGeneric_unfoldStage) — `Data.isGeneric_unfoldStage`
 
 The unfolded function P_k of every stage is generic for the grading of Y_k, so that the next unfolding step applies to it.
 
@@ -776,17 +804,131 @@ The finite evaluation of a pair of arrows is compatible with the inclusion of th
 
 Code: [units/0_riemann-hypothesis/support/Seesaw/EdgePair_2.lean:351](../units/0_riemann-hypothesis/support/Seesaw/EdgePair_2.lean#L351). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Lemma 2.1.A2](../long_paper.md#a-Data-exists_isGoodDatum_of_invariant) — `Data.exists_isGoodDatum_of_invariant`
+### [Lemma 2.1.A10](../long_paper.md#a-IsAdmissibleComb-map_bilinear) — `IsAdmissibleComb.map_bilinear`
+
+If z is an admissible combination of the v(x) (denominator d, size B) and z′ one of the v′(x′) (denominator d′, size B′), then for a bilinear map b, b(z, z′) is an admissible combination of the b(v(x), v′(x′)), indexed by pairs, with denominator dd′ and size B|B′|.
+
+Code: [units/0_riemann-hypothesis/support/Seesaw/AdmissibleComb.lean:167](../units/0_riemann-hypothesis/support/Seesaw/AdmissibleComb.lean#L167). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Lemma 2.1.A11](../long_paper.md#a-IsAdmissibleComb-pure) — `IsAdmissibleComb.pure`
+
+If for each i < m the vector f_i is an admissible combination (denominator d, size B) of vectors indexed by pairs from A × A, then the pure tensor f_0 ⊗ ⋯ ⊗ f_{m−1} is an admissible combination of the corresponding pure tensors, indexed by tuples with every entry in A, with denominator d^m and size |B|^m.
+
+Code: [units/0_riemann-hypothesis/support/Seesaw/AdmissibleComb.lean:182](../units/0_riemann-hypothesis/support/Seesaw/AdmissibleComb.lean#L182). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Lemma 2.1.A12](../long_paper.md#a-isAdmissibleComb_weil_vacElem) — `isAdmissibleComb_weil_vacElem`
+
+Moving a translated vacuum: let h be a finite adelic group element with finite multiplier Δ_f(h) = c·C', such that h(x + Ô^n) lies in a translation set A, and suppose d·c/|Δ_f(h)|² is integral away from q and, under a switch p, |σc| ≤ 1 for all σ. Then the Weil action of h on ϱ_f(x)·vac is a combination of the vectors C'·ϱ_f(z)·vac, z ∈ A, of denominator d and size 1.
+
+Code: [units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/support/Seesaw/MovedVacuumComb.lean:167](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/support/Seesaw/MovedVacuumComb.lean#L167). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Lemma 2.1.A13](../long_paper.md#a-localLevel_le_integralAbove_of_coprime) — `localLevel_le_integralAbove_of_coprime`
+
+If ℓ is coprime to q, every finite adelic element lying in GL_n(O_w) at all places w not dividing q is integral at all places above ℓ.
+
+Code: [units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/Proof.lean:783](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/Proof.lean#L783). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Lemma 2.1.A14](../long_paper.md#a-Parameters-norm_finMultiplier_eq_one) — `Parameters.norm_finMultiplier_eq_one`
+
+The finite multiplier of the Weil action (the scalar factor of the finite Weil operator of a group element) has absolute value 1.
+
+Code: [units/0_riemann-hypothesis/support/Seesaw/IntegralAway_2.lean:167](../units/0_riemann-hypothesis/support/Seesaw/IntegralAway_2.lean#L167). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Lemma 2.1.A15](../long_paper.md#a-AutChar-HasWeight-norm_padic_det) — `AutChar.HasWeight.norm_padic_det`
+
+If a character of U(1) has a weight, then its value at the determinant of a finite adelic group element that is integral at all places above ℓ is an ℓ-adic unit under every isomorphism ℂ ≃ ℚ̄_ℓ.
+
+Code: [units/0_riemann-hypothesis/support/Seesaw/IntegralAway_2.lean:172](../units/0_riemann-hypothesis/support/Seesaw/IntegralAway_2.lean#L172). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Lemma 2.1.A16](../long_paper.md#a-star_mem_weightedTranslations) — `star_mem_weightedTranslations`
+
+If x is a weighted translation for the weights d (d_i x_i integral away from q) and c is an integral finite adele, then i ↦ c·conj(x_{f(i)}) is a weighted translation for the conjugated weights conj(d_{f(i)}).
+
+Code: [units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/support/Seesaw/AdmissibleEvaluation.lean:159](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/support/Seesaw/AdmissibleEvaluation.lean#L159). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Lemma 2.1.A17](../long_paper.md#a-mulVec_mem_weightedTranslations) — `mulVec_mem_weightedTranslations`
+
+Code: [units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/support/Seesaw/AdmissibleEvaluation.lean:153](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/support/Seesaw/AdmissibleEvaluation.lean#L153). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Lemma 2.1.A18](../long_paper.md#a-inv_xFin_mulVec_mem_of_spansLattice) — `inv_xFin_mulVec_mem_of_spansLattice`
+
+Code: [units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/Proof.lean:798](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/Proof.lean#L798). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Lemma 2.1.A19](../long_paper.md#a-zeroTermFin_spec) — `zeroTermFin_spec`
+
+The finite zero term sends finite data to finite data. Moreover, for every Heisenberg element y and real vector v there is a real vector v₀ such that, for every finite datum f, the zero term of ϱ(y)(v ⊗ f) equals v₀ ⊗ (finite zero term of the finite Heisenberg translate of f by the finite coordinate of y).
+
+Code: [units/0_riemann-hypothesis/support/Seesaw/EdgePair.lean:187](../units/0_riemann-hypothesis/support/Seesaw/EdgePair.lean#L187). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Proposition 2.1.A2](../long_paper.md#a-Data-exists_isGoodDatum_of_invariant) — `Data.exists_isGoodDatum_of_invariant`
 
 Good-datum criterion. Let ϑ be a twist and q = ∏_{w∈Q} Nw. Let w = Σ_t r(t)·V(t), t over the admissible translations for q and V(t) the reduced vacuum of t, with coefficients integral away from q and, if Q is empty, Σ|r(t)| ≤ B_cut^{2m}·B_cut^{2ϱ+2}; suppose w is fixed by the action on paired lift data of every family (b_k) of column-level elements with b_m = 1. Then there is a good chain datum Ψ for ϑ such that, for every smooth form φ on X₀, the chain of paired lifts of φ with tensor datum w equals Σ_t Ψ(t)·(chain of m lifts of φ with data the translate t). Why: take Ψ = r; support and integrality are those of r, the size bound is at most exp(x^60) by the scale inequalities, joint invariance is the assumed invariance carried through the lift of pure tensors, and the chain-at-N condition holds because each V(t) is the tensor of the paired translates of the data of t, unchanged by projecting to finite parts.
 
 Code: [units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/support/Seesaw/GoodDatumExists.lean:414](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/support/Seesaw/GoodDatumExists.lean#L414). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Lemma 2.1.A3](../long_paper.md#a-Data-exists_last_stage_map) — `Data.exists_last_stage_map`
+### [Proposition 2.1.A20](../long_paper.md#a-zeroTermFin_finHeisOp_vacElem) — `zeroTermFin_finHeisOp_vacElem`
+
+Code: [units/0_riemann-hypothesis/support/Seesaw/EdgePair.lean:215](../units/0_riemann-hypothesis/support/Seesaw/EdgePair.lean#L215). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Lemma 2.1.A21](../long_paper.md#a-IsSplitLevel-exists_sub_residueOverN_mem_iff) — `IsSplitLevel.exists_sub_residueOverN_mem_iff`
+
+Code: [units/0_riemann-hypothesis/support/Seesaw/NamesAtSplitLevel.lean:693](../units/0_riemann-hypothesis/support/Seesaw/NamesAtSplitLevel.lean#L693). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Proposition 2.1.A22](../long_paper.md#a-exists_isAdmissibleEval_std) — `exists_isAdmissibleEval_std`
+
+Code: [units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/support/Seesaw/AdmissibleEvaluation_3.lean:268](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/support/Seesaw/AdmissibleEvaluation_3.lean#L268). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Proposition 2.1.A23](../long_paper.md#a-isAdmissibleEval_finEval) — `isAdmissibleEval_finEval`
+
+Code: [units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/support/Seesaw/AdmissibleEvaluation_3.lean:354](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/support/Seesaw/AdmissibleEvaluation_3.lean#L354). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Proposition 2.1.A24](../long_paper.md#a-Data-isAdmissibleEval_pairEvalY) — `Data.isAdmissibleEval_pairEvalY`
+
+Admissibility of the pair evaluations: for each pair i ≤ ϱ there is a constant C_i such that, for every n coprime to the level prime N and every vector y whose blocks become integral at all places not dividing n after multiplication by π̄_g or its conjugate, the finite evaluation of the pair of lifts Y_{2i} → Y_{2i+1} → Y_{2i+2} applied to the Heisenberg translate of the vacuum by y is a combination, with coefficients of size at most 1 and with denominator |Ô^S/(π̄_g)| for an index set S of size at most a fixed multiple of n_m², of the vectors C_i·τ_N(ϱ_f(t)vac ⊗ ϱ_f(t')vac), where π̄_g t and π̄_g t' are integral away from n. It holds because, after splitting off the hyperbolic planes, the finite evaluation is a partial Fourier transform in the mixed model whose zero term on a translated vacuum is, up to a root of unity, a translate of the vacuum of the smaller pair by an explicit matrix with entries integral up to powers of π̄_g.
+
+Code: [units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/Proof.lean:834](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/Proof.lean#L834). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Lemma 2.1.A25](../long_paper.md#a-ArrowPair-arrowTensor_finEval) — `ArrowPair.arrowTensor_finEval`
+
+For finite data Φ, Ψ of two consecutive lifts, the tensor image of the finite evaluation of the arrow pair applied to Φ × Ψ equals the finite zero term, along the splitting, of the finite Heisenberg translate of Φ × Ψ by the stacked string maps.
+
+Code: [units/0_riemann-hypothesis/support/Seesaw/EdgePair_2.lean:313](../units/0_riemann-hypothesis/support/Seesaw/EdgePair_2.lean#L313). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Lemma 2.1.A26](../long_paper.md#a-Filling-Fits-poincare_rat_mul) — `Filling.Fits.poincare_rat_mul`
+
+Code: [units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/support/Seesaw/BesselGeneric.lean:386](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/support/Seesaw/BesselGeneric.lean#L386). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Proposition 2.1.A27](../long_paper.md#a-Filling-Fits-poincare_bessel_normal_form) — `Filling.Fits.poincare_bessel_normal_form`
+
+Let ψ be a source form of the column level, n an element of the unipotent radical of the Bessel group, a ∈ U(X₀)(𝔸) and x a point whose finite part lies in the standard principal level. Then the Poincaré series of ψ over the rational Bessel points, evaluated at n · incl(a) · x, equals χ(n) · ⟨A(a_∞^{-1}ψ(a_f η)), W(x_∞)⟩. Here χ(n) = ψ_E(−σ(n)/(gϖ)), with σ the simple-root sum; A is the fixed Weyl–Bessel identification; W is the real Bessel function; and η is the base-point element. It holds because the only rational Bessel point that contributes on this set is the identity, by the level condition.
+
+Code: [units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/support/Seesaw/BesselGeneric.lean:402](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/support/Seesaw/BesselGeneric.lean#L402). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Lemma 2.1.A28](../long_paper.md#a-besselU_dense) — `besselU_dense`
+
+Code: [units/0_riemann-hypothesis/support/Filling/NearTerms.lean:190](../units/0_riemann-hypothesis/support/Filling/NearTerms.lean#L190). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Lemma 2.1.A29](../long_paper.md#a-Filling-exists_besselU_approx) — `Filling.exists_besselU_approx`
+
+Code: [units/0_riemann-hypothesis/support/Filling/NearTerms.lean:220](../units/0_riemann-hypothesis/support/Filling/NearTerms.lean#L220). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Proposition 2.1.A3](../long_paper.md#a-Data-exists_last_stage_map) — `Data.exists_last_stage_map`
 
 Restriction at the top of the chain. There is a linear map R (restriction from X_m to Y_m, multiplied by the fixed product of powers of the conjugates of π̄_N) from forms on the last stage to algebraic forms on Y_m such that: (i) for all twists ϑ, chain data Ψ, forms y on Y₀ and source forms φ, if the chain of lifts Y₀ → Y_m of y equals R(Σ_x Ψ(x)·chain of m lifts of φ with data x), then ι_ϑ(y) = B^Ψ_ϑ(φ); (ii) for every linear form t there is a constant C such that for every form x on Y_m, every form ψ on X_m and every function F on the last grading with F(k) = (coefficient of ψ at t at the block embedding of (k, 1)) for all k in the definite group of Y_m, the Bessel period of F·x̄ equals C·⟨x, Rψ⟩. Why: (i) is the definition of ι_ϑ and of B^Ψ_ϑ; for (ii), the last Bessel period is an integral over the definite group of Y_m embedded block-wise in that of X_m, hence the invariant pairing on Y_m of x with the restriction of ψ, and the coefficient at t contributes only a constant.
 
 Code: [units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/support/Filling/DegreeBounds.lean:382](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/support/Filling/DegreeBounds.lean#L382). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Lemma 2.1.A30](../long_paper.md#a-Filling-unipotentChar_eq_of_mem_principalLevel) — `Filling.unipotentChar_eq_of_mem_principalLevel`
+
+Code: [units/0_riemann-hypothesis/support/Filling/NearTerms.lean:230](../units/0_riemann-hypothesis/support/Filling/NearTerms.lean#L230). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Lemma 2.1.A31](../long_paper.md#a-Filling-besselFn_adelicToInf_mul) — `Filling.besselFn_adelicToInf_mul`
+
+Code: [units/0_riemann-hypothesis/support/Filling/LevelBridge_2.lean:116](../units/0_riemann-hypothesis/support/Filling/LevelBridge_2.lean#L116). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Lemma 2.1.A32](../long_paper.md#a-Filling-Fits-tsum_cutBessel_classUnip) — `Filling.Fits.tsum_cutBessel_classUnip`
+
+Code: [units/0_riemann-hypothesis/support/Filling/PoincareSeries_2.lean:395](../units/0_riemann-hypothesis/support/Filling/PoincareSeries_2.lean#L395). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
 ### [Lemma 2.1.A4](../long_paper.md#a-IsAdmissibleComb-bind) — `IsAdmissibleComb.bind`
 
@@ -805,6 +947,22 @@ Code: [units/0_riemann-hypothesis/support/Seesaw/AdmissibleComb.lean:190](../uni
 The complex conjugate of a form of a given type at infinity is a form of the conjugate (dual) type.
 
 Code: [Lib/Adelic/CuspForms/Petersson.lean:161](../Lib/Adelic/CuspForms/Petersson.lean#L161). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity), [Theorem 4.3.2.2.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.2_block-test-forms/4.3.2.2.1_theta-periods-false-lifts-vanish/4.3.2.2.1.1_tower-descents-false-lifts).
+
+### [Lemma 2.1.A7](../long_paper.md#a-IsAdmissibleComb-map) — `IsAdmissibleComb.map`
+
+Applying a linear map to an admissible combination of vectors v(x) gives an admissible combination, with the same coefficients, of the images of the v(x).
+
+Code: [units/0_riemann-hypothesis/support/Seesaw/AdmissibleComb.lean:153](../units/0_riemann-hypothesis/support/Seesaw/AdmissibleComb.lean#L153). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Lemma 2.1.A8](../long_paper.md#a-IsAdmissibleComb-single) — `IsAdmissibleComb.single`
+
+Code: [units/0_riemann-hypothesis/support/Seesaw/AdmissibleComb.lean:135](../units/0_riemann-hypothesis/support/Seesaw/AdmissibleComb.lean#L135). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Lemma 2.1.A9](../long_paper.md#a-IsAdmissibleComb-smul) — `IsAdmissibleComb.smul`
+
+Multiplying an admissible combination by a scalar that is integral away from the modulus and, under the switch, of absolute value at most 1 under every automorphism of ℂ, gives an admissible combination with the same denominator and size.
+
+Code: [units/0_riemann-hypothesis/support/Seesaw/AdmissibleComb.lean:155](../units/0_riemann-hypothesis/support/Seesaw/AdmissibleComb.lean#L155). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
 ### [Theorem 2.2.1.1.1.A1](../long_paper.md#a-CMLattice-differentiable_monomialSection) — `CMLattice.differentiable_monomialSection`
 
@@ -934,7 +1092,7 @@ Code: [units/0_riemann-hypothesis/support/Curve/PeriodDefs.lean:159](../units/0_
 
 For σ fixing K and an infinite place τ of E, σ∘τ is the place π_σ(τ) obtained by multiplying τ with the place of σ∘Φ₁.
 
-Code: [units/0_riemann-hypothesis/support/Data/Different.lean:239](../units/0_riemann-hypothesis/support/Data/Different.lean#L239). Used in: [Theorem 2.2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift/2.2.1_galois-conjugates-theta-jets/2.2.1.1_conjugates-translated-theta-generators).
+Code: [units/0_riemann-hypothesis/support/Data/Different.lean:239](../units/0_riemann-hypothesis/support/Data/Different.lean#L239). Used in: [Theorem 2.2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift/2.2.1_galois-conjugates-theta-jets/2.2.1.1_conjugates-translated-theta-generators), [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
 
 ### [Lemma 2.2.1.1.A15](../long_paper.md#a-Parameters-star_ζ) — `Parameters.star_ζ`
 
@@ -1132,7 +1290,7 @@ Code: [Lib/Weil/DualPair/PairSumNegation.lean:144](../Lib/Weil/DualPair/PairSumN
 
 N₁·α is integral at every finite place of E.
 
-Code: [units/0_riemann-hypothesis/support/Data/WeilDataOfE_3.lean:134](../units/0_riemann-hypothesis/support/Data/WeilDataOfE_3.lean#L134). Used in: [Theorem 2.2.1](../units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift/2.2.1_galois-conjugates-theta-jets).
+Code: [units/0_riemann-hypothesis/support/Data/WeilDataOfE_3.lean:134](../units/0_riemann-hypothesis/support/Data/WeilDataOfE_3.lean#L134). Used in: [Theorem 2.2.1](../units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift/2.2.1_galois-conjugates-theta-jets), [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
 
 ### [Theorem 2.2.1.A20](../long_paper.md#a-Space-vacElem_mem_finitePart) — `Space.vacElem_mem_finitePart`
 
@@ -1240,19 +1398,19 @@ Code: [Lib/Adelic/CuspForms/ClassReps.lean:84](../Lib/Adelic/CuspForms/ClassReps
 
 Expansion of a chain of definite lifts as a plain sum: if Σ_x Ψ(x)⊗_jΦ_{x,j} is jointly invariant, each stage-j kernel jet matrix multiplies a seminorm by at most r_j ≥ 0, and the source form has seminorm at most B₀, then at every point the chain combination equals Σ_{i∈I}Σ_x Ψ(x)β_i(⊗Φ_x) with β_i linear, |I| ≤ ∏_j #classes at level K_j, and each term of seminorm at most B₀∏_j r_j.
 
-Code: [units/0_riemann-hypothesis/support/Columns/ChainValuation_2.lean:569](../units/0_riemann-hypothesis/support/Columns/ChainValuation_2.lean#L569). Used in: [Theorem 2.2](../units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift).
+Code: [units/0_riemann-hypothesis/support/Columns/ChainValuation_2.lean:569](../units/0_riemann-hypothesis/support/Columns/ChainValuation_2.lean#L569). Used in: [Theorem 2.2](../units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift), [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime).
 
 ### [Lemma 2.2.A3](../long_paper.md#a-Data-isLiftWeight_kappa) — `Data.isLiftWeight_kappa`
 
 For each j, the weight κ is a lift weight from X_j to X_{j+1}: the rank goes up, κ has no column of height strictly between the two ranks, and the last entry at τ is ⌊|X_{j+1}|/2⌋ − w_{j+1}(τ) + κ(τ, |X_j|).
 
-Code: [units/0_riemann-hypothesis/support/Exchange/CrudeModularData.lean:359](../units/0_riemann-hypothesis/support/Exchange/CrudeModularData.lean#L359). Used in: [Theorem 2.2](../units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift), [Theorem 2.3.2](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.2_hecke-translates-lift-data-marked-set).
+Code: [units/0_riemann-hypothesis/support/Exchange/CrudeModularData.lean:359](../units/0_riemann-hypothesis/support/Exchange/CrudeModularData.lean#L359). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity), [Theorem 2.2](../units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift), [Theorem 2.3.2](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.2_hecke-translates-lift-data-marked-set).
 
 ### [Lemma 2.2.A4](../long_paper.md#a-Data-jetSize_le_add) — `Data.jetSize_le_add`
 
 For natural numbers l ≤ r + e, the jet size satisfies st(l) ≤ st(r) + e·(log(r + e + 1) − log(Ω/g₀g₁)). This follows from l! ≤ r!·(r + e + 1)^e.
 
-Code: [units/0_riemann-hypothesis/support/Columns/SizeEstimates.lean:409](../units/0_riemann-hypothesis/support/Columns/SizeEstimates.lean#L409). Used in: [Theorem 2.2](../units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift).
+Code: [units/0_riemann-hypothesis/support/Columns/SizeEstimates.lean:409](../units/0_riemann-hypothesis/support/Columns/SizeEstimates.lean#L409). Used in: [Theorem 2.2](../units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift), [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
 
 ### [Lemma 2.2.A5](../long_paper.md#a-Data-le_branchExp) — `Data.le_branchExp`
 
@@ -1264,15 +1422,15 @@ Code: [units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean:411](../units/
 
 For every automorphism σ of ℂ, |σ(π̄_g)|² = g₀g₁.
 
-Code: [units/0_riemann-hypothesis/support/Columns/SizeEstimates.lean:406](../units/0_riemann-hypothesis/support/Columns/SizeEstimates.lean#L406). Used in: [Theorem 2.2](../units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift).
+Code: [units/0_riemann-hypothesis/support/Columns/SizeEstimates.lean:406](../units/0_riemann-hypothesis/support/Columns/SizeEstimates.lean#L406). Used in: [Theorem 2.2](../units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift), [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
 
 ### [Lemma 2.2.A7](../long_paper.md#a-Data-principalLevel_le_columnLevel) — `Data.principalLevel_le_columnLevel`
 
 The level K_j of every stage contains the principal congruence level at π̄_g·π.
 
-Code: [units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean:375](../units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean#L375). Used in: [Theorem 2.2](../units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift).
+Code: [units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean:375](../units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean#L375). Used in: [Theorem 2.2](../units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift), [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime).
 
-### [Lemma 2.2.A8](../long_paper.md#a-Data-weylNormSq_restrictToY_le) — `Data.weylNormSq_restrictToY_le`
+### [Proposition 2.2.A8](../long_paper.md#a-Data-weylNormSq_restrictToY_le) — `Data.weylNormSq_restrictToY_le`
 
 For every automorphism σ of ℂ, every algebraic form F on X_m and every point h: ‖σ((RF)(h))‖² ≤ exp(x⁷⁰ − (Σ_τ n_τ) log N)·‖σ(F(ι(h)))‖².
 
@@ -1300,9 +1458,9 @@ Code: [units/0_riemann-hypothesis/support/Seesaw/NamesAtSplitLevel.lean:386](../
 
 Let g ∈ GL_n(E_P), k ∈ GL_{n′}(E_P), f a function of residue matrices mod N, and v a finite datum. Then ω_{a,b}(ι_Pg, ι_Pk) name(f̃)(v) = Δ_{n′}(b^{sp}; g)^{-1} Δ_n(a^{sp}; k) · name(S ↦ f̃(k^{-1}Sg))(v), where a^{sp}, b^{sp} are the space characters of a, b in ranks n, n′.
 
-Code: [units/0_riemann-hypothesis/support/Seesaw/NamesAtSplitLevel.lean:656](../units/0_riemann-hypothesis/support/Seesaw/NamesAtSplitLevel.lean#L656). Used in: [Theorem 2.3.1](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.1_fourier-identity-level-prime).
+Code: [units/0_riemann-hypothesis/support/Seesaw/NamesAtSplitLevel.lean:656](../units/0_riemann-hypothesis/support/Seesaw/NamesAtSplitLevel.lean#L656). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime), [Theorem 2.3.1](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.1_fourier-identity-level-prime).
 
-### [Lemma 2.3.1.A12](../long_paper.md#a-IsSplitLevel-translateSum_eq_sum_name) — `IsSplitLevel.translateSum_eq_sum_name`
+### [Proposition 2.3.1.A12](../long_paper.md#a-IsSplitLevel-translateSum_eq_sum_name) — `IsSplitLevel.translateSum_eq_sum_name`
 
 Let 𝒮 and Π be split levels for N, so that 𝒮 ∪ 𝒮̄ = Π ∪ Π̄ is the set of primes above N, and let v, v′ be finite data of two consecutive Hom spaces. Then the sum over y ∈ ((ℤ/N)^Π)^{n′} of the translates by (last column −y/N) ⊗ (last row −ȳ/N) of Pv ⊗ Pv′ equals Σ_{z ∈ A^{n′}} name(S ↦ 𝐛̃_z(SD))(v) ⊗ name(S ↦ 𝐜̃_z(D′S))(v′), names at 𝒮, with D = D_Π and D′ = D_{𝒮∖Π}.
 
@@ -1328,7 +1486,7 @@ Code: Mathlib / not in the project. Used in: [Theorem 2.3.1](../units/0_riemann-
 
 Let Π be the set of primes of E dividing π, where ππ̄ = N. Then Π is disjoint from its conjugate, every w ∈ Π has norm N and N is a uniformiser at w, and the primes of E dividing N are exactly those of Π ∪ Π̄.
 
-Code: [units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean:360](../units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean#L360). Used in: [Theorem 2.1.1.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities/2.1.1.1.1_support-unfolded-functions), [Theorem 2.3.1](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.1_fourier-identity-level-prime).
+Code: [units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean:360](../units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean#L360). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity), [Theorem 2.1.1.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities/2.1.1.1.1_support-unfolded-functions), [Theorem 2.3.1](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.1_fourier-identity-level-prime).
 
 ### [Lemma 2.3.1.A3](../long_paper.md#a-Data-mem_ramified_of_mem_ramifiedColumns) — `Data.mem_ramified_of_mem_ramifiedColumns`
 
@@ -1472,7 +1630,7 @@ Code: [Lib/GLn/SchurModule/Hook.lean:18](../Lib/GLn/SchurModule/Hook.lean#L18). 
 
 If Λ is a marked set at p, then p divides neither the product g₀g₁ of the level primes nor N, and p ≠ N. Reason: p < x₁, while g₀, g₁ ≥ b¹⁰ and N ≥ b are much larger.
 
-Code: [units/0_riemann-hypothesis/support/Columns/JetExponentBound.lean:409](../units/0_riemann-hypothesis/support/Columns/JetExponentBound.lean#L409). Used in: [Theorem 2.3.2](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.2_hecke-translates-lift-data-marked-set), [Theorem 2.3.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.3_hecke-transfer-through-chain-marked-prime).
+Code: [units/0_riemann-hypothesis/support/Columns/JetExponentBound.lean:409](../units/0_riemann-hypothesis/support/Columns/JetExponentBound.lean#L409). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime), [Theorem 2.3.2](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.2_hecke-translates-lift-data-marked-set), [Theorem 2.3.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.3_hecke-transfer-through-chain-marked-prime).
 
 ### [Lemma 2.3.2.A3](../long_paper.md#a-Data-IsMarked-star_notMem) — `Data.IsMarked.star_notMem`
 
@@ -1484,7 +1642,7 @@ Code: [units/0_riemann-hypothesis/support/Exchange/CrudeModularData.lean:412](..
 
 |ι(π̄_G)|_p ≤ 1 for every ring homomorphism ι : ℂ → ℂ_p, since π̄_G is an algebraic integer.
 
-Code: [units/0_riemann-hypothesis/support/Columns/ChainValuation_2.lean:607](../units/0_riemann-hypothesis/support/Columns/ChainValuation_2.lean#L607). Used in: [Theorem 2.3.2](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.2_hecke-translates-lift-data-marked-set).
+Code: [units/0_riemann-hypothesis/support/Columns/ChainValuation_2.lean:607](../units/0_riemann-hypothesis/support/Columns/ChainValuation_2.lean#L607). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime), [Theorem 2.3.2](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.2_hecke-translates-lift-data-marked-set), [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
 
 ### [Theorem 2.3.2.A5](../long_paper.md#a-Gf-atPlace_star) — `Gf.atPlace_star`
 
@@ -1492,17 +1650,17 @@ For a finite adelic point g of a unitary group and a finite place u with conjuga
 
 Code: [Lib/Adelic/Adeles/LocalComponents.lean:51](../Lib/Adelic/Adeles/LocalComponents.lean#L51). Used in: [Theorem 2.3.2](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.2_hecke-translates-lift-data-marked-set).
 
-### [Lemma 2.3.2.A6](../long_paper.md#a-Parameters-mem_raises_of_jet_bound) — `Parameters.mem_raises_of_jet_bound`
+### [Proposition 2.3.2.A6](../long_paper.md#a-Parameters-mem_raises_of_jet_bound) — `Parameters.mem_raises_of_jet_bound`
 
 Gauge criterion for theta kernels: let Ψ be standard data for δ, let x, y be finite adelic points integral above p, and let d be a finite adelic point whose image at each infinite place τ (under the extension of the weight embedding φ_τ) is diag(u_τ). If for every standard datum F for δ and all fillings i′, i one has (∏_τ (∏_b |u_τ(b)|)^{e_τ} · ∏_τ ∏_{boxes of i′_τ} |u_τ(entry)|) · |ι SchurJet_{i′,i}(T_c F)| ≤ B, with e_τ the determinant exponents of the target weight and c the scale of the kernel, then ω(1, x·d·y)Ψ raises gauges from 1 to 1 by at most max(B, 0).
 
-Code: [units/0_riemann-hypothesis/support/Curve/ConjugatesOfJets.lean:388](../units/0_riemann-hypothesis/support/Curve/ConjugatesOfJets.lean#L388). Used in: [Theorem 2.3.2](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.2_hecke-translates-lift-data-marked-set).
+Code: [units/0_riemann-hypothesis/support/Curve/ConjugatesOfJets.lean:388](../units/0_riemann-hypothesis/support/Curve/ConjugatesOfJets.lean#L388). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime), [Theorem 2.3.2](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.2_hecke-translates-lift-data-marked-set), [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
 
-### [Lemma 2.3.2.A7](../long_paper.md#a-Parameters-norm_jetSeries_le) — `Parameters.norm_jetSeries_le`
+### [Proposition 2.3.2.A7](../long_paper.md#a-Parameters-norm_jetSeries_le) — `Parameters.norm_jetSeries_le`
 
 Let V be a standard hermitian space, F standard data for δ, c ∈ ℂ and L a linear form on power series. If |ι L(Θ)| ≤ r for every Θ whose ι-image is a theta product of scale |ι(c·s₁)| for δ, then |ι L(T_{c·s}F)| ≤ r, where s is the jet scale. (Taylor series of standard data are integral combinations of theta products.)
 
-Code: [units/0_riemann-hypothesis/support/Curve/ConjugatesOfJets.lean:322](../units/0_riemann-hypothesis/support/Curve/ConjugatesOfJets.lean#L322). Used in: [Theorem 2.3.2](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.2_hecke-translates-lift-data-marked-set).
+Code: [units/0_riemann-hypothesis/support/Curve/ConjugatesOfJets.lean:322](../units/0_riemann-hypothesis/support/Curve/ConjugatesOfJets.lean#L322). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime), [Theorem 2.3.2](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.2_hecke-translates-lift-data-marked-set), [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
 
 ### [Theorem 2.3.2.A8](../long_paper.md#a-atSplits_mem_Kf) — `atSplits_mem_Kf`
 
@@ -1578,7 +1736,7 @@ Code: [units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean:273](../units/0
 
 The characters of U(1) used in the single lifts have the weight prescribed by the lift index, so the lifts land in forms of the expected weight.
 
-Code: [units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean:429](../units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean#L429). Used in: [Theorem 2.3.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.3_hecke-transfer-through-chain-marked-prime), [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences), [Theorem 4.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is), [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers).
+Code: [units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean:429](../units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean#L429). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity), [Theorem 2.3.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.3_hecke-transfer-through-chain-marked-prime), [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences), [Theorem 4.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is), [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers).
 
 ### [Lemma 2.3.3.A7](../long_paper.md#a-Data-mem_integralAfter) — `Data.mem_integralAfter`
 
@@ -1807,7 +1965,7 @@ For twisting data, N is even, and for every block size r and every index b the v
 
 Code: [units/0_riemann-hypothesis/2_short-forms/support/TwistedHecke/DeepFormCost.lean:19](../units/0_riemann-hypothesis/2_short-forms/support/TwistedHecke/DeepFormCost.lean#L19). Used in: [Theorem 2.3.4.1.4](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked/2.3.4.1_elementary-divisors-frobenius-twisted-hecke-operators/2.3.4.1.4_dimension-deep-forms-modulo-p).
 
-### [Theorem 2.3.4.1.4.A3](../long_paper.md#a-exists_le_cost_of_vanishing) — `exists_le_cost_of_vanishing`
+### [Proposition 2.3.4.1.4.A3](../long_paper.md#a-exists_le_cost_of_vanishing) — `exists_le_cost_of_vanishing`
 
 Weighted combinatorial Nullstellensatz with multiplicity (Alon, Combinatorial Nullstellensatz, 1999; Ball–Serra, Punctured combinatorial Nullstellensätze, 2009). Let L be a field, give each variable u of L[X_u] a positive integer κ_u and the cost 1/κ_u, and let the cost of X^α be ∑_u α_u/κ_u. Let z_t (t ∈ S) be at least ∏_u κ_u distinct points of L^{variables} such that for each u some polynomial G_u, all of whose monomials have cost < 1, satisfies G_u(z_t) = z_t(u)^{κ_u} for all t. Then every non-zero polynomial vanishing to order at least d at every z_t has a monomial of cost at least d in its support.
 
@@ -1881,19 +2039,19 @@ Code: [units/0_riemann-hypothesis/support/Data/Magnitudes.lean:215](../units/0_r
 
 Every prime l in a marked set at p is unramified over p: p has l-adic valuation exactly 1, so p is a uniformiser at l.
 
-Code: [units/0_riemann-hypothesis/support/Columns/JetExponentBound.lean:432](../units/0_riemann-hypothesis/support/Columns/JetExponentBound.lean#L432). Used in: [Theorem 2.3.2](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.2_hecke-translates-lift-data-marked-set), [Theorem 2.3.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.3_hecke-transfer-through-chain-marked-prime), [Theorem 2.3.4](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked).
+Code: [units/0_riemann-hypothesis/support/Columns/JetExponentBound.lean:432](../units/0_riemann-hypothesis/support/Columns/JetExponentBound.lean#L432). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime), [Theorem 2.3.2](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.2_hecke-translates-lift-data-marked-set), [Theorem 2.3.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.3_hecke-transfer-through-chain-marked-prime), [Theorem 2.3.4](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked).
 
 ### [Lemma 2.3.4.A11](../long_paper.md#a-Data-IsMarked-maxCompactAt_le_columnLevel) — `Data.IsMarked.maxCompactAt_le_columnLevel`
 
 For l in a marked set, the level of every stage of the chain contains the maximal compact subgroup at the place under l; in particular all source forms, and all forms in the chain of lifts, are spherical at l.
 
-Code: [units/0_riemann-hypothesis/support/Columns/JetExponentBound.lean:437](../units/0_riemann-hypothesis/support/Columns/JetExponentBound.lean#L437). Used in: [Theorem 2.3.4](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked).
+Code: [units/0_riemann-hypothesis/support/Columns/JetExponentBound.lean:437](../units/0_riemann-hypothesis/support/Columns/JetExponentBound.lean#L437). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime), [Theorem 2.3.4](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked).
 
-### [Lemma 2.3.4.A12](../long_paper.md#a-Data-classAut_columnLevel_eq_bot) — `Data.classAut_columnLevel_eq_bot`
+### [Proposition 2.3.4.A12](../long_paper.md#a-Data-classAut_columnLevel_eq_bot) — `Data.classAut_columnLevel_eq_bot`
 
 At the deep level of the data, every class has trivial stabiliser (no nontrivial automorphisms).
 
-Code: [units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean:396](../units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean#L396). Used in: [Theorem 2.3.4](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked), [Theorem 3](../units/0_riemann-hypothesis/3_enough-forms).
+Code: [units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean:396](../units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean#L396). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity), [Theorem 2.3.4](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked), [Theorem 3](../units/0_riemann-hypothesis/3_enough-forms).
 
 ### [Lemma 2.3.4.A13](../long_paper.md#a-size_bounds) — `size_bounds`
 
@@ -2057,7 +2215,7 @@ Code: [units/0_riemann-hypothesis/support/Columns/JetExponentBound.lean:430](../
 
 If Λ is a marked set and l ∈ Λ, then l differs from its complex conjugate; hence the place of E⁺ under l splits in E, and the unitary groups there are general linear groups over E_l.
 
-Code: [units/0_riemann-hypothesis/support/Columns/JetExponentBound.lean:435](../units/0_riemann-hypothesis/support/Columns/JetExponentBound.lean#L435). Used in: [Theorem 2.3.4](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked).
+Code: [units/0_riemann-hypothesis/support/Columns/JetExponentBound.lean:435](../units/0_riemann-hypothesis/support/Columns/JetExponentBound.lean#L435). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime), [Theorem 2.3.4](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked).
 
 ### [Lemma 2.3.A1](../long_paper.md#a-IndexDvd-of_le) — `IndexDvd.of_le`
 
@@ -2065,7 +2223,7 @@ Index divisibility is monotone: if M has index dividing z relative to N and N �
 
 Code: [units/0_riemann-hypothesis/2_short-forms/support/Core/ModuleIndex.lean:38](../units/0_riemann-hypothesis/2_short-forms/support/Core/ModuleIndex.lean#L38). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime).
 
-### [Lemma 2.3.A10](../long_paper.md#a-Data-IsMarked-sum_lowColumns_le) — `Data.IsMarked.sum_lowColumns_le`
+### [Proposition 2.3.A10](../long_paper.md#a-Data-IsMarked-sum_lowColumns_le) — `Data.IsMarked.sum_lowColumns_le`
 
 For a full marked set Λ at a served prime p < x₁, the cost Σ_{j<m}(#Λ·δ_p + 𝔯·Σ_{σ∈ev(Λ)} lowColumns(j,σ)) of the Hecke operators is at most f(log b)²a/p. The reason is that the weights have few low columns, and 𝔯 is about log m/log p.
 
@@ -2089,17 +2247,83 @@ The non-induced places above N are split, and at those places the level of the s
 
 Code: [units/0_riemann-hypothesis/2_short-forms/support/Seesaw/LiftCharacters.lean:406](../units/0_riemann-hypothesis/2_short-forms/support/Seesaw/LiftCharacters.lean#L406). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime), [Theorem 2.3.1](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.1_fourier-identity-level-prime).
 
-### [Lemma 2.3.A14](../long_paper.md#a-Data-exists_indexDvd_fourierOp_pow) — `Data.exists_indexDvd_fourierOp_pow`
+### [Proposition 2.3.A14](../long_paper.md#a-Data-exists_indexDvd_fourierOp_pow) — `Data.exists_indexDvd_fourierOp_pow`
 
 Index at the level prime: let F be the Fourier operator at the non-induced split places above N. There is e ≤ 4mfb·dim(source forms) such that the ι_N-integral source forms have index dividing N^e relative to the module of source forms φ for which F^{ϱ+1}φ is integral at the diagonal point d_N. Reason: translating by d_N changes the integral lattice by a diagonal matrix whose determinant is N to the total tableau weight, and this weight is bounded by 4mfb·dim; F preserves integrality.
 
 Code: [units/0_riemann-hypothesis/2_short-forms/support/Seesaw/LiftCharacters.lean:474](../units/0_riemann-hypothesis/2_short-forms/support/Seesaw/LiftCharacters.lean#L474). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime).
+
+### [Lemma 2.3.A15](../long_paper.md#a-Data-IsGoodDatum-gaugeLe_chain) — `Data.IsGoodDatum.gaugeLe_chain`
+
+Gauge propagation along a modified chain: let Ψ be a good chain datum for a twist ϑ whose modulus has norm prime to the prime p, fix an embedding ι : ℂ → ℂ_p, and for each j let t_j be an operator on the data of the j-th lift which commutes with the action ω(a,b) of every a in the level of stage j and b in the level of stage j+1 on the data of Ψ. Let d_0, …, d_m be points of the finite adelic groups of X_0, …, X_m. If for every x in the support of Ψ and every j < m the theta kernel with datum t_j(v_{x,j}) multiplies ι-gauges by at most p^{r_j} from the point d_j to the point d_{j+1}, then the modified chain combination Σ_x Ψ(x)·(chain of lifts with data t_j(v_{x,j})) sends every source form integral at d_0 to a form on X_m of gauge at most p^{Σ_{j<m} r_j} at d_m. Reason: joint invariance writes the combination as an iterate of single lifts of level-invariant data, each lift multiplies the gauge by at most p^{r_j}, and the coefficients of Ψ are p-integral because p is prime to the modulus.
+
+Code: [units/0_riemann-hypothesis/support/Columns/ChainValuation_2.lean:591](../units/0_riemann-hypothesis/support/Columns/ChainValuation_2.lean#L591). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime).
+
+### [Lemma 2.3.A16](../long_paper.md#a-Data-GaugeLe-restrictToY_of_diag) — `Data.GaugeLe.restrictToY_of_diag`
+
+Restriction from a diagonal point: let d be a point of the finite adelic group of X_m whose image at every embedding τ is the diagonal matrix with entries 1, except N at the last coordinate when the conjugate of the place induced by τ divides π_N. If a form on X_m has gauge at most c read at d, then its restriction to Y_m, multiplied by the fixed product of powers of the conjugates of π̄_N, has gauge at most c everywhere.
+
+Code: [units/0_riemann-hypothesis/2_short-forms/support/Seesaw/LiftCharacters.lean:369](../units/0_riemann-hypothesis/2_short-forms/support/Seesaw/LiftCharacters.lean#L369). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime).
+
+### [Lemma 2.3.A17](../long_paper.md#a-Data-GaugeLe-restrictToY) — `Data.GaugeLe.restrictToY`
+
+Restriction keeps gauge bounds: for a prime p ≠ N and an embedding ι : ℂ → ℂ_p, if a form φ on X_m has ι-gauge at most c at every point, then so does its restriction to Y_m (multiplied by the fixed product of powers of conjugates of π̄_N). Reason: π̄_N is a p-adic unit for p ≠ N, and restriction only evaluates φ at points of the smaller group.
+
+Code: [units/0_riemann-hypothesis/2_short-forms/support/Seesaw/LiftCharacters.lean:384](../units/0_riemann-hypothesis/2_short-forms/support/Seesaw/LiftCharacters.lean#L384). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime).
+
+### [Lemma 2.3.A18](../long_paper.md#a-Data-adeleExtension_map_diagN) — `Data.adeleExtension_map_diagN`
+
+At every embedding τ, the diagonal point d_N of X_j built from a set of places is the diagonal matrix with entries 1, except N at the last coordinate when the conjugate of the place induced by τ lies in that set.
+
+Code: [units/0_riemann-hypothesis/2_short-forms/support/Seesaw/LiftCharacters.lean:427](../units/0_riemann-hypothesis/2_short-forms/support/Seesaw/LiftCharacters.lean#L427). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime).
+
+### [Lemma 2.3.A19](../long_paper.md#a-Data-atPlaces_conj_mem_mirabolic) — `Data.atPlaces_conj_mem_mirabolic`
+
+For every element k of the level of stage j, the conjugate d_N^{-1} k d_N has, at the places of S above N, components in the mirabolic subgroup: integral invertible matrices fixing the last basis vector e_n modulo N. (The level has last row ≡ (0,…,0,1) mod π_N there; conjugating by diag(1,…,1,N) moves this congruence to the last column.)
+
+Code: [units/0_riemann-hypothesis/2_short-forms/support/Seesaw/LiftCharacters.lean:446](../units/0_riemann-hypothesis/2_short-forms/support/Seesaw/LiftCharacters.lean#L446). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime).
 
 ### [Lemma 2.3.A2](../long_paper.md#a-IndexDvd-comap) — `IndexDvd.comap`
 
 Index divisibility pulls back. Let f: U → V be linear, and suppose every finite family in M can be brought into N by a matrix with determinant dividing z. If f(M′) ⊆ M and every x ∈ M′ with f(x) ∈ N lies in N′, then every finite family in M′ can be brought into N′ by a matrix with determinant dividing z.
 
 Code: [units/0_riemann-hypothesis/2_short-forms/support/Core/ModuleIndex.lean:33](../units/0_riemann-hypothesis/2_short-forms/support/Core/ModuleIndex.lean#L33). Used in: [Theorem 2](../units/0_riemann-hypothesis/2_short-forms), [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime).
+
+### [Lemma 2.3.A20](../long_paper.md#a-IsSplitLevel-isSchwartzBruhat_liftFn) — `IsSplitLevel.isSchwartzBruhat_liftFn`
+
+The lift to integral matrices of a function of residue matrices mod N is a Schwartz–Bruhat function at the split places above N.
+
+Code: [units/0_riemann-hypothesis/support/Seesaw/NamesAtSplitLevel.lean:652](../units/0_riemann-hypothesis/support/Seesaw/NamesAtSplitLevel.lean#L652). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime).
+
+### [Lemma 2.3.A21](../long_paper.md#a-Data-isLevel_columnLevel) — `Data.isLevel_columnLevel`
+
+Code: [units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean:379](../units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean#L379). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime).
+
+### [Proposition 2.3.A22](../long_paper.md#a-Parameters-mem_raises_of_standardData) — `Parameters.mem_raises_of_standardData`
+
+Code: [units/0_riemann-hypothesis/support/Curve/ConjugatesOfJets.lean:405](../units/0_riemann-hypothesis/support/Curve/ConjugatesOfJets.lean#L405). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime), [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
+
+### [Lemma 2.3.A23](../long_paper.md#a-Parameters-norm_jet_jetSeries_le_one) — `Parameters.norm_jet_jetSeries_le_one`
+
+Code: [units/0_riemann-hypothesis/support/Curve/ConjugatesOfJets.lean:356](../units/0_riemann-hypothesis/support/Curve/ConjugatesOfJets.lean#L356). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime).
+
+### [Proposition 2.3.A24](../long_paper.md#a-CMLattice-jet_theta_prod_integral) — `CMLattice.jet_theta_prod_integral`
+
+Code: [units/0_riemann-hypothesis/support/Curve/FormalParameter.lean:113](../units/0_riemann-hypothesis/support/Curve/FormalParameter.lean#L113). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime), [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
+
+### [Lemma 2.3.A25](../long_paper.md#a-Parameters-finHeisOp_mem_standardData) — `Parameters.finHeisOp_mem_standardData`
+
+Code: [units/0_riemann-hypothesis/support/Curve/ConjugatesOfJets.lean:298](../units/0_riemann-hypothesis/support/Curve/ConjugatesOfJets.lean#L298). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime).
+
+### [Lemma 2.3.A26](../long_paper.md#a-Kernel-smul_mem_raises) — `Kernel.smul_mem_raises`
+
+If a datum Φ multiplies gauges by at most c, then λΦ multiplies gauges by at most |ι(λ)|·c.
+
+Code: [units/0_riemann-hypothesis/support/Curve/ConjugatesOfJets.lean:374](../units/0_riemann-hypothesis/support/Curve/ConjugatesOfJets.lean#L374). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime).
+
+### [Lemma 2.3.A27](../long_paper.md#a-Data-N_modEq_one) — `Data.N_modEq_one`
+
+Code: [units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean:356](../units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean#L356). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime).
 
 ### [Lemma 2.3.A3](../long_paper.md#a-HasType-prod) — `HasType.prod`
 
@@ -2125,7 +2349,7 @@ Unserved primes have few collisions: let p < x₁ be a prime with χ_K(p) ≠ 1 
 
 Code: [units/0_riemann-hypothesis/support/Columns/JetExponentBound.lean:471](../units/0_riemann-hypothesis/support/Columns/JetExponentBound.lean#L471). Used in: [Theorem 2.3](../units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime).
 
-### [Lemma 2.3.A7](../long_paper.md#a-Data-exists_isMarked) — `Data.exists_isMarked`
+### [Proposition 2.3.A7](../long_paper.md#a-Data-exists_isMarked) — `Data.exists_isMarked`
 
 Existence of full marks: for a served prime p < x₁ there is a full marked set Λ at p. That is, Λ is a marked set that contains, for every top τ, the prime of E above p induced by τ or its conjugate. Reason: p is inert in K, so conjugation pairs the primes induced by tops, and one may choose one prime from each pair.
 
@@ -2167,7 +2391,7 @@ For every finite set U of primes, Σ_{p∈U} err(p)·log p ≤ 𝓑 = f·a·(log
 
 Code: [units/0_riemann-hypothesis/support/Columns/SizeEstimates.lean:442](../units/0_riemann-hypothesis/support/Columns/SizeEstimates.lean#L442). Used in: [Theorem 2](../units/0_riemann-hypothesis/2_short-forms).
 
-### [Lemma 2.A4](../long_paper.md#a-Data-span_short_ramifiedColumns) — `Data.span_short_ramifiedColumns`
+### [Proposition 2.A4](../long_paper.md#a-Data-span_short_ramifiedColumns) — `Data.span_short_ramifiedColumns`
 
 The ramified source forms are spanned over ℂ by those that are integral at every p-adic place and all of whose values have every Galois conjugate of squared norm at most exp(𝓑), with 𝓑 the error budget.
 
@@ -2185,11 +2409,11 @@ The squared norm of a scalar multiple c·v is |c|² times the squared norm of v.
 
 Code: [Lib/GLn/Branching/BranchingVector.lean:31](../Lib/GLn/Branching/BranchingVector.lean#L31). Used in: [Theorem 2](../units/0_riemann-hypothesis/2_short-forms), [Theorem 2.2](../units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift), [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers).
 
-### [Lemma 2.A7](../long_paper.md#a-Data-normSqAt_goodProjTranslate_le) — `Data.normSqAt_goodProjTranslate_le`
+### [Proposition 2.A7](../long_paper.md#a-Data-normSqAt_goodProjTranslate_le) — `Data.normSqAt_goodProjTranslate_le`
 
 Projecting to the good part costs little in size. Let σ be an automorphism of ℂ, s ∈ 𝖦, and z a form of principal level on Y₀. If every value of σ applied to the untwisted chain of lifts of z has squared norm at most e^B, then the untwisted chain of lifts of |𝖦|·e₀ s z has squared class-sum norm at σ at most exp(x^99 + B).
 
-Code: [units/0_riemann-hypothesis/support/Rows/MonomialCoefficientVector.lean:464](../units/0_riemann-hypothesis/support/Rows/MonomialCoefficientVector.lean#L464). Used in: [Theorem 2](../units/0_riemann-hypothesis/2_short-forms).
+Code: [units/0_riemann-hypothesis/support/Rows/MonomialCoefficientVector.lean:464](../units/0_riemann-hypothesis/support/Rows/MonomialCoefficientVector.lean#L464). Used in: [Theorem 2](../units/0_riemann-hypothesis/2_short-forms), [Theorem 4](../units/0_riemann-hypothesis/4_integral-forms-are-long).
 
 ### [Theorem 2.A8](../long_paper.md#a-weylGauge_smul) — `weylGauge_smul`
 
@@ -2201,7 +2425,7 @@ Code: [Lib/Adelic/CuspForms/ClassReps.lean:41](../Lib/Adelic/CuspForms/ClassReps
 
 Projecting to the good part keeps integrality. Let ι be a place above a prime ℓ, ϑ a twist, a ∈ ℂ, s ∈ 𝖦, and z a form of principal level on Y₀. If a times the chain of lifts of z for ϑ is ι-integral, so is a times the chain of lifts of |𝖦|·e₀ s z. The reason is that |𝖦|·e₀ is an integral combination of group elements.
 
-Code: [units/0_riemann-hypothesis/support/Rows/MonomialCoefficientVector.lean:451](../units/0_riemann-hypothesis/support/Rows/MonomialCoefficientVector.lean#L451). Used in: [Theorem 2](../units/0_riemann-hypothesis/2_short-forms).
+Code: [units/0_riemann-hypothesis/support/Rows/MonomialCoefficientVector.lean:451](../units/0_riemann-hypothesis/support/Rows/MonomialCoefficientVector.lean#L451). Used in: [Theorem 2](../units/0_riemann-hypothesis/2_short-forms), [Theorem 4](../units/0_riemann-hypothesis/4_integral-forms-are-long).
 
 ### [Lemma 3.1.1.1.1.A1](../long_paper.md#a-Level-IntermediateGroup-exists_coset) — `Level.IntermediateGroup.exists_coset`
 
@@ -2225,7 +2449,7 @@ Code: [units/0_riemann-hypothesis/support/Filling/GlobalToLocal_2.lean:276](../u
 
 The image S̄ of the Bessel subgroup S in the finite group 𝖦 has order |S̄| = |H̄|·u, where H̄ is the image of its part H and u = g^{fϱ(2k+2ϱ+1)} is the unipotent order (the order of the image of the unipotent part).
 
-Code: [units/0_riemann-hypothesis/support/Filling/GlobalToLocal_2.lean:300](../units/0_riemann-hypothesis/support/Filling/GlobalToLocal_2.lean#L300). Used in: [Theorem 3.1.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.1_block-bound-top-kernel).
+Code: [units/0_riemann-hypothesis/support/Filling/GlobalToLocal_2.lean:300](../units/0_riemann-hypothesis/support/Filling/GlobalToLocal_2.lean#L300). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity), [Theorem 3.1.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.1_block-bound-top-kernel).
 
 ### [Lemma 3.1.1.1.1.A13](../long_paper.md#a-IntegralPlace-unitaryLevel_le_unitaryLevel_one) — `IntegralPlace.unitaryLevel_le_unitaryLevel_one`
 
@@ -2243,7 +2467,7 @@ Code: [units/0_riemann-hypothesis/support/Filling/TopFloor.lean:225](../units/0_
 
 For a standard level, the mass ratio of an intermediate group is positive and finite.
 
-Code: [units/0_riemann-hypothesis/support/Filling/TopFloor.lean:228](../units/0_riemann-hypothesis/support/Filling/TopFloor.lean#L228). Used in: [Theorem 3.1.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.1_block-bound-top-kernel).
+Code: [units/0_riemann-hypothesis/support/Filling/TopFloor.lean:228](../units/0_riemann-hypothesis/support/Filling/TopFloor.lean#L228). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set), [Theorem 3.1.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.1_block-bound-top-kernel).
 
 ### [Theorem 3.1.1.1.1.A16](../long_paper.md#a-Membership-mem-isIntMatrix) — `Membership.mem.isIntMatrix`
 
@@ -2305,11 +2529,11 @@ An element of the last floor group that lies in the unipotent Bessel group is th
 
 Code: [Lib/DiscreteSeries/Bruhat/FloorGroups.lean:145](../Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L145). Used in: [Theorem 3.1.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.1_block-bound-top-kernel).
 
-### [Lemma 3.1.1.1.1.A25](../long_paper.md#a-Filling-eq_and_mem_classUnip_of_besselS) — `Filling.eq_and_mem_classUnip_of_besselS`
+### [Proposition 3.1.1.1.1.A25](../long_paper.md#a-Filling-eq_and_mem_classUnip_of_besselS) — `Filling.eq_and_mem_classUnip_of_besselS`
 
 If a rational element of the unitriangular group carries the class c' into the principal level of the class c', then the two classes coincide and the element lies in the rational unipotent part of the class stabiliser.
 
-Code: [units/0_riemann-hypothesis/support/Filling/NearTerms.lean:240](../units/0_riemann-hypothesis/support/Filling/NearTerms.lean#L240). Used in: [Theorem 3.1.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.1_block-bound-top-kernel).
+Code: [units/0_riemann-hypothesis/support/Filling/NearTerms.lean:240](../units/0_riemann-hypothesis/support/Filling/NearTerms.lean#L240). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity), [Theorem 3.1.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.1_block-bound-top-kernel).
 
 ### [Proposition 3.1.1.1.1.A26](../long_paper.md#a-IntegralPlace-IsStdLevel-eventually_sum_packets_le_energy) — `IntegralPlace.IsStdLevel.eventually_sum_packets_le_energy`
 
@@ -2327,7 +2551,7 @@ Code: [units/0_riemann-hypothesis/support/Filling/GlobalToLocal_2.lean:325](../u
 
 Positivity of the top kernel. Let L be open, (R_{pq}) positive semidefinite, and ω_p sequences with a common entry t at position ϱ. Then Σ R_{pq}·𝒯_L(ω_p, ω_q) is real and nonnegative, and at least the integral of the energy over the l with h(z, l⁻¹z) − t ∈ L.
 
-Code: [units/0_riemann-hypothesis/support/Filling/TopFloor_3.lean:298](../units/0_riemann-hypothesis/support/Filling/TopFloor_3.lean#L298). Used in: [Theorem 3.1.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.1_block-bound-top-kernel).
+Code: [units/0_riemann-hypothesis/support/Filling/TopFloor_3.lean:298](../units/0_riemann-hypothesis/support/Filling/TopFloor_3.lean#L298). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set), [Theorem 3.1.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.1_block-bound-top-kernel).
 
 ### [Theorem 3.1.1.1.1.A3](../long_paper.md#a-floorGroup_apply) — `floorGroup_apply`
 
@@ -2469,7 +2693,7 @@ Norm identity: suppose Z(γ) y = D · e_top, so that t = γfy is orthogonal to e
 - its X₀-part t₀ satisfies N|t₀|_v² = |D|_v² − N²|y_ϱ|_v² at every infinite place v.
 If this quantity is ≤ 0 at some v, then t lies in the span of the frame f. Reason: expand h(t, t) = h(fy, fy) = −N|y_ϱ|² in the hyperbolic-plane decomposition; definiteness of X₀ gives the last assertion.
 
-Code: [units/0_riemann-hypothesis/support/Filling/NearTerms.lean:310](../units/0_riemann-hypothesis/support/Filling/NearTerms.lean#L310). Used in: [Theorem 3.1.1.1.2](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.2_existence-level-coherent-degenerate-terms).
+Code: [units/0_riemann-hypothesis/support/Filling/NearTerms.lean:310](../units/0_riemann-hypothesis/support/Filling/NearTerms.lean#L310). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set), [Theorem 3.1.1.1.2](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.2_existence-level-coherent-degenerate-terms).
 
 ### [Lemma 3.1.1.1.2.A4](../long_paper.md#a-IsNormalForm-inv) — `IsNormalForm.inv`
 
@@ -2691,7 +2915,7 @@ Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:128](../units/0_rie
 
 The rank ϱ is at least 10⁵.
 
-Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:116](../units/0_riemann-hypothesis/support/Filling/Setup.lean#L116). Used in: [Theorem 3.1.1.1.3.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.1_class-size-bound-amplitude-sums-one/3.1.1.1.3.1.1_open-cell-bound-amplitude-sums), [Theorem 3.1.1.1.3.1.2](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.1_class-size-bound-amplitude-sums-one/3.1.1.1.3.1.2_orbit-bound-schur-integrals).
+Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:116](../units/0_riemann-hypothesis/support/Filling/Setup.lean#L116). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set), [Theorem 3.1.1.1.3.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.1_class-size-bound-amplitude-sums-one/3.1.1.1.3.1.1_open-cell-bound-amplitude-sums), [Theorem 3.1.1.1.3.1.2](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.1_class-size-bound-amplitude-sums-one/3.1.1.1.3.1.2_orbit-bound-schur-integrals).
 
 ### [Theorem 3.1.1.1.3.1.1.A13](../long_paper.md#a-IsL2Contraction-pi) — `IsL2Contraction.pi`
 
@@ -2721,7 +2945,7 @@ Code: [Lib/Adelic/Adeles/AdditiveCharBasic.lean:51](../Lib/Adelic/Adeles/Additiv
 
 Assume E contains a primitive 5040th root of unity and the filling datum is admissible. If an archimedean point y lies in the cut at every infinite place, then some u ∈ 𝖴_c(g) moves it to a boxed point: u_∞y is boxed.
 
-Code: [units/0_riemann-hypothesis/support/Filling/BoxPartition.lean:662](../units/0_riemann-hypothesis/support/Filling/BoxPartition.lean#L662). Used in: [Theorem 3.1.1.1.3.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.1_class-size-bound-amplitude-sums-one/3.1.1.1.3.1.1_open-cell-bound-amplitude-sums).
+Code: [units/0_riemann-hypothesis/support/Filling/BoxPartition.lean:662](../units/0_riemann-hypothesis/support/Filling/BoxPartition.lean#L662). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set), [Theorem 3.1.1.1.3.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.1_class-size-bound-amplitude-sums-one/3.1.1.1.3.1.1_open-cell-bound-amplitude-sums).
 
 ### [Lemma 3.1.1.1.3.1.1.A3](../long_paper.md#a-Filling-frameImage_mul) — `Filling.frameImage_mul`
 
@@ -2751,7 +2975,7 @@ Code: [units/0_riemann-hypothesis/support/Filling/NearTerms.lean:328](../units/0
 
 Change of weight (unfolding): let T be stable and let φ(γ, y) ≥ 0 be measurable with Σ_{u∈𝖴_c(g), u′∈𝖴_{c′}(g)} φ(uγu′⁻¹, u_∞y) = 1 for every term γ of T over (c, s, c′) and every archimedean point y. Then the integrals ∫ φ(γ, y)·W(y) ⊗ W(γ⁻¹y)^* dy over the terms γ of T over (c, s, c′) converge absolutely and sum to the amplitude sum A_T(c, s, c′), and Σ_γ ∫ φ(γ, y)·‖full kernel − cut kernel‖ dy ≤ ν·b^{−k³f}/2. Reason: replace the class cut-offs by φ using the orbit sums, and bound the tail of the Bessel functions outside the cut.
 
-Code: [units/0_riemann-hypothesis/support/Filling/AmplitudeSums.lean:234](../units/0_riemann-hypothesis/support/Filling/AmplitudeSums.lean#L234). Used in: [Theorem 3.1.1.1.3.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.1_class-size-bound-amplitude-sums-one/3.1.1.1.3.1.1_open-cell-bound-amplitude-sums).
+Code: [units/0_riemann-hypothesis/support/Filling/AmplitudeSums.lean:234](../units/0_riemann-hypothesis/support/Filling/AmplitudeSums.lean#L234). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set), [Theorem 3.1.1.1.3.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.1_class-size-bound-amplitude-sums-one/3.1.1.1.3.1.1_open-cell-bound-amplitude-sums).
 
 ### [Lemma 3.1.1.1.3.1.1.A8](../long_paper.md#a-Filling-inCut_of_besselKernel_ne_zero) — `Filling.inCut_of_besselKernel_ne_zero`
 
@@ -2763,7 +2987,7 @@ Code: [units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.
 
 Assume E contains a primitive 5040th root of unity and the filling datum is admissible. For every class c a box partition weight exists: a measurable ω with 0 ≤ ω ≤ 1, invariant under left multiplication by 𝖴⁰H at every infinite place, such that ω(y) ≠ 0 and y_v in the cut force y_v into the frame box of the box size, and Σ_{u∈𝖴_c(g)} α(u)ω(u_∞y) = 1 whenever α ≥ 0 sums to 1 on every coset 𝖴⁰_c(g)u.
 
-Code: [units/0_riemann-hypothesis/support/Filling/BoxPartition.lean:555](../units/0_riemann-hypothesis/support/Filling/BoxPartition.lean#L555). Used in: [Theorem 3.1.1.1.3.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.1_class-size-bound-amplitude-sums-one/3.1.1.1.3.1.1_open-cell-bound-amplitude-sums).
+Code: [units/0_riemann-hypothesis/support/Filling/BoxPartition.lean:555](../units/0_riemann-hypothesis/support/Filling/BoxPartition.lean#L555). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity), [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set), [Theorem 3.1.1.1.3.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.1_class-size-bound-amplitude-sums-one/3.1.1.1.3.1.1_open-cell-bound-amplitude-sums).
 
 ### [Theorem 3.1.1.1.3.1.2.1.A1](../long_paper.md#a-J₁_eq) — `J₁_eq`
 
@@ -2823,7 +3047,7 @@ Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:381](../units/0_rie
 
 Frame count. Let (w_p) be nonnegative weights with p ↦ (k_p, δ_p) injective and w_p ≤ β_{k_p}(δ_p⁻¹y′)·x. Suppose that whenever w_p ≠ 0, γ_p ∈ δ_p𝖴_{k_p}(g) lies over (c, s, k_p), γ_p⁻¹y is boxed, and the frame vectors of γ_p⁻¹y at all infinite places differ pairwise by vectors of a fixed real subspace V. Then Σ_p w_p ≤ b^{6(ϱ+1)²·dim V}·x. Reason: the class cut-offs form a box partition, and boxed frames confined to translates of V meet boundedly many boxes.
 
-Code: [units/0_riemann-hypothesis/support/Filling/BoxPartition.lean:614](../units/0_riemann-hypothesis/support/Filling/BoxPartition.lean#L614). Used in: [Theorem 3.1.1.1.3.1.2](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.1_class-size-bound-amplitude-sums-one/3.1.1.1.3.1.2_orbit-bound-schur-integrals).
+Code: [units/0_riemann-hypothesis/support/Filling/BoxPartition.lean:614](../units/0_riemann-hypothesis/support/Filling/BoxPartition.lean#L614). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set), [Theorem 3.1.1.1.3.1.2](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.1_class-size-bound-amplitude-sums-one/3.1.1.1.3.1.2_orbit-bound-schur-integrals).
 
 ### [Lemma 3.1.1.1.3.1.2.A11](../long_paper.md#a-IsNormalForm-besselU_mul) — `IsNormalForm.besselU_mul`
 
@@ -2943,7 +3167,7 @@ Code: [units/0_riemann-hypothesis/support/Filling/LatticeChart.lean:103](../unit
 
 For rational points u, u′ of the Bessel unipotent group 𝖴, 𝗀(u⁻¹γu′) = 𝗀(γ). Reason: multiplying by unipotent elements on either side changes the frame Gram matrix by unitriangular operations, which leave its leading principal minors unchanged. Consequently the sets {𝗀 ≠ 0} and {𝗀 = 0} are stable.
 
-Code: [units/0_riemann-hypothesis/support/Filling/StableCells.lean:137](../units/0_riemann-hypothesis/support/Filling/StableCells.lean#L137). Used in: [Theorem 3.1.1.1.3.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.1_class-size-bound-amplitude-sums-one), [Theorem 3.1.1.1.3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.1_class-size-bound-amplitude-sums-one/3.1.1.1.3.1.1_open-cell-bound-amplitude-sums/3.1.1.1.3.1.1.1_open-cell-estimate-one-real-place).
+Code: [units/0_riemann-hypothesis/support/Filling/StableCells.lean:137](../units/0_riemann-hypothesis/support/Filling/StableCells.lean#L137). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set), [Theorem 3.1.1.1.3.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.1_class-size-bound-amplitude-sums-one), [Theorem 3.1.1.1.3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.1_class-size-bound-amplitude-sums-one/3.1.1.1.3.1.1_open-cell-bound-amplitude-sums/3.1.1.1.3.1.1.1_open-cell-estimate-one-real-place).
 
 ### [Theorem 3.1.1.1.3.1.A6](../long_paper.md#a-Filling-leadingMinor_frameGram_besselU_mul) — `Filling.leadingMinor_frameGram_besselU_mul`
 
@@ -3087,19 +3311,19 @@ Code: [units/0_riemann-hypothesis/support/Filling/NearTerms.lean:400](../units/0
 
 If a set is mapped injectively to vectors with m entries in a number field E, all entries algebraic integers of absolute value at most r at every infinite place, then the set has at most (1+2r)^{2m·f} elements, f the number of infinite places. Reason: an algebraic integer is determined by its archimedean embeddings, which lie in a box, and the integers form a lattice of covolume at least 1 in the Minkowski space.
 
-Code: [units/0_riemann-hypothesis/support/Filling/BoxPartition.lean:389](../units/0_riemann-hypothesis/support/Filling/BoxPartition.lean#L389). Used in: [Theorem 3.1.1.1.3.2.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.1_lattice-point-count-labelled-terms).
+Code: [units/0_riemann-hypothesis/support/Filling/BoxPartition.lean:389](../units/0_riemann-hypothesis/support/Filling/BoxPartition.lean#L389). Used in: [Theorem 3.1.1.1.3.2.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.1_lattice-point-count-labelled-terms), [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
 
 ### [Lemma 3.1.1.1.3.2.1.A7](../long_paper.md#a-Filling-exists_mem_classUnip) — `Filling.exists_mem_classUnip`
 
 Construction of class unipotents: let x have columns e_{p(b)}, let u have columns in h_cΛ₀ orthogonal to all e_a with a ≤ max p, and let s be integral skew-hermitian. Then for some τ ∈ E the element 1 + g(x u*J − (u + x(τ u*Ju − s))x*J) lies in the class unipotent group 𝖴_c(g), and it fixes every frame vector if u is orthogonal to the frame. Reason: it is a unitary Eichler–Siegel transformation, integral at level g by the integrality of u and s.
 
-Code: [units/0_riemann-hypothesis/support/Filling/BoxPartition.lean:329](../units/0_riemann-hypothesis/support/Filling/BoxPartition.lean#L329). Used in: [Theorem 3.1.1.1.3.2.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.1_lattice-point-count-labelled-terms).
+Code: [units/0_riemann-hypothesis/support/Filling/BoxPartition.lean:329](../units/0_riemann-hypothesis/support/Filling/BoxPartition.lean#L329). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set), [Theorem 3.1.1.1.3.2.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.1_lattice-point-count-labelled-terms).
 
 ### [Lemma 3.1.1.1.3.2.1.A8](../long_paper.md#a-Filling-g_le_b_pow) — `Filling.g_le_b_pow`
 
 g = q₀q₁ ≤ b²³.
 
-Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:129](../units/0_riemann-hypothesis/support/Filling/Setup.lean#L129). Used in: [Theorem 3.1.1.1.3.2.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.1_lattice-point-count-labelled-terms).
+Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:129](../units/0_riemann-hypothesis/support/Filling/Setup.lean#L129). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set), [Theorem 3.1.1.1.3.2.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.1_lattice-point-count-labelled-terms).
 
 ### [Lemma 3.1.1.1.3.2.1.A9](../long_paper.md#a-Filling-submoduleIndex_smul_ne_zero) — `Filling.submoduleIndex_smul_ne_zero`
 
@@ -3111,7 +3335,7 @@ Code: [units/0_riemann-hypothesis/support/Filling/BoxPartition.lean:405](../unit
 
 Level compatibility (standing hypothesis (1)): the column level is the preimage under ι of the principal level.
 
-Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:376](../units/0_riemann-hypothesis/support/Filling/Setup.lean#L376). Used in: [Theorem 3.1.1.1.3.2.2](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.2_averaged-sublattice-discriminants-class-lattices).
+Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:376](../units/0_riemann-hypothesis/support/Filling/Setup.lean#L376). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity), [Theorem 3.1.1.1.3.2.2](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.2_averaged-sublattice-discriminants-class-lattices).
 
 ### [Theorem 3.1.1.1.3.2.2.A10](../long_paper.md#a-IsIntMatrix-isInt_transpose) — `IsIntMatrix.isInt_transpose`
 
@@ -3169,7 +3393,7 @@ Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:99](../units/0_riem
 
 For κ ∈ K₀: ι(κ) lies in the lattice stabiliser if and only if the k₀-th row of κ − 1 has entries in π̄Ô.
 
-Code: [units/0_riemann-hypothesis/support/Filling/LatticeChart.lean:136](../units/0_riemann-hypothesis/support/Filling/LatticeChart.lean#L136). Used in: [Theorem 3.1.1.1.3.2.2](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.2_averaged-sublattice-discriminants-class-lattices).
+Code: [units/0_riemann-hypothesis/support/Filling/LatticeChart.lean:136](../units/0_riemann-hypothesis/support/Filling/LatticeChart.lean#L136). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity), [Theorem 3.1.1.1.3.2.2](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.2_averaged-sublattice-discriminants-class-lattices).
 
 ### [Lemma 3.1.1.1.3.2.2.A6](../long_paper.md#a-Filling-piBar_mem) — `Filling.piBar_mem`
 
@@ -3183,13 +3407,13 @@ Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:104](../units/0_rie
 
 Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:101](../units/0_riemann-hypothesis/support/Filling/Setup.lean#L101). Used in: [Theorem 3.1.1.1.3.2.2](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.2_averaged-sublattice-discriminants-class-lattices).
 
-### [Lemma 3.1.1.1.3.2.2.A8](../long_paper.md#a-Filling-size_le) — `Filling.size_le`
+### [Proposition 3.1.1.1.3.2.2.A8](../long_paper.md#a-Filling-size_le) — `Filling.size_le`
 
 Size bound: (200·f·k·rd_E)^{1000} ≤ b.
 
 Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:122](../units/0_riemann-hypothesis/support/Filling/Setup.lean#L122). Used in: [Theorem 3.1.1.1.3.2.2](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.2_averaged-sublattice-discriminants-class-lattices).
 
-### [Lemma 3.1.1.1.3.2.2.A9](../long_paper.md#a-Filling-tsum_sublatticeDisc_inv_le) — `Filling.tsum_sublatticeDisc_inv_le`
+### [Proposition 3.1.1.1.3.2.2.A9](../long_paper.md#a-Filling-tsum_sublatticeDisc_inv_le) — `Filling.tsum_sublatticeDisc_inv_le`
 
 Zeta-type bound for one lattice: for u ∈ U(E^k)(𝔸_f) and s ≥ 0, Σ_{codim T = s} disc(T ∩ uÔ^k)^{−(k+1)} ≤ (200fk·rd_E)^{f(k+1)s}. Reason: by Siegel's lemma (Bombieri–Vaaler), each T is the orthogonal complement of s nonzero lattice vectors X_i with (Π‖X_i‖)^{2f} ≤ (8fs·rd_E)^{fs}·disc. Nonzero lattice vectors have length ≥ 1, so a packing estimate gives Σ‖x‖^{−2f(k+1)} ≤ 5^{2f(k+1)}.
 
@@ -3345,7 +3569,7 @@ If γ has level j, so does γ⁻¹. Reason: Z(γ⁻¹) is the conjugate transpos
 
 Code: [units/0_riemann-hypothesis/support/Filling/BoxPartition.lean:509](../units/0_riemann-hypothesis/support/Filling/BoxPartition.lean#L509). Used in: [Theorem 3.1.1.1.3.4](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.4_link-pairing-estimate).
 
-### [Lemma 3.1.1.1.3.4.A9](../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq) — `Filling.HasLevel.exists_mem_link_termDisc_eq`
+### [Proposition 3.1.1.1.3.4.A9](../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq) — `Filling.HasLevel.exists_mem_link_termDisc_eq`
 
 If γ has level j, its link contains a pair (a − z, y·z) with a in X₀ and y in E such that 𝗀(γ) = D_j·D̄_j·(1 − yȳ), D_j the j-th leading minor of Z(γ). Reason: in normal form from index j the z-coordinate of the image of the frame is computed by Cramer's rule.
 
@@ -3361,7 +3585,7 @@ Code: [Lib/Adelic/Adeles/AdditiveCharBasic.lean:48](../Lib/Adelic/Adeles/Additiv
 
 Under the standing hypotheses, for any set T of rational elements, the amplitudes of the terms of T over (c, s, c′) form a summable family. Reason: the norm of each amplitude is at most its absolute amplitude, and the absolute amplitudes over all terms over (c, s, c′) have finite sum for the cut Bessel functions.
 
-Code: [units/0_riemann-hypothesis/support/Filling/AmplitudeSums.lean:225](../units/0_riemann-hypothesis/support/Filling/AmplitudeSums.lean#L225). Used in: [Theorem 3.1.1.1.3](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound).
+Code: [units/0_riemann-hypothesis/support/Filling/AmplitudeSums.lean:225](../units/0_riemann-hypothesis/support/Filling/AmplitudeSums.lean#L225). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set), [Theorem 3.1.1.1.3](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound).
 
 ### [Lemma 3.1.1.1.3.A11](../long_paper.md#a-Filling-termsOver-mul) — `Filling.termsOver.mul`
 
@@ -3379,13 +3603,13 @@ Code: [units/0_riemann-hypothesis/support/Filling/LevelBridge.lean:146](../units
 
 The principal level subgroup coincides with the corresponding unitary level subgroup of the lattice; in particular, two positions with the same reduction differ by an element acting integrally.
 
-Code: [units/0_riemann-hypothesis/support/Filling/LevelBridge_3.lean:137](../units/0_riemann-hypothesis/support/Filling/LevelBridge_3.lean#L137). Used in: [Theorem 3.1.1.1.3](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound), [Theorem 3.1.1.1.3.2](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level), [Theorem 3.1.1.1.3.2.2](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.2_averaged-sublattice-discriminants-class-lattices), [Theorem 3.1.1.1.3.4](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.4_link-pairing-estimate).
+Code: [units/0_riemann-hypothesis/support/Filling/LevelBridge_3.lean:137](../units/0_riemann-hypothesis/support/Filling/LevelBridge_3.lean#L137). Used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity), [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set), [Theorem 3.1.1.1.3](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound), [Theorem 3.1.1.1.3.2](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level), [Theorem 3.1.1.1.3.2.2](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.2_averaged-sublattice-discriminants-class-lattices), [Theorem 3.1.1.1.3.4](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.4_link-pairing-estimate).
 
 ### [Lemma 3.1.1.1.3.A14](../long_paper.md#a-Filling-isUnimodular_latMiddle) — `Filling.isUnimodular_latMiddle`
 
 The middle Gram matrix of the lattice is unimodular (integral with unit determinant at every finite place).
 
-Code: [units/0_riemann-hypothesis/support/Filling/LevelBridge_3.lean:91](../units/0_riemann-hypothesis/support/Filling/LevelBridge_3.lean#L91). Used in: [Theorem 3.1.1.1.3](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound), [Theorem 3.1.1.1.3.2.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.1_lattice-point-count-labelled-terms), [Theorem 3.1.1.1.3.3](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.3_lifting-lemma), [Theorem 3.1.1.1.3.4](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.4_link-pairing-estimate).
+Code: [units/0_riemann-hypothesis/support/Filling/LevelBridge_3.lean:91](../units/0_riemann-hypothesis/support/Filling/LevelBridge_3.lean#L91). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set), [Theorem 3.1.1.1.3](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound), [Theorem 3.1.1.1.3.2.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.1_lattice-point-count-labelled-terms), [Theorem 3.1.1.1.3.3](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.3_lifting-lemma), [Theorem 3.1.1.1.3.4](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.4_link-pairing-estimate).
 
 ### [Lemma 3.1.1.1.3.A15](../long_paper.md#a-Filling-classCoord_conj_splitGram) — `Filling.classCoord_conj_splitGram`
 
@@ -3411,7 +3635,7 @@ The link of a term has dimension k + 1, k = |κ|. Reason: it is the graph-like i
 
 Code: [units/0_riemann-hypothesis/support/Filling/BoxPartition.lean:195](../units/0_riemann-hypothesis/support/Filling/BoxPartition.lean#L195). Used in: [Theorem 3.1.1.1.3](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound), [Theorem 3.1.1.1.3.3](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.3_lifting-lemma), [Theorem 3.1.1.1.3.4](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.4_link-pairing-estimate).
 
-### [Lemma 3.1.1.1.3.A19](../long_paper.md#a-mem_link_iff_orthogonal) — `mem_link_iff_orthogonal`
+### [Proposition 3.1.1.1.3.A19](../long_paper.md#a-mem_link_iff_orthogonal) — `mem_link_iff_orthogonal`
 
 A vector lies in link γ if and only if it is orthogonal to link γ for the link form, i.e. the link is a maximal isotropic subspace. Reason: the link is isotropic of half the dimension of the nondegenerate ambient space.
 
@@ -3489,7 +3713,7 @@ For an admissible datum, τ¹⁸·κ_cod·𝖽 ≤ 𝖽₁, where κ_cod is the 
 
 Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:385](../units/0_riemann-hypothesis/support/Filling/Setup.lean#L385). Used in: [Theorem 3.1.1.1.3](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound).
 
-### [Lemma 3.1.1.1.3.A9](../long_paper.md#a-Filling-pow_le_tailScale) — `Filling.pow_le_tailScale`
+### [Proposition 3.1.1.1.3.A9](../long_paper.md#a-Filling-pow_le_tailScale) — `Filling.pow_le_tailScale`
 
 If e ≤ 10⁵·n⁹·f, then b^e ≤ τ (from the size of k relative to n).
 
@@ -3507,11 +3731,89 @@ The open-cell constant is positive.
 
 Code: [units/0_riemann-hypothesis/support/Filling/BesselSystem.lean:60](../units/0_riemann-hypothesis/support/Filling/BesselSystem.lean#L60). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set), [Theorem 3.1.1.1.3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.1_class-size-bound-amplitude-sums-one/3.1.1.1.3.1.1_open-cell-bound-amplitude-sums/3.1.1.1.3.1.1.1_open-cell-estimate-one-real-place).
 
+### [Proposition 3.1.1.1.A100](../long_paper.md#a-IntegralPlace-IsStdLevel-exists_gauge_depth_of_ne_zero) — `IntegralPlace.IsStdLevel.exists_gauge_depth_of_ne_zero`
+
+Code: [units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/Proof.lean:333](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/Proof.lean#L333). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A101](../long_paper.md#a-Level-IsPairingKernel-pivotModulus_sq_le) — `Level.IsPairingKernel.pivotModulus_sq_le`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/FloorKernels.lean:105](../units/0_riemann-hypothesis/support/RealPlace/FloorKernels.lean#L105). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A102](../long_paper.md#a-Gauge-floorMassLe_floorWeight_div) — `Gauge.floorMassLe_floorWeight_div`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/WeightPlancherel.lean:56](../units/0_riemann-hypothesis/support/RealPlace/WeightPlancherel.lean#L56). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A103](../long_paper.md#a-Gauge-pivotModulus_sq_le_of_capped) — `Gauge.pivotModulus_sq_le_of_capped`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean:146](../units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean#L146). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A104](../long_paper.md#a-Gauge-formMajorant_sq_le) — `Gauge.formMajorant_sq_le`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean:414](../units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean#L414). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A105](../long_paper.md#a-Size-hasMatSize_one_sub_inv) — `Size.hasMatSize_one_sub_inv`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/Size.lean:123](../units/0_riemann-hypothesis/support/RealPlace/Size.lean#L123). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A106](../long_paper.md#a-Gauge-hasMatSize_sub_one_of_floorValues) — `Gauge.hasMatSize_sub_one_of_floorValues`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean:231](../units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean#L231). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A107](../long_paper.md#a-Level-exists_of_inner_besselVector_ne_zero) — `Level.exists_of_inner_besselVector_ne_zero`
+
+Code: [units/0_riemann-hypothesis/support/Filling/TopFloor.lean:201](../units/0_riemann-hypothesis/support/Filling/TopFloor.lean#L201). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A108](../long_paper.md#a-IntegralPlace-IsStdLevel-exists_close_of_inner_ne_zero) — `IntegralPlace.IsStdLevel.exists_close_of_inner_ne_zero`
+
+Code: [units/0_riemann-hypothesis/support/Filling/TopFloor.lean:335](../units/0_riemann-hypothesis/support/Filling/TopFloor.lean#L335). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A109](../long_paper.md#a-IntegralPlace-IsStdLevel-exists_unit_mem_floorValues) — `IntegralPlace.IsStdLevel.exists_unit_mem_floorValues`
+
+Code: [units/0_riemann-hypothesis/support/Filling/TopFloor.lean:314](../units/0_riemann-hypothesis/support/Filling/TopFloor.lean#L314). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
 ### [Theorem 3.1.1.1.A11](../long_paper.md#a-volÔ_ne_zero) — `volÔ_ne_zero`
 
 The volume of Ô is nonzero.
 
 Code: [Lib/Adelic/Adeles/AdditiveCharDefs.lean:48](../Lib/Adelic/Adeles/AdditiveCharDefs.lean#L48). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A110](../long_paper.md#a-IntegralPlace-IsStdLevel-pairingNorm_mul_le_massRatio) — `IntegralPlace.IsStdLevel.pairingNorm_mul_le_massRatio`
+
+Code: [units/0_riemann-hypothesis/support/Filling/TopFloor.lean:271](../units/0_riemann-hypothesis/support/Filling/TopFloor.lean#L271). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Proposition 3.1.1.1.A111](../long_paper.md#a-Gauge-lintegral_floorWeight_le) — `Gauge.lintegral_floorWeight_le`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/WeightPlancherel.lean:82](../units/0_riemann-hypothesis/support/RealPlace/WeightPlancherel.lean#L82). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Proposition 3.1.1.1.A112](../long_paper.md#a-Gauge-lintegral_selfNorm_le) — `Gauge.lintegral_selfNorm_le`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean:165](../units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean#L165). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Proposition 3.1.1.1.A113](../long_paper.md#a-Gauge-lintegral_positions_le) — `Gauge.lintegral_positions_le`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean:372](../units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean#L372). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Proposition 3.1.1.1.A114](../long_paper.md#a-IntegralPlace-IsStdLevel-lintegral_shells_le) — `IntegralPlace.IsStdLevel.lintegral_shells_le`
+
+Code: [units/0_riemann-hypothesis/support/Filling/TopFloor_2.lean:121](../units/0_riemann-hypothesis/support/Filling/TopFloor_2.lean#L121). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Proposition 3.1.1.1.A115](../long_paper.md#a-IntegralPlace-IsStdLevel-floorZeroForm_le_main_term) — `IntegralPlace.IsStdLevel.floorZeroForm_le_main_term`
+
+Bottom-value bound. For a standard level, K(g) ≤ Z ≤ K and t + 10¹⁰n⁴ ≤ k: ϰ(Z) ≤ M(Z)·M(K(g))·(M(Z) + vol(R∖R^×)^{t+1}·2^{−n}).
+
+Code: [units/0_riemann-hypothesis/support/Filling/TopFloor_3.lean:124](../units/0_riemann-hypothesis/support/Filling/TopFloor_3.lean#L124). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A116](../long_paper.md#a-IntegralPlace-IsStdLevel-lintegral_formMajorant_ne_top) — `IntegralPlace.IsStdLevel.lintegral_formMajorant_ne_top`
+
+For a standard level, the majorant of the floor forms of the Bessel vector W_Z has finite integral at every floor.
+
+Code: [units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/Proof.lean:360](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/Proof.lean#L360). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Proposition 3.1.1.1.A117](../long_paper.md#a-IntegralPlace-IsStdLevel-enorm_floorForm_le) — `IntegralPlace.IsStdLevel.enorm_floorForm_le`
+
+Floor bound at a unit frequency. Take a standard level, an intermediate group Z, j ≤ ϱ, and exponents t, K with t + 10¹⁰n⁴ ≤ k and K ≥ 10¹⁰n⁴. Let ξ be a unit, and take either the weight ω(x) = ψ(ξ·Z(x)_{j+1,j+1}), or j = i + 1, ω = 1 and ξ = g⁻¹(p_i⁻¹ − q_i⁻¹). Then |𝓘_j(p, q; W_Z, ω)| ≤ μ(Z)·[R:ξR]^{t/2}·den(ξ)^{−6}·(2/md g)^K·Λ_j(p)Λ_j(q), with μ the mass ratio and Λ the head weights of exponent K. The proof is a gauge (shell-by-shell) estimate of the form modulus.
+
+Code: [units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/Proof.lean:368](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/Proof.lean#L368). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
 
 ### [Lemma 3.1.1.1.A12](../long_paper.md#a-Filling-tailScale_pow_four) — `Filling.tailScale_pow_four`
 
@@ -3519,7 +3821,7 @@ Code: [Lib/Adelic/Adeles/AdditiveCharDefs.lean:48](../Lib/Adelic/Adeles/Additive
 
 Code: [units/0_riemann-hypothesis/support/Filling/NearTerms.lean:383](../units/0_riemann-hypothesis/support/Filling/NearTerms.lean#L383). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set), [Theorem 3.1.1.1.3.2.2](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.2_averaged-sublattice-discriminants-class-lattices).
 
-### [Lemma 3.1.1.1.A13](../long_paper.md#a-BesselSystem-band_limits) — `BesselSystem.band_limits`
+### [Proposition 3.1.1.1.A13](../long_paper.md#a-BesselSystem-band_limits) — `BesselSystem.band_limits`
 
 Band limits of a Bessel system: at a real place, the correlation integral of the cut Bessel vectors along a unipotent element of the unitriangular group is the product of the local Bessel correlations of its coordinates. Hence the correlation integrals of the product Bessel vector factor into local ones.
 
@@ -3573,13 +3875,13 @@ Product formula over a set T of places: for a rational element integral off T, t
 
 Code: [units/0_riemann-hypothesis/support/Filling/GlobalToLocal_2.lean:253](../units/0_riemann-hypothesis/support/Filling/GlobalToLocal_2.lean#L253). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
 
-### [Lemma 3.1.1.1.A21](../long_paper.md#a-Filling-exists_isFillingLevel) — `Filling.exists_isFillingLevel`
+### [Proposition 3.1.1.1.A21](../long_paper.md#a-Filling-exists_isFillingLevel) — `Filling.exists_isFillingLevel`
 
 For a finite set T of places containing the chosen places there is a filling level on T: a product P of local levels whose head densities are the local frame scales, with frame group a compact open subgroup G.
 
 Code: [units/0_riemann-hypothesis/support/Filling/GlobalToLocal.lean:247](../units/0_riemann-hypothesis/support/Filling/GlobalToLocal.lean#L247). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
 
-### [Lemma 3.1.1.1.A22](../long_paper.md#a-Filling-exists_hasSum_cosetAmplitude) — `Filling.exists_hasSum_cosetAmplitude`
+### [Proposition 3.1.1.1.A22](../long_paper.md#a-Filling-exists_hasSum_cosetAmplitude) — `Filling.exists_hasSum_cosetAmplitude`
 
 Open-cell coset expansion. Let Λ be a link and (c, s, c′) a term class such that every term over (c, s, c′) has all leading principal minors of its frame products nonzero, and the Λ-block (the amplitude sum over the nondegenerate terms with link Λ) is nonzero. Then: s lifts to the level group; Λ = link(w₁σ) for some σ in the Levi factor fixing all e_a and e*_a; t = h(z, σz) satisfies |t|_v > N at every infinite place; and the Λ-block is the convergent sum over p of the coset amplitudes at w_{p,t}σ, each of which is the limit over finite sets of rational elements of the corresponding finite sums. The proof uses the Bruhat decomposition on the big cell.
 
@@ -3591,11 +3893,87 @@ One-sided Poisson summation, sieved over all places. Let T be a finite set of pl
 
 Code: [units/0_riemann-hypothesis/support/Filling/GlobalSieve.lean:289](../units/0_riemann-hypothesis/support/Filling/GlobalSieve.lean#L289). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
 
+### [Lemma 3.1.1.1.A24](../long_paper.md#a-Filling-exists_eichler_classUnip) — `Filling.exists_eichler_classUnip`
+
+Code: [units/0_riemann-hypothesis/support/Filling/BoxPartition.lean:357](../units/0_riemann-hypothesis/support/Filling/BoxPartition.lean#L357). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A25](../long_paper.md#a-Filling-tsum_classCutoff_eq_one) — `Filling.tsum_classCutoff_eq_one`
+
+Code: [units/0_riemann-hypothesis/support/Filling/BoxPartition.lean:611](../units/0_riemann-hypothesis/support/Filling/BoxPartition.lean#L611). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Proposition 3.1.1.1.A26](../long_paper.md#a-Filling-lintegral_classCutoff_eq_unipCovolume) — `Filling.lintegral_classCutoff_eq_unipCovolume`
+
+Code: [units/0_riemann-hypothesis/support/Filling/UnipotentCovolume.lean:133](../units/0_riemann-hypothesis/support/Filling/UnipotentCovolume.lean#L133). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A27](../long_paper.md#a-Filling-energy_add_le) — `Filling.energy_add_le`
+
+For every ε > 0 and families A, B of matrices indexed by (c, s, c′), the energy over Ω satisfies E(A + B) ≤ (1 + ε)·E(A) + (1 + ε⁻¹)·E(B). Reason: the pointwise inequality ‖a + b‖² ≤ (1 + ε)‖a‖² + (1 + ε⁻¹)‖b‖² (from 2|⟨a, b⟩| ≤ ε‖a‖² + ε⁻¹‖b‖²), summed over (c, s, c′).
+
+Code: [units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/support/Filling/SchurTest.lean:151](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/support/Filling/SchurTest.lean#L151). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A28](../long_paper.md#a-Filling-amplitudeSum_split) — `Filling.amplitudeSum_split`
+
+Code: [units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/support/Filling/SchurTest.lean:146](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/support/Filling/SchurTest.lean#L146). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A29](../long_paper.md#a-Filling-isStable_hasLevel) — `Filling.isStable_hasLevel`
+
+Code: [units/0_riemann-hypothesis/support/Filling/StableCells.lean:144](../units/0_riemann-hypothesis/support/Filling/StableCells.lean#L144). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
 ### [Lemma 3.1.1.1.A3](../long_paper.md#a-Filling-card_chosenPlaces) — `Filling.card_chosenPlaces`
 
 Above each level prime there are exactly f chosen places, where f is the number of infinite places of E.
 
 Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:112](../units/0_riemann-hypothesis/support/Filling/Setup.lean#L112). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A30](../long_paper.md#a-Filling-map_termDisc_eq_norm) — `Filling.map_termDisc_eq_norm`
+
+Code: [units/0_riemann-hypothesis/support/Filling/NearTerms.lean:323](../units/0_riemann-hypothesis/support/Filling/NearTerms.lean#L323). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A31](../long_paper.md#a-Filling-lintegral_classCutoff_mul_prod) — `Filling.lintegral_classCutoff_mul_prod`
+
+Code: [units/0_riemann-hypothesis/support/Filling/AmplitudeSums.lean:171](../units/0_riemann-hypothesis/support/Filling/AmplitudeSums.lean#L171). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Proposition 3.1.1.1.A32](../long_paper.md#a-Filling-amplitudeAbs_lt_top_and_cut_le) — `Filling.amplitudeAbs_lt_top_and_cut_le`
+
+Code: [units/0_riemann-hypothesis/support/Filling/AmplitudeSums.lean:177](../units/0_riemann-hypothesis/support/Filling/AmplitudeSums.lean#L177). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A33](../long_paper.md#a-Filling-energy_sub_cut_le) — `Filling.energy_sub_cut_le`
+
+For an admissible filling datum, any set U of rational elements and any Ω ⊆ 𝖦, the energy over Ω of the difference between the amplitude sums of U built from the full Bessel functions and those built from the cut Bessel functions is at most b⁻³⁰·𝖽₁. Reason: the difference only involves the Bessel tails beyond the cut, whose size is controlled by the decay of the Bessel functions at the real places.
+
+Code: [units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/support/Filling/SchurTest.lean:156](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/support/Filling/SchurTest.lean#L156). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A34](../long_paper.md#a-Filling-besselKernel_besselU_mul) — `Filling.besselKernel_besselU_mul`
+
+Code: [units/0_riemann-hypothesis/support/Filling/AmplitudeSums.lean:163](../units/0_riemann-hypothesis/support/Filling/AmplitudeSums.lean#L163). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A35](../long_paper.md#a-Filling-amplitudeSum_eq_zero_of_not_charsAgree) — `Filling.amplitudeSum_eq_zero_of_not_charsAgree`
+
+For an admissible datum, if T is stable and contains no coherent element, then the amplitude sum of T over every (c, s, c′) vanishes. Reason: summing an amplitude over the 𝖴-double coset of an incoherent γ integrates a nontrivial character of the finite group 𝖴 ∩ γ𝖴γ⁻¹, which gives 0.
+
+Code: [units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/support/Filling/CrudeEnergy.lean:138](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/support/Filling/CrudeEnergy.lean#L138). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A36](../long_paper.md#a-Filling-pow_chain) — `Filling.pow_chain`
+
+10¹⁰n⁴ ≤ n⁶, 3n⁶ + 12 ≤ n⁷ and n⁷ ≤ k, with n = ϱ + 1.
+
+Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:132](../units/0_riemann-hypothesis/support/Filling/Setup.lean#L132). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A37](../long_paper.md#a-Filling-pow_six_le) — `Filling.pow_six_le`
+
+2^{−ϱ} ≤ b^{−6}.
+
+Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:117](../units/0_riemann-hypothesis/support/Filling/Setup.lean#L117). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A38](../long_paper.md#a-Filling-IsFillingLevel-md_g) — `Filling.IsFillingLevel.md_g`
+
+For a filling level on T, the module of g on A = ∏_{w∈T} E_w is (g^f)^{−2}, where f is the number of infinite places of E.
+
+Code: [units/0_riemann-hypothesis/support/Filling/GlobalToLocal_2.lean:272](../units/0_riemann-hypothesis/support/Filling/GlobalToLocal_2.lean#L272). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A39](../long_paper.md#a-Filling-volume_nonunits_le) — `Filling.volume_nonunits_le`
+
+Code: [units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/support/Filling/FixedLines.lean:168](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/support/Filling/FixedLines.lean#L168). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
 
 ### [Lemma 3.1.1.1.A4](../long_paper.md#a-Filling-f_le_b) — `Filling.f_le_b`
 
@@ -3603,11 +3981,95 @@ The number f of infinite places of E is at most b/1000.
 
 Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:123](../units/0_riemann-hypothesis/support/Filling/Setup.lean#L123). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
 
-### [Lemma 3.1.1.1.A5](../long_paper.md#a-Filling-ϱ_le_k) — `Filling.ϱ_le_k`
+### [Lemma 3.1.1.1.A40](../long_paper.md#a-IntegralPlace-IsStdLevel-isCut_besselVector) — `IntegralPlace.IsStdLevel.isCut_besselVector`
+
+For a standard level, the Bessel vector W_Z of an intermediate group Z is a cut (truncated) vector, so that the floor estimates apply to it.
+
+Code: [units/0_riemann-hypothesis/support/Filling/TopFloor.lean:239](../units/0_riemann-hypothesis/support/Filling/TopFloor.lean#L239). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Proposition 3.1.1.1.A41](../long_paper.md#a-Level-measurePreserving_orbitPoint) — `Level.measurePreserving_orbitPoint`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LevelGauge.lean:111](../units/0_riemann-hypothesis/support/RealPlace/LevelGauge.lean#L111). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A42](../long_paper.md#a-Level-lintegral_floorMeasure_mul_right) — `Level.lintegral_floorMeasure_mul_right`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LevelGauge.lean:175](../units/0_riemann-hypothesis/support/RealPlace/LevelGauge.lean#L175). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A43](../long_paper.md#a-Level-stackMeasure_mconv_dirac) — `Level.stackMeasure_mconv_dirac`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LevelGauge.lean:194](../units/0_riemann-hypothesis/support/RealPlace/LevelGauge.lean#L194). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A44](../long_paper.md#a-frameGram_diag_mul) — `frameGram_diag_mul`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean:138](../units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean#L138). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A45](../long_paper.md#a-Level-IsPairingKernel-upperPairing_eq_integral_succ) — `Level.IsPairingKernel.upperPairing_eq_integral_succ`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/FloorKernels.lean:66](../units/0_riemann-hypothesis/support/RealPlace/FloorKernels.lean#L66). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A46](../long_paper.md#a-IntegralPlace-IsStdLevel-floorZeroForm_on_congGroup) — `IntegralPlace.IsStdLevel.floorZeroForm_on_congGroup`
+
+Code: [units/0_riemann-hypothesis/support/Filling/TopFloor.lean:232](../units/0_riemann-hypothesis/support/Filling/TopFloor.lean#L232). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A47](../long_paper.md#a-Filling-IsFillingLevel-exists_intermediateGroup_lines-product_splitting) — `Filling.IsFillingLevel.exists_intermediateGroup_lines.product_splitting`
+
+Code: Mathlib / not in the project. Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A48](../long_paper.md#a-Level-enorm_floorForm_le) — `Level.enorm_floorForm_le`
+
+A floor form is bounded by its modulus: |𝓘_j(p, q; ω)| ≤ κ_j(p, q)·∫ 𝖥_j(x; ω) dM(x), with κ_j the head density and 𝖥_j the form modulus.
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean:225](../units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean#L225). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A49](../long_paper.md#a-Level-IsCut-formModulus_le_formMajorant) — `Level.IsCut.formModulus_le_formMajorant`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean:242](../units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean#L242). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Proposition 3.1.1.1.A5](../long_paper.md#a-Filling-ϱ_le_k) — `Filling.ϱ_le_k`
 
 The number ϱ of hyperbolic planes is tiny compared with the rank: 1000·(2ϱ + 2) ≤ k.
 
 Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:120](../units/0_riemann-hypothesis/support/Filling/Setup.lean#L120). Used in: [Theorem 3.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series), [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set), [Theorem 3.1.1.1.3.2.2](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.2_averaged-sublattice-discriminants-class-lattices).
+
+### [Lemma 3.1.1.1.A50](../long_paper.md#a-Size-minors_mem_ofSize) — `Size.minors_mem_ofSize`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/Size.lean:160](../units/0_riemann-hypothesis/support/RealPlace/Size.lean#L160). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A51](../long_paper.md#a-Size-dotProduct_mem_ofSize) — `Size.dotProduct_mem_ofSize`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/Size.lean:86](../units/0_riemann-hypothesis/support/RealPlace/Size.lean#L86). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A52](../long_paper.md#a-Level-floorValues_mul) — `Level.floorValues_mul`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean:77](../units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean#L77). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A53](../long_paper.md#a-Level-IsPairingKernel-weightedSquare_invariant_support) — `Level.IsPairingKernel.weightedSquare_invariant_support`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/FloorKernels.lean:90](../units/0_riemann-hypothesis/support/RealPlace/FloorKernels.lean#L90). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A54](../long_paper.md#a-Level-IsPairingKernel-weightedSquareSum_invariant_support) — `Level.IsPairingKernel.weightedSquareSum_invariant_support`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/FloorKernels.lean:97](../units/0_riemann-hypothesis/support/RealPlace/FloorKernels.lean#L97). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A55](../long_paper.md#a-Level-IsPairingKernel-selfNorm_eq_add_succ) — `Level.IsPairingKernel.selfNorm_eq_add_succ`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/FloorKernels.lean:117](../units/0_riemann-hypothesis/support/RealPlace/FloorKernels.lean#L117). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A56](../long_paper.md#a-Level-IsPairingKernel-selfNorm_le_selfNorm_zero) — `Level.IsPairingKernel.selfNorm_le_selfNorm_zero`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/FloorKernels.lean:121](../units/0_riemann-hypothesis/support/RealPlace/FloorKernels.lean#L121). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A57](../long_paper.md#a-Level-lintegral_upperPairing_sq_le) — `Level.lintegral_upperPairing_sq_le`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/FloorKernels.lean:47](../units/0_riemann-hypothesis/support/RealPlace/FloorKernels.lean#L47). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A58](../long_paper.md#a-Gauge-setLIntegral_orthonormalPart_le) — `Gauge.setLIntegral_orthonormalPart_le`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean:195](../units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean#L195). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A59](../long_paper.md#a-Gauge-orbitPoint_mem_vecsOfSize) — `Gauge.orbitPoint_mem_vecsOfSize`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean:214](../units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean#L214). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
 
 ### [Lemma 3.1.1.1.A6](../long_paper.md#a-Filling-IsAdmissible-besselEnergy_le) — `Filling.IsAdmissible.besselEnergy_le`
 
@@ -3615,11 +4077,93 @@ Small Bessel energy (standing hypothesis (7)): (tail scale)⁴⁴·(Bessel energ
 
 Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:384](../units/0_riemann-hypothesis/support/Filling/Setup.lean#L384). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
 
+### [Lemma 3.1.1.1.A60](../long_paper.md#a-Gauge-floorMassLe_one) — `Gauge.floorMassLe_one`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/WeightPlancherel.lean:70](../units/0_riemann-hypothesis/support/RealPlace/WeightPlancherel.lean#L70). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Proposition 3.1.1.1.A61](../long_paper.md#a-Size-hasMatSize_of_isHead) — `Size.hasMatSize_of_isHead`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/Size.lean:178](../units/0_riemann-hypothesis/support/RealPlace/Size.lean#L178). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A62](../long_paper.md#a-Gauge-exists_hasMatSize_of_isNear) — `Gauge.exists_hasMatSize_of_isNear`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean:221](../units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean#L221). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A63](../long_paper.md#a-Gauge-lintegral_heisenbergMeasure_le) — `Gauge.lintegral_heisenbergMeasure_le`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean:170](../units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean#L170). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A64](../long_paper.md#a-Level-floorWeight_mul_left) — `Level.floorWeight_mul_left`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean:96](../units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean#L96). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A65](../long_paper.md#a-Level-lintegral_mul_left_eq_of_factor) — `Level.lintegral_mul_left_eq_of_factor`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LevelGauge.lean:226](../units/0_riemann-hypothesis/support/RealPlace/LevelGauge.lean#L226). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A66](../long_paper.md#a-Size-head_entries_mem_ofSize) — `Size.head_entries_mem_ofSize`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/Size.lean:168](../units/0_riemann-hypothesis/support/RealPlace/Size.lean#L168). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A67](../long_paper.md#a-Size-mem_vecsOfSize_of_heisenbergElem) — `Size.mem_vecsOfSize_of_heisenbergElem`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean:39](../units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean#L39). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A68](../long_paper.md#a-Gauge-hasFibreBound_floorVolume) — `Gauge.hasFibreBound_floorVolume`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean:158](../units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean#L158). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A69](../long_paper.md#a-Level-ae_floorMeasure_mem) — `Level.ae_floorMeasure_mem`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LevelGauge.lean:140](../units/0_riemann-hypothesis/support/RealPlace/LevelGauge.lean#L140). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
 ### [Lemma 3.1.1.1.A7](../long_paper.md#a-Filling-IsAdmissible-packetConst_mul_mass_le) — `Filling.IsAdmissible.packetConst_mul_mass_le`
 
 Packet bound (standing hypothesis (12)): the packet constant is at most (1 + b⁻⁹)·𝖽·deg·(open-cell constant)^{f} / vol(Ô)^n · (ν·(frame scale product)/|ℬ|)², where f is the number of infinite places.
 
 Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:390](../units/0_riemann-hypothesis/support/Filling/Setup.lean#L390). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A70](../long_paper.md#a-Level-stackMeasure_zero_eq) — `Level.stackMeasure_zero_eq`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LevelGauge.lean:209](../units/0_riemann-hypothesis/support/RealPlace/LevelGauge.lean#L209). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A71](../long_paper.md#a-Level-upperMeasure_isNear_le) — `Level.upperMeasure_isNear_le`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean:59](../units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean#L59). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A72](../long_paper.md#a-IntegralPlace-IsStdLevel-unfold_besselU) — `IntegralPlace.IsStdLevel.unfold_besselU`
+
+Code: [units/0_riemann-hypothesis/support/Filling/StandardLevel.lean:310](../units/0_riemann-hypothesis/support/Filling/StandardLevel.lean#L310). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A73](../long_paper.md#a-IntegralPlace-IsStdLevel-le_stackMeasure_boxSet) — `IntegralPlace.IsStdLevel.le_stackMeasure_boxSet`
+
+Code: [units/0_riemann-hypothesis/support/Filling/StandardLevel.lean:324](../units/0_riemann-hypothesis/support/Filling/StandardLevel.lean#L324). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A74](../long_paper.md#a-IntegralPlace-IsStdLevel-inv_two_pow_le_groupMeasure) — `IntegralPlace.IsStdLevel.inv_two_pow_le_groupMeasure`
+
+Code: [units/0_riemann-hypothesis/support/Filling/TopFloor.lean:306](../units/0_riemann-hypothesis/support/Filling/TopFloor.lean#L306). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A75](../long_paper.md#a-IntegralPlace-IsStdLevel-unipotentMass_mul_inner_besselVector) — `IntegralPlace.IsStdLevel.unipotentMass_mul_inner_besselVector`
+
+Code: [units/0_riemann-hypothesis/support/Filling/TopFloor.lean:245](../units/0_riemann-hypothesis/support/Filling/TopFloor.lean#L245). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A76](../long_paper.md#a-Level-lintegral_stackMeasure_mul_left) — `Level.lintegral_stackMeasure_mul_left`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LevelGauge.lean:244](../units/0_riemann-hypothesis/support/RealPlace/LevelGauge.lean#L244). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A77](../long_paper.md#a-Level-lintegral_weylRatio_mul) — `Level.lintegral_weylRatio_mul`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LevelGauge.lean:160](../units/0_riemann-hypothesis/support/RealPlace/LevelGauge.lean#L160). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A78](../long_paper.md#a-Gauge-hasFibreBound_floorQuadric_of_le) — `Gauge.hasFibreBound_floorQuadric_of_le`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean:140](../units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean#L140). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A79](../long_paper.md#a-IntegralPlace-IsStdLevel-groupMeasure_boxSet_le) — `IntegralPlace.IsStdLevel.groupMeasure_boxSet_le`
+
+For a standard level, the integral unitary group K has Haar measure M(K) ≤ 1 + 2^{−n}.
+
+Code: [units/0_riemann-hypothesis/support/Filling/StandardLevel.lean:315](../units/0_riemann-hypothesis/support/Filling/StandardLevel.lean#L315). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
 
 ### [Lemma 3.1.1.1.A8](../long_paper.md#a-Filling-besselDegree_pos) — `Filling.besselDegree_pos`
 
@@ -3627,11 +4171,103 @@ The Bessel degree deg is positive.
 
 Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:347](../units/0_riemann-hypothesis/support/Filling/Setup.lean#L347). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
 
+### [Lemma 3.1.1.1.A80](../long_paper.md#a-IntegralPlace-IsStdLevel-isHaarMeasure_groupMeasure) — `IntegralPlace.IsStdLevel.isHaarMeasure_groupMeasure`
+
+The group measure M of a standard level is a Haar measure on the unitary group.
+
+Code: [units/0_riemann-hypothesis/support/Filling/StandardLevel.lean:342](../units/0_riemann-hypothesis/support/Filling/StandardLevel.lean#L342). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A81](../long_paper.md#a-Gauge-hasFibreBound_floorQuadric) — `Gauge.hasFibreBound_floorQuadric`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean:153](../units/0_riemann-hypothesis/support/RealPlace/FlatCharts.lean#L153). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A82](../long_paper.md#a-Gauge-isPairingKernel_translatePairing) — `Gauge.isPairingKernel_translatePairing`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean:277](../units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean#L277). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A83](../long_paper.md#a-Gauge-isPairingKernel_self) — `Gauge.isPairingKernel_self`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean:301](../units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean#L301). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A84](../long_paper.md#a-Level-formIntegrandOne_eq) — `Level.formIntegrandOne_eq`
+
+For a level with a gauge and a cut vector, the product of the averaged kernels at floor j equals the double integral defining the floor integrand with weight 1.
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean:306](../units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean#L306). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Proposition 3.1.1.1.A85](../long_paper.md#a-Level-integral_succ_floor_eq) — `Level.integral_succ_floor_eq`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean:314](../units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean#L314). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A86](../long_paper.md#a-Gauge-integral_floorForm_succ) — `Gauge.integral_floorForm_succ`
+
+Descent identity. Take a level with a gauge, a cut vector W, a < ϱ, η ∈ A and t ∈ ℂ, and assume the majorant at floor a has finite integral. Then c ↦ ψ(ηc)·t·𝓘_{a+1}((p, c), (q, c); 1) is integrable on A, where (p, c) has entry a replaced by c. Its integral is t·𝓘_a(p, q; ψ(η·Z_{a+1,a+1})).
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean:353](../units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean#L353). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A87](../long_paper.md#a-IntegralPlace-IsStdLevel-enorm_integral_phase_eq_upperPairing) — `IntegralPlace.IsStdLevel.enorm_integral_phase_eq_upperPairing`
+
+|∫_Z χ_g(y x y⁻¹) dy| equals v (the unipotent mass) times the absolute value of the floor-0 pairing of the Bessel vector W_Z at x.
+
+Code: [units/0_riemann-hypothesis/support/Filling/TopFloor.lean:298](../units/0_riemann-hypothesis/support/Filling/TopFloor.lean#L298). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A88](../long_paper.md#a-Gauge-hasMatSize_of_ne_zero) — `Gauge.hasMatSize_of_ne_zero`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean:255](../units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean#L255). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Proposition 3.1.1.1.A89](../long_paper.md#a-Gauge-amplitude_support_and_plancherel) — `Gauge.amplitude_support_and_plancherel`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/WeightPlancherel.lean:160](../units/0_riemann-hypothesis/support/RealPlace/WeightPlancherel.lean#L160). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
 ### [Lemma 3.1.1.1.A9](../long_paper.md#a-Filling-frameScaleSq_pos) — `Filling.frameScaleSq_pos`
 
 The squared frame scales are positive at every place and index.
 
 Code: [units/0_riemann-hypothesis/support/Filling/Setup.lean:251](../units/0_riemann-hypothesis/support/Filling/Setup.lean#L251). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set), [Theorem 3.1.1.1.3.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.1_class-size-bound-amplitude-sums-one/3.1.1.1.3.1.1_open-cell-bound-amplitude-sums).
+
+### [Proposition 3.1.1.1.A90](../long_paper.md#a-Gauge-lintegral_mul_invWeight_le) — `Gauge.lintegral_mul_invWeight_le`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/WeightPlancherel.lean:118](../units/0_riemann-hypothesis/support/RealPlace/WeightPlancherel.lean#L118). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Proposition 3.1.1.1.A91](../long_paper.md#a-Gauge-sq_lintegral_le_selfNormProduct) — `Gauge.sq_lintegral_le_selfNormProduct`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean:396](../units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean#L396). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Proposition 3.1.1.1.A92](../long_paper.md#a-Gauge-formModulus_sq_le_of_char) — `Gauge.formModulus_sq_le_of_char`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean:433](../units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean#L433). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Proposition 3.1.1.1.A93](../long_paper.md#a-Gauge-parseval_heisenbergMeasure_of_box) — `Gauge.parseval_heisenbergMeasure_of_box`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/WeightPlancherel.lean:213](../units/0_riemann-hypothesis/support/RealPlace/WeightPlancherel.lean#L213). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Proposition 3.1.1.1.A94](../long_paper.md#a-Gauge-formModulus_sq_le_of_heads) — `Gauge.formModulus_sq_le_of_heads`
+
+Code: [units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean:467](../units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean#L467). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Proposition 3.1.1.1.A95](../long_paper.md#a-IntegralPlace-IsStdLevel-gauge) — `IntegralPlace.IsStdLevel.gauge`
+
+Code: [units/0_riemann-hypothesis/support/Filling/StandardLevel.lean:233](../units/0_riemann-hypothesis/support/Filling/StandardLevel.lean#L233). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A96](../long_paper.md#a-IntegralPlace-IsStdLevel-exists_gauge_isHead) — `IntegralPlace.IsStdLevel.exists_gauge_isHead`
+
+Code: [units/0_riemann-hypothesis/support/Filling/TopFloor_3.lean:185](../units/0_riemann-hypothesis/support/Filling/TopFloor_3.lean#L185). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Proposition 3.1.1.1.A97](../long_paper.md#a-IntegralPlace-IsStdLevel-floorForm_top_eq_integral) — `IntegralPlace.IsStdLevel.floorForm_top_eq_integral`
+
+Unfolding of the top floor. For a standard level and φ(x) = ψ(ξ·h(z, xz)), the function l ↦ φ(l⁻¹)·⟨𝒥(p, l), 𝒥(q, l)⟩ is integrable on the top floor group, where 𝒥 is the correlation vector of W_Z. Its integral is the top floor form 𝓘_ϱ(p, q; W_Z, φ).
+
+Code: [units/0_riemann-hypothesis/support/Filling/TopFloor_3.lean:250](../units/0_riemann-hypothesis/support/Filling/TopFloor_3.lean#L250). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A98](../long_paper.md#a-IntegralPlace-IsStdLevel-eventually_correlation_eq) — `IntegralPlace.IsStdLevel.eventually_correlation_eq`
+
+Code: [units/0_riemann-hypothesis/support/Filling/TopFloor_3.lean:193](../units/0_riemann-hypothesis/support/Filling/TopFloor_3.lean#L193). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Lemma 3.1.1.1.A99](../long_paper.md#a-IntegralPlace-IsStdLevel-continuous_topKernel) — `IntegralPlace.IsStdLevel.continuous_topKernel`
+
+For a standard level, an intermediate group Z and an open additive subgroup L, the top kernel 𝒯_L is jointly continuous in the two sequences of units.
+
+Code: [units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/Proof.lean:420](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/Proof.lean#L420). Used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
 
 ### [Lemma 3.1.1.A1](../long_paper.md#a-Filling-k_le_b) — `Filling.k_le_b`
 
@@ -3681,7 +4317,7 @@ Bad-type trace bound. For an admissible filling datum, i ∈ {0, 1} and a centra
 
 Code: [units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/support/Filling/Moments.lean:276](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/support/Filling/Moments.lean#L276). Used in: [Theorem 3.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem).
 
-### [Lemma 3.1.A12](../long_paper.md#a-Filling-sum_norm_amplitudeSum_le) — `Filling.sum_norm_amplitudeSum_le`
+### [Proposition 3.1.A12](../long_paper.md#a-Filling-sum_norm_amplitudeSum_le) — `Filling.sum_norm_amplitudeSum_le`
 
 Remaining terms bound. For an admissible filling datum, i ∈ {0, 1} and any central idempotent x of ℂ[𝖦ᵢ], the ℓ²-norms of the rows of the (𝒞×ℬ)×(𝒞×ℬ) matrix with entries Σ_{t∈𝖦ᵢ} x(t)·ν⁻¹·A′(c, t⁻¹, c′)_{β,β′} sum to at most b⁻⁴·D_c, where A′ is the amplitude sum over the rational terms outside the Bessel subgroup. (Why: only t in the image of the Bessel subgroup contribute; Cauchy–Schwarz reduces the sum of row norms to the energy of the non-Bessel terms over those t, which is at most b⁻¹² times the Bessel energy, and the standing size hypotheses compare the Bessel energy with the main energy.)
 
@@ -3741,6 +4377,10 @@ Let V ≠ 0 and W be finite-dimensional complex vector spaces, η > 0, and (B_s)
 
 Code: [units/0_riemann-hypothesis/3_enough-forms/support/Heights/OneDeterminant.lean:52](../units/0_riemann-hypothesis/3_enough-forms/support/Heights/OneDeterminant.lean#L52). Used in: [Theorem 3](../units/0_riemann-hypothesis/3_enough-forms).
 
+### [Lemma 3.A10](../long_paper.md#a-Data-isConjApart_chosen) — `Data.isConjApart_chosen`
+
+Code: [units/0_riemann-hypothesis/support/Data/ChosenPlaceLevels.lean:269](../units/0_riemann-hypothesis/support/Data/ChosenPlaceLevels.lean#L269). Used in: [Theorem 3](../units/0_riemann-hypothesis/3_enough-forms).
+
 ### [Lemma 3.A2](../long_paper.md#a-Data-ramifyingOp_finrank_comap_and_short) — `Data.ramifyingOp_finrank_comap_and_short`
 
 Let T = ∏_{w∈S}(1 − z_w) for a set S of primes dividing π_N, where z_w averages over the N − 1 scalings at w. Then (i) for every subspace p of the source forms, dim T⁻¹(p) ≤ dim p + |S|·dim(source forms)/(N − 1); and (ii) T multiplies the size bound of a short source form by at most 4^{|S|}. Why: the kernel of each factor 1 − z_w is the range of the averaging projection z_w, at most a 1/(N − 1) share of the source forms, so each factor enlarges a preimage by at most that much.
@@ -3763,7 +4403,7 @@ Code: [units/0_riemann-hypothesis/support/Trace/BadShare.lean:149](../units/0_ri
 
 For admissible data, at each real place there is a Bessel system of the type required by the target parameter, with which the filling data are built.
 
-Code: [units/0_riemann-hypothesis/support/Filling/FillingData.lean:435](../units/0_riemann-hypothesis/support/Filling/FillingData.lean#L435). Used in: [Theorem 3](../units/0_riemann-hypothesis/3_enough-forms).
+Code: [units/0_riemann-hypothesis/support/Filling/FillingData.lean:435](../units/0_riemann-hypothesis/support/Filling/FillingData.lean#L435). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity), [Theorem 3](../units/0_riemann-hypothesis/3_enough-forms).
 
 ### [Theorem 3.A6](../long_paper.md#a-finite_levelSpace_smoothFormRep) — `finite_levelSpace_smoothFormRep`
 
@@ -3879,7 +4519,7 @@ For all a, b ∈ ℚ̄_ℓ, v_ℓ(ab) ≤ v_ℓ(a) + v_ℓ(b), where v_ℓ(x) = 
 
 Code: [Lib/General/NumberTheory/Valuation.lean:35](../Lib/General/NumberTheory/Valuation.lean#L35). Used in: [Theorem 4.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.1_labelled-column-whose-labels-are-twisted), [Theorem 4.1.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.2_twisting-theorem), [Theorem 4.1.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows).
 
-### [Lemma 4.1.1.A23](../long_paper.md#a-exists_inertia_eigenvalues) — `exists_inertia_eigenvalues`
+### [Proposition 4.1.1.A23](../long_paper.md#a-exists_inertia_eigenvalues) — `exists_inertia_eigenvalues`
 
 For apt labels and a place above g_l there is a tame generator γ (the chosen one at chosen places) such that every inertia element s has r' + t eigenvalue candidates y, with y^{g_l^{r'!} − 1} = 1 and y^{g_l^d − 1} = 1 for some 1 ≤ d ≤ r (and y ≠ 1 when t = 0, s = γ), whose product ∏(X − y) kills s on every labelled column with labels twisted labels·(X − 1)^t.
 
@@ -3897,11 +4537,11 @@ Let |k| = q ≡ 1 mod 9, let r = 3^{e+1}, let ξ be a primitive (q^r − 1)-th r
 
 Code: [Lib/LocalGL/Green/LabelIdempotents.lean:24](../Lib/LocalGL/Green/LabelIdempotents.lean#L24). Used in: [Theorem 4.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.1_labelled-column-whose-labels-are-twisted).
 
-### [Lemma 4.1.1.A26](../long_paper.md#a-isChosen_chosenPlace) — `isChosen_chosenPlace`
+### [Proposition 4.1.1.A26](../long_paper.md#a-isChosen_chosenPlace) — `isChosen_chosenPlace`
 
 Each chosen place of a descent pair whose level places are those of the twist ϑ is a chosen place of the data, lies above g₀g₁, and the tame part of ϑ is trivial there.
 
-Code: [units/0_riemann-hypothesis/support/Selmer/LevelPlacesChosen.lean:613](../units/0_riemann-hypothesis/support/Selmer/LevelPlacesChosen.lean#L613). Used in: [Theorem 4.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.1_labelled-column-whose-labels-are-twisted).
+Code: [units/0_riemann-hypothesis/support/Selmer/LevelPlacesChosen.lean:613](../units/0_riemann-hypothesis/support/Selmer/LevelPlacesChosen.lean#L613). Used in: [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences), [Theorem 4.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.1_labelled-column-whose-labels-are-twisted).
 
 ### [Theorem 4.1.1.A27](../long_paper.md#a-isRoot_of_isRoot_charpoly) — `isRoot_of_isRoot_charpoly`
 
@@ -3925,7 +4565,7 @@ Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congr
 
 A finite place of E above a level prime g_i has absolute norm g_i, i.e. residue degree one.
 
-Code: [units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean:265](../units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean#L265). Used in: [Theorem 4.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.1_labelled-column-whose-labels-are-twisted).
+Code: [units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean:265](../units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean#L265). Used in: [Theorem 4.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.1_labelled-column-whose-labels-are-twisted), [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
 
 ### [Theorem 4.1.1.A30](../long_paper.md#a-root_pow_card_pow_eq_self_iff) — `root_pow_card_pow_eq_self_iff`
 
@@ -4011,7 +4651,7 @@ The cyclotomic character is unchanged by conjugation with complex conjugation: �
 
 Code: [Lib/ClassField/Places/Conjugation.lean:31](../Lib/ClassField/Places/Conjugation.lean#L31). Used in: [Theorem 4.1.2.1.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.2_twisting-theorem/4.1.2.1_anticyclotomic-twisting-theorem/4.1.2.1.1_tied-auxiliary-primes-shrink-selmer-modules/4.1.2.1.1.1_mirror-lemma), [Theorem 4.1.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.1_taylorwiles-places-triangle), [Theorem 4.1.3.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.1_taylorwiles-places-triangle/4.1.3.1.1_existence-reciprocity-laws).
 
-### [Lemma 4.1.2.1.1.1.A14](../long_paper.md#a-exists_isAnticyclotomicAt) — `exists_isAnticyclotomicAt`
+### [Proposition 4.1.2.1.1.1.A14](../long_paper.md#a-exists_isAnticyclotomicAt) — `exists_isAnticyclotomicAt`
 
 Let N ≥ 0, S a finite set of finite places of E and R a finite set of places. Suppose z lies in the normal closure of the inertia groups at the places of R that lie neither in S ∪ S̄ nor above ℓ, and let W be a neighbourhood of z. Then there are a finite place P ∉ R ∪ R̄ of prime norm and auxiliary data (A, γ, φ, h), with h : Gal(Ω/E) → ℤ/ℓ^N, such that φ ∈ W, h(φ) = 1, and the data are anticyclotomic at P away from T for every T ⊆ S ∪ {places above ℓ}. In particular N(P) ≡ 1 mod ℓ^N, h comes from a character of U(1) of modulus P trivial at T, φ is a Frobenius at A, and γ is the tame generator at A with h(γ) = 1. Why: Chebotarev's density theorem in the compositum of the field cut out near z and the anticyclotomic ray class field of ℓ-power conductor, combined with class field theory for U(1).
 
@@ -4303,13 +4943,13 @@ Code: [Lib/PadicHodge/Characters/LocalCharacters.lean:49](../Lib/PadicHodge/Char
 
 The complex conjugate of a chosen place is not chosen.
 
-Code: [units/0_riemann-hypothesis/support/Data/ChosenPlaceLevels.lean:294](../units/0_riemann-hypothesis/support/Data/ChosenPlaceLevels.lean#L294). Used in: [Theorem 4.1.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.2_twisting-theorem).
+Code: [units/0_riemann-hypothesis/support/Data/ChosenPlaceLevels.lean:294](../units/0_riemann-hypothesis/support/Data/ChosenPlaceLevels.lean#L294). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity), [Theorem 3](../units/0_riemann-hypothesis/3_enough-forms), [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences), [Theorem 4.1.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.2_twisting-theorem).
 
 ### [Lemma 4.1.2.A11](../long_paper.md#a-Data-TameChar-IsIntegralMeasure-norm_apply_one_le) — `Data.TameChar.IsIntegralMeasure.norm_apply_one_le`
 
 The value of an integral measure at the trivial character is ℓ-adically integral when the modulus is prime to ℓ.
 
-Code: [units/0_riemann-hypothesis/support/Exchange/TriangleLevelExponent_2.lean:378](../units/0_riemann-hypothesis/support/Exchange/TriangleLevelExponent_2.lean#L378). Used in: [Theorem 4.1.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.2_twisting-theorem).
+Code: [units/0_riemann-hypothesis/support/Exchange/TriangleLevelExponent_2.lean:378](../units/0_riemann-hypothesis/support/Exchange/TriangleLevelExponent_2.lean#L378). Used in: [Theorem 4.1.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.2_twisting-theorem), [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
 
 ### [Theorem 4.1.2.A12](../long_paper.md#a-IsFromU1-eq_one_of_mem_decompGroup) — `IsFromU1.eq_one_of_mem_decompGroup`
 
@@ -4717,7 +5357,7 @@ Let Φ : O^n → M be O-linear, N ⊆ M a submodule with Φ(p·O^n) ⊆ N, p ≠
 
 Code: [Lib/General/Algebra/FittingDuality.lean:254](../Lib/General/Algebra/FittingDuality.lean#L254). Used in: [Theorem 4.1.3.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.1_ribets-lemma-first-order-congruent-blocks), [Theorem 4.1.3.2.1.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.1_ribets-lemma-first-order-congruent-blocks/4.1.3.2.1.2_exists-mem-fitting-ideal-block).
 
-### [Theorem 4.1.3.2.2.A1](../long_paper.md#a-IsPotCrys-relIndex_dvd_of_orthogonal) — `IsPotCrys.relIndex_dvd_of_orthogonal`
+### [Lemma 4.1.3.2.2.A1](../long_paper.md#a-IsPotCrys-relIndex_dvd_of_orthogonal) — `IsPotCrys.relIndex_dvd_of_orthogonal`
 
 Local Tate duality for crystalline cocycles, as an index bound. Let Γ → G_ℓ be an open embedding, L and L' potentially crystalline lattices perfectly paired by b into ℤ_ℓ(1), V a finite discrete Γ-module with a surjective equivariant ℤ_ℓ-linear q : L → V whose kernel is ℓ^m L, A the image under q of the crystalline cocycles Z_f(L), and S, H groups of maps Γ → V and Γ → L'. If every element s of A ∪ S is a continuous cocycle with a lift a (q∘a = s) such that, for every c in H, the 2-cochain (g, h) ↦ b(g·c(h), a(g)) mod ℓ^m, read in μ_{ℓ^m} ⊂ ℚ̄_ℓ^×, is the coboundary of a continuous cochain, then [S : S∩A] divides [Z_f(L') : H∩Z_f(L')]. (Serre, Galois Cohomology, II §5.2 Thm 2 and §5.7; Bloch–Kato, Prop. 3.8: the finite conditions of L and L^∨(1) are exact annihilators.)
 
@@ -4885,7 +5525,7 @@ Rank-free cup bound at large weights: for paired sides over a Kummer chart whose
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/support/Lift/LongGap_2.lean:164](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/support/Lift/LongGap_2.lean#L164). Used in: [Theorem 4.1.3.2.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.1_tame-types).
 
-### [Lemma 4.1.3.2.3.1.A8](../long_paper.md#a-Lift-KummerChart-mem_cupOrthogonal_of_scaledCupBounds) — `Lift.KummerChart.mem_cupOrthogonal_of_scaledCupBounds`
+### [Proposition 4.1.3.2.3.1.A8](../long_paper.md#a-Lift-KummerChart-mem_cupOrthogonal_of_scaledCupBounds) — `Lift.KummerChart.mem_cupOrthogonal_of_scaledCupBounds`
 
 Let L lie in a local class with jump window U' and let the class to be tested against have jump window U. If, for every lattice Y of that class, every pairing of Y with L into O(1) and every crystalline class c of Y, the cup product of c with ℓ^e·x is a continuous coboundary, then ℓ^e·x is cup-orthogonal to the class. (This is the definition of cup-orthogonality, read for the universal sides of Y and L.)
 
@@ -5041,7 +5681,7 @@ If u_i and v_i lie in the letter-i parts of the two extension lattices and (u_i,
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/support/Lift/LongGap.lean:215](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/support/Lift/LongGap.lean#L215). Used in: [Theorem 4.1.3.2.3.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.1_walk-along-cuts).
 
-### [Lemma 4.1.3.2.3.2.1.A3](../long_paper.md#a-Lift-KummerChart-PairingSide-smul_sub_mem_kerWithExponents) — `Lift.KummerChart.PairingSide.smul_sub_mem_kerWithExponents`
+### [Proposition 4.1.3.2.3.2.1.A3](../long_paper.md#a-Lift-KummerChart-PairingSide-smul_sub_mem_kerWithExponents) — `Lift.KummerChart.PairingSide.smul_sub_mem_kerWithExponents`
 
 If x is a point of a side at the letter i over ℓ^e c with depth o, then for every g ∈ Γ' the divided difference δ^{-1}(gx − x), δ = zτ_ε, lies in the kernel lattice K_i(o).
 
@@ -5069,7 +5709,7 @@ Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congr
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/support/Lift/ExponentLattices_2.lean:264](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/support/Lift/ExponentLattices_2.lean#L264). Used in: [Theorem 4.1.3.2.3.2.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.2_exponent-bounds-cuts/4.1.3.2.3.2.2.1_long-gap).
 
-### [Lemma 4.1.3.2.3.2.2.1.A12](../long_paper.md#a-Lift-KummerChart-PairingSide-exists_lift_of_mem_liftIdeal) — `Lift.KummerChart.PairingSide.exists_lift_of_mem_liftIdeal`
+### [Proposition 4.1.3.2.3.2.2.1.A12](../long_paper.md#a-Lift-KummerChart-PairingSide-exists_lift_of_mem_liftIdeal) — `Lift.KummerChart.PairingSide.exists_lift_of_mem_liftIdeal`
 
 If f ∈ 𝔖 lies in I_{r,l,i}, there is t ∈ 𝔖 such that for every y ∈ P^l_i(C) there is x ∈ P^l_i(Ỹ) with π(x) = (f − r t)·y.
 
@@ -5105,7 +5745,7 @@ A form on the target lattice composed with a map of lattices is a form on the so
 
 Code: [Lib/PadicHodge/WachGamma/Letters.lean:36](../Lib/PadicHodge/WachGamma/Letters.lean#L36). Used in: [Theorem 4.1.3.2.3.2.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.2_exponent-bounds-cuts/4.1.3.2.3.2.2.1_long-gap).
 
-### [Lemma 4.1.3.2.3.2.2.1.A6](../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_stdExponent_iff) — `Lift.KummerChart.JumpLattice.mem_withExponents_stdExponent_iff`
+### [Proposition 4.1.3.2.3.2.2.1.A6](../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_stdExponent_iff) — `Lift.KummerChart.JumpLattice.mem_withExponents_stdExponent_iff`
 
 For x ∈ W(C^♭)⊗L: x ∈ M_i(s_l) if and only if x ∈ φ^l(M(L)) and x lies in the letter-i part.
 
@@ -5127,7 +5767,7 @@ For every class c, every letter i and every l ≥ 0, the constant c_i = π_i(1�
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/support/Lift/CokernelKillers_2.lean:209](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/support/Lift/CokernelKillers_2.lean#L209). Used in: [Theorem 4.1.3.2.3.2.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.2_exponent-bounds-cuts/4.1.3.2.3.2.2.1_long-gap).
 
-### [Lemma 4.1.3.2.3.2.2.A1](../long_paper.md#a-Lift-KummerChart-PairingSide-killsCokernel_at_cut) — `Lift.KummerChart.PairingSide.killsCokernel_at_cut`
+### [Proposition 4.1.3.2.3.2.2.A1](../long_paper.md#a-Lift-KummerChart-PairingSide-killsCokernel_at_cut) — `Lift.KummerChart.PairingSide.killsCokernel_at_cut`
 
 Cokernel killers at cuts. Let T be a pairing side such that, for every letter j and every m with β_j + W ≤ m, all jumps of T at j are ≤ m. Assume:
 - W ≤ n, W ≤ G, G ≤ (ℓ−1)n;
@@ -5144,7 +5784,7 @@ In case (a), a power z^a in the lifting ideal of modulus ℓ^{κ+1} is moved bac
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.2_exponent-bounds-cuts/support/Lift/SparseThickLetters.lean:145](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.2_exponent-bounds-cuts/support/Lift/SparseThickLetters.lean#L145). Used in: [Theorem 4.1.3.2.3.2.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.2_exponent-bounds-cuts).
 
-### [Lemma 4.1.3.2.3.2.2.A2](../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_costs) — `Lift.KummerChart.PairingSide.pointsOver_nonempty_of_costs`
+### [Proposition 4.1.3.2.3.2.2.A2](../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_costs) — `Lift.KummerChart.PairingSide.pointsOver_nonempty_of_costs`
 
 Raising depth at a cost. Let a side have at the letter i a point over ℓ^e c with own exponents o₁ and depth o. Let I be a finite set of pairs (level a, integer x) that contains (a, x) whenever o(a,u) ≤ x < o'(a,u) for some jump u of the side at σ^{−a}i. Suppose e' ≥ e + Σ_{(a,x) ∈ I} (v_ℓ(x) + 𝔡 + 3a). Then the side has at i a point over ℓ^{e'}c with depth o'. Its own exponents are o'(a,u) where o₁(a,u) > 0, and min(o'(a,u), 0) elsewhere.
 To see this, apply the deepening operator of I to ℓ^{e'−e−cost(I)} times the given point, and then use the fact that deep elements have improved exponents.
@@ -5212,7 +5852,7 @@ Let Φ be a deepening operator and P a submodule containing 𝒩 ∩ K_j(o). If 
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/support/Lift/LongGap.lean:246](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/support/Lift/LongGap.lean#L246). Used in: [Theorem 4.1.3.2.3.2.3.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.3_crystalline-classes-few-low-jumps/4.1.3.2.3.2.3.1_length-lost-depth-over-unramified-chart/4.1.3.2.3.2.3.1.1_rel-length-deep-constants-le).
 
-### [Lemma 4.1.3.2.3.2.3.1.1.A8](../long_paper.md#a-Lift-KummerChart-PairingSide-exists_inclKer_eq_of_projTriv_eq_zero) — `Lift.KummerChart.PairingSide.exists_inclKer_eq_of_projTriv_eq_zero`
+### [Proposition 4.1.3.2.3.2.3.1.1.A8](../long_paper.md#a-Lift-KummerChart-PairingSide-exists_inclKer_eq_of_projTriv_eq_zero) — `Lift.KummerChart.PairingSide.exists_inclKer_eq_of_projTriv_eq_zero`
 
 Strictness: an element of W(C^♭)⊗(extension lattice of a side) with exponent profile o at the letter i whose image in the trivial part vanishes is the image of an element of W(C^♭)⊗Y with the same exponent profile at i, which lies in the Breuil–Kisin lattice of Y if the original element lies in that of the extension.
 
@@ -5272,13 +5912,13 @@ Cokernel killers over an unramified chart: let the Kummer chart be unramified an
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/support/Lift/CokernelKillers_2.lean:298](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/support/Lift/CokernelKillers_2.lean#L298). Used in: [Theorem 4.1.3.2.3.2.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.2_exponent-bounds-cuts), [Theorem 4.1.3.2.3.2.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.3_crystalline-classes-few-low-jumps), [Theorem 4.1.3.2.3.2.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.3_crystalline-classes-few-low-jumps/4.1.3.2.3.2.3.1_length-lost-depth-over-unramified-chart).
 
-### [Lemma 4.1.3.2.3.2.3.1.A8](../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) — `Lift.KummerChart.PairingSide.pointsOver_nonempty_of_killsCokernel`
+### [Proposition 4.1.3.2.3.2.3.1.A8](../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) — `Lift.KummerChart.PairingSide.pointsOver_nonempty_of_killsCokernel`
 
 Points from cokernel killers: if ℓ^κ E^s kills the cokernel of a pairing side at the letter i, then every class c of the side has at the letter i a point over ℓ^κ c whose exponents are −s − u at E and −u at the factors φ^k E, k ≥ 1.
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/support/Lift/LongGap.lean:274](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/support/Lift/LongGap.lean#L274). Used in: [Theorem 4.1.3.2.3.2.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.2_exponent-bounds-cuts), [Theorem 4.1.3.2.3.2.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.2_exponent-bounds-cuts/4.1.3.2.3.2.2.1_long-gap), [Theorem 4.1.3.2.3.2.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.3_crystalline-classes-few-low-jumps), [Theorem 4.1.3.2.3.2.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.3_crystalline-classes-few-low-jumps/4.1.3.2.3.2.3.1_length-lost-depth-over-unramified-chart).
 
-### [Lemma 4.1.3.2.3.2.3.1.A9](../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_noMultipleNear) — `Lift.KummerChart.PairingSide.pointsOver_nonempty_of_noMultipleNear`
+### [Proposition 4.1.3.2.3.2.3.1.A9](../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_noMultipleNear) — `Lift.KummerChart.PairingSide.pointsOver_nonempty_of_noMultipleNear`
 
 Deepening at E across gaps free of multiples of ℓ: suppose ℓ divides no nonzero integer within n of 0, b or −b, and that every step needed to raise the depth of a point from o to hi occurs at the factor E and at an integer within n of 0, b or −b. Then a point over ℓ^κ c at the letter i yields a point over ℓ^{κ + (8n+4)d} c of depth hi, d the different exponent of the chart (so with no loss over an unramified chart).
 
@@ -5308,7 +5948,7 @@ For a submodule S and submodules C_1, …, C_k, the length of S/(S ∩ ⋂C_j) i
 
 Code: [Lib/General/Algebra/FittingDuality.lean:65](../Lib/General/Algebra/FittingDuality.lean#L65). Used in: [Theorem 4.1.3.2.3.2.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.3_crystalline-classes-few-low-jumps).
 
-### [Lemma 4.1.3.2.3.2.3.A5](../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver) — `Lift.KummerChart.PairingSide.phi_pow_smul_mem_pointsOver`
+### [Proposition 4.1.3.2.3.2.3.A5](../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver) — `Lift.KummerChart.PairingSide.phi_pow_smul_mem_pointsOver`
 
 Frobenius transport of points: if x is a point over ℓ^{e}c at letter j with exponents o and Galois-difference exponents o', then φ^d x is a point over ℓ^{e}c at letter σ^d j whose exponents are the Frobenius transports by d of o and o'.
 
@@ -5392,7 +6032,7 @@ For g, g' ∈ G_ℓ, the complex embeddings read by g and g' coincide if and onl
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/support/Selmer/DeterminantBound_3.lean:207](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/support/Selmer/DeterminantBound_3.lean#L207). Used in: [Theorem 4.1.3.2.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l).
 
-### [Lemma 4.1.3.2.3.A20](../long_paper.md#a-normLength_defect_le) — `normLength_defect_le`
+### [Proposition 4.1.3.2.3.A20](../long_paper.md#a-normLength_defect_le) — `normLength_defect_le`
 
 Let L be potentially crystalline and S a submodule with ℓ^k·Z_f(L) ⊂ S. Then Z_f(L) modulo Z_f(L) ∩ S has normalised length at most [G_ℓ : j(Γ)]·2k·rank L.
 
@@ -5408,7 +6048,7 @@ Spacing of b-places. Let ℓ be a prime with ℓ ≤ kt, let a ≥ 0, and put ξ
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/support/Selmer/ThickSpacing.lean:240](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/support/Selmer/ThickSpacing.lean#L240). Used in: [Theorem 4.1.3.2.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l).
 
-### [Lemma 4.1.3.2.3.A23](../long_paper.md#a-cm_sign_on_b_places) — `cm_sign_on_b_places`
+### [Proposition 4.1.3.2.3.A23](../long_paper.md#a-cm_sign_on_b_places) — `cm_sign_on_b_places`
 
 Code: Mathlib / not in the project. Used in: [Theorem 4.1.3.2.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l).
 
@@ -5416,7 +6056,7 @@ Code: Mathlib / not in the project. Used in: [Theorem 4.1.3.2.3](../units/0_riem
 
 For a completion group at a place v above ℓ, its index equals the number of complex embeddings of E inducing v through the fixed isomorphism ℂ ≃ ℚ̄_ℓ, i.e. the local degree [E_v:ℚ_ℓ].
 
-Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/support/Selmer/DeterminantBound_3.lean:214](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/support/Selmer/DeterminantBound_3.lean#L214). Used in: [Theorem 4.1.3.2.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l).
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/support/Selmer/DeterminantBound_3.lean:214](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/support/Selmer/DeterminantBound_3.lean#L214). Used in: [Theorem 4.1.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows), [Theorem 4.1.3.2.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l).
 
 ### [Theorem 4.1.3.2.3.A4](../long_paper.md#a-Lift-Chart-theta_E) — `Lift.Chart.theta_E`
 
@@ -5525,6 +6165,24 @@ Code: [units/0_riemann-hypothesis/support/Selmer/LevelPlacesChosen.lean:567](../
 The field E = K(ζ_{q₁}) is abelian over ℚ: it is contained in the cyclotomic field ℚ(ζ_N), N its cyclotomic conductor.
 
 Code: [units/0_riemann-hypothesis/support/Selmer/LevelPlacesChosen.lean:547](../units/0_riemann-hypothesis/support/Selmer/LevelPlacesChosen.lean#L547). Used in: [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences), [Theorem 4.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method), [Theorem 4.1.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows).
+
+### [Lemma 4.1.3.2.A20](../long_paper.md#a-inClass_of_isLatticeIn) — `inClass_of_isLatticeIn`
+
+A lattice in a labelled column, restricted to the decomposition group at a place above ℓ, lies in the local class at that place. That is, it is potentially crystalline, of tame type at places above level primes, and has its jumps in the window of the data.
+
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/support/Selmer/RowBalanced.lean:549](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/support/Selmer/RowBalanced.lean#L549). Used in: [Theorem 4.1.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows).
+
+### [Lemma 4.1.3.2.A21](../long_paper.md#a-tateTwist_smul) — `tateTwist_smul`
+
+The Tate twist cyc^{−e} acts on its rank-one lattice by multiplication by the −e-th power of the cyclotomic character.
+
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/Proof.lean:642](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/Proof.lean#L642). Used in: [Theorem 4.1.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows).
+
+### [Lemma 4.1.3.2.A22](../long_paper.md#a-sum_complexEmbOf_le) — `sum_complexEmbOf_le`
+
+Summed over the places v above ℓ, the numbers of complex embeddings of E inducing v total at most the number of all complex embeddings of E.
+
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/support/Selmer/DeterminantBound_3.lean:218](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/support/Selmer/DeterminantBound_3.lean#L218). Used in: [Theorem 4.1.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows).
 
 ### [Lemma 4.1.3.2.A3](../long_paper.md#a-IsColumn-eq_one_of_mem_inertiaAbove) — `IsColumn.eq_one_of_mem_inertiaAbove`
 
@@ -5740,7 +6398,7 @@ Code: [Lib/GaloisRep/Pseudocharacter/FibreSum.lean:67](../Lib/GaloisRep/Pseudoch
 
 If s^{−1} acts on the residue field at a place over w ∤ ℓ as the (Nw)^k-th power, the normalising character takes at s the value ι(ν_w)^{−k}.
 
-Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/support/Selmer/AptTupleDefs_2.lean:543](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/support/Selmer/AptTupleDefs_2.lean#L543). Used in: [Theorem 4.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method).
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/support/Selmer/AptTupleDefs_2.lean:543](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/support/Selmer/AptTupleDefs_2.lean#L543). Used in: [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences), [Theorem 4.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method).
 
 ### [Theorem 4.1.3.A17](../long_paper.md#a-dvd_iff_ellVal_le) — `dvd_iff_ellVal_le`
 
@@ -5788,7 +6446,7 @@ For a finite set of places, most Frobenius data lie at places w prime to ℓ suc
 
 Code: [Lib/GaloisRep/Main/SplitPlaceCount.lean:16](../Lib/GaloisRep/Main/SplitPlaceCount.lean#L16). Used in: [Theorem 4.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method), [Theorem 4.1.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.1_taylorwiles-places-triangle).
 
-### [Lemma 4.1.3.A24](../long_paper.md#a-exists_baseLevel) — `exists_baseLevel`
+### [Proposition 4.1.3.A24](../long_paper.md#a-exists_baseLevel) — `exists_baseLevel`
 
 Base level of a label: for an apt tuple of labels c and an auxiliary modulus Q, there is a base level B over the integers of ℚ̄_ℓ with three properties: (1) B contains the image of the label projection e_c; (2) multiplication by Mk·e_c preserves integrality; (3) at every finite auxiliary level off the places dividing ℓg₀g₁N, the normalised Galois representation of each eigensystem is a labelled column of one jump type with labels twistedLabel(c)·(X − 1)^t, and satisfies (ρ − ψ)(ρ − 1) = 0 on inertia above Q ∪ Q̄, where ψ is the avatar of ϑ⁻¹ (from the Galois representations of eigenforms and local–global compatibility at the chosen places).
 
@@ -5882,7 +6540,7 @@ Code: [Lib/Adelic/CuspForms/BaseLevel.lean:194](../Lib/Adelic/CuspForms/BaseLeve
 
 For ranks within the apt bounds and levels contained in the standard maximal compact at the chosen places, the orders of the stabilisers of the classes divide the chosen group order Mk.
 
-Code: [units/0_riemann-hypothesis/support/Data/ChosenPlaceLevels.lean:285](../units/0_riemann-hypothesis/support/Data/ChosenPlaceLevels.lean#L285). Used in: [Theorem 4.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method), [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers).
+Code: [units/0_riemann-hypothesis/support/Data/ChosenPlaceLevels.lean:285](../units/0_riemann-hypothesis/support/Data/ChosenPlaceLevels.lean#L285). Used in: [Theorem 4.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method), [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms), [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers), [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
 
 ### [Lemma 4.1.3.A7](../long_paper.md#a-IsApt-card_le) — `IsApt.card_le`
 
@@ -6002,7 +6660,7 @@ Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congr
 
 If at every infinite place the doubled parameter has distinct entries of the correct parity and satisfies the gap condition, then it is twice the Harish-Chandra parameter of some algebraic weight (κ, e).
 
-Code: [units/0_riemann-hypothesis/support/Rows/MemberKernels.lean:450](../units/0_riemann-hypothesis/support/Rows/MemberKernels.lean#L450). Used in: [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences).
+Code: [units/0_riemann-hypothesis/support/Rows/MemberKernels.lean:450](../units/0_riemann-hypothesis/support/Rows/MemberKernels.lean#L450). Used in: [Theorem 3](../units/0_riemann-hypothesis/3_enough-forms), [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences), [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
 
 ### [Theorem 4.1.A25](../long_paper.md#a-exists_length_shaOdd_le) — `exists_length_shaOdd_le`
 
@@ -6028,7 +6686,7 @@ The labels of a good tuple are apt for the j-th descent pair W_j → V_j at the 
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/support/Selmer/HeckeStableSubspaces.lean:553](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/support/Selmer/HeckeStableSubspaces.lean#L553). Used in: [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences).
 
-### [Lemma 4.1.A29](../long_paper.md#a-isApt_rank_one) — `isApt_rank_one`
+### [Proposition 4.1.A29](../long_paper.md#a-isApt_rank_one) — `isApt_rank_one`
 
 The labels of a rank-one pair of index j are apt for its descent pair at every power of the twist.
 
@@ -6046,7 +6704,7 @@ A continuous character with finite image on inertia at ℓ is of finite type at 
 
 Code: [Lib/PadicHodge/Characters/LocalCharacters.lean:25](../Lib/PadicHodge/Characters/LocalCharacters.lean#L25). Used in: [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences).
 
-### [Lemma 4.1.A31](../long_paper.md#a-isLabelledColumn_of_hasProductLabel) — `isLabelledColumn_of_hasProductLabel`
+### [Proposition 4.1.A31](../long_paper.md#a-isLabelledColumn_of_hasProductLabel) — `isLabelledColumn_of_hasProductLabel`
 
 Product-label criterion: let O be a descent pair with labels apt at the twist ϑ. The Galois representation attached to a Hecke eigenform of weight κ and rank n that is spherical at the places outside S and not above ℓg₀g₁, other than the chosen places and their conjugates, and that has the product label c_i at each chosen place i, is a labelled column for O with Hodge–Tate jumps the jumps of κ and labels c_i·(X − 1)^{n−r}.
 
@@ -6076,13 +6734,39 @@ The lift from U(1) of a rank-one pair of index j lies in the image of the tuple 
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/support/Selmer/HeckeStableSubspaces_2.lean:550](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/support/Selmer/HeckeStableSubspaces_2.lean#L550). Used in: [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences).
 
-### [Lemma 4.1.A4](../long_paper.md#a-Data-goodForms_inf_eigenPart_eq_bot) — `Data.goodForms_inf_eigenPart_eq_bot`
+### [Proposition 4.1.A36](../long_paper.md#a-IsLabelledColumn-twist_avatar) — `IsLabelledColumn.twist_avatar`
+
+Twisting a labelled column by the ℓ-adic avatar of an algebraic Hecke character whose tame part is trivial off the chosen places gives a labelled column: the jumps shift by minus the infinity type, the conjugate-self-duality parameter shifts accordingly, and the roots of each label are scaled by the label of the tame part (uses the local behaviour of avatars: Serre 1968, Conrad, Lifting global representations with local properties, App. B).
+
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/support/Selmer/LabelledColumns_2.lean:572](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/support/Selmer/LabelledColumns_2.lean#L572). Used in: [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences).
+
+### [Lemma 4.1.A37](../long_paper.md#a-avatar_conjGal_mul) — `avatar_conjGal_mul`
+
+Code: [units/0_riemann-hypothesis/support/Selmer/LevelPlacesChosen.lean:589](../units/0_riemann-hypothesis/support/Selmer/LevelPlacesChosen.lean#L589). Used in: [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences).
+
+### [Lemma 4.1.A38](../long_paper.md#a-isLabelledAt_avatar) — `isLabelledAt_avatar`
+
+Code: [units/0_riemann-hypothesis/support/Selmer/LevelPlacesChosen.lean:602](../units/0_riemann-hypothesis/support/Selmer/LevelPlacesChosen.lean#L602). Used in: [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences).
+
+### [Lemma 4.1.A39](../long_paper.md#a-cycInv_eq_of_isFrob) — `cycInv_eq_of_isFrob`
+
+At the Frobenius element of a Frobenius datum at w ∤ ℓ, the inverse cyclotomic character takes the value Nw.
+
+Code: [units/0_riemann-hypothesis/support/Selmer/LevelPlacesChosen.lean:578](../units/0_riemann-hypothesis/support/Selmer/LevelPlacesChosen.lean#L578). Used in: [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences).
+
+### [Proposition 4.1.A4](../long_paper.md#a-Data-goodForms_inf_eigenPart_eq_bot) — `Data.goodForms_inf_eigenPart_eq_bot`
 
 For spaces with rigid labels that differ only in their signs at the real places, a Hecke eigensystem (at split places off the level) that does not occur in the good forms of one does not occur in the good forms of the other (equality of multiplicities).
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/support/Trace/GoodFormTransfer.lean:710](../units/0_riemann-hypothesis/4_integral-forms-are-long/support/Trace/GoodFormTransfer.lean#L710). Used in: [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences).
 
-### [Lemma 4.1.A5](../long_paper.md#a-Data-hasRigidLabels_spaceW) — `Data.hasRigidLabels_spaceW`
+### [Lemma 4.1.A40](../long_paper.md#a-continuous_cycInv) — `continuous_cycInv`
+
+The inverse ℓ-adic cyclotomic character is continuous.
+
+Code: [units/0_riemann-hypothesis/support/Selmer/LevelPlacesChosen.lean:575](../units/0_riemann-hypothesis/support/Selmer/LevelPlacesChosen.lean#L575). Used in: [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences).
+
+### [Proposition 4.1.A5](../long_paper.md#a-Data-hasRigidLabels_spaceW) — `Data.hasRigidLabels_spaceW`
 
 Rigidity of labels: for every 1 ≤ j ≤ m, the space W_j has rigid labels, i.e. at each chosen place above g₀ or g₁, at most one primitive label of degree r (an irreducible monic polynomial of degree r over the residue field, nonzero at 0, with a root generating the multiplicative group of the degree-r extension) occurs in each Hecke-eigen part of the forms on W_j. It follows from the general rigidity criterion for occurring labels, applied via the injectivity and Hecke compatibility of the lift from W_j.
 
@@ -6092,13 +6776,13 @@ Code: [units/0_riemann-hypothesis/support/Trace/LabelRigidity.lean:676](../units
 
 The space W_m has no minus signs, so it is the standard positive definite hermitian space of rank r.
 
-Code: [units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean:468](../units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean#L468). Used in: [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences).
+Code: [units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean:468](../units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean#L468). Used in: [Theorem 3](../units/0_riemann-hypothesis/3_enough-forms), [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences).
 
 ### [Lemma 4.1.A7](../long_paper.md#a-Data-isCentralProj_e₀) — `Data.isCentralProj_e₀`
 
 The projector e₀ onto the good forms is a central idempotent of the group algebra at the chosen places, equal to the sum of the idempotents of the good tuples.
 
-Code: [units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean:498](../units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean#L498). Used in: [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences), [Theorem 4.2.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.3_trace-transfer-good-forms).
+Code: [units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean:498](../units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean#L498). Used in: [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences), [Theorem 4.2.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.3_trace-transfer-good-forms), [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
 
 ### [Lemma 4.1.A8](../long_paper.md#a-Data-isEigenform_of_hasHeckePolyAt) — `Data.isEigenform_of_hasHeckePolyAt`
 
@@ -6118,7 +6802,7 @@ Partner lemma (finite Gauss sums on matrices). Let P ⊆ M be spaces of Schwartz
 
 Code: [units/0_riemann-hypothesis/support/Exchange/StableSpaces.lean:103](../units/0_riemann-hypothesis/support/Exchange/StableSpaces.lean#L103). Used in: [Theorem 4.2.1.1.1.1.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.1_top-tower/4.2.1.1.1.1.1_exchange-criterion/4.2.1.1.1.1.1.1_vanishing-equivariant-lift-standard-column-data).
 
-### [Theorem 4.2.1.1.1.1.1.1.A10](../long_paper.md#a-freitag) — `freitag`
+### [Proposition 4.2.1.1.1.1.1.1.A10](../long_paper.md#a-freitag) — `freitag`
 
 Freitag's principle (Freitag, Singular Modular Forms and Theta Relations, LNM 1487, 1991). Let f be a continuous automorphic function on U(X) that is right-invariant under integral points off the tame places, and radically invariant along the extra plane for every splitting with the same frame. Let the composite splitting be staged into stages adapted to the base, and let T be an index with det T ≠ 0. Suppose the centre coefficient of f at T vanishes at every point acting on the frame by some γ at the tame places and their conjugates, whenever the Siegel bracket of T and γ is primitive over the closure integers. Then that coefficient vanishes at all points supported on the tame places and their conjugates.
 
@@ -6548,7 +7232,7 @@ The block-diagonal embedding U(V)(𝔸) × U(W)(𝔸) → U(V ⊕ W)(𝔸) is a 
 
 Code: [Lib/Adelic/Unitary/SpaceBasic.lean:30](../Lib/Adelic/Unitary/SpaceBasic.lean#L30). Used in: [Theorem 4.2.1.1.1.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.1_top-tower/4.2.1.1.1.1.1_exchange-criterion).
 
-### [Theorem 4.2.1.1.1.1.2.A1](../long_paper.md#a-exists_constant_term_thetaLarge) — `exists_constant_term_thetaLarge`
+### [Proposition 4.2.1.1.1.1.2.A1](../long_paper.md#a-exists_constant_term_thetaLarge) — `exists_constant_term_thetaLarge`
 
 Tower property for the constant term of the large-side theta integral along an isotropic line (Rallis). Let X′ = ℍ ⊥ W and V′ = ℍ ⊥ V have adapted splittings, with W of even rank written as b + rk V. There are a cone parameter β, z ≥ 1 and C such that for every split tame character 𝔠 there is γ ≠ 0 with |γ|²·Π(e) = C·Π(e+1), e = rk V − rk W/2, and for every rapidly decreasing real datum v′, every integral matrix s, every unit u and every h with u = 1 or rk V = rk W: the constant term along the line of the large-side theta integral of (X′, V′) with finite datum the row datum of s·I′, evaluated at the Levi element m(u, h), equals γ times the large-side theta integral of (W, V) with real datum the cone integral of v′ and finite datum the row datum of s, at h.
 
@@ -6650,13 +7334,13 @@ Let P be a set of places disjoint from its conjugate, Ψ a Schwartz–Bruhat fun
 
 Code: [Lib/Weil/DualPair/KernelDecay.lean:57](../Lib/Weil/DualPair/KernelDecay.lean#L57). Used in: [Theorem 4.2.1.1.1.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.2_removing-hyperbolic-planes-from-standard-exchange).
 
-### [Lemma 4.2.1.1.1.2.A11](../long_paper.md#a-surjOn_cone_integral_detVectors) — `surjOn_cone_integral_detVectors`
+### [Proposition 4.2.1.1.1.2.A11](../long_paper.md#a-surjOn_cone_integral_detVectors) — `surjOn_cone_integral_detVectors`
 
 Let W′, V′ be W, V plus one hyperbolic plane, with adapted splittings, let z ≥ 1, and suppose rk W′ = 2(k + number of negative signs of W′). Then every determinant vector of type (k, m) for (W, V) is the cone integral, at z with weights k + m, of some determinant vector of type (k, m) for (W′, V′).
 
 Code: [units/0_riemann-hypothesis/support/Exchange/DeterminantVectors.lean:285](../units/0_riemann-hypothesis/support/Exchange/DeterminantVectors.lean#L285). Used in: [Theorem 4.2.1.1.1.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.2_removing-hyperbolic-planes-from-standard-exchange).
 
-### [Lemma 4.2.1.1.1.2.A12](../long_paper.md#a-thetaLarge_move) — `thetaLarge_move`
+### [Proposition 4.2.1.1.1.2.A12](../long_paper.md#a-thetaLarge_move) — `thetaLarge_move`
 
 If the adelic points of two spaces with the same signs differ by a rational matrix and an element k of the group, then the large-side theta integral of the first at g equals a constant of modulus one times that of the second at kg, for all real and finite data.
 
@@ -6746,7 +7430,7 @@ A Schwartz–Bruhat function at the tame places, extended by the vacuum elsewher
 
 Code: [Lib/Weil/DualPair/ThetaIntegralLaws.lean:42](../Lib/Weil/DualPair/ThetaIntegralLaws.lean#L42). Used in: [Theorem 4.2.1.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant), [Theorem 4.2.1.1.1.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.1_top-tower/4.2.1.1.1.1.1_exchange-criterion), [Theorem 4.2.1.1.1.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.2_removing-hyperbolic-planes-from-standard-exchange).
 
-### [Lemma 4.2.1.1.1.A15](../long_paper.md#a-exists_isEquivariantLift) — `exists_isEquivariantLift`
+### [Proposition 4.2.1.1.1.A15](../long_paper.md#a-exists_isEquivariantLift) — `exists_isEquivariantLift`
 
 Let W have even rank n = b + r and let the small side have rank b. Given rapid real data v (pair (W, V)) and v′ (pair (W, small side)) and c ∈ ℂ, there are a space M of Schwartz–Bruhat functions on n × b matrices over F_S and an equivariant lift 𝒟 on M (character ρ = inverse of the local character of υ^b of exponent b) with the following property: every locally constant Ψ that has a partner Φ lies in M and satisfies 𝒟Ψ = Θ_L(v, Φ) − c·Θ_S(v′, Ψ).
 
@@ -7040,7 +7724,7 @@ The inverse of an automorphic character of weight κ and tame part ψ has weight
 
 Code: [Lib/ClassField/HeckeCharacter/CharacterConjugates.lean:58](../Lib/ClassField/HeckeCharacter/CharacterConjugates.lean#L58). Used in: [Theorem 4.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents), [Theorem 4.2.1.1.1.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.1_top-tower/4.2.1.1.1.1.1_exchange-criterion), [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers).
 
-### [Lemma 4.2.1.A10](../long_paper.md#a-Data-hasSum_inner_triLift) — `Data.hasSum_inner_triLift`
+### [Proposition 4.2.1.A10](../long_paper.md#a-Data-hasSum_inner_triLift) — `Data.hasSum_inner_triLift`
 
 Rallis inner product formula for the first lift of each row: for each row i < m there is a constant C_i, independent of the twist, such that for every twist ϑ and base forms x, y (forms of principal level at the chosen places on U(Y₀)) the series ∑_γ C_i·(coset term of x, y, γ)/#(matrices over the residue ring of the triangle modulus) converges to w_0(ϑ)·⟨a x, a y⟩, where a is the first lift of row i; moreover a is adjoint to the first transposed lift and the composite sends base forms injectively to base forms. It is an instance of the Rallis inner product formula by doubling for sharp data.
 
@@ -7062,9 +7746,9 @@ Code: [units/0_riemann-hypothesis/support/Data/Magnitudes.lean:395](../units/0_r
 
 The tame character ω is trivial at every place that is not chosen.
 
-Code: [units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean:287](../units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean#L287). Used in: [Theorem 4.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents), [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions), [Theorem 4.4.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.2_climbing-grid).
+Code: [units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean:287](../units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean#L287). Used in: [Theorem 4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences), [Theorem 4.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents), [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions), [Theorem 4.4.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.2_climbing-grid).
 
-### [Lemma 4.2.1.A14](../long_paper.md#a-Data-paramsCorrespond_first_arrow) — `Data.paramsCorrespond_first_arrow`
+### [Proposition 4.2.1.A14](../long_paper.md#a-Data-paramsCorrespond_first_arrow) — `Data.paramsCorrespond_first_arrow`
 
 For i + n < m, the archimedean parameters of the first transposed arrow of row i, with characters b_i = (grid character of index i)⁻¹·υ^{rank}, correspond under the local theta correspondence of discrete series, both on the transposed side and on the opposite side.
 
@@ -7112,7 +7796,7 @@ The forms reproduced by a conjugate pair of cuspidal kernels decay rapidly.
 
 Code: [Lib/SiegelWeil/RallisInner/SharpData.lean:410](../Lib/SiegelWeil/RallisInner/SharpData.lean#L410). Used in: [Theorem 4.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents), [Theorem 4.2.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square).
 
-### [Lemma 4.2.1.A21](../long_paper.md#a-IsEdgeFamily-exists_adjoint_first_arrow) — `IsEdgeFamily.exists_adjoint_first_arrow`
+### [Proposition 4.2.1.A21](../long_paper.md#a-IsEdgeFamily-exists_adjoint_first_arrow) — `IsEdgeFamily.exists_adjoint_first_arrow`
 
 Suppose there is an edge from S to T and an edge from the opposite space of S with characters a⁻¹υ^{rk S}, a⁻¹υ^{rk T}. Then the lift along the first edge with any datum Ψ is the adjoint of the descent along the second edge with some datum Ψ′, after passing to the opposite hermitian space.
 
@@ -7142,13 +7826,13 @@ Complex conjugation of the Petersson product exchanges its two arguments.
 
 Code: [Lib/Adelic/CuspForms/Petersson.lean:156](../Lib/Adelic/CuspForms/Petersson.lean#L156). Used in: [Theorem 4.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents), [Theorem 4.4.1.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0/4.4.1.1_deep-level-restrictions-detect-forms-y0/4.4.1.1.1_restrictions-deep-level-forms-detect-forms).
 
-### [Lemma 4.2.1.A26](../long_paper.md#a-SquareLaw-sum_eq_nextDatum) — `SquareLaw.sum_eq_nextDatum`
+### [Proposition 4.2.1.A26](../long_paper.md#a-SquareLaw-sum_eq_nextDatum) — `SquareLaw.sum_eq_nextDatum`
 
 Let L, L′ on matrices over a finite ring R transform by χ∘det and satisfy Σ Ψ L′ = c·Σ Φ L for all partner data. Then for every datum p, #GL_a(R)·Σ_y p(y)L′(y; 1₀) = c·#GL_{n⊕b}(R)·Σ_x p⁺(x)L(1₀; x), where 1₀ is the standard inclusion in the other block and p⁺ is the next datum.
 
 Code: [units/0_riemann-hypothesis/support/Exchange/SquareLawFourier.lean:300](../units/0_riemann-hypothesis/support/Exchange/SquareLawFourier.lean#L300). Used in: [Theorem 4.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents).
 
-### [Lemma 4.2.1.A27](../long_paper.md#a-SquareLaw-sum_fourier_eq_nextDatum) — `SquareLaw.sum_fourier_eq_nextDatum`
+### [Proposition 4.2.1.A27](../long_paper.md#a-SquareLaw-sum_fourier_eq_nextDatum) — `SquareLaw.sum_fourier_eq_nextDatum`
 
 Let ψ be a primitive additive character and χ a primitive multiplicative character of the finite ring R. Then there is γ with |γ|²·#R^{t(t+2n)} = 1 such that Σ_y 𝓕(p̄)(y)L′(y; 1₀) = γc·Σ_x 𝓕(conj p⁺)(x)L(1₀; x) for every datum p and every c, L, L′ satisfying the square law, where 𝓕 is the finite Fourier transform on matrices.
 
@@ -7214,7 +7898,7 @@ The character χ of U(1)(𝔸) used for the signed lines has weight zero, with t
 
 Code: [units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean:315](../units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean#L315). Used in: [Theorem 4.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents), [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
 
-### [Lemma 4.2.1.A8](../long_paper.md#a-Data-exists_isTameFor_costsSquares_one) — `Data.exists_isTameFor_costsSquares_one`
+### [Proposition 4.2.1.A8](../long_paper.md#a-Data-exists_isTameFor_costsSquares_one) — `Data.exists_isTameFor_costsSquares_one`
 
 Let (ν, z) be a pair ramified exactly at the chosen places, let e ≥ 1 and 1 ≤ n ≤ m. Then for every m-fold twist ϑ the character (νϑⁿ)⁻¹ is tame for the modulus M^e·Q(ϑ). Moreover, every c with |c(ϑ)|² = C·(product of the partial Hecke L-values of (νϑⁿ)⁻¹ at 1, …, z with the factors at the modulus removed), where C is independent of ϑ, costs one square: regular families of twists are chosen so that these inverse L-value ratios have controlled height.
 
@@ -7224,7 +7908,7 @@ Code: [units/0_riemann-hypothesis/support/Exchange/CostOfSquares.lean:424](../un
 
 g_l(ϑ;ρ) has weight ⌊(ρ+ε)/2⌋ − w_{l+1}(τ) at each infinite place τ (independent of ϑ). Its tame part is ω^{l+1}ψ_ϑ^{l+1} in the first grid and ω^{l+1} in the second.
 
-Code: [units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean:481](../units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean#L481). Used in: [Theorem 4.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents).
+Code: [units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean:481](../units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean#L481). Used in: [Theorem 4.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents), [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
 
 ### [Theorem 4.2.2.A1](../long_paper.md#a-Attached-isLabelledAt) — `Attached.isLabelledAt`
 
@@ -7272,7 +7956,7 @@ Code: [units/0_riemann-hypothesis/support/Selmer/FitTwists.lean:530](../units/0_
 
 For every choice of signs at the infinite places, the kernel at infinity of the discrete-series parameter ς of the forms of principal level is a cusp kernel of order h₂ = r⁸.
 
-Code: [units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean:485](../units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean#L485). Used in: [Theorem 4.2.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.3_trace-transfer-good-forms).
+Code: [units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean:485](../units/0_riemann-hypothesis/support/Trace/GoodIdempotent.lean#L485). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity), [Theorem 4.2.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.3_trace-transfer-good-forms).
 
 ### [Lemma 4.2.3.A5](../long_paper.md#a-Data-m_pow) — `Data.m_pow`
 
@@ -7320,7 +8004,7 @@ Code: [units/0_riemann-hypothesis/support/Exchange/ChainNorms.lean:490](../units
 
 The characters at the chosen places used in the chain and the lifts have order dividing Mω = M_ω(s).
 
-Code: [units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean:289](../units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean#L289). Used in: [Theorem 4.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.1_labelled-column-whose-labels-are-twisted), [Theorem 4.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is).
+Code: [units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean:289](../units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean#L289). Used in: [Theorem 4.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.1_labelled-column-whose-labels-are-twisted), [Theorem 4.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is), [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
 
 ### [Lemma 4.2.A12](../long_paper.md#a-Data-omega_zpow_ne_one) — `Data.omega_zpow_ne_one`
 
@@ -7374,7 +8058,7 @@ Code: [units/0_riemann-hypothesis/support/Exchange/CharacterLiftNorm.lean:460](.
 
 The single lift θ_j^* intertwines the action of the finite group at the chosen places (the principal representation) on forms on W_j with the corresponding action on the lifted forms on V_j.
 
-Code: [units/0_riemann-hypothesis/support/Exchange/CharacterLiftNorm.lean:502](../units/0_riemann-hypothesis/support/Exchange/CharacterLiftNorm.lean#L502). Used in: [Theorem 4.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is).
+Code: [units/0_riemann-hypothesis/support/Exchange/CharacterLiftNorm.lean:502](../units/0_riemann-hypothesis/support/Exchange/CharacterLiftNorm.lean#L502). Used in: [Theorem 4.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is), [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
 
 ### [Proposition 4.2.A7](../long_paper.md#a-Data-exists_common_hecke_rallis) — `Data.exists_common_hecke_rallis`
 
@@ -7398,7 +8082,7 @@ Code: [units/0_riemann-hypothesis/support/Trace/LabelRigidity.lean:656](../units
 
 At every infinite place τ, #DetIndex_j(τ) + j + (t+k−1)/2 = w_j(τ).
 
-Code: [units/0_riemann-hypothesis/support/Rows/LineCoordinates.lean:475](../units/0_riemann-hypothesis/support/Rows/LineCoordinates.lean#L475). Used in: [Theorem 4.3.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.1_twisted-theta-forms-one-lift-lie).
+Code: [units/0_riemann-hypothesis/support/Rows/LineCoordinates.lean:475](../units/0_riemann-hypothesis/support/Rows/LineCoordinates.lean#L475). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms), [Theorem 4.3.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.1_twisted-theta-forms-one-lift-lie).
 
 ### [Lemma 4.3.1.1.A10](../long_paper.md#a-realPairWeil_stackedDetProd) — `realPairWeil_stackedDetProd`
 
@@ -7462,7 +8146,7 @@ Exchange identity with explicit determinant data. Let W be a hermitian space of 
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/support/Rows/Carrier_2.lean:274](../units/0_riemann-hypothesis/4_integral-forms-are-long/support/Rows/Carrier_2.lean#L274). Used in: [Theorem 4.3.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.1_twisted-theta-forms-one-lift-lie).
 
-### [Lemma 4.3.1.1.A8](../long_paper.md#a-explicit_matching_of_sum) — `explicit_matching_of_sum`
+### [Proposition 4.3.1.1.A8](../long_paper.md#a-explicit_matching_of_sum) — `explicit_matching_of_sum`
 
 Gluing exchange identities. Let V be a hermitian space of rank b and U another one; let ββ′ be tame for (𝔪, χ). Suppose a form F on U(V) is a class sum F(x) = κ·Σ_h Ξ(h)·θ^{V,I_b}_{a,β}[χ∘det, 1](x, h), and suppose κ′·Σ_u K(Φ, h, u) = ∫_{[U(V)]} θ^{V, I_b⊕U}_{a,ββ′}[Ψ, P](x, (h, g)) dx for all χ⁻¹-partner data (Φ, Ψ) modulo 𝔪 and all h. Let 𝔫 divide 𝔪 and let f be a function on matrices modulo 𝔫. Then, with Φ_f(x′, x″) = χ(det x″)·Σ_{k∈GL_b(O/𝔫)} f(x″⁻¹x′k), one has κ′κ·|GL_b(O/𝔫)|⁻¹·Σ_u Σ_h Ξ(h)·K(Φ_f, h, u) = ∫_{[U(V)]} F(x)·θ^{V,U}_{a,β′}[f, P](x, g) dx. It follows by inserting the class-sum expression of F, combining the two theta kernels into one kernel for I_b ⊕ U, and applying the given exchange identity to the resulting partner datum.
 
@@ -7480,7 +8164,7 @@ If the parameter fits the pair, there is a joint harmonic polynomial vector in t
 
 Code: [units/0_riemann-hypothesis/support/Forms/AuxiliaryPair.lean:347](../units/0_riemann-hypothesis/support/Forms/AuxiliaryPair.lean#L347). Used in: [Theorem 4.3.1.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.2_products-theta-forms-detect-good-forms).
 
-### [Lemma 4.3.1.2.A10](../long_paper.md#a-Data-mul_fNatural_mem_rapidOfLevel_and_hol) — `Data.mul_fNatural_mem_rapidOfLevel_and_hol`
+### [Proposition 4.3.1.2.A10](../long_paper.md#a-Data-mul_fNatural_mem_rapidOfLevel_and_hol) — `Data.mul_fNatural_mem_rapidOfLevel_and_hol`
 
 Regularity of carrier products. For a good form F on U(W_j) and any choice i, the product F·F♮_i is rapidly decreasing and invariant under the principal level of π̄², where π̄ is the conjugate of the integer π with ππ̄ = g₀g₁. Moreover, the carrier theta form F♮_i is holomorphic of a fixed weight: the conjugate holomorphic weight of W_j minus the kernel weight.
 
@@ -7594,7 +8278,7 @@ The complex conjugate of a rapidly decreasing function of a given level is rapid
 
 Code: [Lib/Weil/Lift/Staircase.lean:92](../Lib/Weil/Lift/Staircase.lean#L92). Used in: [Theorem 4.3.1.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.2_products-theta-forms-detect-good-forms).
 
-### [Lemma 4.3.1.2.A3](../long_paper.md#a-Data-auxLift_injective) — `Data.auxLift_injective`
+### [Proposition 4.3.1.2.A3](../long_paper.md#a-Data-auxLift_injective) — `Data.auxLift_injective`
 
 For every tame twist, the single lift θ_j^* is injective on the forms of principal level on U(W_j); this is the injectivity part of the Rallis inner product formula for single lifts.
 
@@ -7616,13 +8300,13 @@ Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.
 
 For each j there is a linear map from forms on V_j to forms of principal level on W_j which for 1 ≤ j ≤ m is the auxiliary theta lift θ_j.
 
-Code: [units/0_riemann-hypothesis/support/Selmer/FitTwists.lean:555](../units/0_riemann-hypothesis/support/Selmer/FitTwists.lean#L555). Used in: [Theorem 4.3.1.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.2_products-theta-forms-detect-good-forms).
+Code: [units/0_riemann-hypothesis/support/Selmer/FitTwists.lean:555](../units/0_riemann-hypothesis/support/Selmer/FitTwists.lean#L555). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms), [Theorem 4.3.1.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.2_products-theta-forms-detect-good-forms).
 
 ### [Lemma 4.3.1.2.A7](../long_paper.md#a-Data-fitsParams_auxPair) — `Data.fitsParams_auxPair`
 
 For 1 ≤ j ≤ m the archimedean parameter of W_j fits the auxiliary pair (W_j, V_j): the parameters correspond under the theta correspondence, the basis is ordered compatibly, and the column-length bounds hold.
 
-Code: [units/0_riemann-hypothesis/support/Exchange/AlgebraicPartDefs.lean:394](../units/0_riemann-hypothesis/support/Exchange/AlgebraicPartDefs.lean#L394). Used in: [Theorem 4.3.1.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.2_products-theta-forms-detect-good-forms).
+Code: [units/0_riemann-hypothesis/support/Exchange/AlgebraicPartDefs.lean:394](../units/0_riemann-hypothesis/support/Exchange/AlgebraicPartDefs.lean#L394). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms), [Theorem 4.3.1.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.2_products-theta-forms-detect-good-forms).
 
 ### [Lemma 4.3.1.2.A8](../long_paper.md#a-Data-goodForms_mem_rapidOfLevel) — `Data.goodForms_mem_rapidOfLevel`
 
@@ -7660,7 +8344,7 @@ For a finite ring R, #GL_n(R) ≤ #R^{n²}.
 
 Code: [Lib/Adelic/Unitary/CongruenceLevel.lean:363](../Lib/Adelic/Unitary/CongruenceLevel.lean#L363). Used in: [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers).
 
-### [Lemma 4.3.1.3.A13](../long_paper.md#a-exists_modKernel_integral_bound) — `exists_modKernel_integral_bound`
+### [Proposition 4.3.1.3.A13](../long_paper.md#a-exists_modKernel_integral_bound) — `exists_modKernel_integral_bound`
 
 Integrality and size of theta kernels modulo an ideal. For each degree d there is c ≠ 0 with the following property. Let a, b be splitting characters of known weights, 𝔪 a modulus, and q an integer with q·g² in the ideal of 𝔪 (g = g₀g₁). Let Ψ be a datum whose values are integral away from q, Q a polynomial homogeneous of degree d, and g, h points. Write θ = θ_{a,b}[Ψ, Q](g, h). (i) Let p ∤ q be a prime and ι_p : ℂ → ℂ_p. If g and h are integral above p and Q has integral coefficients, then |ι_p(c·θ)| ≤ 1. (ii) Suppose both ranks are ≤ 40k, d ≤ g and q = 1. Let σ be an automorphism of ℂ, M a bound for all conjugates of the values of Ψ, and B a bound for |σQ(z)| over all z with every |σ z_i| ≤ g⁴. Then |σ(c·θ)| ≤ exp(x₁)·M·B.
 
@@ -7684,7 +8368,7 @@ Let ρ : R → R′ be a ring homomorphism and z = (z_τ) a tuple of square matr
 
 Code: [Lib/GLn/SchurModule/WeightRepBasic.lean:117](../Lib/GLn/SchurModule/WeightRepBasic.lean#L117). Used in: [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers).
 
-### [Lemma 4.3.1.3.A17](../long_paper.md#a-modKernel_embFin_mul) — `modKernel_embFin_mul`
+### [Proposition 4.3.1.3.A17](../long_paper.md#a-modKernel_embFin_mul) — `modKernel_embFin_mul`
 
 Translating a theta kernel modulo an ideal by a rational point: θ[Ψ, P](γg, h) = χ(det γ)·θ[Ψ, P](g, h), where χ is the splitting character. The analogous rule holds on the other side.
 
@@ -7706,7 +8390,7 @@ Code: [Lib/Adelic/Unitary/CongruenceLevel.lean:79](../Lib/Adelic/Unitary/Congrue
 
 At each infinite place τ, the number of determinant indices of the j-th lift equals the total number of columns of the large weight of the untwisted auxiliary pair in the rows below the size of the big index. This number is at most b₁ + b₂ + h + m·h.
 
-Code: [units/0_riemann-hypothesis/support/Rows/LineCoordinates.lean:528](../units/0_riemann-hypothesis/support/Rows/LineCoordinates.lean#L528). Used in: [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers).
+Code: [units/0_riemann-hypothesis/support/Rows/LineCoordinates.lean:528](../units/0_riemann-hypothesis/support/Rows/LineCoordinates.lean#L528). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms), [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers).
 
 ### [Theorem 4.3.1.3.A20](../long_paper.md#a-sqrt_weylNormSq_classSum_le) — `sqrt_weylNormSq_classSum_le`
 
@@ -7726,7 +8410,7 @@ Sums and products of points integral above p are integral above p.
 
 Code: [units/0_riemann-hypothesis/support/Rows/MemberKernels.lean:468](../units/0_riemann-hypothesis/support/Rows/MemberKernels.lean#L468). Used in: [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers).
 
-### [Lemma 4.3.1.3.A23](../long_paper.md#a-twoSidedSubst_firstColsCoord) — `twoSidedSubst_firstColsCoord`
+### [Proposition 4.3.1.3.A23](../long_paper.md#a-twoSidedSubst_firstColsCoord) — `twoSidedSubst_firstColsCoord`
 
 Two-sided substitution x ↦ A·x·B into a matrix polynomial commutes with taking its coordinate on the first columns.
 
@@ -7744,13 +8428,13 @@ If every value f(g_c) has p-adic gauge at most 1 and all stabiliser orders divid
 
 Code: [Lib/Adelic/Hecke/ClassSumBounds.lean:20](../Lib/Adelic/Hecke/ClassSumBounds.lean#L20). Used in: [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers).
 
-### [Lemma 4.3.1.3.A3](../long_paper.md#a-Data-card_stdClasses_le_exp) — `Data.card_stdClasses_le_exp`
+### [Proposition 4.3.1.3.A3](../long_paper.md#a-Data-card_stdClasses_le_exp) — `Data.card_stdClasses_le_exp`
 
 For any open compact level K containing the principal level at π_g·π, on a space of rank at most n_m, the number of classes of the definite unitary group at level K is at most exp(x³⁰).
 
 Code: [units/0_riemann-hypothesis/support/Columns/SizeEstimates.lean:431](../units/0_riemann-hypothesis/support/Columns/SizeEstimates.lean#L431). Used in: [Theorem 2.2](../units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift), [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers).
 
-### [Lemma 4.3.1.3.A4](../long_paper.md#a-Data-exists_denom_linePolyCoords) — `Data.exists_denom_linePolyCoords`
+### [Proposition 4.3.1.3.A4](../long_paper.md#a-Data-exists_denom_linePolyCoords) — `Data.exists_denom_linePolyCoords`
 
 Common denominator for the line polynomial: for each lift index j there are n ≤ 31m·Σ_τ #DetIndex(j, τ) and an integer H with 0 < H ≤ n^{3n} with the following properties. For every choice i, each coordinate H·Q_{i,l} is a polynomial homogeneous of degree n. After substituting a matrix Y, its coefficients lie in every subring of ℂ that contains all the values τ(Y_ab) of the entries of Y.
 
@@ -7760,7 +8444,7 @@ Code: [units/0_riemann-hypothesis/support/Rows/LineCoordinates.lean:584](../unit
 
 For a twist ϑ, the norm of its conductor times a power of g = g₀g₁ lies in the ideal of the modulus of the level attached to ϑ.
 
-Code: [units/0_riemann-hypothesis/support/Rows/LineArithmetic.lean:357](../units/0_riemann-hypothesis/support/Rows/LineArithmetic.lean#L357). Used in: [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers).
+Code: [units/0_riemann-hypothesis/support/Rows/LineArithmetic.lean:357](../units/0_riemann-hypothesis/support/Rows/LineArithmetic.lean#L357). Used in: [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers), [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions), [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
 
 ### [Lemma 4.3.1.3.A6](../long_paper.md#a-Data-twistedChi_hasWeight) — `Data.twistedChi_hasWeight`
 
@@ -7768,7 +8452,7 @@ The twisted splitting character of the j-th lift has the weight given by its exp
 
 Code: [units/0_riemann-hypothesis/support/Rows/LineCoordinates.lean:408](../units/0_riemann-hypothesis/support/Rows/LineCoordinates.lean#L408). Used in: [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers).
 
-### [Lemma 4.3.1.3.A7](../long_paper.md#a-Data-weylNormSq_linePolyCoords_le) — `Data.weylNormSq_linePolyCoords_le`
+### [Proposition 4.3.1.3.A7](../long_paper.md#a-Data-weylNormSq_linePolyCoords_le) — `Data.weylNormSq_linePolyCoords_le`
 
 Size of the line polynomial: suppose all |φτ(Y_ab)| ≤ g⁴ for the entries of the substituted matrix Y, and all |φ(z_x)| ≤ g⁴. Then the vector y = (Q_{i,l}(z))_l of values of the line polynomial has ‖y‖² ≤ (g⁹)^{31m·Σ_τ #DetIndex(j, τ)}.
 
@@ -7778,13 +8462,123 @@ Code: [units/0_riemann-hypothesis/support/Rows/LineCoordinates.lean:537](../unit
 
 If a positive integer k lies in the ideal of a modulus, then the residue ring of that modulus has at most k^{2f} elements, f the number of infinite places of E.
 
-Code: [units/0_riemann-hypothesis/support/Exchange/CrudeModularData.lean:445](../units/0_riemann-hypothesis/support/Exchange/CrudeModularData.lean#L445). Used in: [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers).
+Code: [units/0_riemann-hypothesis/support/Exchange/CrudeModularData.lean:445](../units/0_riemann-hypothesis/support/Exchange/CrudeModularData.lean#L445). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms), [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers).
 
 ### [Theorem 4.3.1.3.A9](../long_paper.md#a-Space-exists_short_basis_stdSpace) — `Space.exists_short_basis_stdSpace`
 
 Short bases: let N be an integer in the different of E and g a class representative of a standard definite space. Then there is a basis matrix b of the lattice at g such that b is integral at all finite places, ‖b‖ is at most a fixed constant at every infinite place, and N·b⁻¹ is integral.
 
 Code: [Lib/Adelic/Transference/MassBasic.lean:98](../Lib/Adelic/Transference/MassBasic.lean#L98). Used in: [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers).
+
+### [Lemma 4.3.1.A1](../long_paper.md#a-DividedSplitting-genResidue_smul_eq_iff) — `DividedSplitting.genResidue_smul_eq_iff`
+
+Code: [units/0_riemann-hypothesis/support/Rows/StackedDeterminants_3.lean:242](../units/0_riemann-hypothesis/support/Rows/StackedDeterminants_3.lean#L242). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
+
+### [Lemma 4.3.1.A10](../long_paper.md#a-Data-card_stdClasses_le_exp_mul_log) — `Data.card_stdClasses_le_exp_mul_log`
+
+Let G ≥ 1 be an integer and n an index set of size at most 2n_m. If a level K contains the principal congruence level of G, then the definite unitary group on n has at most exp(x^29·(1 + log G)) classes at level K.
+
+Code: [units/0_riemann-hypothesis/support/Columns/SizeEstimates.lean:418](../units/0_riemann-hypothesis/support/Columns/SizeEstimates.lean#L418). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
+
+### [Lemma 4.3.1.A11](../long_paper.md#a-Space-card_classes_le) — `Space.card_classes_le`
+
+Code: [units/0_riemann-hypothesis/support/Core/ClassCountBound.lean:140](../units/0_riemann-hypothesis/support/Core/ClassCountBound.lean#L140). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
+
+### [Lemma 4.3.1.A12](../long_paper.md#a-classAut_rowFixingLevel_eq_bot) — `classAut_rowFixingLevel_eq_bot`
+
+The level fixing the rows of a stacked splitting is free: the stabiliser in the rational unitary group of every coset of it is trivial, so class sums at this level are plain sums.
+
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/support/Rows/ComparisonForms.lean:436](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/support/Rows/ComparisonForms.lean#L436). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
+
+### [Lemma 4.3.1.A13](../long_paper.md#a-Data-inner_auxLift) — `Data.inner_auxLift`
+
+Adjointness of the auxiliary lift: for a form y on U(W_j) and a form Ξ on V_j, the class-sum inner product of θ_j^* y with Ξ equals the Petersson product on U(W_j) of y with the theta lift θΞ for the pair (W_j, V_j). The proof exchanges the two integrations of the theta kernel.
+
+Code: [units/0_riemann-hypothesis/support/Exchange/CharacterLiftNorm.lean:455](../units/0_riemann-hypothesis/support/Exchange/CharacterLiftNorm.lean#L455). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
+
+### [Lemma 4.3.1.A14](../long_paper.md#a-DividedSplitting-reduceAt_liftMod_congruenceGroup) — `DividedSplitting.reduceAt_liftMod_congruenceGroup`
+
+The standard lift of an element of the congruence group Γ (matrices modulo ϖ² that are ≡ 1 mod ϖ) reduces to the identity at each level place of the pair. Hence it lies in the level of every form of principal level.
+
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/Proof.lean:883](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/Proof.lean#L883). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
+
+### [Lemma 4.3.1.A15](../long_paper.md#a-AuxPair-innerAt_groupAlgAction) — `AuxPair.innerAt_groupAlgAction`
+
+A central idempotent e of the group algebra of ∏_{w∈M} GL_r(k_w) acts self-adjointly on forms on V for the class-sum inner product at every conjugate: ⟨ex, y⟩ = ⟨x, ey⟩.
+
+Code: [units/0_riemann-hypothesis/support/Selmer/FitTwists.lean:424](../units/0_riemann-hypothesis/support/Selmer/FitTwists.lean#L424). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
+
+### [Lemma 4.3.1.A16](../long_paper.md#a-Data-groupAlgAction_auxLift) — `Data.groupAlgAction_auxLift`
+
+The theta lift from forms on W_j to forms on V_j for a twist ϑ commutes with the action of the group algebra of the finite group 𝖦 at the chosen places.
+
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/support/Rows/RowVolume_3.lean:397](../units/0_riemann-hypothesis/4_integral-forms-are-long/support/Rows/RowVolume_3.lean#L397). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
+
+### [Lemma 4.3.1.A17](../long_paper.md#a-Data-reflectionSum_mul_e₀) — `Data.reflectionSum_mul_e₀`
+
+Let χ be a character with χ^{M_ω} = 1 and let l ≠ 0. A pure tensor over the chosen places, one of whose factors is the reflection sum ∑ χ(det h)^{−1} h over the invertible h = 1 + u·l, has product zero with the good idempotent e₀.
+
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/Proof.lean:813](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/Proof.lean#L813). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
+
+### [Lemma 4.3.1.A18](../long_paper.md#a-Data-liftTamePart_eq_of_mem_Q) — `Data.liftTamePart_eq_of_mem_Q`
+
+At a place w of the conductor set Q of a twist ϑ, the tame part of the character of the j-th lift for ϑ equals the tame part ψ_ϑ(w) of the twist.
+
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/Proof.lean:836](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/Proof.lean#L836). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
+
+### [Lemma 4.3.1.A19](../long_paper.md#a-DividedLattice-reduceAt_conj_eq_one) — `DividedLattice.reduceAt_conj_eq_one`
+
+Conjugating an element of the principal level by the gluing element of a glued lattice gives an element whose reduction modulo the modulus fixes the glued rows.
+
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/Proof.lean:860](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/Proof.lean#L860). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
+
+### [Proposition 4.3.1.A2](../long_paper.md#a-DividedSplitting-theta_pointForm) — `DividedSplitting.theta_pointForm`
+
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/Proof.lean:895](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/Proof.lean#L895). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
+
+### [Lemma 4.3.1.A20](../long_paper.md#a-DividedSplitting-stdClassSum_inner_productForm_eq_zero) — `DividedSplitting.stdClassSum_inner_productForm_eq_zero`
+
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/Proof.lean:991](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/Proof.lean#L991). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
+
+### [Lemma 4.3.1.A21](../long_paper.md#a-DividedSplitting-norm_schur_inv_cols_le_weylGauge) — `DividedSplitting.norm_schur_inv_cols_le_weylGauge`
+
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/Proof.lean:1028](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/Proof.lean#L1028). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
+
+### [Lemma 4.3.1.A22](../long_paper.md#a-DividedSplitting-weylGauge_cartanProduct_le) — `DividedSplitting.weylGauge_cartanProduct_le`
+
+Gauge at a glued point: let L be a lattice glued to the splitting along the stacked rows s, and let M ≠ 0 be an integer in the ideal of the chosen places. Then for vectors y, η and points h₁, h₂, the p-adic gauge of the Cartan product of y and η at diag(h₁, h₂)·γ_L is at most |M|_p^{−loss} times the gauge of y at h₁ times the gauge of conj η at h₂, the last taken for the conjugate place. This holds because the inverse of the gluing point γ_L has denominators only at the chosen places, and each column costs at most |M|_p⁻¹ raised to its weight.
+
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/Proof.lean:1056](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/Proof.lean#L1056). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
+
+### [Proposition 4.3.1.A3](../long_paper.md#a-DividedSplitting-theta_productForm) — `DividedSplitting.theta_productForm`
+
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/Proof.lean:931](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/Proof.lean#L931). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
+
+### [Lemma 4.3.1.A4](../long_paper.md#a-DividedSplitting-theta_stdClassSum_productForm) — `DividedSplitting.theta_stdClassSum_productForm`
+
+Theta lift of a class sum of product forms on a glued lattice. Let L be a lattice glued to the splitting V = V″ ⊕ V° along a matrix s, and let b, b′ be characters with b·b′ equal to the splitting character of the pair (W, V). Take a constant c, a vector-valued coefficient function y of the classes h, a vector η of negative letters and a class h′. Consider the class sum, over h at the level fixing the rows of s stacked over ϖ·1, of the product forms at diag(h, h′)·γ_L with vectors conj(c·y(h)) and η. Its theta lift at g equals conj(β_L·c)·∑_{Y∈Γ} conj( K(gỸ)·k(gỸ, h′) ). Here β_L is the Weil scalar of L; Γ is the group of r×r matrices modulo ϖ² that are ≡ 1 mod ϖ; Ỹ is the standard lift of Y; K is the coset kernel sum with character b, matrix s stacked over ϖ·1 and coefficients y; and k is the (W, V°) theta kernel modulo ϖ² with character b′, datum the indicator of the inclusion and harmonic polynomial conj η in the negative letters. It follows by linearity in the class sum from the explicit theta lift of a single point form on a glued lattice. That lift is a Weil scalar times a kernel whose datum is a product of additive characters of determinants.
+
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/Proof.lean:959](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/Proof.lean#L959). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
+
+### [Lemma 4.3.1.A5](../long_paper.md#a-Data-hasLogBound_f) — `Data.hasLogBound_f`
+
+Code: [units/0_riemann-hypothesis/support/Data/Magnitudes.lean:340](../units/0_riemann-hypothesis/support/Data/Magnitudes.lean#L340). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms), [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
+
+### [Lemma 4.3.1.A6](../long_paper.md#a-Data-prod_q_chosenPlace) — `Data.prod_q_chosenPlace`
+
+Code: [units/0_riemann-hypothesis/support/Data/ChosenPlaceLevels.lean:251](../units/0_riemann-hypothesis/support/Data/ChosenPlaceLevels.lean#L251). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms), [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
+
+### [Lemma 4.3.1.A7](../long_paper.md#a-Data-ideal_untwistedModulus_eq_span) — `Data.ideal_untwistedModulus_eq_span`
+
+Code: [units/0_riemann-hypothesis/support/Rows/LineCoordinates.lean:365](../units/0_riemann-hypothesis/support/Rows/LineCoordinates.lean#L365). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
+
+### [Lemma 4.3.1.A8](../long_paper.md#a-Data-rank_bounds_card_bigIndex) — `Data.rank_bounds_card_bigIndex`
+
+Code: [units/0_riemann-hypothesis/support/Exchange/GridModuli.lean:402](../units/0_riemann-hypothesis/support/Exchange/GridModuli.lean#L402). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
+
+### [Lemma 4.3.1.A9](../long_paper.md#a-Data-two_mul_card_detIndex_add_le) — `Data.two_mul_card_detIndex_add_le`
+
+Code: [units/0_riemann-hypothesis/support/Exchange/GridModuli.lean:406](../units/0_riemann-hypothesis/support/Exchange/GridModuli.lean#L406). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms).
 
 ### [Theorem 4.3.2.1.1.A1](../long_paper.md#a-CMLattice-translatedWpDeriv_add_mem_multiPhiRing) — `CMLattice.translatedWpDeriv_add_mem_multiPhiRing`
 
@@ -7822,7 +8616,7 @@ Code: [Lib/General/NumberTheory/QuadFieldSplitting.lean:84](../Lib/General/Numbe
 
 ### [Lemma 4.3.2.1.2.A11](../long_paper.md#a-Data-c_ge) — `Data.c_ge`
 
-Code: [units/0_riemann-hypothesis/support/Data/Magnitudes.lean:207](../units/0_riemann-hypothesis/support/Data/Magnitudes.lean#L207). Used in: [Theorem 4.3.2.1.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.1_some-jet-is-no-more-divisible/4.3.2.1.2_frobenius-packings-nonsplit-prime).
+Code: [units/0_riemann-hypothesis/support/Data/Magnitudes.lean:207](../units/0_riemann-hypothesis/support/Data/Magnitudes.lean#L207). Used in: [Theorem 4.3.2.1.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.1_some-jet-is-no-more-divisible/4.3.2.1.2_frobenius-packings-nonsplit-prime), [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
 
 ### [Lemma 4.3.2.1.2.A2](../long_paper.md#a-Data-summable_localAsk) — `Data.summable_localAsk`
 
@@ -8123,7 +8917,7 @@ Code: [units/0_riemann-hypothesis/support/Data/WeilDataOfE_2.lean:87](../units/0
 
 For every automorphism σ of ℂ there is an automorphism σ' of ℂ fixing K with |σ(z)| = |σ'(z)| for all z ∈ ℂ (take σ' = σ or σ followed by complex conjugation).
 
-Code: [units/0_riemann-hypothesis/support/Rows/MemberKernels.lean:378](../units/0_riemann-hypothesis/support/Rows/MemberKernels.lean#L378). Used in: [Theorem 4.3.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.1_some-jet-is-no-more-divisible).
+Code: [units/0_riemann-hypothesis/support/Rows/MemberKernels.lean:378](../units/0_riemann-hypothesis/support/Rows/MemberKernels.lean#L378). Used in: [Theorem 2.2](../units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift), [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions), [Theorem 4.3.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.1_some-jet-is-no-more-divisible).
 
 ### [Lemma 4.3.2.1.A16](../long_paper.md#a-Parameters-exists_intVacuum_ne_zero) — `Parameters.exists_intVacuum_ne_zero`
 
@@ -8143,7 +8937,7 @@ For a standard space of rank r, every finite adelic vector x and every automorph
 
 Code: [units/0_riemann-hypothesis/support/Curve/IntegralVacuum.lean:335](../units/0_riemann-hypothesis/support/Curve/IntegralVacuum.lean#L335). Used in: [Theorem 4.3.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.1_some-jet-is-no-more-divisible).
 
-### [Lemma 4.3.2.1.A19](../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one) — `Parameters.norm_iota_periodFactor_eq_one`
+### [Proposition 4.3.2.1.A19](../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one) — `Parameters.norm_iota_periodFactor_eq_one`
 
 If p does not divide N₁, then ι(s₁) is a p-adic unit.
 
@@ -8165,7 +8959,7 @@ Code: [units/0_riemann-hypothesis/support/Curve/FrameSections.lean:232](../units
 
 For y ∈ E ∩ αÔ (that is, α⁻¹y integral at every finite place), every τ in the CM type and every ring homomorphism ι : ℂ → ℂ_p, |ι(s₁·conj τ(y))|_p ≤ 1.
 
-Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.1_some-jet-is-no-more-divisible/4.3.2.1.4_exists-is-tight-frame/Proof.lean:204](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.1_some-jet-is-no-more-divisible/4.3.2.1.4_exists-is-tight-frame/Proof.lean#L204). Used in: [Theorem 4.3.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.1_some-jet-is-no-more-divisible).
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.1_some-jet-is-no-more-divisible/4.3.2.1.4_exists-is-tight-frame/Proof.lean:204](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.1_some-jet-is-no-more-divisible/4.3.2.1.4_exists-is-tight-frame/Proof.lean#L204). Used in: [Theorem 4.3.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.1_some-jet-is-no-more-divisible), [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
 
 ### [Lemma 4.3.2.1.A22](../long_paper.md#a-Parameters-omega₀_mem_cmCurve_lattice) — `Parameters.omega₀_mem_cmCurve_lattice`
 
@@ -8197,7 +8991,7 @@ The theta function θ of the CM curve is entire.
 
 Code: [Lib/CM/Sigma/CurveTheta.lean:269](../Lib/CM/Sigma/CurveTheta.lean#L269). Used in: [Theorem 4.3.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.1_some-jet-is-no-more-divisible).
 
-### [Theorem 4.3.2.1.A4](../long_paper.md#a-CMLattice-exists_log_theta) — `CMLattice.exists_log_theta`
+### [Proposition 4.3.2.1.A4](../long_paper.md#a-CMLattice-exists_log_theta) — `CMLattice.exists_log_theta`
 
 In ℂ_p (via ι), the Taylor series of θ is exp(−L) with L = O(z²), L'' = L₂ + ℘̂ (the translated Weierstrass function) with √−d·L₂ integral; and for every limit (a, N) of pairs (ιδ, ι(δδ̄)), δ ∈ O_K, the series φ̂(az), exp(N·L − L(az)) and the derivative of N·L − L(az) are integral power series in φ̂.
 
@@ -8605,7 +9399,7 @@ There is an element of the maximal compact subgroup, supported at the places of 
 
 Code: [units/0_riemann-hypothesis/support/Rows/MemberKernels.lean:513](../units/0_riemann-hypothesis/support/Rows/MemberKernels.lean#L513). Used in: [Theorem 4.3.2.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.2_block-test-forms), [Theorem 4.3.2.2.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.2_block-test-forms/4.3.2.2.1_theta-periods-false-lifts-vanish).
 
-### [Lemma 4.3.2.2.1.A2](../long_paper.md#a-AuxPair-smul_chosenGLRep_eq) — `AuxPair.smul_chosenGLRep_eq`
+### [Proposition 4.3.2.2.1.A2](../long_paper.md#a-AuxPair-smul_chosenGLRep_eq) — `AuxPair.smul_chosenGLRep_eq`
 
 Let k ∈ K₀ and s_w ∈ GL_r(k_w) for w ∈ M ∪ Q, with red_w(k)ι = ι s_w for w ∈ M and red_w(k)ᵀι = ι s_wᵀ for w ∈ Q. Then, on every vector y of level K_O and character χ_O, π(k)y = ∏_{w∈M∪Q} ψ_w(det s_w)⁻¹ · ρ_M((s_w)_{w∈M}) y.
 
@@ -8741,7 +9535,7 @@ Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.
 
 θ_O(P_h(v))(g) is the conjugate of the theta kernel modulo M²Q with characters a_O, b_O, polynomial the Fock polynomial of v̄, at (g, h). Its datum is T ↦ [T_w = Y_w at every chosen w]·∏_{w∈Q} ψ_w(det of the e′-rows of T_w).
 
-Code: [units/0_riemann-hypothesis/support/Rows/MemberKernels.lean:535](../units/0_riemann-hypothesis/support/Rows/MemberKernels.lean#L535). Used in: [Theorem 4.3.2.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.2_block-test-forms).
+Code: [units/0_riemann-hypothesis/support/Rows/MemberKernels.lean:535](../units/0_riemann-hypothesis/support/Rows/MemberKernels.lean#L535). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms), [Theorem 4.3.2.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.2_block-test-forms).
 
 ### [Theorem 4.3.2.2.A11](../long_paper.md#a-weylGauge_deltaForm_le) — `weylGauge_deltaForm_le`
 
@@ -8819,7 +9613,7 @@ Code: [Lib/ClassField/HeckeCharacter/CharacterConjugates.lean:106](../Lib/ClassF
 
 Let n ≤ 2n_m and let K be contained in the principal level at the chosen places. Then for the standard space of rank n every stabiliser U(E) ∩ gKg⁻¹ is trivial. The reason is that a finite-order unit of a definite form that is ≡ 1 at a place of large residue characteristic is trivial.
 
-Code: [units/0_riemann-hypothesis/support/Data/ChosenPlaceLevels.lean:278](../units/0_riemann-hypothesis/support/Data/ChosenPlaceLevels.lean#L278). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions), [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
+Code: [units/0_riemann-hypothesis/support/Data/ChosenPlaceLevels.lean:278](../units/0_riemann-hypothesis/support/Data/ChosenPlaceLevels.lean#L278). Used in: [Theorem 4](../units/0_riemann-hypothesis/4_integral-forms-are-long), [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms), [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions), [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
 
 ### [Lemma 4.3.2.A13](../long_paper.md#a-exists_twisted_classSum_ge) — `exists_twisted_classSum_ge`
 
@@ -8827,7 +9621,7 @@ Let K ⊂ U(1)(𝔸_f) contain the principal level at a finite set S of places, 
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/support/Rows/HeckeValueHeight.lean:406](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/support/Rows/HeckeValueHeight.lean#L406). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
 
-### [Lemma 4.3.2.A14](../long_paper.md#a-Data-exists_factorisation_le) — `Data.exists_factorisation_le`
+### [Proposition 4.3.2.A14](../long_paper.md#a-Data-exists_factorisation_le) — `Data.exists_factorisation_le`
 
 Multiplicative pigeonhole: if G is a finite group, ι : ℂ → F a ring homomorphism to a normed field and V^{|G|} = ∏_{χ∈G} a(χ)b(χ), then every ψ ∈ G can be written ψ = φχ with |ι V| ≤ |ι(a(φ)b(χ))|.
 
@@ -8843,13 +9637,13 @@ Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.
 
 For 1 ≤ j ≤ m and every infinite place τ, the nominal weight at τ is at most the weight of the j-th lift at τ minus the shift (t − 11m − 1)/2 + j used on the main line.
 
-Code: [units/0_riemann-hypothesis/support/Data/Weights.lean:217](../units/0_riemann-hypothesis/support/Data/Weights.lean#L217). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
+Code: [units/0_riemann-hypothesis/support/Data/Weights.lean:217](../units/0_riemann-hypothesis/support/Data/Weights.lean#L217). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity), [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
 
 ### [Lemma 4.3.2.A17](../long_paper.md#a-Data-w_le_nominalWeight_add) — `Data.w_le_nominalWeight_add`
 
 For 1 ≤ j ≤ m and every infinite place τ, the weight of the j-th lift at τ exceeds the nominal weight by at most a fixed amount, far below x^42.
 
-Code: [units/0_riemann-hypothesis/support/Data/Weights.lean:222](../units/0_riemann-hypothesis/support/Data/Weights.lean#L222). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
+Code: [units/0_riemann-hypothesis/support/Data/Weights.lean:222](../units/0_riemann-hypothesis/support/Data/Weights.lean#L222). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity), [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
 
 ### [Lemma 4.3.2.A18](../long_paper.md#a-Data-primeSum_eq_sum_localAsk) — `Data.primeSum_eq_sum_localAsk`
 
@@ -8857,7 +9651,7 @@ For y ≤ a, every infinite place σ and every U ≥ ⌈x₁⌉, the prime sum i
 
 Code: [units/0_riemann-hypothesis/support/Columns/SizeEstimates.lean:383](../units/0_riemann-hypothesis/support/Columns/SizeEstimates.lean#L383). Used in: [Theorem 2.2](../units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift), [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
 
-### [Lemma 4.3.2.A19](../long_paper.md#a-Data-Pair-norm_conj_intAlgPart_le) — `Data.Pair.norm_conj_intAlgPart_le`
+### [Proposition 4.3.2.A19](../long_paper.md#a-Data-Pair-norm_conj_intAlgPart_le) — `Data.Pair.norm_conj_intAlgPart_le`
 
 For a flat pair, every conjugate under Aut ℂ of the untwisted algebraic part A_p(1) has modulus at most exp(x^34).
 
@@ -8881,17 +9675,73 @@ For any translate z₀, the pairing of a form with the theta lift from U(1) of t
 
 Code: [units/0_riemann-hypothesis/support/Exchange/AlgebraicPartDefs.lean:546](../units/0_riemann-hypothesis/support/Exchange/AlgebraicPartDefs.lean#L546). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
 
-### [Lemma 4.3.2.A22](../long_paper.md#a-DenominatorLe-rank_one_bound) — `DenominatorLe.rank_one_bound`
+### [Proposition 4.3.2.A22](../long_paper.md#a-DenominatorLe-rank_one_bound) — `DenominatorLe.rank_one_bound`
 
 If the line spanned by the lift Ξ from U(1) has ι-adic denominator at most β, and U(1) has trivial stabilisers and h classes at the chosen level, then for integral test forms Ξ₁, Ξ₂ at ℓ one has |ι(h·⟨Ξ₁, pr Ξ₂⟩)| ≤ e^β, pr the orthogonal projection onto ℂΞ.
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/support/Selmer/RankOneDenominator.lean:414](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/support/Selmer/RankOneDenominator.lean#L414). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
+
+### [Proposition 4.3.2.A23](../long_paper.md#a-Data-Pair-log_norm_map_norm_sq_trivialLift) — `Data.Pair.log_norm_map_norm_sq_trivialLift`
+
+Conjugates of the norm of a rank-one lift. Fix an even rank 2z ≥ 4 and an automorphism σ of ℂ fixing K. There is a real constant c, depending only on σ and the rank, with the following property. For every critical pair (ν, z) of that rank and of weight −c_ν, the untwisted rank-one lift Ξ satisfies log|σ(‖Ξ‖²)| = c + ρ + Σ_τ st(c_ν(τ) − z), where ρ ≥ −4f, and ρ ≤ 4f if the pair is flat (c_ν(τ) = z for all τ). Why: by the Rallis inner product formula, ‖Ξ‖² equals a constant times a hook number times a period power times the critical value L(z, ν⁻¹). The hook number is a product of factorials and gives the log n! terms; the period power gives the −n·log(Ω/g) terms; and z ≥ 2 lies in the region of absolute convergence. σ carries the lift of ν to the lift of the conjugate character and permutes the infinite places. The conjugate L-value has absolute logarithm at most 4f by its Euler product. The remaining non-negative term, the logarithm of a count of weight indices, vanishes for flat pairs.
+
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/Proof.lean:664](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/Proof.lean#L664). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
+
+### [Proposition 4.3.2.A24](../long_paper.md#a-LValueData-map_trivialLift) — `LValueData.map_trivialLift`
+
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/Proof.lean:623](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/Proof.lean#L623). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
+
+### [Lemma 4.3.2.A25](../long_paper.md#a-LValueData-trivialLift_eq_stdClassSum_translate) — `LValueData.trivialLift_eq_stdClassSum_translate`
+
+Code: [units/0_riemann-hypothesis/support/Exchange/AlgebraicPartDefs.lean:499](../units/0_riemann-hypothesis/support/Exchange/AlgebraicPartDefs.lean#L499). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
+
+### [Proposition 4.3.2.A26](../long_paper.md#a-LValueData-inner_trivialLift_self_eq_L) — `LValueData.inner_trivialLift_self_eq_L`
+
+Code: [units/0_riemann-hypothesis/support/Exchange/CharacterLiftNorm.lean:538](../units/0_riemann-hypothesis/support/Exchange/CharacterLiftNorm.lean#L538). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
+
+### [Lemma 4.3.2.A27](../long_paper.md#a-AuxPair-levelIndicator_support_and_normSq) — `AuxPair.levelIndicator_support_and_normSq`
+
+Code: [units/0_riemann-hypothesis/support/Exchange/CharacterLiftNorm.lean:411](../units/0_riemann-hypothesis/support/Exchange/CharacterLiftNorm.lean#L411). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
+
+### [Lemma 4.3.2.A28](../long_paper.md#a-AuxPair-lift_auxDatum_eq_lift_modDatum) — `AuxPair.lift_auxDatum_eq_lift_modDatum`
+
+Code: [units/0_riemann-hypothesis/support/Exchange/CharacterLiftNorm.lean:398](../units/0_riemann-hypothesis/support/Exchange/CharacterLiftNorm.lean#L398). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
+
+### [Lemma 4.3.2.A29](../long_paper.md#a-LevelPlaces-LevelForm-inner_eq_petersson) — `LevelPlaces.LevelForm.inner_eq_petersson`
+
+Code: [units/0_riemann-hypothesis/support/Exchange/AlgebraicPartDefs.lean:411](../units/0_riemann-hypothesis/support/Exchange/AlgebraicPartDefs.lean#L411). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
 
 ### [Lemma 4.3.2.A3](../long_paper.md#a-HeightLe-prod) — `HeightLe.prod`
 
 Heights add under finite products: if z_j has height at most c_j for each j in a finite set, then ∏_j z_j has height at most Σ_j c_j.
 
 Code: [units/0_riemann-hypothesis/support/Heights/Heights.lean:99](../units/0_riemann-hypothesis/support/Heights/Heights.lean#L99). Used in: [Theorem 4](../units/0_riemann-hypothesis/4_integral-forms-are-long), [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
+
+### [Lemma 4.3.2.A30](../long_paper.md#a-LevelPlaces-card_levelModulus_resRing) — `LevelPlaces.card_levelModulus_resRing`
+
+Code: [units/0_riemann-hypothesis/support/Seesaw/GradingsOfY_2.lean:511](../units/0_riemann-hypothesis/support/Seesaw/GradingsOfY_2.lean#L511). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
+
+### [Lemma 4.3.2.A31](../long_paper.md#a-LevelPlaces-card_GL_levelModulus) — `LevelPlaces.card_GL_levelModulus`
+
+Code: [units/0_riemann-hypothesis/support/Seesaw/GradingsOfY_2.lean:515](../units/0_riemann-hypothesis/support/Seesaw/GradingsOfY_2.lean#L515). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
+
+### [Lemma 4.3.2.A32](../long_paper.md#a-LValueData-hookNumber_eq_prod_factorial) — `LValueData.hookNumber_eq_prod_factorial`
+
+Code: [units/0_riemann-hypothesis/support/Exchange/AlgebraicPartDefs.lean:554](../units/0_riemann-hypothesis/support/Exchange/AlgebraicPartDefs.lean#L554). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
+
+### [Proposition 4.3.2.A33](../long_paper.md#a-Data-Pair-isIntegralMeasure_intAlgPart) — `Data.Pair.isIntegralMeasure_intAlgPart`
+
+One group-ring element gives all twists of a modulus. Fix a critical pair and a twist ϑ with set of places Q. Then the algebraic parts A_p(ϑ') at all tame characters ϑ' of modulus Q are the values Σ_a c_a·ϑ'(u_a) of one element of a group ring. The u_a and c_a do not depend on ϑ', and the c_a are integral at every prime not dividing Q. In particular, at the trivial twist A_p(1) is integral at every prime. This is a form of the integral group-ring elements interpolating twisted Hecke L-values, after Katz.
+
+Code: [units/0_riemann-hypothesis/support/Exchange/TriangleLevelExponent_2.lean:430](../units/0_riemann-hypothesis/support/Exchange/TriangleLevelExponent_2.lean#L430). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
+
+### [Lemma 4.3.2.A34](../long_paper.md#a-Data-Pair-trivialLift_apply) — `Data.Pair.trivialLift_apply`
+
+Code: [units/0_riemann-hypothesis/support/Exchange/TriangleLevelExponent_2.lean:406](../units/0_riemann-hypothesis/support/Exchange/TriangleLevelExponent_2.lean#L406). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
+
+### [Lemma 4.3.2.A35](../long_paper.md#a-Data-Pair-weylGauge_pointKernel_le_one) — `Data.Pair.weylGauge_pointKernel_le_one`
+
+Code: [units/0_riemann-hypothesis/support/Exchange/TriangleLevelExponent_2.lean:418](../units/0_riemann-hypothesis/support/Exchange/TriangleLevelExponent_2.lean#L418). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
 
 ### [Lemma 4.3.2.A4](../long_paper.md#a-HeightLe-pow) — `HeightLe.pow`
 
@@ -8911,7 +9761,7 @@ The L-value ratio ρ_p(ϑ) of a critical pair is a non-zero real number.
 
 Code: [units/0_riemann-hypothesis/support/Exchange/TriangleLevelExponent_2.lean:465](../units/0_riemann-hypothesis/support/Exchange/TriangleLevelExponent_2.lean#L465). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions).
 
-### [Lemma 4.3.2.A7](../long_paper.md#a-Data-Pair-ratio_eq_intAlgPart_div) — `Data.Pair.ratio_eq_intAlgPart_div`
+### [Proposition 4.3.2.A7](../long_paper.md#a-Data-Pair-ratio_eq_intAlgPart_div) — `Data.Pair.ratio_eq_intAlgPart_div`
 
 For a critical pair p with a rank-one lift and a twist ϑ, ρ_p(ϑ) = A_p(ϑ)/A_p(1): the L-value ratio is the ratio of the algebraic parts, by the Rallis inner product formula for theta lifts from U(1).
 
@@ -8941,13 +9791,13 @@ For linear maps u : W → V and Ξ : T → V of finite-dimensional complex inner
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/support/Rows/LiftVolumeHeight.lean:601](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/support/Rows/LiftVolumeHeight.lean#L601). Used in: [Theorem 4.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift).
 
-### [Lemma 4.3.A3](../long_paper.md#a-Data-norm_det_compressedGramOp_arch_le) — `Data.norm_det_compressedGramOp_arch_le`
+### [Proposition 4.3.A3](../long_paper.md#a-Data-norm_det_compressedGramOp_arch_le) — `Data.norm_det_compressedGramOp_arch_le`
 
 Let L be the range of the j-th good lift at a twist ϑ, Ξ a linear map from tables to forms on V_j with Ξ* injective on L and ΞΞ*L tested, and suppose h_j·‖Ξζ‖²_σ ≤ e^β·Σ_a‖σ∘ζ_a‖² for all tables ζ and automorphisms σ of ℂ. Then every conjugate of the determinant of z ↦ h_j·pr_L(ΞΞ*z) on L has absolute value at most exp(dim L·β). (The conjugate is the determinant of a positive operator whose norm is at most e^β.)
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/support/Rows/LiftVolumeHeight.lean:640](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/support/Rows/LiftVolumeHeight.lean#L640). Used in: [Theorem 4.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift).
 
-### [Lemma 4.3.A4](../long_paper.md#a-Data-norm_det_compressedGramOp_padic_le) — `Data.norm_det_compressedGramOp_padic_le`
+### [Proposition 4.3.A4](../long_paper.md#a-Data-norm_det_compressedGramOp_padic_le) — `Data.norm_det_compressedGramOp_padic_le`
 
 Let ι : ℂ ≃ ℚ̄_ℓ, let L and Ξ be as above with Ξ* injective on L and ΞΞ*L tested, suppose Ξζ is φ-integral for every φ : ℂ → ℂ_ℓ whenever the conjugated entries of ζ are integral at φ∘conj, and suppose the denominator of L at ι is at most β. Then |ι det(h_j·pr_L ΞΞ* on L)| ≤ exp(dim L·r·β). (By Auerbach's lemma the determinant is a Gram determinant ⟨y_a, pr_L y′_b⟩ of integral forms with y′_b tested, to which the denominator bound applies.)
 
@@ -9095,9 +9945,9 @@ Code: [units/0_riemann-hypothesis/support/Exchange/SteepParameters.lean:348](../
 
 At each infinite place the doubled grid parameter at a node of the first row or column (offset 0) is a Harish-Chandra parameter with gap at least the grid gap h.
 
-Code: [units/0_riemann-hypothesis/support/Exchange/GridParameters.lean:378](../units/0_riemann-hypothesis/support/Exchange/GridParameters.lean#L378). Used in: [Theorem 4.4.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0/4.4.1.1_deep-level-restrictions-detect-forms-y0).
+Code: [units/0_riemann-hypothesis/support/Exchange/GridParameters.lean:378](../units/0_riemann-hypothesis/support/Exchange/GridParameters.lean#L378). Used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity), [Theorem 3](../units/0_riemann-hypothesis/3_enough-forms), [Theorem 4.4.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0/4.4.1.1_deep-level-restrictions-detect-forms-y0).
 
-### [Lemma 4.4.1.1.A4](../long_paper.md#a-Data-hasLogBound_rootDisc) — `Data.hasLogBound_rootDisc`
+### [Proposition 4.4.1.1.A4](../long_paper.md#a-Data-hasLogBound_rootDisc) — `Data.hasLogBound_rootDisc`
 
 An explicit upper bound for log rd_E in terms of the scales of the data.
 
@@ -9157,7 +10007,7 @@ Descent is adjoint to the weighted chain: in either grid and for any twist, for 
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0/support/Exchange/RowsReached.lean:463](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0/support/Exchange/RowsReached.lean#L463). Used in: [Theorem 4.4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0).
 
-### [Lemma 4.4.1.A5](../long_paper.md#a-IsTriangle-eq_zero_of_weightedChain) — `IsTriangle.eq_zero_of_weightedChain`
+### [Proposition 4.4.1.A5](../long_paper.md#a-IsTriangle-eq_zero_of_weightedChain) — `IsTriangle.eq_zero_of_weightedChain`
 
 Injectivity of weighted chains in a triangle: in a triangle of size m, for i + n ≤ m the weighted composite of the first n arrows of row i is injective on the base vectors of that row. Proof: by induction on n, using that the composite of the first arrow with the first transposed arrow maps base vectors injectively to base vectors and the square law to move transposed arrows down the row.
 
@@ -9287,7 +10137,7 @@ Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/suppo
 
 The conductor N₁ of the cyclotomic field lies in the different of E.
 
-Code: [units/0_riemann-hypothesis/support/Data/Different_2.lean:115](../units/0_riemann-hypothesis/support/Data/Different_2.lean#L115). Used in: [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers), [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows), [Theorem 4.4.1.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0/4.4.1.1_deep-level-restrictions-detect-forms-y0/4.4.1.1.1_restrictions-deep-level-forms-detect-forms).
+Code: [units/0_riemann-hypothesis/support/Data/Different_2.lean:115](../units/0_riemann-hypothesis/support/Data/Different_2.lean#L115). Used in: [Theorem 4.3.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms), [Theorem 4.3.1.3](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers), [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows), [Theorem 4.4.1.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0/4.4.1.1_deep-level-restrictions-detect-forms-y0/4.4.1.1.1_restrictions-deep-level-forms-detect-forms).
 
 ### [Theorem 4.4.A11](../long_paper.md#a-Space-integral_mul_eq_classIntegral) — `Space.integral_mul_eq_classIntegral`
 
@@ -9325,7 +10175,7 @@ The hook number of a weight is a positive integer (it is the squared Fock norm o
 
 Code: [Lib/GLn/SchurModule/Hook.lean:103](../Lib/GLn/SchurModule/Hook.lean#L103). Used in: [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
 
-### [Lemma 4.4.A17](../long_paper.md#a-span_isShort_eq_top) — `span_isShort_eq_top`
+### [Proposition 4.4.A17](../long_paper.md#a-span_isShort_eq_top) — `span_isShort_eq_top`
 
 Short forms span: let K be a level all of whose stabilisers U(E) ∩ gKg⁻¹ are trivial, n ≥ 1 the rank, N ≥ 1 an integer in the different of E, M ≥ n·f + (number of boxes of κ) with f the number of infinite places, and B ≥ c^{6M} with c the short-basis constant of (E, n, N). Then the algebraic modular forms of weight (κ, e) and level K are spanned over ℂ by B-short forms (integral at every p-adic place, every conjugate of every value of squared norm at most B).
 
@@ -9337,19 +10187,51 @@ For a character of finite order and σ ∈ Aut ℂ, every σ-conjugate value of 
 
 Code: [Lib/Adelic/CuspForms/ClassReps.lean:116](../Lib/Adelic/CuspForms/ClassReps.lean#L116). Used in: [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
 
+### [Lemma 4.4.A19](../long_paper.md#a-Parameters-inv_α_mem) — `Parameters.inv_α_mem`
+
+The inverse of the Weil-data idele α is an integral finite adele.
+
+Code: [units/0_riemann-hypothesis/support/Data/WeilDataOfE_3.lean:122](../units/0_riemann-hypothesis/support/Data/WeilDataOfE_3.lean#L122). Used in: [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
+
 ### [Lemma 4.4.A2](../long_paper.md#a-Data-endLevel_le_principalLevel) — `Data.endLevel_le_principalLevel`
 
 The end levels at the nodes (0, m) of the two grids are contained in the principal level of the grid.
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/support/Exchange/GridMove_4.lean:431](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/support/Exchange/GridMove_4.lean#L431). Used in: [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
 
-### [Lemma 4.4.A3](../long_paper.md#a-Data-endPeriod_le) — `Data.endPeriod_le`
+### [Lemma 4.4.A20](../long_paper.md#a-Data-instHasLogBoundCastRealNMHAddHMulOfScientificTrueLogXIteEqBoolOfNat) — `Data.instHasLogBoundCastRealNMHAddHMulOfScientificTrueLogXIteEqBoolOfNat`
+
+Code: [units/0_riemann-hypothesis/support/Data/Magnitudes.lean:347](../units/0_riemann-hypothesis/support/Data/Magnitudes.lean#L347). Used in: [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
+
+### [Proposition 4.4.A21](../long_paper.md#a-exists_branching_pairing) — `exists_branching_pairing`
+
+Code: [units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean:381](../units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean#L381). Used in: [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
+
+### [Lemma 4.4.A22](../long_paper.md#a-Parameters-smul_vacuumDatum_mem_standardData) — `Parameters.smul_vacuumDatum_mem_standardData`
+
+If q·N lies in the modulus 𝔪, Ψ is integral away from q, and the prime l is prime to q, then N^{2f·nn′} times the datum Ψ ⊗ θ° lies in the standard data for N at l, where θ° is the vacuum scaled by κ₀^{nn′}, f is the number of infinite places of E and n, n′ are the ranks.
+
+Code: [units/0_riemann-hypothesis/support/Exchange/CrudeModularData.lean:452](../units/0_riemann-hypothesis/support/Exchange/CrudeModularData.lean#L452). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions), [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
+
+### [Lemma 4.4.A23](../long_paper.md#a-Parameters-mem_raises_of_dvd) — `Parameters.mem_raises_of_dvd`
+
+Integrality of theta kernels. Let f be a theta datum with d·f in the standard data for N (N ≠ 0), c ∈ ℂ with |ι(c)| ≤ 1, and M an integer divisible by d·(N·d_K)^L, where d_K = d is the discriminant prime and L is the number of boxes of the weight κ in columns of height below the rank. Then the theta kernel of scale c times the jet scale, with datum M·f, does not increase p-adic gauges: for all g, h and ξ, the gauge at h of the kernel jet of ξ with datum ω(g, h)(M·f) is at most the gauge of ξ at g. (Rests on the p-integrality of jets of CM theta functions.)
+
+Code: [units/0_riemann-hypothesis/support/Curve/ConjugatesOfJets.lean:415](../units/0_riemann-hypothesis/support/Curve/ConjugatesOfJets.lean#L415). Used in: [Theorem 4.3.2](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions), [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
+
+### [Proposition 4.4.A24](../long_paper.md#a-Data-endPeriod_mem) — `Data.endPeriod_mem`
+
+End period decomposition. Let Λ be tidy of order n on the last path, y a pair of forms fixed by the end levels, σ : ℂ → F a ring homomorphism to a normed field, M ∈ ℂ, R ≥ 0, and S(z, j, g, v) a property of vectors v at node (j, m) of grid z at the point g. Suppose (i) S(z, 0, g, ·) holds for the value at g of the algebraic form of y_z, for all z, g; (ii) S is preserved by every end kernel step: if j < m and S(z, j, g, v), then S(z, j+1, h, w) for the jet w of the end theta kernel of edge (j, m)→(j+1, m) with datum ω(g, h) applied to the end datum (for any edge data), for all g, h; (iii) whenever S holds for v′ at g in grid V at the end node and for v at the block point of g in grid Z, |σ(M·v′ᵀBv)| ≤ R. Then there is an integer N′ ≤ (tuple bound)^n such that E(Λ; y) is a sum of N′·∏_{z, j} #(classes of the end level of grid z at (j, m)) numbers a with |σ(M·a)| ≤ R. Why: the equivariance of tidy data makes the integrand of the class integral invariant under the end levels, so the class integral becomes a class sum, and the short-sum structure of Λ (integral root-of-unity coefficients, few terms) together with the expansion of each chain of lifts as a sum over classes of kernel jets gives the stated shape.
+
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/support/Exchange/GridFirstColumns_2.lean:414](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/support/Exchange/GridFirstColumns_2.lean#L414). Used in: [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
+
+### [Proposition 4.4.A3](../long_paper.md#a-Data-endPeriod_le) — `Data.endPeriod_le`
 
 Size of end periods: for the trivial twist, let Λ be tidy of order 4m + 2m² on the last path, y a pair of forms at the end nodes fixed by the end levels, and σ an automorphism of ℂ. If all σ-conjugate values of the two forms have squared Weyl norm at most B and B′, then |σ(E(Λ; y))| ≤ exp(x²⁰⁰b²)·√B·√B′. The end period is a short sum of class sums of pairings of jets of theta kernels; there are at most exp(x⁹⁹b²) classes at each end level and each jet is bounded by the bound for admissible combinations.
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/support/Exchange/CrudeRows.lean:417](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/support/Exchange/CrudeRows.lean#L417). Used in: [Theorem 4.4](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows).
 
-### [Lemma 4.4.A4](../long_paper.md#a-Data-gridPeriod_eq_endPeriod) — `Data.gridPeriod_eq_endPeriod`
+### [Proposition 4.4.A4](../long_paper.md#a-Data-gridPeriod_eq_endPeriod) — `Data.gridPeriod_eq_endPeriod`
 
 At the last stage j = m, for each real point g there is a constant β with P_m(Λ; ϑ, Ξ, φ; g) = β·E(Λ(ϑ); (Ξ, φ)) for all (ϑ, Ξ, φ): on the last path the diagonal period over the node (m, m) is the class integral defining the end period.
 
@@ -9390,3 +10272,13 @@ Code: [units/0_riemann-hypothesis/support/Data/ChosenPlaceLevels.lean:275](../un
 Product formula: if the constant family 1 has height at most c, then c ≥ 0.
 
 Code: [units/0_riemann-hypothesis/support/Heights/Heights.lean:109](../units/0_riemann-hypothesis/support/Heights/Heights.lean#L109). Used in: [Theorem 4](../units/0_riemann-hypothesis/4_integral-forms-are-long).
+
+### [Lemma 4.A2](../long_paper.md#a-exists_extend_basis_of_span_eq_top) — `exists_extend_basis_of_span_eq_top`
+
+Exchange lemma: a linearly independent family in a finite-dimensional vector space can be extended to a basis by adding vectors taken from any given spanning set; the number added is the dimension minus the size of the family.
+
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/Proof.lean:1007](../units/0_riemann-hypothesis/4_integral-forms-are-long/Proof.lean#L1007). Used in: [Theorem 4](../units/0_riemann-hypothesis/4_integral-forms-are-long).
+
+### [Lemma 4.A3](../long_paper.md#a-Data-le_of_hasLogBound) — `Data.le_of_hasLogBound`
+
+Code: [units/0_riemann-hypothesis/support/Data/Magnitudes.lean:305](../units/0_riemann-hypothesis/support/Data/Magnitudes.lean#L305). Used in: [Theorem 4](../units/0_riemann-hypothesis/4_integral-forms-are-long).

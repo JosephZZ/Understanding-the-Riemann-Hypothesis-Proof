@@ -1,40 +1,99 @@
-# 4.1.3.2.3.2.3.1 Length lost to depth over an unramified chart
+# Theorem 4.1.3.2.3.2.3.1 · Length lost to depth over an unramified chart
 
-*Theorem 4.1.3.2.3.2.3.1* · `U0.5.1.3.2.2.2.2.3.1`
+*How much length is lost by lifting constants to deep points?*
 
-**Question.** How much length is lost by lifting constants to deep points?
+`U0.5.1.3.2.2.2.2.3.1` · Journal tier: **technical**
 
-**Statement.** Length lost to depth: over an unramified Kummer chart with ℓ ≥ 5, with ℓ far from the multiples near the weights and the jumps of the side in their windows, the constants at a letter i that lift to sufficiently deep points of the Breuil–Kisin localisation have colength at most (2a+1)·n_i + 3(W+1)·r_{σ^{-1}i} + 6a·n_{σ^{-1}i}, where n and r bound f times the low and the total jump multiplicities.
+**Statement:** Over an unramified Kummer chart with jumps confined to a low window and one far window per letter, and ℓ dividing no nonzero integer near 0 and ±b_j, the constants at a letter i that lift to deep points of the Breuil–Kisin localisation have colength at most (2a+1)n_i + 3(W+1)r_{σ⁻¹i} + 6a·n_{σ⁻¹i} in all constants K_i.
 
-**Summary (core idea).** Because E^a kills the cokernel and ℓ avoids the integers near the weights, every constant lifts at no cost to a point whose Galois differences are already deep at E. The remaining losses come from raising the depth one line at a time: across each line the ℓ-adic price is the cost v_ℓ(n) + 3k of the step, times the jump multiplicity at that line. For a class of sign +1 only the low jumps need to be raised, at total price a·n_i. For a class of sign −1 the depth is raised in two moves: first at E up to the least multiple of ℓ above b_i+W+2a, which by Legendre's formula costs at most a+1 per low line, and then at φE across W+1 (plus 2a) steps of cost at most 3.
+**Why it is needed:** This step bounds how much of the original collection the proof has to set aside. The parent forms a submodule V from the classes of L whose constants lift to the required depth at every letter. The walk along cuts gives vanishing cup products on V, and the sum of the local colength bounds is what lets the parent bound the defect of cup-orthogonality.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): With the cokernel killers E^a and ℓ^a from [Proposition 4.1.3.2.3.2.3.1.A7](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-killsCokernel_of_isUnramified), [Proposition 4.1.3.2.3.2.3.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) gives lifts by dividing out the E-power, and [Proposition 4.1.3.2.3.2.3.1.A9](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_noMultipleNear) deepens them freely to ρ_{2a+η}, with own-exponent shift −η for all constants and zero for ℓ^a multiples. For −η ≤ t < 0, [Proposition 4.1.3.2.3.2.3.1.A10](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-exists_comb_of_jumpMultiplicity_le) makes the (0,t) exponent positive via a relation with one coefficient 1, [Lemma 4.1.3.2.3.2.3.1.A5](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_deep) advances shift t to t+1, and [Theorem 4.1.3.2.3.2.3.1.A2](../../../../../../../../../../long_paper.md#a-Lift-relLength_le_of_relations) bounds the total loss by a·n_i using multiplicity and ℓ^a-annihilation of successive constant quotients. For the negative far window, apply [Theorem 4.1.3.2.3.2.3.1.1 · Raising the depth at one factor φ^a(E)](4.1.3.2.3.2.3.1.1_rel-length-deep-constants-le/) twice, rounding E-depth up to the least ℓ-multiple at or above target, with zero far-line cost and a factorial valuation bounding low-line cost by a+1, then raising φE-depth at σ⁻¹i by W+1 per line plus 2a on low lines, at most three per step by the gap, while relaxing E-depth to target.
 
-Theorem 5.1.3.2.3.2.3 (§5.1.3.2.3.2.3) proves that crystalline classes of a lattice L are cup-orthogonal to an opposite-window class 𝒬, up to a controlled O-length. It does so by a walk along cuts. Where the far jumps of L are negative, the side of L leads, and it pays by requiring its classes to lift to deep points of a sign-dependent depth. This section, Theorem 5.1.3.2.3.2.3.1, bounds that price one letter at a time. Intersecting over letters gives the submodule that cups to zero, and summing the bounds gives its colength 11Σ(n_i(a+1)+r_i(W+1)), which yields the parent's constant.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is the module of deep constants K_i(t, c) at a letter i. A constant is a letter-i component of 1 ⊗ c for a class c. It is deep when it is the image under π of an element y of the Breuil–Kisin localisation 𝒩 with two properties: y has own exponent profile at least ρ_t, and every Galois difference g·y − y, for g in the chart subgroup, has de Rham filtration exponent at least c(k,u) along each line (k,u). Over an unramified Kummer chart with jumps confined to a low window and one far window per letter, and ℓ dividing no nonzero integer near 0 and ±b_j, the theorem bounds the relative length λ(K_i, K_i(0, c^♮_i)) of all constants over the deep ones by (2a+1)n_i + 3(W+1)r_{σ⁻¹i} + 6a·n_{σ⁻¹i}. The bound uses no torsion assumption.
+> **The crux** · technique: **Upgrading a positive filtration exponent**
+>
+> The proof hinges on bringing the lifts themselves to the required filtration depth on the low jump lines at E. A linear relation raises the exponent on the current line from zero to one, which can still leave it far short of the target. Since the Galois differences already reach the required depth, the lift gives an invariant class modulo that depth, and the Galois-invariants argument upgrades the positive exponent to full depth by forcing that class to vanish.
 
-Because ℓ^s E^{a−s} kills the cokernel, ℓ^s times any constant lifts exactly to depth ρ_{2a+η}. The gap hypothesis makes depth raises free, so the only deficit lies along the low jump lines at E. These lines are repaired one integer t at a time. Among f·m_i(t)+1 deep elements, a ℤ_ℓ-relation raises the exponent on the line (0,t) from 0 to 1. The subtle point is that the relation gives only this single step. Deepness, through a fact about Galois invariants (Galois invariants of B_dR/Fil^h are algebraic, after Tate), then lifts the whole line to full depth, at a cost of a·f·m_i(t).
+### Depends on (11)
 
-In the negative-window case two further depth moves are needed. Both come from Proposition 5.1.3.2.3.2.3.1.1 (§5.1.3.2.3.2.3.1.1), which bounds the length lost when depth is raised at a single factor φ^a(E). Move A raises the depth to qℓ at E, at a factorial-valuation cost of at most a+1 per low jump, giving (a+1)·n_i. In Move A one must check that far lines at i cost nothing, using minimality of qℓ and the gap hypothesis. Move B sets the target at φE, at three per step, giving 3(W+1)r_{σ⁻¹i} + 6a·n_{σ⁻¹i}. Its monotonicity check rests on the separation u₂ − u₁ > R₀ − η ≥ 2a. We turn now to that proposition.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Sub-theorems (1)**
+
+- [Theorem 4.1.3.2.3.2.3.1.1 · Raising the depth at one factor φ^a(E)](4.1.3.2.3.2.3.1.1_rel-length-deep-constants-le/) — *How much can raising depth at φ^a(E) shrink deep constants?* — Theorem 4.1.3.2.3.2.3.1.1 (raising the depth at one factor): used for Move A at E (k=0, A=0, B=a+1), giving (a+1)·n_i, and for Move B at φE (k=1, A=3(W+1), B=6a), giving 3(W+1)·r_{σ⁻¹i} + 6a·n_{σ⁻¹i}.
+
+**Propositions (4)**
+
+- [Proposition 4.1.3.2.3.2.3.1.A7](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-killsCokernel_of_isUnramified) (**given to the AI**) `killsCokernel_of_isUnramified` — For an unramified chart with ℓ ≥ 5, if every allowed jump u satisfies u ≤ (ℓ−3)(s+t), then ℓ^s E^t kills the cokernel at every letter i.
+- [Proposition 4.1.3.2.3.2.3.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) (**given to the AI**) `Localized Cokernel Lift` — If ℓ^κ E^s annihilates the cokernel at letter i, every class c has a point there over ℓ^κ c with both own exponents and depth equal to ρ_{−s}.
+- [Proposition 4.1.3.2.3.2.3.1.A9](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_noMultipleNear) (**given to the AI**) `Pointwise Free Deepening` — Under the level-0 step and ℓ-divisibility hypotheses, a point over ℓ^κ c at i with exponents lo and depth o yields one over ℓ^(κ+(8n+4)d)c with exponents lo ⋆ hi and depth hi.
+- [Proposition 4.1.3.2.3.2.3.1.A10](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-exists_comb_of_jumpMultiplicity_le) (**given to the AI**) `counting lemma` — Unramified chart, jump u of multiplicity ≤ N at σ^{−k}l: any fN+1 elements of 𝒩 ∩ M_l(o) have a ℤ_ℓ-combination (some β_j = 1) in the level-0 plus raised-profile part.
+
+**Lemmas (6)**
+
+6 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 4.1.3.2.3.2.3.1.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_le) · [Lemma 4.1.3.2.3.2.3.1.A5](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_deep) · [Lemma 4.1.3.2.3.2.3.1.A6](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-cost_le_of_isUnramified) · [Proposition 4.1.3.2.3.2.3.1.A7](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-killsCokernel_of_isUnramified) (**given to the AI**) · [Proposition 4.1.3.2.3.2.3.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) (**given to the AI**) · [Proposition 4.1.3.2.3.2.3.1.A9](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_noMultipleNear) (**given to the AI**)
+
+[Open Appendix A](../../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-3-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.1.3.2.2.2.2.3.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.1.3.2.3.2.3.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../../../../long_paper.md#u-U0-5-1-3-2-2-2-2-3-1))
+- Lean: `Lift.KummerChart.PairingSide.exists_relLength_deepConstants_le` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 常数提升到深点会损失多少长度?
+#### 定理 4.1.3.2.3.2.3.1 · 非分歧坐标卡上因深度损失的长度
 
-定理 5.1.3.2.3.2.3（§5.1.3.2.3.2.3）证明：格 L 的晶体类与反向窗口类 𝒬 在相差一个受控的 O-长度的意义下杯积正交。其证明方式是沿切口的游走。在 L 的远跳为负的地方，由 L 一侧领先，其代价是要求 L 的类提升到深度依赖于符号的深点。本节，即定理 5.1.3.2.3.2.3.1，逐个字母地界定这一代价。对所有字母取交，便得到杯积为零的子模；将这些界相加，便得到其余长度 11Σ(n_i(a+1)+r_i(W+1))，由此给出上级定理中的常数。
+*常数提升到深点会损失多少长度?*
 
-新引入的对象是字母 i 处的深常数模 K_i(t, c)。所谓常数，是指某个类 c 所对应的 1 ⊗ c 的字母 i 分量。若一个常数是 Breuil–Kisin 局部化 𝒩 中某元素 y 在 π 下的像，且 y 具有以下两条性质，则称该常数是深的：y 自身的指数轮廓至少为 ρ_t；并且对坐标卡子群中的每个 g，Galois 差 g·y − y 沿每条线 (k,u) 的 de Rham 滤过指数至少为 c(k,u)。在非分歧 Kummer 坐标卡上，若每个字母的跳跃都限制在一个低窗口和一个远窗口之内，且 ℓ 不整除 0 及 ±b_j 附近的任何非零整数，则该定理将全体常数相对于深常数的相对长度 λ(K_i, K_i(0, c^♮_i)) 界定为不超过 (2a+1)n_i + 3(W+1)r_{σ⁻¹i} + 6a·n_{σ⁻¹i}。这一界不需要任何挠假设。
+期刊分档：**技术性**
 
-由于 ℓ^s E^{a−s} 零化余核，任一常数乘以 ℓ^s 后都恰好提升到深度 ρ_{2a+η}。间隙假设使得提高深度不付出代价，因此唯一的亏缺位于 E 处的低跳跃线上。这些线逐个整数 t 地加以修补。在 f·m_i(t)+1 个深元素之中，一个 ℤ_ℓ-关系把线 (0,t) 上的指数从 0 提高到 1。微妙之处在于，该关系只给出这一步。随后是深性——借助一个关于 Galois 不变量的事实（B_dR/Fil^h 的 Galois 不变量是代数的，源于 Tate）——把整条线提升到完全深度，代价为 a·f·m_i(t)。
+**陈述：**在非分歧 Kummer 坐标卡上，若每个字母的跳跃都限制在一个低窗口和一个远窗口之内，且 ℓ 不整除 0 及 ±b_j 附近的任何非零整数，则字母 i 处能够提升到 Breuil–Kisin 局部化中深点的常数，在全体常数 K_i 中的余长度至多为 (2a+1)n_i + 3(W+1)r_{σ⁻¹i} + 6a·n_{σ⁻¹i}。
 
-在负窗口情形中，还需要另外两次深度操作。二者都来自命题 5.1.3.2.3.2.3.1.1（§5.1.3.2.3.2.3.1.1），该命题界定了在单个因子 φ^a(E) 处提高深度时损失的长度。操作 A 将 E 处的深度提高到 qℓ，每个低跳跃的阶乘赋值代价至多为 a+1，总计 (a+1)·n_i。在操作 A 中，须利用 qℓ 的极小性和间隙假设，验证 i 处的远线不产生代价。操作 B 将目标设在 φE 处，每步代价为三，总计 3(W+1)r_{σ⁻¹i} + 6a·n_{σ⁻¹i}。其单调性检验依赖于间隔条件 u₂ − u₁ > R₀ − η ≥ 2a。下面我们转向该命题。
+**为什么需要：**这一步控制了证明中需要舍去的部分有多大。上层证明取子模 V，由 L 中那些在每个字母处的常数都能提升到所需深度的类组成。沿切点行走可证明 V 上的杯积消失，而将各字母处的余长度上界相加，才能进一步控制杯积正交性的缺陷。
+
+**怎么证** (*AI 测试所用的总结原文*)：利用 [Lift.KummerChart.PairingSide.killsCokernel_of_isUnramified] 给出的余核零化元 E^a 和 ℓ^a，[Lift.KummerChart.PairingSide.pointsOver_nonempty_of_killsCokernel] 通过除以 E 的幂给出提升，而 [Lift.KummerChart.PairingSide.pointsOver_nonempty_of_noMultipleNear] 可将这些提升自由加深至 ρ_{2a+η}，所有常数的自身指数偏移为 −η，ℓ^a 的倍数的偏移为零。对于 −η ≤ t < 0，[Lift.KummerChart.JumpLattice.exists_comb_of_jumpMultiplicity_le] 利用一条其中有一个系数为 1 的关系使 (0,t) 指数变为正数，[Lift.KummerChart.JumpLattice.mem_withExponents_of_deep] 将偏移从 t 推进到 t+1，而 [Lift.relLength_le_of_relations] 利用重数以及逐次常数商被 ℓ^a 零化这一事实，将总损失控制在 a·n_i 以内。对于负向远端区间，应用 [Lift.KummerChart.PairingSide.relLength_deepConstants_le] 两次，先将 E 深度向上取整到不低于目标的最小 ℓ 的倍数，远端直线的代价为零，低位直线的代价由一个阶乘的赋值控制在 a+1 以内。随后将 σ⁻¹i 处的 φE 深度按每条直线提高 W+1，并对低位直线额外提高 2a。由间隙可知每步至多涉及三条直线，同时将 E 深度放宽至目标值。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**由正滤过指数达到指定深度**
+>
+> 证明的关键是让提升元本身在 E 处的低跳跃线上达到所需的滤过深度。一个线性关系把当前线上的指数从零提高到一，此时离目标深度可能仍有很大差距。由于伽罗瓦差已达到所需深度，提升元在模去该深度后给出一个不变类，而伽罗瓦不变量论证表明，指数一旦为正，这个不变类就必为零，提升元也就达到了所需深度。
+
+#### 依赖 (11)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**子定理 (1)**
+
+- [定理 4.1.3.2.3.2.3.1.1 · 在单个因子 φ^a(E) 处提升深度](4.1.3.2.3.2.3.1.1_rel-length-deep-constants-le/) — *在 φ^a(E) 处提高深度，深常数至多损失多少？* — 定理 4.1.3.2.3.2.3.1.1（在单个因子处提高深度）：用于 E 处的操作 A（k=0，A=0，B=a+1），给出 (a+1)·n_i；以及 φE 处的操作 B（k=1，A=3(W+1)，B=6a），给出 3(W+1)·r_{σ⁻¹i} + 6a·n_{σ⁻¹i}。
+
+**命题 (4)**
+
+- [命题 4.1.3.2.3.2.3.1.A7](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-killsCokernel_of_isUnramified) (**AI 测试中提供**) `killsCokernel_of_isUnramified` — 对 ℓ ≥ 5 的非分歧图，若每个允许跳跃 u 满足 u ≤ (ℓ−3)(s+t)，则 ℓ^s E^t 在每个字母 i 处零化余核。
+- [命题 4.1.3.2.3.2.3.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) (**AI 测试中提供**) `Localized Cokernel Lift` — 若 ℓ^κ E^s 零化字母 i 处的余核，则每个类 c 在该处都有一个位于 ℓ^κ c 上的点，其自身指数与深度均为 ρ_{−s}。
+- [命题 4.1.3.2.3.2.3.1.A9](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_noMultipleNear) (**AI 测试中提供**) `Pointwise Free Deepening` — 在第 0 层步进和 ℓ 整除性假设下，i 处 ℓ^κ c 上指数为 lo、深度为 o 的点给出 ℓ^(κ+(8n+4)d)c 上指数为 lo ⋆ hi、深度为 hi 的点。
+- [命题 4.1.3.2.3.2.3.1.A10](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-exists_comb_of_jumpMultiplicity_le) (**AI 测试中提供**) `counting lemma` — 非分歧图中，若跳跃 u 在 σ^{−k}l 处重数 ≤ N，则 𝒩 ∩ M_l(o) 中任意 fN+1 个元素有某个 ℤ_ℓ-组合（某 β_j = 1）落在 0 层部分与提升轮廓部分之和中。
+
+**引理 (6)**
+
+本节用到 6 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 4.1.3.2.3.2.3.1.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_le) · [引理 4.1.3.2.3.2.3.1.A5](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_deep) · [引理 4.1.3.2.3.2.3.1.A6](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-cost_le_of_isUnramified) · [命题 4.1.3.2.3.2.3.1.A7](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-killsCokernel_of_isUnramified) (**AI 测试中提供**) · [命题 4.1.3.2.3.2.3.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) (**AI 测试中提供**) · [命题 4.1.3.2.3.2.3.1.A9](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_noMultipleNear) (**AI 测试中提供**)
+
+[打开附录 A](../../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-3-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,10 +101,10 @@ In the negative-window case two further depth moves are needed. Both come from P
 
 - `Lift.KummerChart.PairingSide.exists_relLength_deepConstants_le` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.3_crystalline-classes-few-low-jumps/4.1.3.2.3.2.3.1_length-lost-depth-over-unramified-chart/Proof.lean:154](Proof.lean#L154)
 
-**Parent:** [Theorem 4.1.3.2.3.2.3: Crystalline classes with few low jumps](../)
+**Parent:** [Theorem 4.1.3.2.3.2.3 · Crystalline classes with few low jumps](../)
 
 **Theorems below it:**
 
-- [Theorem 4.1.3.2.3.2.3.1.1: Raising the depth at one factor φ^a(E)](4.1.3.2.3.2.3.1.1_rel-length-deep-constants-le/)
+- [Theorem 4.1.3.2.3.2.3.1.1 · Raising the depth at one factor φ^a(E)](4.1.3.2.3.2.3.1.1_rel-length-deep-constants-le/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.3_crystalline-classes-few-low-jumps/4.1.3.2.3.2.3.1_length-lost-depth-over-unramified-chart`.

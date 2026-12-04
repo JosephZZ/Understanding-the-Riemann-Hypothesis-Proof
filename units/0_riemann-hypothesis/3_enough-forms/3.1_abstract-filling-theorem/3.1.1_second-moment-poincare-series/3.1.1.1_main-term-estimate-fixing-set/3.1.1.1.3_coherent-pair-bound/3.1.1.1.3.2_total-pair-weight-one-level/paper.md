@@ -1,4 +1,4 @@
-<!-- Theorem 3.1.1.1.3.2 (§3.1.1.1.3.2): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../long_paper.md -->
+<!-- Theorem 3.1.1.1.3.2 (§3.1.1.1.3.2): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../long_paper.md -->
 
 <a id="u-U0-4-1-1-1-5-2"></a>
 
@@ -107,7 +107,7 @@ For a finite-adelic κ preserving h_lat we define the following.
 
   link γ = {([y], [γ⁻¹y]) : y ∈ V, y ⊥ X, y ⊥ γX} ⊂ W ⊕ W.
 
-The *link form* on W ⊕ W is F((p₁,p₂),(q₁,q₂)) = h(p₁,q₁) − h(p₂,q₂). By [Lemma 3.1.1.1.3.A19](../../../../../../../../long_paper.md#a-mem_link_iff_orthogonal), link γ is maximal isotropic for F; in particular F(ℓ, ℓ) = 0 for every ℓ ∈ link γ.
+The *link form* on W ⊕ W is F((p₁,p₂),(q₁,q₂)) = h(p₁,q₁) − h(p₂,q₂). By [Proposition 3.1.1.1.3.A19](../../../../../../../../long_paper.md#a-mem_link_iff_orthogonal), link γ is maximal isotropic for F; in particular F(ℓ, ℓ) = 0 for every ℓ ∈ link γ.
 
 The *common link* of two rational elements is
 
@@ -209,7 +209,7 @@ Let κ = C_cγC_{c″}⁻¹ and κ′ = C_cγ′C_{c″}⁻¹. Then
 
 (a) Put u₀ = γ⁻¹x. For every frame vector, h(f_l, u₀) = h(γf_l, x) = 0. Hence u₀ ⊥ X and u₀ ⊥ z. Since u₀ ⊥ X, u₀ has no e*-component, so u₀ = ξ + [u₀] with ξ ∈ X and [u₀] ∈ W. Moreover 0 = h(z, u₀) = h(z, [u₀]), so [u₀] has zero z-coordinate.
 
-(b) The vector x is orthogonal to X, because x ∈ X₀. It is orthogonal to γX by the hypothesis on T′. By the definition of the link, (x, [u₀]) = ([x], [γ⁻¹x]) ∈ link γ. Subtracting (x, x′) ∈ link γ, we get (0, v₀) ∈ link γ with v₀ = [u₀] − x′; this vector has zero z-coordinate. Since link γ is isotropic for F ([Lemma 3.1.1.1.3.A19](../../../../../../../../long_paper.md#a-mem_link_iff_orthogonal)),
+(b) The vector x is orthogonal to X, because x ∈ X₀. It is orthogonal to γX by the hypothesis on T′. By the definition of the link, (x, [u₀]) = ([x], [γ⁻¹x]) ∈ link γ. Subtracting (x, x′) ∈ link γ, we get (0, v₀) ∈ link γ with v₀ = [u₀] − x′; this vector has zero z-coordinate. Since link γ is isotropic for F ([Proposition 3.1.1.1.3.A19](../../../../../../../../long_paper.md#a-mem_link_iff_orthogonal)),
 
   0 = F((0, v₀), (0, v₀)) = −h(v₀, v₀),
 
@@ -306,7 +306,7 @@ This cancellation is legitimate: |S̄| ≥ 1, #{classes} ≥ 1, N ≥ 1 ([Lemma 
 
   2000n⁶(2m + ϱ + 3) = 2000n⁶(2m + n + 2) ≤ 2000n⁶(n + 2)(m + 1) ≤ 6000n⁷(m + 1) ≤ 10⁵n⁹(m + 1).
 
-Hence, using b ≥ 1 and [Lemma 3.1.1.1.3.A9](../../../../../../../../long_paper.md#a-Filling-pow_le_tailScale) with e = 10⁵n⁹f,
+Hence, using b ≥ 1 and [Proposition 3.1.1.1.3.A9](../../../../../../../../long_paper.md#a-Filling-pow_le_tailScale) with e = 10⁵n⁹f,
 
   B_mB′_m ≤ (b^{10⁵n⁹f})^{m+1} ≤ τ^{m+1}.
 

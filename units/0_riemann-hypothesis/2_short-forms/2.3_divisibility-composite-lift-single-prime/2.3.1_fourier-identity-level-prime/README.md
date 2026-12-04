@@ -1,40 +1,87 @@
-# 2.3.1 The Fourier identity at the level prime
+# Theorem 2.3.1 · The Fourier identity at the level prime
 
-*Theorem 2.3.1* · `U0.3.3.1.1`
+*How does the paired-lift chain at N reduce to F^{ϱ+1}φ?*
 
-**Question.** How does the paired-lift chain at N reduce to F^{ϱ+1}φ?
+`U0.3.3.1.1` · Journal tier: **key idea**
 
-**Statement.** Fourier identity at the level prime: a chain of paired lifts with paired translates at N, applied to a ramified source form φ, equals a scalar of N-adic size at most N^{2mfb} times the chain of single lifts with data cut to last column ≡ e_n and moved by the diagonal points d_N, applied to F^{ϱ+1}φ.
+**Statement:** At the level prime N, a chain of ϱ+1 paired theta lifts whose pair data are sums of paired translates at N, applied to a ramified source form φ, equals a constant t, with |ι_N(t)|_N ≤ N^{2mfb}, times the chain of m = 2(ϱ+1) single lifts with data cut to last column ≡ e mod N and moved by the diagonal points, applied to F^{ϱ+1}φ.
 
-**Summary (core idea).** Inside each pair of lifts, naming the data at the split places turns the sum over residue classes y of the last column into a sum of lifts cut to last column ≡ y followed by lifts weighted by the additive character of the last row. The cut data are invariant under integral invertible matrices and theta lifts are equivariant, so every y can be moved to e_n, and the resulting translates π(κ_y) (weighted by ψ_N), together with the conjugation by u₀ = d_N^{-1}, pass back through all earlier lifts onto the source form. There, ramification of φ kills the classes with non-unit last entry, and what is left of each pair is exactly the Fourier operator F; doing this for each of the ϱ+1 pairs yields F^{ϱ+1}φ. The price is an integer and a product of values of the lift characters at the determinants of d_N^{±1}; each value has N-adic size at most N^{fb}, so the scalar has size at most N^{2mfb}.
+**Why it is needed:** This step keeps the cost of an exceptional case under control. At the level prime N, the parent imposes integrality on the iterated Fourier transform and uses the cut lifts to carry that control through the chain. Without the Fourier identity, this integrality condition would leave the gauge of the original paired chain uncontrolled.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): [Proposition 2.3.1.A12](../../../../../long_paper.md#a-IsSplitLevel-translateSum_eq_sum_name) expands the vacuum-projected paired translates into last-column cuts and last-row characters, with translation and character exchanging factors on S away from π and equality after summation, while the split Weil action and theta equivariance absorb the diagonal substitutions into the lift data, cancel intermediate translations, and leave u₀ at each pair’s output. Integral equivariance and row-to-column conjugation by u₀ give the laws for [Proposition 2.3.1.A7](../../../../../long_paper.md#a-IsSplitLevel-compUpTo_pairs_eq_smul), which collapses the primitive orbit, uses ramification to discard vectors with a zero local component and nonunit corner residues, and transports one Fourier operator per pair to the source, leaving every lift cut to e_n. Orbit counts are integral and transport factors have N-adic size at most one by base-change cancellation and rank monotonicity, so two middle-rank determinant factors per pair, each bounded by N^{2fb}, give |ι(t)| ≤ N^{2mfb}.
 
-Theorem 3.3 (§3.3) proves that the composite lift is divisible by a suitable power of p on a module of source forms of controlled index, and it argues prime by prime according to the type of p. At the level prime N it passes to source forms whose (ϱ+1)-fold Fourier transform is integral at the diagonal point d_N. Proposition 3.3.1 (§3.3.1) is the reason that choice suffices. It rewrites the chain of ϱ+1 paired lifts at N as a bounded scalar times a chain of single lifts applied to F^{ϱ+1}φ, so the integrality hypothesis on F^{ϱ+1}φ applies directly. It is also where the factor N^{2mfb} in the parent's final bound comes from.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is the Fourier operator at the level prime, F_j = π_j(u₀) Σ_y ψ_N(y_last) π_j(κ_y). The sum runs over residue vectors y with invertible last entry. Here κ_y is an integral invertible matrix whose last row and last column are ≡ y, and u₀ = diag(1,…,1,N⁻¹). The operator is a finite Fourier transform in the last row and column, realised inside π_j, which is right translation conjugated by the diagonal point δ_j. Alongside it the section uses single lifts L_j[f]. The datum of L_j[f] is named by a function f of residue matrices and then moved by the diagonal points (δ_j, δ_{j+1}); for f = 𝐛 the datum is cut to last column ≡ e mod N. These lifts obey two laws. The first is equivariance under integral invertible matrices. The second is a u₀-law, π_{j+1}(u₀)∘L_j[𝐞] = γ_j L_j[𝐛]∘π_j(u₀), which trades a last-row condition for a last-column condition at the cost of a factor γ_j.
+> **The crux** · technique: **Finite Fourier duality and transport**
+>
+> The proof hinges on extracting a Fourier operator from each paired sum and moving it back to the source. At some places above N, translation and multiplication by a character switch factors, so the terms cannot be matched individually. Finite Fourier duality matches the full sums, and ramification at each stage kills the degenerate terms, leaving a single orbit of residue vectors. Diagonal scaling turns a last-row condition into a last-column condition, allowing equivariance to carry the Fourier operator back through the lifts.
 
-At N the good chain datum presents each pair datum as a sum over y of paired Heisenberg translates ϱ(Q_y)Pv ⊗ ϱ(Q′_y)Pv′. The section shows that the chain of these pair maps, applied to a ramified source form φ, equals a scalar t = ∏_i d_i o_i ∏_{l≤2i+1} γ_l times L_{m−1}[𝐛]∘⋯∘L_0[𝐛] applied to F^{ϱ+1}φ, where m = 2(ϱ+1). The scalar t is independent of the data and of φ. The factors o_i and γ_l have N-adic size at most 1, so only the d_i, which come from the diagonal points at the places dividing π, can make t large. Since each d_i has N-adic size at most N^{4fb}, and there are ϱ+1 of them, this gives |ι_N(t)|_N ≤ N^{2mfb}.
+### Depends on (15)
 
-The proof has three steps. First, a local computation in the appendix rewrites the paired translates as Σ_z name(1[last column ≡ z]) ⊗ name(ψ_N(last row·z)). Moving the diagonal points into the representation then turns each pair into d_i·π(u₀)Σ_z L[𝐜_z]L[𝐛_z]. Second, a Fourier identity for lift laws, also proved in the appendix, collapses each z-sum. The primitive z form a single orbit of integral matrices and so contribute equally, which produces the count o_i; ramification kills the non-primitive z. Third, the u₀-law converts the last-row character 𝐜 into F and transports F through the whole chain, picking up the factors γ_l. The subtle point is in the local computation. At the places of 𝒮 not dividing π, translation and character swap roles between the two tensor factors, so the identity holds only after summing over z, as a finite Fourier duality, and not term by term. The reader must also check that ramification propagates along the chain, since that is what makes the vanishing and transport steps legitimate at every stage. Finally, γ_j is N-adically at most 1 only because the ranks increase along the chain. The argument rests on the equivariance of theta lifts under the pair Weil action and on the congruence N ≡ 1 modulo the modulus of E. With the level prime settled, Proposition 3.3.2 (§3.3.2) turns to Hecke translates at a marked set.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Propositions (2)**
+
+- [Proposition 2.3.1.A7](../../../../../long_paper.md#a-IsSplitLevel-compUpTo_pairs_eq_smul) (**given to the AI**) `lift-law Fourier identity` — Fourier identity for lift laws: for ramified φ, T_{p−1}∘⋯∘T_0(φ) = ∏_{i<p}(d_i o_i ∏_{l≤2i+1}γ_l)·L_{2p−1}[𝐛]∘⋯∘L_0[𝐛]\(F_0^pφ).
+- [Proposition 2.3.1.A12](../../../../../long_paper.md#a-IsSplitLevel-translateSum_eq_sum_name) (**given to the AI**) `two-level pair expansion` — At split levels 𝒮 and Π, Σ_y ϱ(Q_y)Pv ⊗ ϱ(Q′_y)Pv′ = Σ_{z∈Aʳ′} name(S ↦ 𝐛̃_z(SD))(v) ⊗ name(S ↦ 𝐜̃_z(D′S))(v′), where P projects to the vacuum above N.
+
+**Lemmas (13)**
+
+13 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 2.3.1.A1](../../../../../long_paper.md#a-Data-charUnramifiedAt_rankTwist_of_N_mem) · [Lemma 2.3.1.A2](../../../../../long_paper.md#a-Data-isSplitLevel_piPlaces) · [Lemma 2.3.1.A3](../../../../../long_paper.md#a-Data-mem_ramified_of_mem_ramifiedColumns) · [Lemma 2.3.1.A4](../../../../../long_paper.md#a-Data-n_mono) · [Lemma 2.3.1.A5](../../../../../long_paper.md#a-Data-norm_detCharAt_diagN_le) · [Lemma 2.3.1.A6](../../../../../long_paper.md#a-Data-spaceChar_rankTwist) · [Lemma 2.3.1.A8](../../../../../long_paper.md#a-IsSplitLevel-detCharAt_inclGL) · [Lemma 2.3.1.A9](../../../../../long_paper.md#a-IsSplitLevel-diagN_eq_sdiff_mul) · [Lemma 2.3.1.A10](../../../../../long_paper.md#a-IsSplitLevel-lastRowDatum_conj_u₀) · [Lemma 2.3.1.A11](../../../../../long_paper.md#a-IsSplitLevel-pairWeilFinite_name) · [Proposition 2.3.1.A12](../../../../../long_paper.md#a-IsSplitLevel-translateSum_eq_sum_name) (**given to the AI**) · [Lemma 2.3.1.A15](../../../../../long_paper.md#a-detChar_diagN_formula) · [Lemma 2.3.A13](../../../../../long_paper.md#a-Data-isSplitLevel_nonInducedPlaces)
+
+[Open Appendix A](../../../../../long_paper.md#app-3-3-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.3.3.1.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-2.3.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../long_paper.md#u-U0-3-3-1-1))
+- Lean: `Data.chain₂_pairTranslates_eq_smul_chain` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** N 处的配对提升链如何化归为 F^{ϱ+1}φ？
+#### 定理 2.3.1 · 层级素数处的 Fourier 恒等式
 
-定理 3.3（§3.3）证明：在一个指标受控的源形式模上，复合提升可被 p 的适当方幂整除；其论证按 p 的类型逐个素数进行。在水平素数 N 处，它转而考虑这样的源形式：其 (ϱ+1) 重 Fourier 变换在对角点 d_N 处是整的。命题 3.3.1（§3.3.1）说明了为何这一选取就已足够。它把 N 处 ϱ+1 个成对提升构成的链改写为一个有界标量乘以作用在 F^{ϱ+1}φ 上的单提升链，从而关于 F^{ϱ+1}φ 的整性假设可以直接适用。母定理最终界中的因子 N^{2mfb} 也正是由此而来。
+*N 处的配对提升链如何化归为 F^{ϱ+1}φ？*
 
-新引入的对象是水平素数处的 Fourier 算子 F_j = π_j(u₀) Σ_y ψ_N(y_last) π_j(κ_y)。求和遍历最后一个分量可逆的剩余类向量 y。这里 κ_y 是一个整可逆矩阵，其最后一行与最后一列均 ≡ y，且 u₀ = diag(1,…,1,N⁻¹)。该算子是在最后一行与最后一列上的有限 Fourier 变换，并在 π_j 内部实现，而 π_j 是经对角点 δ_j 共轭后的右平移。与之并用的还有本节的单提升 L_j[f]。L_j[f] 的资料由剩余类矩阵上的一个函数 f 命名，然后经对角点 (δ_j, δ_{j+1}) 移动；当 f = 𝐛 时，资料被截断为最后一列 ≡ e mod N。这些提升满足两条法则。第一条是关于整可逆矩阵的等变性。第二条是 u₀-法则 π_{j+1}(u₀)∘L_j[𝐞] = γ_j L_j[𝐛]∘π_j(u₀)，它以一个因子 γ_j 为代价，把最后一行上的条件换成最后一列上的条件。
+期刊分档：**关键**
 
-在 N 处，好的链资料把每个对资料表示为对 y 求和的成对 Heisenberg 平移 ϱ(Q_y)Pv ⊗ ϱ(Q′_y)Pv′。本节证明：由这些对映射构成的链作用于分歧源形式 φ，等于标量 t = ∏_i d_i o_i ∏_{l≤2i+1} γ_l 乘以作用于 F^{ϱ+1}φ 的 L_{m−1}[𝐛]∘⋯∘L_0[𝐛]，其中 m = 2(ϱ+1)。标量 t 与资料及 φ 均无关。因子 o_i 与 γ_l 的 N-进大小至多为 1，因此只有来自整除 π 的位处对角点的 d_i 可能使 t 变大。由于每个 d_i 的 N-进大小至多为 N^{4fb}，且共有 ϱ+1 个，便得到 |ι_N(t)|_N ≤ N^{2mfb}。
+**陈述：**在水平素数 N 处，由 ϱ+1 个成对 theta 提升构成、其对资料为 N 处成对平移之和的链，作用于分歧源形式 φ，等于一个满足 |ι_N(t)|_N ≤ N^{2mfb} 的常数 t，乘以作用于 F^{ϱ+1}φ 的由 m = 2(ϱ+1) 个单提升构成的链，其中各单提升的资料被截断为最后一列 ≡ e mod N 并经对角点移动。
 
-证明分三步。第一步，附录中的一个局部计算把成对平移改写为 Σ_z name(1[last column ≡ z]) ⊗ name(ψ_N(last row·z))。再把对角点移入表示中，每一对便化为 d_i·π(u₀)Σ_z L[𝐜_z]L[𝐛_z]。第二步，同样在附录中证明的提升法则的 Fourier 恒等式使每个关于 z 的和坍缩。本原的 z 构成整矩阵作用下的单一轨道，因而贡献相等，由此产生计数 o_i；非本原的 z 被分歧性消去。第三步，u₀-法则把最后一行上的特征标 𝐜 转化为 F，并把 F 沿整条链传递，同时产生因子 γ_l。微妙之处在于局部计算。在 𝒮 中不整除 π 的位处，平移与特征标在两个张量因子之间互换角色，因此该恒等式只有在对 z 求和之后才成立，作为一种有限 Fourier 对偶，而不是逐项成立。读者还须验证分歧性沿链传播，因为正是这一点保证了消去与传递步骤在每一阶段都合法。最后，γ_j 的 N-进大小至多为 1，仅仅是因为秩沿链递增。论证依赖于 theta 提升在对 Weil 作用下的等变性，以及同余式 N ≡ 1 模 E 的模数。水平素数的情形解决之后，命题 3.3.2（§3.3.2）转而处理标记集合处的 Hecke 平移。
+**为什么需要：**这一步把一个例外情形的代价控制在允许范围内。在水平素数 N 处，上一级论证要求迭代傅里叶变换后的源形式满足整性条件，再通过截取后的逐步提升沿链传递这一控制。缺少傅里叶恒等式，就无法从这个整性条件控制原先成对提升链的量规。
+
+**怎么证** (*AI 测试所用的总结原文*)：[IsSplitLevel.translateSum_eq_sum_name] 将经真空投影的成对平移展开为末列截断和末行特征标，其中平移与特征标在 S 上远离 π 处互换因子，并在求和后给出等式，而分裂 Weil 作用和 theta 等变性将对角代换吸收到提升数据中，抵消中间的平移，并在每一对的输出端留下 u₀。整等变性和由 u₀ 实现的行到列的共轭给出 [IsSplitLevel.compUpTo_pairs_eq_smul] 所用的运算律，该结果化简本原轨道，利用分歧性丢弃具有零局部分量的向量和非单位的角部剩余类，并将每一对中的一个 Fourier 算子输运到源端，使每个提升都截断至 e_n。轨道计数为整数，且由基变换下的抵消与秩的单调性，输运因子的 N-进大小至多为一，因此每一对的两个中间秩行列式因子各以 N^{2fb} 为上界，从而得到 |ι(t)| ≤ N^{2mfb}。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**有限傅里叶对偶与算子传递**
+>
+> 证明的关键是从每个配对和式中提取一个傅里叶算子，并把它移回源端。在 N 上方的某些位置，平移与乘以特征这两种操作在两个因子之间互换，因此无法逐项对应。有限傅里叶对偶使整个和式相等，而每一步的分歧性使退化项消失，留下的剩余类向量恰好构成一个轨道。对角缩放把末行条件变成末列条件，再借助等变性将傅里叶算子沿提升链移回源端。
+
+#### 依赖 (15)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**命题 (2)**
+
+- [命题 2.3.1.A7](../../../../../long_paper.md#a-IsSplitLevel-compUpTo_pairs_eq_smul) (**AI 测试中提供**) `lift-law Fourier identity` — 提升律的 Fourier 恒等式：对分歧的 φ，T_{p−1}∘⋯∘T_0(φ) = ∏_{i<p}(d_i o_i ∏_{l≤2i+1}γ_l)·L_{2p−1}[𝐛]∘⋯∘L_0[𝐛]\(F_0^pφ)。
+- [命题 2.3.1.A12](../../../../../long_paper.md#a-IsSplitLevel-translateSum_eq_sum_name) (**AI 测试中提供**) `two-level pair expansion` — 在分裂层级 𝒮 和 Π 上，Σ_y ϱ(Q_y)Pv ⊗ ϱ(Q′_y)Pv′ = Σ_{z∈Aʳ′} name(S ↦ 𝐛̃_z(SD))(v) ⊗ name(S ↦ 𝐜̃_z(D′S))(v′)，其中 P 投影到 N 上方的真空数据。
+
+**引理 (13)**
+
+本节用到 13 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 2.3.1.A1](../../../../../long_paper.md#a-Data-charUnramifiedAt_rankTwist_of_N_mem) · [引理 2.3.1.A2](../../../../../long_paper.md#a-Data-isSplitLevel_piPlaces) · [引理 2.3.1.A3](../../../../../long_paper.md#a-Data-mem_ramified_of_mem_ramifiedColumns) · [引理 2.3.1.A4](../../../../../long_paper.md#a-Data-n_mono) · [引理 2.3.1.A5](../../../../../long_paper.md#a-Data-norm_detCharAt_diagN_le) · [引理 2.3.1.A6](../../../../../long_paper.md#a-Data-spaceChar_rankTwist) · [引理 2.3.1.A8](../../../../../long_paper.md#a-IsSplitLevel-detCharAt_inclGL) · [引理 2.3.1.A9](../../../../../long_paper.md#a-IsSplitLevel-diagN_eq_sdiff_mul) · [引理 2.3.1.A10](../../../../../long_paper.md#a-IsSplitLevel-lastRowDatum_conj_u₀) · [引理 2.3.1.A11](../../../../../long_paper.md#a-IsSplitLevel-pairWeilFinite_name) · [命题 2.3.1.A12](../../../../../long_paper.md#a-IsSplitLevel-translateSum_eq_sum_name) (**AI 测试中提供**) · [引理 2.3.1.A15](../../../../../long_paper.md#a-detChar_diagN_formula) · [引理 2.3.A13](../../../../../long_paper.md#a-Data-isSplitLevel_nonInducedPlaces)
+
+[打开附录 A](../../../../../long_paper.md#app-3-3-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,6 +89,6 @@ The proof has three steps. First, a local computation in the appendix rewrites t
 
 - `Data.chain₂_pairTranslates_eq_smul_chain` — [units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.1_fourier-identity-level-prime/Proof.lean:363](Proof.lean#L363)
 
-**Parent:** [Theorem 2.3: Divisibility of the composite lift at a single prime](../)
+**Parent:** [Theorem 2.3 · Divisibility of the composite lift at a single prime](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.1_fourier-identity-level-prime`.

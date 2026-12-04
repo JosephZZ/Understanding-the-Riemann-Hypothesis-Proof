@@ -1,4 +1,4 @@
-<!-- Theorem 4.1.3.2.3.2.1 (§4.1.3.2.3.2.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../../long_paper.md -->
+<!-- Theorem 4.1.3.2.3.2.1 (§4.1.3.2.3.2.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-1-3-2-2-2-2-1"></a>
 
@@ -52,7 +52,7 @@ are e₃-safe. Then the scaled cup bound with exponent E holds for c, c'.
 d(a,u) + o'(a,v) + τ^0_l(o₂)(a, −u−v−1) > 0 for all a ≥ 0, u ∈ U_{σ^{-a}i}, v ∈ U'_{σ^{-a}i}.
 Then (gx − x, gy) is κ-safe for every g ∈ Γ'.
 
-*Proof.* By [Lemma 4.1.3.2.3.2.1.A3](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-smul_sub_mem_kerWithExponents), w := δ^{-1}(gx − x) ∈ K_i(d). Next, gy = (gy − y) + y. By [Lemma 4.1.3.2.3.2.3.1.1.A6](../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-smul_sub_mem_withExponents), gy − y ∈ M'_i(o'). The projection of gy − y is g·0 − 0 = 0, because the projection is Γ-equivariant. Hence gy − y ∈ K'_i(o'), and so gy ∈ K'_i(o'). [Theorem 4.1.3.2.3.2.1.2](4.1.3.2.3.2.1.2_safe-move/paper.md) applied to (w, gy) shows that (δw, gy) = (gx − x, gy) is κ-safe. ∎
+*Proof.* By [Proposition 4.1.3.2.3.2.1.A3](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-smul_sub_mem_kerWithExponents), w := δ^{-1}(gx − x) ∈ K_i(d). Next, gy = (gy − y) + y. By [Lemma 4.1.3.2.3.2.3.1.1.A6](../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-smul_sub_mem_withExponents), gy − y ∈ M'_i(o'). The projection of gy − y is g·0 − 0 = 0, because the projection is Γ-equivariant. Hence gy − y ∈ K'_i(o'), and so gy ∈ K'_i(o'). [Theorem 4.1.3.2.3.2.1.2](4.1.3.2.3.2.1.2_safe-move/paper.md) applied to (w, gy) shows that (δw, gy) = (gx − x, gy) is κ-safe. ∎
 
 **3. Proof of the theorem**
 
@@ -71,7 +71,7 @@ For a ≥ t we also use σ^{-(a−t)}(σ^{-t}i) = σ^{-a}i. In particular, the j
 
 **Step 2: transported points and the three walks.** For P ∈ {⊤, Q, ⊥} put
 x^P_i = φ^{d_P(i)} x_{σ^{-d_P(i)}i} and x'^P_i = φ^{d_P(i)} x'_{σ^{-d_P(i)}i}.
-By Step 1(a) these are defined. By [Lemma 4.1.3.2.3.2.3.A5](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver), applied with l = d_P(i) and p = σ^{-d_P(i)}i, we get
+By Step 1(a) these are defined. By [Proposition 4.1.3.2.3.2.3.A5](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver), applied with l = d_P(i) and p = σ^{-d_P(i)}i, we get
 x^P_i ∈ 𝒫^S_i(ℓ^e c; τ^0_{d_P(i)}(o_p), τ^1_{d_P(i)}(d_p)), and similarly for x'^P_i.
 Define
 X = Σ_i x^⊤_i, W = Σ_i x^Q_i, X' = Σ_i x'^⊤_i.
@@ -96,7 +96,7 @@ The letter-i summands of the elements in [Theorem 4.1.3.2.3.2.1.1](4.1.3.2.3.2.1
 - y = hx'^⊤_i − x'^⊤_i;
 - the third-side point t_p at σ^{-t}i, whose exponents z_p are nonincreasing by (4).
 
-First, y ∈ K'_i(τ^0_t(o'_p)). Since x'^⊤_i ∈ M'_i(τ^0_t(o'_p)), [Lemma 4.1.3.2.3.2.3.1.1.A6](../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-smul_sub_mem_withExponents) gives y ∈ M'_i(τ^0_t(o'_p)). For the projection, [Lemma 4.1.3.2.3.2.1.A3](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-smul_sub_mem_kerWithExponents) (applied to x'^⊤_i and h) shows that δ^{-1}y lies in the kernel lattice, so it projects to 0. Multiplying by δ recovers y, whose projection is δ·0 = 0 by W(C^♭)-linearity of the projection.
+First, y ∈ K'_i(τ^0_t(o'_p)). Since x'^⊤_i ∈ M'_i(τ^0_t(o'_p)), [Lemma 4.1.3.2.3.2.3.1.1.A6](../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-smul_sub_mem_withExponents) gives y ∈ M'_i(τ^0_t(o'_p)). For the projection, [Proposition 4.1.3.2.3.2.1.A3](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-smul_sub_mem_kerWithExponents) (applied to x'^⊤_i and h) shows that δ^{-1}y lies in the kernel lattice, so it projects to 0. Multiplying by δ recovers y, whose projection is δ·0 = 0 by W(C^♭)-linearity of the projection.
 
 It remains to check d + o' + τ^0_t(z_p) > 0, that is,
 τ^1_t(d_p)(a,u) + τ^0_t(o'_p)(a,v) + τ^0_t(z_p)(a, −u−v−1) > 0.
@@ -114,7 +114,7 @@ Pairs with an entry 0 are safe. Four cases remain. In all of them i ∈ cut. We 
 
 **Step 7a: (S1) at a cut i ∉ Q.** The pair is (φ^l x_p − x_i, (g−1)x'_i), since x^Q_i = φ^l x_p.
 - By [Lemma 4.1.3.2.3.2.1.A4](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-sub_mem_kerWithExponents_of_pointsOver), applied to x_i ∈ 𝒫_i(ℓ^e c; o_i, d_i) and φ^l x_p ∈ 𝒫_i(ℓ^e c; τ^0_l(o_p), τ^1_l(d_p)), we get w := φ^l x_p − x_i ∈ K_i(min(o_i, τ^0_l(o_p))).
-- By [Lemma 4.1.3.2.3.2.1.A3](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-smul_sub_mem_kerWithExponents), y := δ^{-1}(gx'_i − x'_i) ∈ K'_i(d'_i).
+- By [Proposition 4.1.3.2.3.2.1.A3](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-smul_sub_mem_kerWithExponents), y := δ^{-1}(gx'_i − x'_i) ∈ K'_i(d'_i).
 - Since i ∉ Q, the deep point of S' at i is leading. Take the third-side point t_q at q = σ^{-r'_i}i.
 
 The inequality required by [Theorem 4.1.3.2.3.2.1.2](4.1.3.2.3.2.1.2_safe-move/paper.md) is
@@ -135,7 +135,7 @@ Lemma 4.1.3.2.3.2.1b.1 gives the claim.
 
 **Step 7d: (S3) at a cut i ∈ Q.** Here x^Q_i = x_i, and the pair is (φ^l x_p − x_i, (g−1)φ^l x'_p).
 - By [Lemma 4.1.3.2.3.2.1.A4](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-sub_mem_kerWithExponents_of_pointsOver), w := φ^l x_p − x_i ∈ K_i(min(o_i, τ^0_l(o_p))).
-- By [Lemma 4.1.3.2.3.2.1.A3](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-smul_sub_mem_kerWithExponents), applied to the point φ^l x'_p ∈ 𝒫'_i(ℓ^{e'}c'; τ^0_l(o'_p), τ^1_l(d'_p)), y := δ^{-1}(gφ^l x'_p − φ^l x'_p) ∈ K'_i(τ^1_l(d'_p)).
+- By [Proposition 4.1.3.2.3.2.1.A3](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-smul_sub_mem_kerWithExponents), applied to the point φ^l x'_p ∈ 𝒫'_i(ℓ^{e'}c'; τ^0_l(o'_p), τ^1_l(d'_p)), y := δ^{-1}(gφ^l x'_p − φ^l x'_p) ∈ K'_i(τ^1_l(d'_p)).
 
 With the third-side point t_p, the inequality of [Theorem 4.1.3.2.3.2.1.2](4.1.3.2.3.2.1.2_safe-move/paper.md) reads
 min(o_i(a,u), τ^0_l(o_p)(a,u)) + τ^1_l(d'_p)(a,v) + τ^0_l(z_p)(a, −u−v−1) > 0.

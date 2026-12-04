@@ -1,4 +1,4 @@
-<!-- Theorem 2.1.1.1.1 (§2.1.1.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../long_paper.md -->
+<!-- Theorem 2.1.1.1.1 (§2.1.1.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../long_paper.md -->
 
 <a id="u-U0-3-1-3-1-1"></a>
 
@@ -6,7 +6,7 @@
 
 This section proves a support theorem. Wherever the unfolded function P_k of a ramified source form is non-zero, the lattice of the point has its string lines pinned down. They sit exactly at a reference position outside the conductor places of the twist, and within k steps of it at those places. The argument is an induction on k.
 
-The base case comes from the level of the source form (Lemmas [2.1.1.A4](../../../../../../../long_paper.md#a-Data-filling_fits), [2.1.1.1.A10](../../../../../../../long_paper.md#a-Data-spansLattice_gradingY), [2.1.1.1.A9](../../../../../../../long_paper.md#a-Filling-Fits-exists_besselFin_mul_mem_of_ne_zero) and [2.1.1.1.A16](../../../../../../../long_paper.md#a-Grading-hasNearLines_zero)). In the inductive step, P_{k+1} is an integral of P_k against a constant term. Hence a non-zero value of P_{k+1} gives a non-zero value of P_k and a non-zero constant term. The one-step lemma ([Proposition 2.1.1.1.1.A5](../../../../../../../long_paper.md#a-Grading-HasNearLines-step)) then moves the lines by at most one more step, and only at Q.
+The base case comes from the level of the source form ([Proposition 2.1.1.A4](../../../../../../../long_paper.md#a-Data-filling_fits), [Lemma 2.1.1.1.A10](../../../../../../../long_paper.md#a-Data-spansLattice_gradingY), [Lemma 2.1.1.1.A9](../../../../../../../long_paper.md#a-Filling-Fits-exists_besselFin_mul_mem_of_ne_zero) and [Lemma 2.1.1.1.A16](../../../../../../../long_paper.md#a-Grading-hasNearLines_zero)). In the inductive step, P_{k+1} is an integral of P_k against a constant term. Hence a non-zero value of P_{k+1} gives a non-zero value of P_k and a non-zero constant term. The one-step lemma ([Proposition 2.1.1.1.1.A5](../../../../../../../long_paper.md#a-Grading-HasNearLines-step)) then moves the lines by at most one more step, and only at Q.
 
 The depth lies in one hypothesis of the one-step lemma: the reverse-pair bound at the new point. [Proposition 2.1.1.1.1.A6](../../../../../../../long_paper.md#a-Grading-IsAdaptedAt-ideleLogVal_add_rev_nonpos) reduces it to excluding one configuration. That configuration occurs at the middle line of an odd-length string, at a place w dividing π_N, when a conjugate of the maximal compact subgroup of the definite group lies inside the maximal compact subgroup of the big group. We exclude it using that φ is ramified. Write φ = ψ − z_wψ. In that configuration the unfolded function cannot tell ψ and z_wψ apart, so it vanishes at the point.
 
@@ -34,7 +34,7 @@ Here ω is the Weil representation with the chain character of lift k+1, and C_T
 
 *Proof.* We argue by induction on k. The statement is proved for all g at once.
 
-**(a) Stage 0.** Suppose P_0(g) ≠ 0. Since y₀ ∈ K(g), [Lemma 2.1.1.1.A9](../../../../../../../long_paper.md#a-Filling-Fits-exists_besselFin_mul_mem_of_ne_zero) gives an element r of the finite Bessel group with r·g_f ∈ K(g). [Lemma 2.1.1.A4](../../../../../../../long_paper.md#a-Data-filling_fits) shows that the filling data fit Y₀, which is the hypothesis of [Lemma 2.1.1.1.A9](../../../../../../../long_paper.md#a-Filling-Fits-exists_besselFin_mul_mem_of_ne_zero). The grading 𝒴_0 spans the standard lattice with exponent e_0 ([Lemma 2.1.1.1.A10](../../../../../../../long_paper.md#a-Data-spansLattice_gradingY)), and K(g) is contained in the maximal compact subgroup K_f. [Lemma 2.1.1.1.A16](../../../../../../../long_paper.md#a-Grading-hasNearLines_zero) therefore applies: g_f lies near the lines of 𝒴_0 with tolerance 0. This is the claim for k = 0.
+**(a) Stage 0.** Suppose P_0(g) ≠ 0. Since y₀ ∈ K(g), [Lemma 2.1.1.1.A9](../../../../../../../long_paper.md#a-Filling-Fits-exists_besselFin_mul_mem_of_ne_zero) gives an element r of the finite Bessel group with r·g_f ∈ K(g). [Proposition 2.1.1.A4](../../../../../../../long_paper.md#a-Data-filling_fits) shows that the filling data fit Y₀, which is the hypothesis of [Lemma 2.1.1.1.A9](../../../../../../../long_paper.md#a-Filling-Fits-exists_besselFin_mul_mem_of_ne_zero). The grading 𝒴_0 spans the standard lattice with exponent e_0 ([Lemma 2.1.1.1.A10](../../../../../../../long_paper.md#a-Data-spansLattice_gradingY)), and K(g) is contained in the maximal compact subgroup K_f. [Lemma 2.1.1.1.A16](../../../../../../../long_paper.md#a-Grading-hasNearLines_zero) therefore applies: g_f lies near the lines of 𝒴_0 with tolerance 0. This is the claim for k = 0.
 
 **(b) The inductive step: extracting a point of stage k.** Assume the theorem for k, and let g ∈ U(Y_{k+1})(𝔸) with P_{k+1}(g) ≠ 0. The integral (1.1) is non-zero, so its integrand is non-zero at some r ∈ B_k. Thus
 
@@ -58,10 +58,10 @@ By unique factorisation of ideals, the second part is the number of occurrences 
 **(d) Invariance of the datum.** We show that ϱ_f(𝗆·y)Υ_k = Υ_k for every y in the standard lattice.
 
 Apply [Lemma 2.1.1.1.1.A17](../../../../../../../long_paper.md#a-isAdmissibleComb_name) with:
-- q = (1) and β = 0, so that β·q ∈ 𝔪 holds trivially;
+- q = (1), g = 0 (so that g·q ∈ 𝔪 holds trivially) and d = 𝗆 (so that d·q ≡ 0 modulo 𝔪, since 𝗆 generates 𝔪);
 - no size condition;
 - Ψ the indicator of the block inclusion, whose value 1 is integral;
-- the generator 𝗆 as the idele that scales the translations.
+- so the translations of the conclusion are T_{(1)}(𝗆̄), the translations by the conjugate of the generator 𝗆.
 
 The projection v of the vacuum onto the vectors of level 𝔪 is the vacuum itself ([Theorem 2.1.1.1.1.A15](../../../../../../../long_paper.md#a-Space-projOn_vacElem)). Hence Υ_k = Σ_t r(t)·ϱ_f(t)v, where every t in the support of r satisfies: 𝗆̄·t is integral at every finite place ([Lemma 2.1.1.1.1.A10](../../../../../../../long_paper.md#a-IsAdmissibleCoeffs-support_subset)). Fix such a t and a vector y of the standard lattice.
 - By [Theorem 2.1.1.1.1.A13](../../../../../../../long_paper.md#a-Space-finHeisOp_comm), ϱ_f(𝗆y)ϱ_f(t)v = ψ_0((𝗆y)^\*t)·ϱ_f(t)ϱ_f(𝗆y)v.
@@ -86,7 +86,7 @@ Since s_{k+1} is odd, k is odd (§1). Write k = 2j + 1, so that k + 1 = 2j + 2 i
 
  g = (1,n)^{-1}(1,n)g = u·incl(h)·(g_∞, z),  z := n·g_f.
 
-The function P_{2j+2} is generic for 𝒴_{2j+2} ([Lemma 2.1.1.A7](../../../../../../../long_paper.md#a-Data-isGeneric_unfoldStage)). Since s_{2j+2} is odd, u − 1 raises the degree by at least 2 ([Theorem 2.1.1.1.1.A9](../../../../../../../long_paper.md#a-Grading-hasDegreeGe_two_of_odd)). The genericity law ([Theorem 2.1.1.1.1.A7](../../../../../../../long_paper.md#a-Grading-IsGeneric-unipotent_mul)) therefore gives
+The function P_{2j+2} is generic for 𝒴_{2j+2} ([Proposition 2.1.1.A7](../../../../../../../long_paper.md#a-Data-isGeneric_unfoldStage)). Since s_{2j+2} is odd, u − 1 raises the degree by at least 2 ([Theorem 2.1.1.1.1.A9](../../../../../../../long_paper.md#a-Grading-hasDegreeGe_two_of_odd)). The genericity law ([Theorem 2.1.1.1.1.A7](../../../../../../../long_paper.md#a-Grading-IsGeneric-unipotent_mul)) therefore gives
 
  P_{2j+2}(g) = χ_gen(u)·P_{2j+2}(incl(h)·(g_∞, z)),
 

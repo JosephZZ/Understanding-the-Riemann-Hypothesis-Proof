@@ -1,40 +1,89 @@
-# 4.1.3.2.3.1 Tame types: an exponent independent of the ramification index
+# Theorem 4.1.3.2.3.1 · Tame types: an exponent independent of the ramification index
 
-*Theorem 4.1.3.2.3.1* · `U0.5.1.3.2.2.2.1`
+*Why doesn't the tame-type exponent grow with the ramification index?*
 
-**Question.** Why doesn't the tame-type exponent grow with the ramification index?
+`U0.5.1.3.2.2.2.1` · Journal tier: **technical**
 
-**Statement.** Tame types: if inertia acts on the lattices of a local class through a tame type, and the Hodge–Tate jumps of the class and of a dual lattice L lie in opposite low-plus-far windows, then a fixed power of p (depending only on the rank bound, the degree bound of the type and the window sizes, not on the ramification index) carries every crystalline cocycle of L into the part cup-orthogonal to the class.
+**Statement:** When inertia acts on the lattices of a local class through a tame type with parameters (r, N), and the Hodge–Tate jumps of the class and of a dual lattice L lie in opposite low-plus-far windows, the fixed power p^H with H = 3κ + 150(η+W+1) and κ = r²(N+1)² carries every crystalline cocycle of L into the part cup-orthogonal to the class; H does not depend on the ramification index of the type.
 
-**Summary (core idea).** Over the tamely ramified extension Q_p(p^{1/e}) with e = lcm(p^i − 1 : i ≤ r), the tame type forces inertia to act trivially on the crystalline Dieudonné modules, so all lattices of the class and L become crystalline. Then the monic polynomial of degree ≤ N killing a tame generator, which acts on the Kummer variable by an e-th root of unity, makes a power p^κ with κ governed by log_p e ≤ r² kill the cokernels of the Breuil–Kisin modules of both sides and of their pairing; the rank-free cup-product bound for large weights then applies, and since p ∤ e it loses only a constant independent of e.
+**Why it is needed:** This step keeps one part of the argument within the allowance set aside for it. At a level prime with tame inertia, the parent uses cup-orthogonality of the scaled crystalline cocycles of the Tate dual to bound the local defect by a length count. If the scaling exponent grew with the ramification at the place, the level-prime term in the loss could no longer cover that count uniformly.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Pass to the tame Kummer chart of index M ≤ p^{r²}, where [Theorem 4.1.3.2.3.1.A2](../../../../../../../../long_paper.md#a-IsLocalGalois-tame_inertia) makes the chart subgroup’s inertia act trivially on the Dieudonné modules and [Theorem 4.1.3.2.3.1.A5](../../../../../../../../long_paper.md#a-IsPotCrys-isCrystalline_of_inertia_fixes) makes both lattices crystalline on that subgroup. Applying [Theorem 4.1.3.2.3.1.A10](../../../../../../../../long_paper.md#a-Lift-exists_isKilledBy_tateDual_tensor) at t⁻¹ gives the third side’s annihilator at t of degree at most N², and the degree and jump bounds let [Proposition 4.1.3.2.3.1.A9](../../../../../../../../long_paper.md#a-Lift-TameChart-killsCokernel_of_isKilledBy) kill all three cokernels by p^κ, averaging with q(X)(X−1) and paying at most r² powers of p per root of its reduction modulo p. The opposite windows, prime bound and different exponent at most one give the scaled cup bound at a = 0 with exponent 3κ + 150(η+W+1) by [Proposition 4.1.3.2.3.1.A7](../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-SidePairing-scaledCupBounds_of_killsCokernel), and [Proposition 4.1.3.2.3.1.A8](../../../../../../../../long_paper.md#a-Lift-KummerChart-mem_cupOrthogonal_of_scaledCupBounds) gives cup-orthogonality.
 
-Theorem 5.1.3.2.3 (§5.1.3.2.3) bounds the local defect at one place above ℓ by splitting into two alternatives for the local class. This section handles the first alternative: a level prime with tame inertia. There ℓ ≡ 1 mod N makes the local group all of G_ℓ, so there is a single window, and the parent needs the defect killed by a fixed power of ℓ. That cost is absorbed by the term b₁·v_ℓ(g₀g₁) ≥ b₁ in loss_ℓ, which works only if the exponent does not depend on the ramification of the type. Proposition 5.1.3.2.3.1 supplies such an exponent; in its statement the residue characteristic is written p.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new notion is a tame type with parameters (r, N). It is an inertia condition: the linear Frobenius β_s of every inertia element s is killed by X^M − 1, where M = lcm over 1 ≤ i ≤ r of (p^i − 1), and also by some monic polynomial of degree at most N. Such lattices become crystalline over a tamely ramified extension whose index e = M may be as large as p^{r²}. The main tool is a tame Kummer chart of index e. It consists of an element ϖ with ϖ^e = p, an open subgroup fixing ϖ, and a tame generator t acting on the Kummer variable by z ↦ ζz, where ζ is a primitive e-th root of unity.
+> **The crux** · technique: **A polynomial in the tame generator**
+>
+> The cup bound needs a power of p that kills the chart cokernels uniformly in the ramification index. Losing a factor of p at every step of the descent through powers of the chart variable could make the exponent grow with the index. A low-degree polynomial in the tame generator gives multipliers by evaluation at roots with distinct residues modulo p, so its degree bounds the number of costly steps. The bound on the index caps each loss in terms of r alone.
 
-Lattices of a tame type are only potentially crystalline, so the crystalline cup bound does not apply to them directly. Passing to the chart restores crystallinity, but the naive costs of working there grow with e. The proposition shows that p^H, with H = 3κ + 150(η+W+1) and κ = r²(N+1)², carries every crystalline cocycle of the dual lattice L into the part cup-orthogonal to the class. This holds whenever the Hodge–Tate jumps lie in opposite low-plus-far windows, and the exponent is uniform in e.
+### Depends on (5)
 
-Because p ∤ e, the chart's different exponent is at most 1. This is measured in the chart's normalisation, not as the valuation e − 1 of the different. Tame ramification theory makes every lattice of the class crystalline on the chart subgroup. To kill cokernels, apply Σ Q_k t^k with Q = q(X)(X−1), where q kills β_t. This operator multiplies the z^μ-component by Q(ζ^μ) and maps the Kisin module into z times itself. A descending induction on powers of z pays at most r² powers of p at each bad root μ, where Q(ζ^μ) ≡ 0 mod p, and nothing elsewhere. Since the residues of ζ^k are distinct mod p, there are at most deg q + 1 bad roots, and log_p e ≤ r² because e ≤ ∏(p^i − 1). This gives the killer p^κ. Feeding it into the rank-free cup bound at large weights yields H. The third side, (Y ⊗ L)^∨(1), needs its own jump bound, which uses the opposite signs of the far windows. The argument rests on the structure of tame inertia and on Fontaine's crystallinity criterion. Next, Theorem 5.1.3.2.3.2 (§5.1.3.2.3.2) treats the crystalline alternative.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Propositions (3)**
+
+- [Proposition 4.1.3.2.3.1.A7](../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-SidePairing-scaledCupBounds_of_killsCokernel) (**given to the AI**) `large-weight cup bound` — For a pairing of sides S, S′ under the jump, cokernel and p-divisibility conditions, the scaled cup bound with exponent H holds for every H ≥ 3(κ + (48(a+η+W)+4)d).
+- [Proposition 4.1.3.2.3.1.A8](../../../../../../../../long_paper.md#a-Lift-KummerChart-mem_cupOrthogonal_of_scaledCupBounds) (**given to the AI**) `Finite-level cup tests` — In a Kummer chart, if x ∈ Z_f(L) satisfies the exponent-e scaled cup bound for all pairings and all c ∈ Z_f(Y) with Y ∈ 𝒬, then p^e·x is cup-orthogonal to 𝒬.
+- [Proposition 4.1.3.2.3.1.A9](../../../../../../../../long_paper.md#a-Lift-TameChart-killsCokernel_of_isKilledBy) (**given to the AI**) `tame cokernel killer` — For a tame Kummer chart of index e ≤ p^m with q(β_t) = 0, if m(deg q + 1) ≤ κ and n + κ + 2 < p, then p^κ kills the cokernel of S at every letter.
+
+**Lemmas (2)**
+
+2 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Proposition 4.1.3.2.3.1.A8](../../../../../../../../long_paper.md#a-Lift-KummerChart-mem_cupOrthogonal_of_scaledCupBounds) (**given to the AI**) · [Lemma 4.1.3.2.3.1.A11](../../../../../../../../long_paper.md#a-Lift-exists_tameChart)
+
+[Open Appendix A](../../../../../../../../long_paper.md#app-5-1-3-2-3-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.1.3.2.2.2.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.1.3.2.3.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../../long_paper.md#u-U0-5-1-3-2-2-2-1))
+- Lean: `Lift.tame_types_exponent` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 为何驯顺型的指数不随分歧指数增长？
+#### 定理 4.1.3.2.3.1 · 驯型：与分歧指数无关的指数
 
-定理 5.1.3.2.3（§5.1.3.2.3）通过对局部类分两种情形讨论，来界定 ℓ 上方某一个位处的局部亏量。本节处理第一种情形：具有驯顺惯性的水平素数。此时 ℓ ≡ 1 mod N 使局部群成为整个 G_ℓ，因而只有一个窗口，而上级定理需要用 ℓ 的一个固定幂零化该亏量。这一代价由 loss_ℓ 中的项 b₁·v_ℓ(g₀g₁) ≥ b₁ 吸收，但前提是该指数不依赖于类型的分歧。命题 5.1.3.2.3.1 给出了这样的指数；在其陈述中，剩余特征记为 p。
+*为何驯顺型的指数不随分歧指数增长？*
 
-新概念是参数为 (r, N) 的驯顺类型。这是一个惯性条件：每个惯性元 s 的线性 Frobenius β_s 被 X^M − 1 零化，其中 M = lcm_{1 ≤ i ≤ r}(p^i − 1)，并且还被某个次数至多为 N 的首一多项式零化。这类格在一个驯顺分歧扩张上变为晶体的，该扩张的指标 e = M 可以大到 p^{r²}。主要工具是指标为 e 的驯顺 Kummer 图卡。它由以下资料组成：满足 ϖ^e = p 的元素 ϖ，固定 ϖ 的一个开子群，以及一个驯顺生成元 t，它在 Kummer 变量上的作用为 z ↦ ζz，其中 ζ 是 e 次本原单位根。
+期刊分档：**技术性**
 
-驯顺类型的格仅是潜在晶体的，因此晶体杯积界不能直接应用于它们。转到图卡上可以恢复晶体性，但在那里工作的朴素代价随 e 增长。该命题证明：只要 Hodge–Tate 跳跃位于相反的“低端加远端”窗口中，p^H（其中 H = 3κ + 150(η+W+1)，κ = r²(N+1)²）就把对偶格 L 的每个晶体上闭链送入与该类杯积正交的部分；并且该指数关于 e 是一致的。
+**陈述：**当惯性通过参数为 (r, N) 的驯顺类型作用在某局部类的格上，且该类与对偶格 L 的 Hodge–Tate 跳跃位于相反的“低端加远端”窗口中时，固定幂 p^H（其中 H = 3κ + 150(η+W+1)，κ = r²(N+1)²）把 L 的每个晶体上闭链送入与该类杯积正交的部分；H 不依赖于该类型的分歧指标。
 
-由于 p ∤ e，图卡的差积指数至多为 1。这是在图卡的规范化下度量的，而不是差积的赋值 e − 1。驯顺分歧理论使得该类的每个格在图卡子群上都是晶体的。为了零化余核，作用算子 Σ Q_k t^k，其中 Q = q(X)(X−1)，q 零化 β_t。该算子把 z^μ 分量乘以 Q(ζ^μ)，并把 Kisin 模映入 z 乘以其自身。对 z 的幂作递降归纳时，在每个满足 Q(ζ^μ) ≡ 0 mod p 的坏根 μ 处至多付出 r² 个 p 的幂，在其他地方则无需付出。由于 ζ^k 的剩余在模 p 下互不相同，坏根至多有 deg q + 1 个；又由于 e ≤ ∏(p^i − 1)，有 log_p e ≤ r²。由此得到零化因子 p^κ。将其代入大权情形下与秩无关的杯积界，即得 H。第三方 (Y ⊗ L)^∨(1) 需要单独的跳跃界，这用到远端窗口符号相反这一事实。论证依赖于驯顺惯性的结构以及 Fontaine 的晶体性判别准则。接下来，定理 5.1.3.2.3.2（§5.1.3.2.3.2）处理晶体情形。
+**为什么需要：**这一步把证明中一处开销控制在预留的额度内。在惯性作用为驯型的层级素数处，上层证明利用 Tate 对偶的晶体余循环乘上固定幂后所得的杯积正交性，通过计算长度来估计局部缺陷。若所需的指数随该素位的分歧程度增大，损失中的层级素数项就无法统一覆盖这一长度估计。
+
+**怎么证** (*AI 测试所用的总结原文*)：转到指数为 M ≤ p^{r²} 的驯 Kummer 坐标图。[IsLocalGalois.tame_inertia] 保证该坐标图子群的惯性群在 Dieudonné 模上作用平凡，而 [IsPotCrys.isCrystalline_of_inertia_fixes] 保证两个格在该子群上都是晶体的。在 t⁻¹ 处应用 [Lift.exists_isKilledBy_tateDual_tensor]，得到第三边在 t 处的一个次数至多为 N² 的零化多项式。次数界和跳跃界使 [Lift.TameChart.killsCokernel_of_isKilledBy] 能用 p^κ 零化全部三个余核，其方法是用 q(X)(X−1) 作平均，对该多项式模 p 约化后的每个根，所耗费的 p 的指数至多为 r²。相对的窗口、素数界以及至多为一的相异理想指数，通过 [Lift.KummerChart.PairingSide.SidePairing.scaledCupBounds_of_killsCokernel] 给出 a = 0 时指数为 3κ + 150(η+W+1) 的缩放杯积界，而 [Lift.KummerChart.mem_cupOrthogonal_of_scaledCupBounds] 给出关于杯积的正交性。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**驯惯性生成元的多项式**
+>
+> 杯积估计需要用同一个 p 的幂消去 Kummer 坐标下的余核，且所需的幂次不能依赖分歧指数。若沿坐标变量的幂次向下归纳时每一步都要多乘一个 p，所需的幂次就可能随分歧指数增长。对驯惯性生成元施加低次多项式后，各分量上的乘数来自多项式在模 p 互异的单位根处的取值，因此需要多乘 p 的步数至多是多项式的次数。分歧指数的上界又把每一步的损失控制在只依赖 r 的范围内。
+
+#### 依赖 (5)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**命题 (3)**
+
+- [命题 4.1.3.2.3.1.A7](../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-SidePairing-scaledCupBounds_of_killsCokernel) (**AI 测试中提供**) `large-weight cup bound` — 对满足跳跃、余核及 p-整除条件的边 S、S′ 的配对，对每个 H ≥ 3(κ + (48(a+η+W)+4)d)，指数为 H 的缩放杯积界成立。
+- [命题 4.1.3.2.3.1.A8](../../../../../../../../long_paper.md#a-Lift-KummerChart-mem_cupOrthogonal_of_scaledCupBounds) (**AI 测试中提供**) `Finite-level cup tests` — 在库默尔图中，若 x ∈ Z_f(L) 对所有配对及所有 Y ∈ 𝒬 的 c ∈ Z_f(Y) 均满足指数 e 的缩放杯积界，则 p^e·x 与 𝒬 杯积正交。
+- [命题 4.1.3.2.3.1.A9](../../../../../../../../long_paper.md#a-Lift-TameChart-killsCokernel_of_isKilledBy) (**AI 测试中提供**) `tame cokernel killer` — 对指数 e ≤ p^m 且 q(β_t) = 0 的驯顺 Kummer 图，若 m(deg q + 1) ≤ κ 且 n + κ + 2 < p，则 p^κ 在每个字母处零化 S 的余核。
+
+**引理 (2)**
+
+本节用到 2 个常规结果，在详细证明的附录 A 中证明。
+
+[命题 4.1.3.2.3.1.A8](../../../../../../../../long_paper.md#a-Lift-KummerChart-mem_cupOrthogonal_of_scaledCupBounds) (**AI 测试中提供**) · [引理 4.1.3.2.3.1.A11](../../../../../../../../long_paper.md#a-Lift-exists_tameChart)
+
+[打开附录 A](../../../../../../../../long_paper.md#app-5-1-3-2-3-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 - [support/](support) — original Lean declarations (definitions, library lemmas, bookkeeping) used only by this theorem and the theorems below it, placed here as their most specific common section; verbatim.
@@ -43,6 +92,6 @@ Because p ∤ e, the chart's different exponent is at most 1. This is measured i
 
 - `Lift.tame_types_exponent` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.1_tame-types/Proof.lean:149](Proof.lean#L149)
 
-**Parent:** [Theorem 4.1.3.2.3: Local loss at one place above ℓ](../)
+**Parent:** [Theorem 4.1.3.2.3 · Local loss at one place above ℓ](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.1_tame-types`.

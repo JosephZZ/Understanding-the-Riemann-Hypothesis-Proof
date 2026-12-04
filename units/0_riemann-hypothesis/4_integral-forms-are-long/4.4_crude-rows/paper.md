@@ -1,4 +1,4 @@
-<!-- Theorem 4.4 (§4.4): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../long_paper.md -->
+<!-- Theorem 4.4 (§4.4): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../long_paper.md -->
 
 <a id="u-U0-5-4-1"></a>
 
@@ -10,14 +10,14 @@
 (I) For every m-fold twist ϑ, every prime ℓ coprime to the norm of the ramification set Q(ϑ) of ϑ, and every embedding ε: ℂ → ℂ_ℓ, the algebraic form W = (c(ϑ)/c(1))·ι_ϑ(y) is ε-integral. That is, for every g in the finite adelic group, every coordinate of ρ_ε(g^{−1})·ε(W(g)) has ℓ-adic absolute value at most 1. Here ρ_ε is the weight representation at the places induced by ε.
 (II) For every σ ∈ Aut(ℂ) and every g, ‖σ(ι₁(y)(g))‖² ≤ exp(x₁²b²). Here ‖·‖ is the Weyl norm and ι₁ is the chain of lifts for the trivial twist.
 
-This section produces an explicit spanning set for the forms of principal level on Y₀. The twisted chains of lifts of the spanning forms are integral at all primes prime to the ramification of the twist, up to a single scalar c(ϑ)/c(1). Their untwisted chains have controlled archimedean size at every Galois conjugate. The scalar c(ϑ) costs only 2m² squares, which is what the later height count can afford.
+For fixed admissible data, this section produces an explicit spanning set for the forms of principal level on Y₀. The twisted chains of lifts of the spanning forms are integral at all primes prime to the ramification of the twist, up to a single scalar c(ϑ)/c(1). Their untwisted chains have controlled archimedean size at every Galois conjugate. The scalar c(ϑ) costs only 2m² squares, which is what the later height count can afford.
 
-The idea is to read the coordinates of the algebraic form ι_ϑ(y) on Y_m as pairings with delta forms. Such a pairing is, by the results of the preceding sections, a period of a two-grid configuration. Moving this period from the first path of the grid to the last costs one scalar c(ϑ) and converts it into an end period. End periods are uniformly integral after multiplication by one integer N ≤ exp(x⁹⁹b²) (Theorem C), and they have bounded size ([Lemma 4.4.A3](../../../../long_paper.md#a-Data-endPeriod_le)).
+The idea is to read the coordinates of the algebraic form ι_ϑ(y) on Y_m as pairings with delta forms. Such a pairing is, by the results of the preceding sections, a period of a two-grid configuration. Moving this period from the first path of the grid to the last costs one scalar c(ϑ) and converts it into an end period. End periods are uniformly integral after multiplication by one integer N ≤ exp(x⁹⁹b²) ([Claim 4.4b](#l-5-4b), proved at the end of this section), and they have bounded size ([Proposition 4.4.A3](../../../../long_paper.md#a-Data-endPeriod_le)).
 
-The depth lies in the three results quoted from the preceding sections:
+The depth lies in three results. Theorems [4.4.1](4.4.1_twisted-lift-pairings-are-stage-0/paper.md) and [4.4.2](4.4.2_climbing-grid/paper.md) are quoted from the preceding sections; [Claim 4.4b](#l-5-4b) is stated and proved at the end of this section:
 - [Theorem 4.4.1](4.4.1_twisted-lift-pairings-are-stage-0/paper.md) identifies twisted pairings with tidy stage-0 periods.
 - [Theorem 4.4.2](4.4.2_climbing-grid/paper.md) climbs from path 0 to path m at a cost of 2m² squares.
-- Theorem C gives integrality of end periods.
+- [Claim 4.4b](#l-5-4b) gives integrality of end periods.
 
 What remains here is to choose the right test vectors: delta forms whose values are the rows of the matrix C with C·A = h·Id, and short spanning forms at the far end of the grid. Then integrality and size are read off.
 
@@ -49,7 +49,7 @@ By [Theorem 4.4.2](4.4.2_climbing-grid/paper.md) (the section on climbing the gr
 
 **Step 3: the last stage is an end period**
 
-By [Lemma 4.4.A4](../../../../long_paper.md#a-Data-gridPeriod_eq_endPeriod), for every real point g there is a constant β_g with
+By [Proposition 4.4.A4](../../../../long_paper.md#a-Data-gridPeriod_eq_endPeriod), for every real point g there is a constant β_g with
 
 P_m(Φ; ϑ, Ξ, φ; g) = β_g·E(Φ(ϑ); (Ξ, φ))
 
@@ -71,7 +71,7 @@ By the dual pairing of weights ([Theorem 4.4.A14](../../../../long_paper.md#a-ex
 
 For a twist ϑ, a point x of the finite adelic group and a vector v, let ξ_{ϑ,x,v} be the delta form of weight (κ′, e′), level K_Y(ϑ, m) and trivial character at x with value v. Let Ξ_{ϑ,x,v} be the corresponding form at node (0, m) of V, i.e. on Y_m. Its automorphic function is a coefficient function of an algebraic form, hence automorphic ([Theorem 4.4.A12](../../../../long_paper.md#a-Space-isAutomorphic_algFormCoeff)).
 
-Let N be the integer of Theorem C (the section on integrality of end periods): 0 < N ≤ exp(x⁹⁹b²). For a form φ of grid level and an integer η put
+Let N be the integer of [Claim 4.4b](#l-5-4b) (stated and proved at the end of this section, before the remarks): 0 < N ≤ exp(x⁹⁹b²). For a form φ of grid level and an integer η put
 
 y_η(φ) := (t·c(1)·η·N / dim ρ)·rφ.
 
@@ -110,7 +110,7 @@ Let n be the rank at node (0, m) of Z, and f the number of infinite places of E.
 
 **The space.** The forms of grid level correspond, through φ ↦ F_φ, isomorphically to the algebraic forms of weight (κ′_Z, e′_{Z,0}) and level K(π̄^{b₁}). This space is finite-dimensional ([Theorem 2.3.4.A16](../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel)).
 
-**The hypotheses of [Lemma 4.4.A17](../../../../long_paper.md#a-span_isShort_eq_top).** We apply the short-forms-span lemma to this space with
+**The hypotheses of [Proposition 4.4.A17](../../../../long_paper.md#a-span_isShort_eq_top).** We apply the short-forms-span lemma to this space with
 
 N_* := N₁d,  M := 2n_m·f + b₁r⁴,  B := exp(x⁹⁹b²).
 
@@ -120,16 +120,16 @@ Its hypotheses hold for the following reasons.
 - *The bound on M.* By [Lemma 4.4.A1](../../../../long_paper.md#a-Data-boxes_endWeightData_le), n·f + (number of boxes of κ′_Z) ≤ 2n_m·f + b₁r⁴ = M.
 - *The bound c^{6M} ≤ B.* This is shown below.
 
-**Size of the short-basis constant.** Let c_* = 6·N₁d·(f n)² be the short-basis constant. We show c_*^{6M} ≤ exp(x⁹⁹b²). Write X = log x, Y = log b, L = log log b, and let C be the constant of the admissible data. The scale inequalities give
+**Size of the short-basis constant.** Let c_* = 6·N₁d·(f n)² be the short-basis constant. We show c_*^{6M} ≤ exp(x⁹⁹b²). Write X = log x, Y = log b, L = log log b, and let C be the constant of the admissible data. By [Lemma 4.4.A20](../../../../long_paper.md#a-Data-instHasLogBoundCastRealNMHAddHMulOfScientificTrueLogXIteEqBoolOfNat),
 
 X ≥ 100,  Y ≥ 100X,  L ≤ X/100,  N₀, d ≤ C ≤ X.
 
-We use the bounds
+We use the bounds ([Lemma 4.4.A20](../../../../long_paper.md#a-Data-instHasLogBoundCastRealNMHAddHMulOfScientificTrueLogXIteEqBoolOfNat) and [Lemma 4.3.1.A5](../../../../long_paper.md#a-Data-hasLogBound_f))
 
 log n_m ≤ 5.5X + 12,  log f ≤ 11X + L/5 + C,  log b₁ ≤ Y + 2,  log r ≤ 5X + 3.
 
 - *Bound for 6M.* log(6M) is at most 7 plus the larger of 2 + 5.5X + 12 + 11X + L/5 + C and Y + 2 + 4(5X + 3). Both resulting bounds are at most Y + 22X, so 6M ≤ b·x²².
-- *Bound for log c_*.* Using N₁ = N₀T and log T ≤ 11X + L/5,
+- *Bound for log c_*.* Using N₁ = N₀T and log T ≤ 11X + L/5 ([Lemma 4.4.A20](../../../../long_paper.md#a-Data-instHasLogBoundCastRealNMHAddHMulOfScientificTrueLogXIteEqBoolOfNat)(d)),
 
   log c_* ≤ 6 + N₀ + 11X + L/5 + d + 2(11X + L/5 + C + 2 + 5.5X + 12).
 
@@ -151,7 +151,7 @@ Cancelling h ≠ 0,
 
 (4)  W_i(x) = (β/β)·N·E(Φ(ϑ); (Ξ_{ϑ,x,C_i}, φ)).
 
-**Integrality.** Apply Theorem C to the right side of (4). Its hypotheses hold:
+**Integrality.** Apply [Claim 4.4b](#l-5-4b) to the right side of (4). Its hypotheses hold:
 - Φ(ϑ) is tidy on the last path (Step 2).
 - The pair (Ξ_{ϑ,x,C_i}, φ) is fixed by the end levels (Step 5).
 - ℓ is coprime to the norm of Q(ϑ).
@@ -175,7 +175,7 @@ By (3) with ϑ = 1, η = h and v = σ^{−1}w, the right side is σ(h·(β/β)·
 - *The delta form.* The level K_Y(1, m) lies in the chosen level ([Lemma 2.1.1.1.A7](../../../../long_paper.md#a-Data-levelY_le_chosenLevel)), and the rank of Y_m is at most 2n_m ([Lemma 4.4.A1](../../../../long_paper.md#a-Data-boxes_endWeightData_le)). So its stabilisers are trivial ([Lemma 4.3.2.A12](../../../../long_paper.md#a-Data-classAut_eq_bot_of_le_chosenLevel)). By [Theorem 4.4.A18](../../../../long_paper.md#a-weylNormSq_deltaForm_le), every σ-conjugate value of the delta form has squared Weyl norm at most ‖σ(σ^{−1}w)‖² = ‖w‖² = ‖V‖².
 - *The short form.* Every σ-conjugate value of φ has squared Weyl norm at most exp(x⁹⁹b²).
 
-**Applying the size bound.** Φ(1) is tidy of order 4m + 2m² on the last path. So the size bound for end periods ([Lemma 4.4.A3](../../../../long_paper.md#a-Data-endPeriod_le)) gives
+**Applying the size bound.** Φ(1) is tidy of order 4m + 2m² on the last path. So the size bound for end periods ([Proposition 4.4.A3](../../../../long_paper.md#a-Data-endPeriod_le)) gives
 
 ‖V‖² ≤ h·N·exp(x²⁰⁰b²)·‖V‖·exp(x⁹⁹b²/2).
 
@@ -194,14 +194,102 @@ Therefore ‖V‖ ≤ h·N·exp(x²⁰⁰b² + x⁹⁹b²/2).
   ‖V‖² ≤ exp(2b² + 3x⁹⁹b² + 2x²⁰⁰b²).
 
   Since x ≥ 1, the exponent is at most 8x²⁰⁰b².
-- *Comparison with x₁.* Since log 8 + 200 log x < 2 log x₁, we get 8x²⁰⁰ ≤ x₁².
+- *Comparison with x₁.* Since log 8 + 200 log x < 2 log x₁ by the scale inequalities of the admissible data, we get 8x²⁰⁰ ≤ x₁².
 
 Thus ‖V‖² ≤ exp(x₁²b²), which is (II). ∎
+
+**Integrality of end periods ([Claim 4.4b](#l-5-4b))**
+
+This part states and proves [Claim 4.4b](#l-5-4b), which Steps 4 and 7 of the main argument use. Step 1 of its proof is the end period decomposition, which [Proposition 4.4.A3](../../../../long_paper.md#a-Data-endPeriod_le) also uses. The steps of this proof are numbered separately from those of the main argument.
+
+**Notation.** Besides the notation of this section:
+- g = g₀g₁ is the product of the two level primes of the data, so that K(g) is the principal level on Y₀. Points of the finite adelic group are written h, h′.
+- For an m-fold twist ϑ, q = N(Q(ϑ)) is the norm of its ramification set and 𝔪 is its grid modulus. The places of 𝔪 are the chosen places and the places of Q(ϑ). R_𝔪 = 𝒪_E/𝔪 is the residue ring of 𝔪, and τ_ϑ := |R_𝔪|^{(2n_m)²} is the tuple bound.
+- *End lifts.* For a grid z and j < m, the end lift along the edge (j, m) → (j+1, m) is the theta lift with the end kernel K_{z,j}: the theta kernel of the end weights at these nodes, of scale the jet scale, between algebraic forms of the end levels. For edge data S its datum is the end datum Φ_{z,j}(S) = κ₀^{nn′}·θ°(1_{S_e}). Here e is the edge, 1_{S_e} is the indicator function of the matrix S_e over R_𝔪, θ° is the vacuum datum, κ₀ is the vacuum scale and n, n′ are the ranks at the two nodes. The lift of an algebraic form F is h′ ↦ ∫ K_{z,j}(ω(h, h′)Φ_{z,j})·F(h) dh, the class integral over the end level at (j, m), with that level of volume 1.
+- *Block point.* Let 𝗆 be the chosen idele generator of 𝔪, α the Weil-data idele and u₀ := α·𝗆. The block point of h is P(h) = block(h, u) with u := (ū₀/u₀)^m, the m-th power of the flip scalar ū₀/u₀ in the finite adelic U(1).
+- *Gauge.* Let ε : ℂ → ℂ_ℓ be an embedding. For a vector ξ in the end weight (κ′_z, e′_{z,j}) at node (j, m) of grid z, the gauge of ξ at h is the largest absolute value of a coordinate of ρ_ε(h⁻¹)·ε(ξ). Here h⁻¹ acts through the weight representation, at each infinite place τ through the component of h at the prime of E induced by ε and τ. We say ξ is integral at h if its gauge at h is at most 1.
+<a id="l-5-4b"></a>
+**Claim 4.4b (integrality of end periods).** There is an integer N with 0 < N ≤ exp(x⁹⁹b²) such that the following holds. Let ϑ be an m-fold twist, n ≥ 0, and Λ a grid datum for ϑ that is tidy of order n on the last path. Let y = (y_V, y_Z) be a pair of forms at the nodes (0, m) of V and Z that is fixed by the end levels. Let ℓ be a prime coprime to q = N(Q(ϑ)), and ε : ℂ → ℂ_ℓ an embedding. Assume that for each grid z and every point h, the value at h of the algebraic form of y_z has gauge at most 1 at h, in the end weight (κ′_z, e′_{z,0}). Then |ε(N·E(Λ; y))| ≤ 1. The integer N does not depend on ϑ, n, Λ, y, ℓ or ε.
+
+**Inputs.** Besides Lemmas [4.4.A1](../../../../long_paper.md#a-Data-boxes_endWeightData_le), [4.3.2.A12](../../../../long_paper.md#a-Data-classAut_eq_bot_of_le_chosenLevel), [4.4.A2](../../../../long_paper.md#a-Data-endLevel_le_principalLevel), [4.4.A8](../../../../long_paper.md#a-Data-piGBar_dvd_gridLevelGen) and [4.4.A9](../../../../long_paper.md#a-Data-principalLevel_le_chosenLevel), the proof uses the following facts.
+- (C1) *The branching matrix.* The branching matrix B is an integer matrix. There are integers L_τ, one for each infinite place τ of E, with the following property. For every field of characteristic 0 receiving the coefficients, all points h, all u and all vectors v′, v at the nodes (m, m) of V and Z,
+  (ρ′(h)v′)ᵀ·B·(ρ(block(h, u))v) = ∏_τ det(u_τ)^{L_τ}·v′ᵀBv.
+  Here ρ′, ρ are the weight representations at these nodes and u_τ is the component of u at τ. Moreover |L_τ| ≤ (number of boxes of the end weight) + |e′(τ)|, hence |L_τ| ≤ b₁r⁴ + ⌈20b⌉ by [Lemma 4.4.A1](../../../../long_paper.md#a-Data-boxes_endWeightData_le). This is [Proposition 4.4.A21](../../../../long_paper.md#a-exists_branching_pairing), applied to the end weights at the nodes (m, m) (Lean: `Data.endBranching`).
+- (C2) *The level norm lies in the modulus.* q·g^{b₁} ∈ 𝔪 ([Lemma 4.3.1.3.A5](../../../../long_paper.md#a-Data-norm_mul_gProd_pow_mem_modulus)).
+- (C3) *Vacuum data are standard after scaling.* Suppose q·Nₛ ∈ 𝔪 for a positive integer Nₛ, Ψ is a function on matrices over R_𝔪 that is integral away from q, and ℓ ∤ q. Then Nₛ^{2f·nn′}·κ₀^{nn′}·θ°(Ψ) lies in the standard data for Nₛ at ℓ ([Lemma 4.4.A22](../../../../long_paper.md#a-Parameters-smul_vacuumDatum_mem_standardData)).
+- (C4) *Integrality of theta kernels.* Suppose d₀·Φ lies in the standard data for Nₛ (Nₛ ≠ 0) and d₀·(Nₛ·d)^{L_b} divides the integer ν, where L_b is the number of boxes of the weight in columns of height below the rank. Then the theta kernel of scale the jet scale, with datum ν·Φ, does not increase gauges: for all h, h′ and ξ, the gauge at h′ of K(ω(h, h′)(ν·Φ))ξ is at most the gauge of ξ at h ([Lemma 4.4.A23](../../../../long_paper.md#a-Parameters-mem_raises_of_dvd)).
+- (C5) *Adelic facts.*
+  - (i) The idele 𝗆 is integral, and an integral finite adele x reduces to 0 modulo 𝔪 if and only if 𝗆⁻¹x is integral. Lean: `Modulus.generator_spec`, `Modulus.reduction_eq_zero_iff`.
+  - (ii) N₁·α and α⁻¹ are integral ([Lemma 2.2.1.A2](../../../../long_paper.md#a-Parameters-N₁_mul_α_mem) and [Lemma 4.4.A19](../../../../long_paper.md#a-Parameters-inv_α_mem)).
+  - (iii) Complex conjugation preserves integral finite adeles. Lean: `star_mem_Ô`.
+  - (iv) Extend an embedding E → ℂ_ℓ to the finite adeles. The extension maps integral finite adeles into the valuation ring. Lean: `norm_adeleExtension_le_one`.
+
+**Proof.** Let ε_τ denote the extension to finite adeles of the embedding E → ℂ_ℓ induced by ε and τ.
+
+**Step 1 (end period decomposition).** We first prove a general decomposition. Let ϑ, Λ (tidy of order n on the last path) and y (fixed by the end levels) be as in [Claim 4.4b](#l-5-4b). Let σ : ℂ → F be a ring homomorphism into a normed field, M ∈ ℂ and R ≥ 0. Let S(z, j, h, v) be a property of vectors v in the end weight at node (j, m) of grid z, at points h. Assume:
+- (i) S(z, 0, h, F_z(h)) holds for every z and h, where F_z is the algebraic form of y_z;
+- (ii) for every z, every j < m, all edge data S′, all h, h′ and all v: if S(z, j, h, v), then S(z, j+1, h′, K_{z,j}(ω(h, h′)Φ_{z,j}(S′))v);
+- (iii) if S(V, m, h, v′) and S(Z, m, P(h), v), then |σ(M·v′ᵀBv)| ≤ R.
+
+Then there is an integer N′ ≤ τ_ϑ^n such that E(Λ; y) is a sum of N′·∏_z ∏_j #(classes of the end level at (j, m) of z) complex numbers a, each with |σ(M·a)| ≤ R. Here j runs over 0, …, m for z = V and over 0, …, m−1 for z = Z.
+
+*Proof of Step 1.* This is [Proposition 4.4.A24](../../../../long_paper.md#a-Data-endPeriod_mem), whose proof uses the tidy equivariance of Λ to make the integrands invariant under the end levels, the trivial stabilisers of [Lemma 4.3.2.A12](../../../../long_paper.md#a-Data-classAut_eq_bot_of_le_chosenLevel) to turn the class integrals into class sums, and induction along the chains of end lifts. ∎
+
+**Step 2 (the integers ν and N).** Put
+  ν := (g^{b₁})^{2f·(2n_m)²}·(g^{b₁}·d)^{b₁r⁴},  N := ∏_τ (g^{b₁}·N₁)^{m·|L_τ|}·ν^{2m}.
+These are positive integers, since g, N₁, d ≥ 1. They depend only on the data, not on ϑ, n, Λ, y, ℓ or ε.
+
+**Step 3 (kernel steps).** Fix ϑ and ℓ ∤ q, an embedding ε over ℓ, a grid z, j < m and edge data S′. Let Φ := Φ_{z,j}(S′) = κ₀^{nn′}·θ°(1_{S_e}). The indicator 1_{S_e} takes the values 0 and 1, so it is integral away from q. By (C2) and (C3) with Nₛ = g^{b₁}, the datum (g^{b₁})^{2f·nn′}·Φ lies in the standard data for g^{b₁} at ℓ. By [Lemma 4.4.A1](../../../../long_paper.md#a-Data-boxes_endWeightData_le) we have nn′ ≤ (2n_m)², and the number of boxes L_b of the end weight is at most b₁r⁴. Hence (g^{b₁})^{2f·nn′}·(g^{b₁}·d)^{L_b} divides ν. By (C4), for all h, h′ and ξ,
+  gauge at h′ of K_{z,j}(ω(h, h′)(ν·Φ))ξ ≤ gauge at h of ξ.
+
+**Step 4 (applying Step 1).** Fix ϑ, n, Λ, y, ℓ and ε as in [Claim 4.4b](#l-5-4b). Apply Step 1 with σ = ε, M = N, R = 1, and the property
+  S(z, j, h, v): ν^j·v is integral at h, in the end weight (κ′_z, e′_{z,j}).
+- *Hypothesis (i)* is the integrality assumption on y, since ν⁰ = 1.
+- *Hypothesis (ii).* Suppose ν^j·v is integral at h. The kernel jet is linear in the datum and in the vector, so
+  ν^{j+1}·K_{z,j}(ω(h, h′)Φ)v = K_{z,j}(ω(h, h′)(ν·Φ))(ν^j·v).
+  By Step 3, this vector is integral at h′.
+- *Hypothesis (iii).* This is Step 5 below.
+
+Step 1 then writes E(Λ; y) as a finite sum of numbers a with |ε(N·a)| ≤ 1. The absolute value of ℂ_ℓ is ultrametric, so |ε(N·E(Λ; y))| ≤ 1. This proves [Claim 4.4b](#l-5-4b), up to Step 5 and the bound N ≤ exp(x⁹⁹b²) of Step 6.
+
+**Step 5 (the pairing at the block point).** Let v′ be a vector at the node (m, m) of V with ν^m·v′ integral at h. Let v be a vector at the node (m, m) of Z with ν^m·v integral at P(h). Put
+  w′ := ρ′_ε(h⁻¹)·ε(ν^m·v′),  w := ρ_ε(P(h)⁻¹)·ε(ν^m·v).
+All their coordinates lie in the valuation ring of ℂ_ℓ. Since P(h)⁻¹ = block(h⁻¹, u⁻¹), (C1) over ℂ_ℓ, applied with h⁻¹ and u⁻¹, gives
+  w′ᵀBw = ∏_τ ε_τ(u)^{−L_τ}·ε(ν^{2m}·v′ᵀBv).
+Here u is a scalar, so det(u_τ) = ε_τ(u) = ε_τ(ū₀/u₀)^m. B has integer entries, so |w′ᵀBw| ≤ 1. Hence
+  ε(ν^{2m}·v′ᵀBv) = ∏_τ ε_τ(ū₀/u₀)^{m·L_τ}·w′ᵀBw.
+
+*The flip scalar.* Put Fl := q·g^{b₁}·N₁·ū₀/u₀. Since N₁ is rational,
+  Fl = (𝗆⁻¹·q·g^{b₁})·(𝗆·N₁·α)‾·α⁻¹.
+We check that each factor is integral:
+- q·g^{b₁} reduces to 0 modulo 𝔪 by (C2), so the first factor is integral by (C5)(i);
+- the second factor is integral by (C5)(i), (ii) and (iii);
+- the third factor is integral by (C5)(ii).
+
+So Fl is integral, and so is its conjugate Fl‾ = q·g^{b₁}·N₁·u₀/ū₀, by (C5)(iii). Fix τ and write k_τ = |L_τ|. Then (q·g^{b₁}·N₁)^{m·k_τ}·(ū₀/u₀)^{m·L_τ} equals Fl^{m·k_τ} if L_τ ≥ 0 and (Fl‾)^{m·k_τ} if L_τ < 0. In both cases it is integral, and (C5)(iv) gives
+  |(q·g^{b₁}·N₁)^{m·k_τ}·ε_τ(ū₀/u₀)^{m·L_τ}| ≤ 1.
+Since ℓ ∤ q, |q|_ℓ = 1, so we may drop q. Multiplying over τ and using |w′ᵀBw| ≤ 1,
+  |ε(N·v′ᵀBv)| = ∏_τ |(g^{b₁}·N₁)^{m·|L_τ|}·ε_τ(ū₀/u₀)^{m·L_τ}|·|w′ᵀBw| ≤ 1.
+This is hypothesis (iii) of Step 1.
+
+**Step 6 (the bound on N).** We use the notation and the bounds of Step 6 of the main argument: X = log x, Y = log b, L = log log b, C ≤ X the constant of the data, X ≥ 100, Y ≥ 100X, L ≤ X/100, N₀, d ≤ C,
+  log n_m ≤ 5.5X + 12,  log f ≤ 11X + L/5 + C,  log b₁ ≤ Y + 2,  log r ≤ 5X + 3,  N₁ = N₀T with log T ≤ 11X + L/5.
+We also use g₀, g₁ ≤ b¹¹, so log g ≤ 22Y. And m ≤ 2√x ≤ x, and the number of places τ is f. By [Lemma 4.4.A20](../../../../long_paper.md#a-Data-instHasLogBoundCastRealNMHAddHMulOfScientificTrueLogXIteEqBoolOfNat)(g), log f ≤ 13X, log n_m ≤ 6X, log r ≤ 6X, log N₁ ≤ 12X and log d ≤ X. Then:
+- by (C1), |L_τ| ≤ b₁r⁴ + ⌈20b⌉ ≤ e^{Y+2+24X} + 21e^Y ≤ e^{Y+25X};
+- log(g^{b₁}·N₁) = b₁·log g + log N₁ ≤ 22e²·e^Y·Y + 12X ≤ Y·e^{Y+6};
+- hence m·Σ_τ |L_τ|·log(g^{b₁}N₁) ≤ e^X·e^{13X}·e^{Y+25X}·Y·e^{Y+6} = Y·e^{2Y+39X+6};
+- 2f·(2n_m)² + b₁r⁴ ≤ 8e^{25X} + e^{Y+24X+2} ≤ e^{Y+25X}, so
+  log ν = b₁·log g·(2f(2n_m)² + b₁r⁴) + b₁r⁴·log d ≤ 22e²·Y·e^{2Y+25X} + e^{Y+25X+2} ≤ Y·e^{2Y+25X+7};
+- hence 2m·log ν ≤ Y·e^{2Y+26X+8}.
+
+Adding the two contributions, log N ≤ 2Y·e^{2Y+39X+6}. Since log Y = L ≤ X/100, this is at most e^{2Y+40X} ≤ e^{2Y+99X} = x⁹⁹b². ∎
+
+*Lean:* `Data.exists_mul_endPeriod_mem_embValRing` (units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/Proof.lean); Step 1 is `Data.endPeriod_mem` (units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/support/Exchange/GridFirstColumns_2.lean). Lean proves the bound of Step 6 by the automatic magnitude comparison `Data.le_of_hasLogBound`. The explicit estimate above replaces it.
 
 **Remarks**
 
 1. **Why the factor h.** The hook number h enters only to clear the denominator of the inverse of the pairing matrix A in Step 7. Its contribution to the size, at most exp(b²), is negligible against the class count exp(x⁹⁹b²) already present in N and in the size bound for end periods.
-2. **What the twist affects.** The twist enters the integrality statement only through the single scalar c(ϑ) produced by the climb, and through the restriction ℓ ∤ N(Q(ϑ)) inherited from Theorem C. The size statement is needed only for the trivial twist.
+2. **What the twist affects.** The twist enters the integrality statement only through the single scalar c(ϑ) produced by the climb, and through the restriction ℓ ∤ N(Q(ϑ)) inherited from [Claim 4.4b](#l-5-4b). The size statement is needed only for the trivial twist.
 
 *Sub-results:* [Theorem 4.4.1](4.4.1_twisted-lift-pairings-are-stage-0/paper.md), [Theorem 4.4.2](4.4.2_climbing-grid/paper.md).
 

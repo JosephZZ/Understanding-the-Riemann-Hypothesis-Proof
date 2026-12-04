@@ -1,40 +1,85 @@
-# 2.2.1 Galois conjugates of theta jets
+# Theorem 2.2.1 · Galois conjugates of theta jets
 
-*Theorem 2.2.1* · `U0.3.2.1.1`
+*How does σ act on Taylor jets of theta functions?*
 
-**Question.** How does σ act on Taylor jets of theta functions?
+`U0.3.2.1.1` · Journal tier: **technical**
 
-**Statement.** Galois conjugates of theta jets: for σ fixing K, there is a σ-semilinear map L on the finite part such that σ of the Taylor series (at the standard scale) of the theta function of a finite datum f is the Taylor series, at a period t with |t|² = 1/Ω and with the infinite places permuted by σ, of the theta function of Lf; moreover L intertwines the finite Weil action up to the multiplier ratio, keeps translated integral vacua bounded by exp(C(N₁n+1)²), and sends vacuum data to scaled conjugated vacuum data.
+**Statement:** For each automorphism σ of ℂ fixing K, a σ-semilinear operator L on theta data realises σ on Taylor series of theta functions of the finite part. The new series are taken at a period t with |t|² = 1/Ω and with the infinite places permuted. L commutes with the finite Weil representation up to the unimodular ratio σΔ/Δ, sends vacuum data to c·ω(z)(conjugated vacuum data) with c ≠ 0, and keeps every translated integral vacuum below exp(C_P(N₁n+1)²).
 
-**Summary (core idea).** The rank-one theory of complex multiplication supplies a generator F of the finite part whose translates ϱ(αx)F have their Taylor series carried by σ to Taylor series, at a period of absolute value Ω^{-1/2}, of translates ϱ(αb_σx)F′; since such a Taylor series determines a datum of the finite part, this defines a σ-semilinear L that intertwines the Heisenberg operators up to b_σ, and the known Galois law for the finite Weil representation upgrades this to the Weil action and to vacuum data. The uniform bound holds because L acts on values at finite points by σ, so the scalar in front of the conjugated vacuum is controlled by the bound for conjugates of integral vacuum values, while translates of the unit vacuum are bounded pointwise by a sum of Gaussians over 1-separated lattice points.
+**Why it is needed:** This step lets one size estimate cover every version of the quantity the proof has to check. The parent’s Gaussian integral for the Schur jet estimate uses the conjugated Taylor series at the new period and the uniform bound on the transformed vacuum translates. Without these inputs, the integral could not give a bound on the jet operators that holds across all conjugates.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): [Theorem 2.2.1.1 · Conjugates of translated theta generators](2.2.1.1_conjugates-translated-theta-generators/) supplies spanning translated jet conjugacies and rank-one vacuum bounds, and jet injectivity [Lemma 2.2.1.A10](../../../../../long_paper.md#a-Space-eq_zero_of_jetSeries_eq_zero) gives the σ-semilinear map at the nonzero conjugate scale. Comparing standard-line jets across stabilizing shifts from local constancy [Theorem 2.2.1.A13](../../../../../long_paper.md#a-Space-isLocallyConstant_rho_finVec) forces the additive-character twist and Heisenberg covariance, so for conjugation-disjoint R, [Theorem 2.2.1.A18](../../../../../long_paper.md#a-Space-semilinear_intertwines_weil) gives invertibility of b, the Weil multiplier ratio, and the vacuum and replacement formulas. Constant terms of translated jets recover conjugated values, proving c ≠ 0 and bounding the transformed integral vacuum scalar via tensor products, [Lemma 2.2.1.A3](../../../../../long_paper.md#a-Parameters-norm_dataInner_le), and unitarity, while [Theorem 2.2.1.A26](../../../../../long_paper.md#a-multiplierRatio_sq) and [Theorem 2.2.1.A1](../../../../../long_paper.md#a-AutChar-HasWeight-norm_map_eq_one) give a unit-modulus ratio, and theta unfolding [Theorem 2.2.1.A12](../../../../../long_paper.md#a-Space-hasSum_dataInner) reduces the squared pointwise estimate to packing [Theorem 2.2.1.A27](../../../../../long_paper.md#a-tsum_le_of_separated) for Gaussian vacuum coefficients [Theorem 2.2.1.A8](../../../../../long_paper.md#a-Space-dataInner_rho_of_vacElem) on a moved support made unit-separated by scaling by N₁ using [Lemma 2.2.1.A2](../../../../../long_paper.md#a-Parameters-N₁_mul_α_mem) and [Theorem 2.2.1.A14](../../../../../long_paper.md#a-Space-one_le_firstMinimum).
 
-Theorem 3.2 (§3.2) bounds every Galois conjugate of every value of the composite lift. It does so through operator norms of jets of theta kernels. To treat an arbitrary automorphism σ of ℂ fixing K, that argument needs two inputs. The first is a way to rewrite σ applied to a jet of a theta function as a jet, at a period t with |t|² = 1/Ω, of the theta function of a transformed datum. The second is a uniform pointwise bound exp(C_P(N₁n+1)²) on the transformed translated vacua, which feeds the parent's Gaussian-integral estimate. Theorem 3.2.1 (§3.2.1) supplies both.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is a σ-semilinear Galois-conjugation operator L on theta data. For a datum f in the finite part 𝒲_f, Lf is the unique datum in 𝒲_f with the following property. Its Taylor series at the new period t, with variables renamed by the permutation of infinite places induced by σ, equals the coefficientwise σ-conjugate of the Taylor series of f at the standard scale. Uniqueness holds because the jet map is injective on the finite part. Put simply, L is what σ does to theta functions, read off through their Taylor coefficients and expressed again as a theta datum. The theorem also controls L. It commutes with the finite Weil representation up to the ratio σΔ/Δ, which has absolute value one. It sends vacuum data to c·ω(z·1_n) applied to the conjugated vacuum, with c ≠ 0. Finally, it keeps every translated integral vacuum below exp(C_P(N₁n+1)²).
+> **The crux** · technique: **Gaussian lattice sum and volume packing**
+>
+> The proof hinges on bounding the transformed vacuum uniformly as the evaluation point and finite Weil operator vary. The operator changes which lattice points contribute, and a cluster near the origin could make the sum large because each of those points carries nearly full weight. Unitarity removes the translations from the estimate, leaving a Gaussian lattice sum. Clearing denominators gives a uniform lower bound on the spacing, so volume packing controls how many points can lie within each radius.
 
-The subsection provides a generator F and a second datum F′ with σ(jet of ϱ(αx)F) = jet of ϱ(αb_σx)F′. Because jets determine finite data, this prescribes L on a spanning set. On the standard line, translation by a large integer N fixes F₁ and translation by Nb fixes F₁′. Comparing the two through the Heisenberg composition law forces σ∘ψ₀ = ψ₀(b b̄ ·). From this identity follows the Heisenberg compatibility L(ϱ(αx)f) = ϱ(αbx)Lf. Together these are the hypotheses of Shimura's Galois law, which then yields Weil-equivariance and the vacuum formula. The subtle point is that the Galois twist is not assumed. It is derived from the jet relation, using that b_σ does not depend on V. Note also that L is canonical only on 𝒲_f. The sup bound combines three ingredients: an integrality bound on the vacuum, unitarity, and a separation-plus-packing estimate for the Gaussian lattice sum Σ_γ exp(−π‖a(γ)‖²/√d). Every constant must be tracked carefully to fit the final shape.
+### Depends on (5)
 
-All of this rests on a single subsection, Theorem 3.2.1.1 (§3.2.1.1). It uses the tight frame of N-th roots of unity and the theta function of the CM curve ℂ/Ω₀𝒪_K. From these it builds the generator F, whose translates span the finite part, together with the conjugate datum F′, the adele b_σ and the period t satisfying the jet relation; these define L. Its integrality clause on the standard line supplies the vacuum scale and the bound exp(CN₁²) on conjugates of integral vacuum values. We turn to it next.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Sub-theorems (1)**
+
+- [Theorem 2.2.1.1 · Conjugates of translated theta generators](2.2.1.1_conjugates-translated-theta-generators/) — *How to build a generator whose σ-conjugate jets are again theta jets?* — Supplies the generator F (θ(F)=1, translates spanning 𝒲_f), the conjugate datum F′, the adele b_σ (depending on σ but not on V) and the period t with |t|²=1/Ω satisfying the jet relation;
+
+**Lemmas (4)**
+
+4 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 2.2.1.A2](../../../../../long_paper.md#a-Parameters-N₁_mul_α_mem) · [Lemma 2.2.1.A3](../../../../../long_paper.md#a-Parameters-norm_dataInner_le) · [Lemma 2.2.1.A10](../../../../../long_paper.md#a-Space-eq_zero_of_jetSeries_eq_zero) · [Lemma 4.2.3.A7](../../../../../long_paper.md#a-Parameters-card_infinitePlace_E)
+
+[Open Appendix A](../../../../../long_paper.md#app-3-2-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.3.2.1.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-2.2.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../long_paper.md#u-U0-3-2-1-1))
+- Lean: `Parameters.exists_semilinear_isJetConjugate` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** σ 如何作用于 theta 函数的 Taylor 级数？
+#### 定理 2.2.1 · theta 喷射的 Galois 共轭
 
-定理 3.2（§3.2）对复合提升的每个值的每个 Galois 共轭给出上界。其做法是借助 theta 核的 jet 的算子范数。为了处理 ℂ 的任意一个固定 K 的自同构 σ，该论证需要两项输入。第一项是一种改写方式：把作用于 theta 函数 jet 上的 σ 改写为某个变换后数据的 theta 函数在周期 t（满足 |t|² = 1/Ω）处的 jet。第二项是对变换后的平移真空的一致逐点上界 exp(C_P(N₁n+1)²)，它被代入上级定理的 Gauss 积分估计。定理 3.2.1（§3.2.1）同时提供了这两项。
+*σ 如何作用于 theta 函数的 Taylor 级数？*
 
-新引入的对象是 theta 数据上的一个 σ-半线性 Galois 共轭算子 L。对有限部分 𝒲_f 中的数据 f，Lf 是 𝒲_f 中具有如下性质的唯一数据：它在新周期 t 处的 Taylor 级数，在按 σ 所诱导的无穷位置换对变量重新命名之后，等于 f 在标准尺度处的 Taylor 级数逐系数取 σ-共轭所得的级数。唯一性成立，是因为 jet 映射在有限部分上是单射。简言之，L 就是 σ 对 theta 函数的作用：通过其 Taylor 系数读出，再重新表示为一个 theta 数据。该定理还对 L 给出控制：L 与有限 Weil 表示在相差比值 σΔ/Δ 的意义下交换，而该比值的绝对值为一；L 把真空数据映为 c·ω(z·1_n) 作用于共轭真空，其中 c ≠ 0；最后，L 使每个平移后的整真空都保持在 exp(C_P(N₁n+1)²) 以下。
+期刊分档：**技术性**
 
-本小节给出一个生成元 F 和第二个数据 F′，满足 σ(ϱ(αx)F 的 jet) = ϱ(αb_σx)F′ 的 jet。由于 jet 决定有限数据，这就在一个张成集上规定了 L。在标准直线上，以大整数 N 平移保持 F₁ 不变，以 Nb 平移保持 F₁′ 不变。借助 Heisenberg 合成律比较二者，便迫使 σ∘ψ₀ = ψ₀(b b̄ ·)。由这一恒等式可推出 Heisenberg 相容性 L(ϱ(αx)f) = ϱ(αbx)Lf。二者合起来恰是 Shimura Galois 律的假设，由此得到 Weil 等变性与真空公式。微妙之处在于，Galois 扭曲并非假设而来，而是利用 b_σ 不依赖于 V 这一事实，从 jet 关系推导出来的。还需注意，L 仅在 𝒲_f 上是典范的。上确界估计结合了三个要素：真空的整性界、酉性，以及对 Gauss 格点和 Σ_γ exp(−π‖a(γ)‖²/√d) 的分离加堆积估计。每个常数都必须仔细追踪，才能符合最终的形式。
+**陈述：**对 ℂ 的每个固定 K 的自同构 σ，theta 数据上的一个 σ-半线性算子 L 在有限部分 theta 函数的 Taylor 级数上实现了 σ。新的级数取在满足 |t|² = 1/Ω 的周期 t 处，并且无穷位经过置换。L 与有限 Weil 表示在相差模为一的比值 σΔ/Δ 的意义下交换，把真空数据映为 c·ω(z)（共轭真空数据），其中 c ≠ 0，并使每个平移后的整真空保持在 exp(C_P(N₁n+1)²) 以下。
 
-以上一切都依赖于单独一个小节，即定理 3.2.1.1（§3.2.1.1）。它利用 N 次单位根构成的紧框架以及 CM 曲线 ℂ/Ω₀𝒪_K 的 theta 函数，由此构造出生成元 F（其平移张成有限部分），以及满足 jet 关系的共轭数据 F′、adele b_σ 和周期 t；这些定义了 L。它在标准直线上的整性条款提供了真空尺度，以及整真空值的共轭的上界 exp(CN₁²)。下面我们转向该小节。
+**为什么需要：**这一步让证明可以用同一个上界覆盖所考察的各种情形。父节点在估计 Schur jet 时，把新周期下的共轭泰勒级数和变换后真空平移项的一致上界用于高斯积分。缺少这两项输入，该积分就无法给出对所有共轭都成立的 jet 算子范数界。
+
+**怎么证** (*AI 测试所用的总结原文*)：[Parameters.exists_isJetConjugate_generator] 给出具有张成性的平移射流共轭关系和秩一真空上界，而射流的单射性 [Space.eq_zero_of_jetSeries_eq_zero] 给出非零共轭尺度下的 σ-半线性映射。利用局部常值性 [Space.isLocallyConstant_rho_finVec]，比较各个起稳定作用的平移下的标准直线射流，迫使加性特征扭曲和 Heisenberg 协变性成立，因此对于与其共轭不交的 R，[Space.semilinear_intertwines_weil] 给出 b 的可逆性、Weil 乘子之比以及真空公式和替换公式。平移射流的常数项恢复共轭后的值，从而证明 c ≠ 0，并通过张量积、[Parameters.norm_dataInner_le] 和酉性控制变换后的积分真空标量，而 [multiplierRatio_sq] 和 [AutChar.HasWeight.norm_map_eq_one] 给出模为一的比值，且 theta 展开 [Space.hasSum_dataInner] 将逐点平方估计归结为对移位后支撑上的 Gaussian 真空系数 [Space.dataInner_rho_of_vacElem] 应用堆积估计 [tsum_le_of_separated]，其中利用 [Parameters.N₁_mul_α_mem] 和 [Space.one_le_firstMinimum]，通过按 N₁ 缩放使该支撑中不同点之间的距离至少为一。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**高斯格点和与体积装填估计**
+>
+> 证明的关键是，无论求值点和有限 Weil 算子如何变化，都要对变换后的真空给出统一的逐点上界。算子会改变参与求和的格点，若原点附近聚集了太多格点，每个点的权重又都接近一，总和就可能很大。利用酉性消去估计中的平移，剩下的是一个高斯格点和。清除分母后可得到统一的格点间距下界，再用体积装填控制每个半径内的格点数。
+
+#### 依赖 (5)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**子定理 (1)**
+
+- [定理 2.2.1.1 · 平移 theta 生成元的共轭](2.2.1.1_conjugates-translated-theta-generators/) — *如何构造σ共轭后 jet 仍为 theta jet 的生成元？* — 提供生成元 F（θ(F)=1，其平移张成 𝒲_f）、共轭数据 F′、adele b_σ（依赖于 σ 但不依赖于 V），以及满足 jet 关系、且 |t|²=1/Ω 的周期 t；这些定义了 L 并给出 jet 共轭性断言。其在标准直线上的整性条款提供了真空尺度 κ₀，以及第 7 步中所用的整真空值的共轭的上界 exp(CN₁²)。
+
+**引理 (4)**
+
+本节用到 4 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 2.2.1.A2](../../../../../long_paper.md#a-Parameters-N₁_mul_α_mem) · [引理 2.2.1.A3](../../../../../long_paper.md#a-Parameters-norm_dataInner_le) · [引理 2.2.1.A10](../../../../../long_paper.md#a-Space-eq_zero_of_jetSeries_eq_zero) · [引理 4.2.3.A7](../../../../../long_paper.md#a-Parameters-card_infinitePlace_E)
+
+[打开附录 A](../../../../../long_paper.md#app-3-2-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,10 +87,10 @@ All of this rests on a single subsection, Theorem 3.2.1.1 (§3.2.1.1). It uses t
 
 - `Parameters.exists_semilinear_isJetConjugate` — [units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift/2.2.1_galois-conjugates-theta-jets/Proof.lean:283](Proof.lean#L283)
 
-**Parent:** [Theorem 2.2: Size of the composite lift](../)
+**Parent:** [Theorem 2.2 · Size of the composite lift](../)
 
 **Theorems below it:**
 
-- [Theorem 2.2.1.1: Conjugates of translated theta generators](2.2.1.1_conjugates-translated-theta-generators/)
+- [Theorem 2.2.1.1 · Conjugates of translated theta generators](2.2.1.1_conjugates-translated-theta-generators/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift/2.2.1_galois-conjugates-theta-jets`.

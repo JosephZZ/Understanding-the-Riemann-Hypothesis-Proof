@@ -1,40 +1,91 @@
-# 4.1.3.2.3.2.2.1 Long gap: over an unramified chart, suppose ℓ^κ kills the cokernel l letters …
+# Theorem 4.1.3.2.3.2.2.1 · Long gap: over an unramified chart, suppose ℓ^κ kills the cokernel l letters …
 
-*Theorem 4.1.3.2.3.2.2.1* · `U0.5.1.3.2.2.2.2.2.1`
+*How to build a point of depth A across a long gap?*
 
-**Question.** How to build a point of depth A across a long gap?
+`U0.5.1.3.2.2.2.2.2.1` · Journal tier: **technical**
 
-**Statement.** Long gap: over an unramified chart, suppose ℓ^κ kills the cokernel l letters back, E^s kills it at i, and the jumps in between are at most g. Then every class has at i a point over ℓ^{κ+4δ}c of depth A at E, for any A > s + g(1+ℓ+…+ℓ^{l−1}) with A ≤ ℓ^l δ.
+**Statement:** Over an unramified chart, suppose E^s kills the cokernel at the letter i, ℓ^κ kills it l ≥ 1 letters earlier at σ^{−l}(i), and the jumps at the l letters in between are at most g. Put N = s + g(1+ℓ+⋯+ℓ^{l−1}) and assume N < A ≤ ℓ^lδ and 3 ≤ ℓ^l. Then every class c has at i a point over ℓ^{κ+4δ}c with exponent min(A, −u−N) at E and depth A at E.
 
-**Summary (core idea).** Multiplying the point over c supplied by the E^s-killer by the monic polynomial f(E) = E^s·∏_{t<l}(φ^tE)^g of degree N clears the negative exponents at the l letters in between, so the product lies in the l-th Frobenius transport of the Breuil–Kisin module, and the frame theorem writes ℓ^{4δ} times it as an 𝔖-combination of points invariant modulo E^A. Reading off the E^N-digit of the coefficients (which, f being monic of degree N, recovers ℓ^{4δ} times the original point up to depth A) gives a combination invariant modulo E^A whose image misses ℓ^{4δ}c only by E^A times an element of standard exponents, and the ℓ^κ-killer l letters back, transported by φ^l, lifts this error to the extension.
+**Why it is needed:** This step gives the argument a way to get started when there is a long gap. In the parent’s exceptional case, it supplies the leading side’s starting point at the far letter, which Frobenius carries to the cut with depth 2b already in place at level t. The parent needs this starting point to raise the leading side to its target depth at the cut.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Multiply the localised point over c_i supplied by [Proposition 4.1.3.2.3.2.3.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) by the monic degree-N product E^s∏_{t<l}(φ^tE)^g, using the jump bound and [Proposition 4.1.3.2.3.2.2.1.A6](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_stdExponent_iff) to land in φ^l(M). Apply [Theorem 4.1.3.2.3.2.2.1.A3](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-frame_theorem) and [Lemma 4.1.3.2.3.2.2.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-letterProj_mem_constantsModE) to expand its ℓ^{4δ}-multiple in points invariant modulo depth A at i, then use [Proposition 4.1.3.2.3.2.2.1.A13](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-coeff_mem_constantsModE) at digit N in both lattices to obtain b with the required profile and depth and, by monicity and N<A, π(b)=ℓ^{4δ}c_i+E^A z₁ with z₁ localised of standard profile. Transport the earlier ℓ^κ-killer by [Lemma 4.1.3.2.3.2.2.1.A10](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_mem_liftIdeal_iff) and use [Proposition 4.1.3.2.3.2.2.1.A12](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_lift_of_mem_liftIdeal) to lift ℓ^κ z₁ to a localised v of standard profile, yielding the desired point ℓ^κ b−E^A v.
 
-Theorem 5.1.3.2.3.2.2 (§5.1.3.2.3.2.2) bounds cup products by building, at every cut, a deep point of each paired side over ℓ^{25κ} times a class. Usually such a point starts from a cokernel killer. In the parent's second case, however, the stretch before the cut is a single large far letter of the wrong sign followed by a long gap of small jumps. There the parent applies this section's long-gap result at the far letter with gap J+1 and A = 2b. It then transports the resulting point to the cut by Frobenius, which gives the starting point of the leading side's deep point, already of depth 2b at level t.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is a deep point manufactured across a gap of l letters. Suppose that over an unramified chart E^s kills the cokernel at the letter i, that ℓ^κ kills it l ≥ 1 letters earlier at σ^{−l}(i), and that the jumps in between are at most g. Set N = s + g(1+ℓ+⋯+ℓ^{l−1}). If N < A ≤ ℓ^lδ and 3 ≤ ℓ^l, then every class c has at i a point over ℓ^{κ+4δ}c with depth A at E and exponent min(A, −u−N) there. The integer N records exactly what the length of the gap costs, since each step back from i contributes a factor φ^t(E)^g of degree gℓ^t.
+> **The crux** · technique: **E-adic digit extraction**
+>
+> The proof hinges on recovering a lift from the frame expansion while keeping the exponent bound and Galois invariance to depth A. Division by E can lower the bound, and correcting a shallower projection error could spoil the depth. **E-adic digit extraction** uses constant digits to preserve invariance and raises surviving positive bounds to A by induction. By monicity, the N-th digit projects to ℓ^{4δ}c_i up to an error of depth A, so multiplying by ℓ^κ and subtracting the lifted error gives the required lift.
 
-On its own, the killer E^s gives only a point over c with poor exponent −s−u at E and no useful depth. The task is to raise the depth to a prescribed large A while losing only the fixed factor ℓ^{4δ} in the class.
+### Depends on (16)
 
-The point is multiplied by the monic polynomial f(E) = E^s∏_{t<l}φ^t(E)^g of degree N. Each factor φ^t(E)^g raises the exponent at level t by g, so the product lands in φ^l(M). There Kisin's frame theorem writes ℓ^{4δ}f(E)y as a combination of points that are invariant modulo Fil^A, and this frame theorem is the sole source of the ℓ^{4δ} loss. Next one extracts the N-th E-adic digit, using the expansion r = w(r) + E·t(r). Because f is monic of degree N, this digit still maps to ℓ^{4δ}c_i, up to an error of depth A. Wherever the digit's exponent is positive, an improvement lemma for deep invariant elements raises it to A. The error, once divided by E^A, is lifted by the ℓ^κ-killer, transported l letters forward by Frobenius. The subtle step is the digit extraction. It is an induction on the digit, run simultaneously over all coefficient families, polynomials and profiles h ≤ A. The final exponent bound needs a separate case check according to whether min(A, g−u) is at most N.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Propositions (4)**
+
+- [Proposition 4.1.3.2.3.2.3.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) (**given to the AI**) `Localized Cokernel Lift` — If ℓ^κ E^s annihilates the cokernel at letter i, every class c has a point there over ℓ^κ c with both own exponents and depth equal to ρ_{−s}.
+- [Proposition 4.1.3.2.3.2.2.1.A6](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_stdExponent_iff) (**given to the AI**) `Standard Profile Characterization` — For a jump lattice L, x ∈ Mᵢ(s_l) exactly when x ∈ φˡ(M(L)) and x belongs to the letter-i part.
+- [Proposition 4.1.3.2.3.2.2.1.A12](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_lift_of_mem_liftIdeal) (**given to the AI**) `Localized Error Lift` — If f ∈ I_{r,l,i}, some t ∈ 𝔖 makes every y ∈ P^l_i(C) lift to an x ∈ P^l_i(Ỹ) with π(x) = (f − r t)·y.
+- [Proposition 4.1.3.2.3.2.2.1.A13](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-coeff_mem_constantsModE) (**given to the AI**) `coeff_mem_constantsModE` — Digit extraction. If Σ_a r_a v_a − f(E)c ∈ M_i(s_l[h]), then each d_n = Σ_a w(t^n(r_a))v_a − f_n c lies in C^{l,A}_i(L) ∩ M_i(s_l[h_n]).
+
+**Lemmas (12)**
+
+12 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Proposition 4.1.3.2.3.2.2.1.A6](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_stdExponent_iff) (**given to the AI**) · [Lemma 4.1.3.2.3.2.2.1.A7](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-letterProj_mem_of_valueFieldPoints) · [Lemma 4.1.3.2.3.2.2.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-letterProj_mem_constantsModE) · [Lemma 4.1.3.2.3.2.2.1.A9](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-constantAt_mem_locLetterPart) · [Lemma 4.1.3.2.3.2.2.1.A10](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_mem_liftIdeal_iff) · [Lemma 4.1.3.2.3.2.2.1.A11](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-coordRetract) · [Proposition 4.1.3.2.3.2.2.1.A12](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_lift_of_mem_liftIdeal) (**given to the AI**) · [Lemma 4.1.3.2.3.2.3.1.1.A3](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-frobEUnit_zpow_mem_withExponents) · [Lemma 4.1.3.2.3.2.3.1.1.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-frobEUnit_zpow_smul_mem_kisinLoc) · [Lemma 4.1.3.2.3.2.3.1.1.A6](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-smul_sub_mem_withExponents) · [Lemma 4.1.3.2.3.2.3.1.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_le) · [Proposition 4.1.3.2.3.2.3.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) (**given to the AI**)
+
+[Open Appendix A](../../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-2-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.1.3.2.2.2.2.2.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.1.3.2.3.2.2.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../../../../long_paper.md#u-U0-5-1-3-2-2-2-2-2-1))
+- Lean: `Lift.KummerChart.PairingSide.pointsOver_nonempty_of_long_gap` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 如何跨长间隔构造深度为 A 的点？
+#### 定理 4.1.3.2.3.2.2.1 · 长间隙：在非分歧坐标卡上，设 ℓ^κ 零化 l 个字母…的余核…
 
-定理 5.1.3.2.3.2.2（§5.1.3.2.3.2.2）通过在每个切点处为每个配对侧构造一个位于某个类的 ℓ^{25κ} 倍之上的深点，来控制杯积。通常这样的点从一个余核零化子出发。然而在父结果的第二种情形中，切点之前的那一段由单个符号错误的大远字母，以及其后一长段小跳跃的间隙构成。此时父结果在该远字母处应用本节的长间隙结果，取间隙为 J+1、A = 2b。随后借助 Frobenius 将所得的点传送到切点，由此得到主导侧深点的起点，它在层级 t 处已具有深度 2b。
+*如何跨长间隔构造深度为 A 的点？*
 
-新对象是跨越 l 个字母的间隙构造出来的深点。设在某个非分歧图卡上，E^s 在字母 i 处零化余核，ℓ^κ 在早 l ≥ 1 个字母的 σ^{−l}(i) 处零化余核，且两者之间的跳跃至多为 g。令 N = s + g(1+ℓ+⋯+ℓ^{l−1})。若 N < A ≤ ℓ^lδ 且 3 ≤ ℓ^l，则每个类 c 在 i 处都有一个位于 ℓ^{κ+4δ}c 之上的点，它在 E 处深度为 A，且在该处的指数为 min(A, −u−N)。整数 N 恰好记录了间隙长度的代价，因为从 i 每往回退一步都贡献一个次数为 gℓ^t 的因子 φ^t(E)^g。
+期刊分档：**技术性**
 
-单靠零化子 E^s，只能得到一个位于 c 之上的点，它在 E 处的指数 −s−u 很差，也没有有用的深度。任务是把深度提升到预先给定的大数 A，而在类上只损失固定因子 ℓ^{4δ}。
+**陈述：**在某个非分歧图卡上，设 E^s 在字母 i 处零化余核，ℓ^κ 在早 l ≥ 1 个字母的 σ^{−l}(i) 处零化余核，且其间 l 个字母处的跳跃至多为 g。令 N = s + g(1+ℓ+⋯+ℓ^{l−1})，并假设 N < A ≤ ℓ^lδ 且 3 ≤ ℓ^l。则每个类 c 在 i 处都有一个位于 ℓ^{κ+4δ}c 之上的点，它在 E 处的指数为 min(A, −u−N)，在 E 处的深度为 A。
 
-将该点乘以次数为 N 的首一多项式 f(E) = E^s∏_{t<l}φ^t(E)^g。每个因子 φ^t(E)^g 将层级 t 处的指数提高 g，因此乘积落入 φ^l(M)。在那里，Kisin 标架定理把 ℓ^{4δ}f(E)y 写成若干模 Fil^A 不变的点的组合，而这一标架定理是 ℓ^{4δ} 损失的唯一来源。接着利用展开式 r = w(r) + E·t(r) 提取第 N 个 E-进数位。由于 f 是 N 次首一多项式，该数位仍映到 ℓ^{4δ}c_i，误差的深度为 A。在该数位的指数为正之处，关于深不变元的改进引理将其提升到 A。误差除以 E^A 之后，由经 Frobenius 向前传送 l 个字母的 ℓ^κ-零化子提升。微妙的一步是数位提取。它是对数位的归纳，同时对所有系数族、多项式以及轮廓 h ≤ A 进行。最终的指数界需要根据 min(A, g−u) 是否至多为 N 另作分情形检验。
+**为什么需要：**这一步给出了遇到长间隔时继续论证的起点。在上层证明的例外情形中，它先在远端字母处给出主导侧的起始点，再由 Frobenius 将该点传到切点，此时第 t 层已具有深度 2b。上层证明依靠这个起始点，才能把切点处主导侧的点加深到目标深度。
+
+**怎么证** (*AI 测试所用的总结原文*)：将 [Lift.KummerChart.PairingSide.pointsOver_nonempty_of_killsCokernel] 给出的位于 c_i 上方的局部化点乘以次数为 N 的首一乘积 E^s∏_{t<l}(φ^tE)^g，利用跳跃界和 [Lift.KummerChart.JumpLattice.mem_withExponents_stdExponent_iff] 使所得结果落在 φ^l(M) 中。应用 [Lift.KummerChart.JumpLattice.frame_theorem] 和 [Lift.KummerChart.JumpLattice.letterProj_mem_constantsModE]，将其 ℓ^{4δ} 倍展开为在 i 处模深度 A 不变的点的组合，再对两个格的第 N 数位应用 [Lift.KummerChart.JumpLattice.coeff_mem_constantsModE]，得到具有所需轮廓和深度的 b。由首一性和 N<A 得到 π(b)=ℓ^{4δ}c_i+E^A z₁，其中 z₁ 是具有标准轮廓的局部化元素。通过 [Lift.KummerChart.PairingSide.phi_pow_mem_liftIdeal_iff] 转移先前的零化因子 ℓ^κ，并用 [Lift.KummerChart.PairingSide.exists_lift_of_mem_liftIdeal] 将 ℓ^κ z₁ 提升为具有标准轮廓的局部化元素 v，从而得到所需的点 ℓ^κ b−E^A v。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**提取 E 进展开的系数**
+>
+> 证明的关口在于从标架展开中得到一个提升，同时保住指数下界和模深度 A 的伽罗瓦不变性。除以 E 可能降低指数下界，而投影误差若达不到深度 A，校正时就可能破坏这一深度。**E 进数位提取**用常数数位保持不变性，并通过归纳把仍为正的指数下界提高到 A。由于多项式首一，第 N 位的投影与 ℓ^{4δ}c_i 只相差一个深度至少为 A 的误差，因此乘以 ℓ^κ 后减去相应的误差提升，就得到所需的提升。
+
+#### 依赖 (16)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**命题 (4)**
+
+- [命题 4.1.3.2.3.2.3.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) (**AI 测试中提供**) `Localized Cokernel Lift` — 若 ℓ^κ E^s 零化字母 i 处的余核，则每个类 c 在该处都有一个位于 ℓ^κ c 上的点，其自身指数与深度均为 ρ_{−s}。
+- [命题 4.1.3.2.3.2.2.1.A6](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_stdExponent_iff) (**AI 测试中提供**) `Standard Profile Characterization` — 对跳跃格 L，x ∈ Mᵢ(s_l) 当且仅当 x ∈ φˡ(M(L)) 且 x 属于字母 i 对应的部分。
+- [命题 4.1.3.2.3.2.2.1.A12](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_lift_of_mem_liftIdeal) (**AI 测试中提供**) `Localized Error Lift` — 若 f ∈ I_{r,l,i}，则存在 t ∈ 𝔖，使每个 y ∈ P^l_i(C) 都能提升到满足 π(x) = (f − r t)·y 的 x ∈ P^l_i(Ỹ)。
+- [命题 4.1.3.2.3.2.2.1.A13](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-coeff_mem_constantsModE) (**AI 测试中提供**) `coeff_mem_constantsModE` — 数位提取。若 Σ_a r_a v_a − f(E)c ∈ M_i(s_l[h])，则每个 d_n = Σ_a w(t^n(r_a))v_a − f_n c 属于 C^{l,A}_i(L) ∩ M_i(s_l[h_n])。
+
+**引理 (12)**
+
+本节用到 12 个常规结果，在详细证明的附录 A 中证明。
+
+[命题 4.1.3.2.3.2.2.1.A6](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_stdExponent_iff) (**AI 测试中提供**) · [引理 4.1.3.2.3.2.2.1.A7](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-letterProj_mem_of_valueFieldPoints) · [引理 4.1.3.2.3.2.2.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-letterProj_mem_constantsModE) · [引理 4.1.3.2.3.2.2.1.A9](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-constantAt_mem_locLetterPart) · [引理 4.1.3.2.3.2.2.1.A10](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_mem_liftIdeal_iff) · [引理 4.1.3.2.3.2.2.1.A11](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-coordRetract) · [命题 4.1.3.2.3.2.2.1.A12](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_lift_of_mem_liftIdeal) (**AI 测试中提供**) · [引理 4.1.3.2.3.2.3.1.1.A3](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-frobEUnit_zpow_mem_withExponents) · [引理 4.1.3.2.3.2.3.1.1.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-frobEUnit_zpow_smul_mem_kisinLoc) · [引理 4.1.3.2.3.2.3.1.1.A6](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-smul_sub_mem_withExponents) · [引理 4.1.3.2.3.2.3.1.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_le) · [命题 4.1.3.2.3.2.3.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) (**AI 测试中提供**)
+
+[打开附录 A](../../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-2-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,6 +93,6 @@ The point is multiplied by the monic polynomial f(E) = E^s∏_{t<l}φ^t(E)^g of 
 
 - `Lift.KummerChart.PairingSide.pointsOver_nonempty_of_long_gap` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.2_exponent-bounds-cuts/4.1.3.2.3.2.2.1_long-gap/Proof.lean:145](Proof.lean#L145)
 
-**Parent:** [Theorem 4.1.3.2.3.2.2: Exponent bounds by cuts](../)
+**Parent:** [Theorem 4.1.3.2.3.2.2 · Exponent bounds by cuts](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.2_exponent-bounds-cuts/4.1.3.2.3.2.2.1_long-gap`.

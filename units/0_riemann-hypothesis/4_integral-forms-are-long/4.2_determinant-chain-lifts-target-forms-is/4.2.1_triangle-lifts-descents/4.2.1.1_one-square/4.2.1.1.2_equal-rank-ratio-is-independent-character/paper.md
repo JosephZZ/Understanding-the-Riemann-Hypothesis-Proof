@@ -1,12 +1,12 @@
-<!-- Theorem 4.2.1.1.2 (§4.2.1.1.2): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../long_paper.md -->
+<!-- Theorem 4.2.1.1.2 (§4.2.1.1.2): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-2-1-1-1-2"></a>
 
 ###### 4.2.1.1.2. The equal-rank ratio is independent of the character
 
-**Theorem 4.2.1.1.2.** Work in the standing setting: E is the CM field with its fixed Weil data, and υ is the fixed splitting character. Let W be a hermitian space over E with sign vector s. Let k ≥ 0 and q = n₋(s), and suppose rk W = 2k + 2q. Let μ be a weight with μ(v) ≥ k at every infinite place v. For a hermitian space Y of even rank, a split tame character 𝔠 = (ν, 𝒮, χ) of weight μ, and a rapidly decreasing real datum z for the pair (Y, Y), put λ_Y(𝔠, z) = I^L_{Y,Y}(z, χ⁻¹∘det)(1) and R_Y(𝔠, z) = |λ_Y(𝔠, z)|² / Π_𝔠(rk Y/2). Here I^L_{Y,Y}(z, Φ) is the theta integral over [U(Y)] of the datum z ⊗ Φ ⊗ vac, with both characters ν⁻¹υ^{⌊rk Y/2⌋}. The function χ⁻¹∘det is y ↦ χ⁻¹(det y) on integral matrices of unit determinant at the places of 𝒮, and 0 elsewhere. Finally Π_𝔠(e) is the signed product of partial Hecke L-values. Then there exist a rapidly decreasing real datum v for (ℍ⊕W, ℍ⊕W) and a real number C ≠ 0 such that R_{ℍ⊕W}(𝔠, v) = C for every split tame character 𝔠 of weight μ.
+**Theorem 4.2.1.1.2.** Work in the standing setting: E is the CM field with its fixed CM type and fixed Weil data, and υ is the fixed splitting character. The Weil data require E to contain a primitive 5040th root of unity. Let W be a hermitian space over E with sign vector s. Let k ≥ 0 and q = n₋(s), and suppose rk W = 2k + 2q. Let μ be a weight with μ(v) ≥ k at every infinite place v. For a hermitian space Y of even rank, a split tame character 𝔠 = (ν, 𝒮, χ) of weight μ, and a rapidly decreasing real datum z for the pair (Y, Y), put λ_Y(𝔠, z) = I^L_{Y,Y}(z, χ⁻¹∘det)(1) and R_Y(𝔠, z) = |λ_Y(𝔠, z)|² / Π_𝔠(rk Y/2). Here I^L_{Y,Y}(z, Φ) is the theta integral over [U(Y)] of the datum z ⊗ Φ ⊗ vac, with both characters ν⁻¹υ^{⌊rk Y/2⌋}. The function χ⁻¹∘det is y ↦ χ⁻¹(det y) on integral matrices of unit determinant at the places of 𝒮, and 0 elsewhere. Finally Π_𝔠(e) is the signed product of partial Hecke L-values. Then there exist a rapidly decreasing real datum v for (ℍ⊕W, ℍ⊕W) and a real number C ≠ 0 such that R_{ℍ⊕W}(𝔠, v) = C for every split tame character 𝔠 of weight μ.
 
-**What is proved.** Let W be a hermitian space of rank 2k + 2q with q negative signs, and let μ be a weight with μ ≥ k at every infinite place. We show that, for a suitable rapidly decreasing real datum v, the equal-rank ratio R_{ℍ⊕W}(𝔠, v) is one and the same non-zero number for all split tame characters 𝔠 of weight μ.
+**What is proved.** Let E be a CM field with a fixed CM type and fixed Weil data. The Weil data require E to contain a primitive 5040th root of unity. Let W be a hermitian space over E of rank 2k + 2q with q negative signs, and let μ be a weight with μ ≥ k at every infinite place. We show that, for a suitable rapidly decreasing real datum v, the equal-rank ratio R_{ℍ⊕W}(𝔠, v) is one and the same non-zero number for all split tame characters 𝔠 of weight μ.
 
 **Idea.** First replace W by an auxiliary space X with the same signs. The space X splits adaptedly as ℍ^q ⊕ J, where J is the definite standard space of rank 2k. Put Y = ℍ ⊕ X. There are two cases.
 
@@ -36,7 +36,7 @@ I^{S,T}_{a,b}(f)(g) = ∫_{[U(T)]} θ^{S,T}_{a,b}(f)(g, h) dh.
 - The large-side theta integral is I^L_{S,T}(v, Φ) = I^{S,T}_{γ_S,γ_S}(v ⊗ Φ ⊗ vac).
 - The small-side integral I^S_{S,T}(v, Ψ) is the theta integral over [U(T)] with characters νυ^{⌊rk S/2⌋} and υ^{rk T}. Its finite datum is y ↦ Ψ(yᵀ), read at the places conjugate to 𝒮.
 
-**Equal-rank value and ratio.** For Y of even rank put λ_Y(𝔠, z) = I^L_{Y,Y}(z, χ⁻¹∘det)(1) and R_Y(𝔠, z) = |λ_Y(𝔠, z)|²/Π_𝔠(rk Y/2).
+**Equal-rank value and ratio.** Throughout, the finite datum χ⁻¹∘det is y ↦ χ⁻¹(det y) on integral matrices whose determinants are units in the local integer rings at all places of 𝒮, and 0 elsewhere. For Y of even rank put λ_Y(𝔠, z) = I^L_{Y,Y}(z, χ⁻¹∘det)(1) and R_Y(𝔠, z) = |λ_Y(𝔠, z)|²/Π_𝔠(rk Y/2).
 
 **The L-value product Π.** Π_𝔠(e) is Λ(𝒮, ν, e) for e ≥ 0 and Λ(𝒮, ν, −e)⁻¹ for e < 0, where Λ(𝒮, ν, e) is the product of the partial L-values at 1, …, e. Three facts are used:
 
@@ -296,7 +296,7 @@ for every 𝔠. The left-hand side does not depend on 𝔠, and R_Y ≥ 0. Hence
 
 The spaces W and X have the same coordinates and the same signs s. Hence ℍ ⊕ W and Y = ℍ ⊕ X also have the same coordinates and signs, and v₁ is a real datum for both. By Landherr's theorem ([Theorem 4.2.1.1.1.1.1.1.A17](../../../../../../../long_paper.md#a-Space-exists_eq_move)), there are a rational matrix P₀ and an element κ of the adelic unitary group of the standard form with x_{ℍ⊕W} = P₀⁻¹ x_Y κ.
 
-Apply [Lemma 4.2.1.1.1.2.A12](../../../../../../../long_paper.md#a-thetaLarge_move) with (W, W₁, V, V₁) = (ℍ⊕W, Y, ℍ⊕W, Y). It gives u with |u| = 1 and
+Apply [Proposition 4.2.1.1.1.2.A12](../../../../../../../long_paper.md#a-thetaLarge_move) with (W, W₁, V, V₁) = (ℍ⊕W, Y, ℍ⊕W, Y). It gives u with |u| = 1 and
 
 I^L_{ℍ⊕W,ℍ⊕W}(v₁, χ⁻¹∘det)(1) = u·I^L_{Y,Y}(v₁, χ⁻¹∘det)(κ).
 

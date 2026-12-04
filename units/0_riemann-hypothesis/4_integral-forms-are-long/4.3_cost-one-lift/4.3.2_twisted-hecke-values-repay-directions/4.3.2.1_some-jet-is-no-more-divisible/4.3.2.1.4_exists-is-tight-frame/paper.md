@@ -1,4 +1,4 @@
-<!-- Theorem 4.3.2.1.4 (§4.3.2.1.4): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../long_paper.md -->
+<!-- Theorem 4.3.2.1.4 (§4.3.2.1.4): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-3-2-2-4"></a>
 
@@ -159,7 +159,7 @@ With these A, B, the multiplicities of [Corollary 4.3.2.1.4e](#l-5-3-2-1-4e) are
 
 *Case 1: |ι(s₁)|_p = 1.* Take v = ζ⁰ = 1. Then |ι(s₁·conj τ(1))| = |ι(s₁)| = 1 for every τ.
 
-*Case 2: |ι(s₁)|_p ≠ 1.* By [Lemma 4.3.2.1.A19](../../../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one), p | N. Take l = p and
+*Case 2: |ι(s₁)|_p ≠ 1.* By [Proposition 4.3.2.1.A19](../../../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one), p | N. Take l = p and
 
   v = u_{p,0,1,0} = T_p(1 − a_p) = tμ_p(1 − ζ^{r_p})/N.
 

@@ -1,4 +1,4 @@
-<!-- Theorem 4.4.2 (§4.4.2): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../long_paper.md -->
+<!-- Theorem 4.4.2 (§4.4.2): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../long_paper.md -->
 
 <a id="u-U0-5-4-1-2"></a>
 
@@ -322,7 +322,7 @@ We check the hypotheses of [Theorem 4.4.2.1](4.4.2.1_crossing-square/paper.md).
 - **Edges of w₀.** Sources have height ≥ j + 1. Vertical targets have height ≥ j + 2. Row edges ρ(i, j+1), i < j, end in column ≤ j at height j + 1.
 - **Characters.** χ_{v^0(j,j)} = (ωϑ)^{j+1} and χ_{v^1(j,j)} = ω^{j+1}. Their product inverse is the character (χ_{v^0(j,j)}χ_{ρ^0(j,j)})^{−1} of [Lemma 4.4.2c](#l-5-4-2c), since χ_{ρ^0(j,j)} = ω^{j+1}. Moreover χ_{ρ^1(j,j+1)} = (ωϑ)^{j+1} = χ_{v^0(j,j)}, and χ_{ρ^0(j,j+1)} = ω^{j+1} = χ_{v^1(j,j)}.
 
-Lemma 4.4.2d.5 gives Φ₀, tidy of order n + 4j + 2 for {ρ^1(j, j+1), ρ^0(j, j+1)} ∪ w₀ = P_0(j+1, j+1) ∪ P_1(j+1, j+1) = Π_{j+1}. It also gives, for every family (F_{S,k}, ℓ_{S,k}) depending only on S restricted to w₀,
+Lemma 4.4.2d.5 gives Φ₀, tidy of order n + 4j + 2 for {ρ^1(j, j+1), ρ^0(j, j+1)} ∪ w₀ = P_0(j+1, j+1) ∪ P_1(j+1, j+1) = Π_{j+1}. It also gives, for every family (F_{S,k}, ℓ_{S,k}) that, for each fixed k, depends on S only through its restriction to w₀,
 
 (5.2)  Φ₂(S ↦ Σ_k ψ_ϑ(tr(k x₂)) ℓ_{S,k}(L_{ρ^0(j,j)}[x₁] D_{v^0(j,j)}[S] F_{S,k})) = (κ₀/c₃(ϑ))·Φ₀(S ↦ ℓ_{S,y₂}(D_{v^0(j+1,j)}[y₁] L_{ρ^0(j,j+1)}[S] F_{S,y₂})).
 

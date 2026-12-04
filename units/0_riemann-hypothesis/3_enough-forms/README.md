@@ -1,44 +1,103 @@
-# 3 Enough forms
+# Theorem 3 · Enough forms
 
-*Theorem 3* · `U0.4`
+*How do few translates span almost all target forms?*
 
-**Question.** How do few translates span almost all target forms?
+`U0.4` · Journal tier: **technical**
 
-**Statement.** Theorem B (enough forms): a few translates of the projected Poincaré series already span all but a share 4/b² of the target forms.
+**Statement:** For admissible data both the source space 𝒞 and the target space ℛ are non-zero. A set t ⊆ 𝖦 of translates with #t·dim 𝒞 ≤ 5·D_r·log(1 + b²) already makes the images 𝔓_s(𝒞^ram), s ∈ t, span at least (1 − 4/b²)·D_r dimensions of ℛ.
 
-**Summary (core idea).** A second moment of translates of the Poincaré series against the good forms shows that every subspace F of the target forms is escaped by some translate: the Petersson products unfold to amplitude sums whose identity term dominates once the dimension of the target forms is bounded by a mass formula, so only about a (1 + share of F)/2 part of the source forms is sent into F. Restricting to ramified source forms costs only a share of order 1/N, since each ramification condition removes few forms; a greedy choice of translates, driven by a logarithmic potential in the missing share, then fills all but a share 4/b² using about log(1 + b²) translates per unit of dimension.
+**Why it is needed:** This step gives the proof enough material for its two estimates to apply to the same collection. When the parent compares bounds on the squared covolume of the same family of theta lifts, the chosen translates give that family the near-full span required by the lower bound. Without control on the number of translates, the index term could be too large to obtain the needed bound on the arithmetic remainder.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): [Proposition 2.3.4.A12](../../../long_paper.md#a-Data-classAut_columnLevel_eq_bot) and [Proposition 3.A5](../../../long_paper.md#a-Data-exists_besselSystem) give a nonempty source basis indexed by classes and Bessel coordinates, and [Proposition 2.1.1.A4](../../../long_paper.md#a-Data-filling_fits) enables [Lemma 3.A3](../../../long_paper.md#a-Filling-Fits-petersson_poincare) to express translated Gram correlations as amplitude sums times the principal-level volume. Tensoring the per-prime sums of good-tuple idempotents gives the target projection, while the bad-share estimate [Lemma 3.A4](../../../long_paper.md#a-bad_share_le) from character degrees and polynomial and totient counts and the mass rank bound [Lemma 2.3.4.1.3.1.1a](../2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked/2.3.4.1_elementary-divisors-frobenius-twisted-hecke-operators/2.3.4.1.3_dimension-excess-free-forms-modulo-p/2.3.4.1.3.1_dimension-bound-via-cone-volume/2.3.4.1.3.1.1_root-lemma/paper.md#l-3-3-4-1-3-1-1a) let the second moment [Theorem 3.1 · Abstract filling theorem (second moment): if translates of a family of source …](3.1_abstract-filling-theorem/) bound preimages on all source forms. Precomposing with the scaled ramifying operator gives the desired images, and the central-scaling class fibres in [Lemma 3.A2](../../../long_paper.md#a-Data-ramifyingOp_finrank_comap_and_short) bound the extra preimage share by f/(N−1), yielding spreadness with parameter b⁻², which forces positive target rank under the zero-share convention and lets [Proposition 3.A1](../../../long_paper.md#a-exists_few_translates) reach the required span within budget via a greedy logarithmic potential.
 
-The Main Theorem reduces the Riemann Hypothesis to an arithmetic inequality m·rem ≤ (log b)²·𝓑. That inequality comes from weighing two estimates for the lengths of integral automorphic forms on definite unitary groups. Theorem 3 (§3) supplies short forms: images of integral ramified source forms under a multiple of the projected Poincaré maps 𝔓_s, whose chains of theta lifts are small. Theorem 5 (§5) says integral forms are long, but only for a family that spans all but a share 4/b² of the target forms. Theorem 4 (§4) closes this gap. It shows there are enough short forms: the images 𝔓_s(𝒞^ram), for s in a set t ⊆ 𝖦 of translates with #t·dim 𝒞 ≤ 5·D_r·log(1 + b²), span at least (1 − 4/b²)·D_r dimensions of the target space ℛ. Because the set of translates is small, the index stays at most 5·D_r·log(1 + b²)·𝓑. The missing share 4/b² costs only O(x⁹⁹) in the final inequality. Along the way the section shows that the source space 𝒞 and the target space ℛ are both non-zero, so in particular D_r > 0.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new concept is spreadness. Take a family of linear maps B_s : V → W and a parameter η. The family is spread with parameter η if, for every subspace F ⊆ W of share φ = dim F/dim W, some member of the family pulls F back to at most a ((1+φ)/2 + η) share of V. Informally, no subspace of the target can capture much more than half of the source under every map, so some map always escapes F. Spreadness measures how well the family s ↦ 𝔓_s avoids being trapped in any proper part of the target. It is paired with a logarithmic potential ψ(t) = 5D·log(1 + u(t)/η), where u(t) is the share of W not yet covered by the span of the chosen maps. The potential turns the qualitative escape property into a count of how many maps are needed.
+> **The crux** · technique: **Greedy selection with a logarithmic potential**
+>
+> The proof hinges on reaching the required span within the budget for translates. Each translate has the same cost, even as the guaranteed gain in dimension shrinks. Greedy selection with a logarithmic potential gives each new dimension more weight as the uncovered share shrinks, so every step lowers the potential by at least the cost of one translate until the span is large enough.
 
-A single map 𝔓_s is defined on the ramified forms 𝒞^ram ⊆ 𝒞, so its image has dimension at most dim 𝒞. Even in the best case one therefore needs at least D_r/dim 𝒞 translates to cover ℛ. The difficulty is to come close to this trivial lower bound with an explicit set of translates. The section achieves this, filling ℛ up to a share 4/b² while exceeding the lower bound only by a factor log(1 + b²). It must also pass from all source forms to the ramified forms 𝒞^ram = T(𝒞), and it must exclude the degenerate case D_r = 0.
+### Depends on (16)
 
-The argument has three steps. First, the projected translates ρ(e₀)ρ(s)P are spread with parameter (19/2)b⁻⁴. Second, precomposing with the ramifying operator T = ∏_{w∈S_N}(1 − z_w) enlarges preimages by at most a share f/(N−1) ≤ f·b⁻⁹, which is negligible because N − 1 ≥ b⁹. Hence the family s ↦ 𝔓_s∘T is spread with parameter b⁻². Applying this to F = ℛ itself rules out D_r = 0. Third, a greedy selection chooses the translates. As long as the missing share u exceeds 4η, each added translate lowers the potential 5D·log(1 + u/η) by at least dim 𝒞. This gives a span of share at least 1 − 4b⁻² from at most 5·D_r·log(1 + b²)/dim 𝒞 translates. The subtle point is that neither the potential nor the threshold is suggested by the statement. The function u ↦ (u/2 − η)/(u + η) is increasing and equals 1/5 at u = 4η, which is exactly what makes each greedy step pay for itself. The greedy set is also found indirectly, as an admissible set with maximal span, using the ascending chain condition. A second delicate point is checking the hypotheses of the filling theorem for the actual data. The bad-share bound Re(1 − g_i)(1) ≤ f·ε_i + b⁻⁹ ≤ b⁻⁸/2 comes from counting labels over finite fields and relies on the size inequalities (S1)–(S3). The section also uses Green's classification of the irreducible characters of GL_r over finite fields and Green's degree formula.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
-All the depth lies in the single subsection. Theorem 4.1 (§4.1) is an abstract filling theorem, proved by a second-moment argument on the amplitude sums. It assumes three things: unitary translates of the source vectors have Gram correlations equal to a positive multiple of the amplitude sums; the central projection R = ρ(g₀⊗g₁) has small bad share, Re(1 − g_i)(1) ≤ b⁻⁸/2; and the rank of R is at most the mass bound. Under these assumptions, the projected translates R∘ρ(s)∘Q are spread with parameter (19/2)b⁻⁴. Taking R = ρ(e₀) gives the spreadness of the projected translates on all source forms. The present section then adds the passage to ramified forms and the greedy count. We now turn to that filling theorem.
+Also given to the AI: [Lemma 2.3.4.1.3.1.1a](../2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked/2.3.4.1_elementary-divisors-frobenius-twisted-hecke-operators/2.3.4.1.3_dimension-excess-free-forms-modulo-p/2.3.4.1.3.1_dimension-bound-via-cone-volume/2.3.4.1.3.1.1_root-lemma/paper.md#l-3-3-4-1-3-1-1a) · [Theorem 2.1 · The seesaw identity](../2_short-forms/2.1_seesaw-identity/)
+
+**Sub-theorems (1)**
+
+- [Theorem 3.1 · Abstract filling theorem (second moment): if translates of a family of source …](3.1_abstract-filling-theorem/) — *Why can't all projected translates crowd into one subspace F?* — The filling theorem. If the translates of the Poincaré series have Gram matrix κ·(amplitude sums), the central idempotents have bad share Re(1 − g_i)(1) ≤ b⁻⁸/2, and rank R ≤ |𝖦|·deg·mass_r, then the …
+
+**Propositions (4)**
+
+- [Proposition 2.3.4.A12](../../../long_paper.md#a-Data-classAut_columnLevel_eq_bot) (**given to the AI**) `Trivial source-level stabilizers` — At the source level K₀, U(E) ∩ gK₀g⁻¹ = {1} for every g ∈ U(𝔸_f).
+- [Proposition 2.1.1.A4](../../../long_paper.md#a-Data-filling_fits) (**given to the AI**) `Global filling fit` — Admissible filling data fit Y₀ and its lattice, with prescribed Bessel types, standard indexing, an idempotent type kernel and the required base-point factorization.
+- [Proposition 3.A1](../../../long_paper.md#a-exists_few_translates) (**given to the AI**) `exists_few_translates` — For maps B_s: V → W spread with parameter η, some finite t ⊆ Θ has #t·dim V ≤ 5·dim W·log(1+1/η) and dim Σ_{s∈t} B_s(V) ≥ (1−4η)·dim W.
+- [Proposition 3.A5](../../../long_paper.md#a-Data-exists_besselSystem) (**given to the AI**) `exists_besselSystem` — For admissible data D and an infinite place v, there is a Bessel system on the real group G₁ with scale b and count f, of type (l_v, κ_v).
+
+**Lemmas (11)**
+
+11 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Proposition 2.1.1.A4](../../../long_paper.md#a-Data-filling_fits) (**given to the AI**) · [Lemma 2.1.1.A21](../../../long_paper.md#a-Data-hasGap_signsY_paramW) · [Proposition 2.3.4.A12](../../../long_paper.md#a-Data-classAut_columnLevel_eq_bot) (**given to the AI**) · [Lemma 3.A2](../../../long_paper.md#a-Data-ramifyingOp_finrank_comap_and_short) · [Lemma 3.A3](../../../long_paper.md#a-Filling-Fits-petersson_poincare) · [Lemma 3.A4](../../../long_paper.md#a-bad_share_le) · [Lemma 3.A10](../../../long_paper.md#a-Data-isConjApart_chosen) · [Lemma 4.1.2.A10](../../../long_paper.md#a-Data-IsChosen-not_star) · [Lemma 4.1.A6](../../../long_paper.md#a-Data-instIsStdERowIndexSpaceWM) · [Lemma 4.1.A24](../../../long_paper.md#a-exists_isHCParam_of_hasGap) · [Lemma 4.4.1.1.A3](../../../long_paper.md#a-Data-hasGap_gridParam)
+
+[Open Appendix A](../../../long_paper.md#app-4)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.4>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-3)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../long_paper.md#u-U0-4))
+- Lean: `Data.enough_forms` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 少量平移如何张成几乎全部目标形式？
+#### 定理 3 · 充足的形式
 
-主定理将 Riemann 猜想归结为一个算术不等式 m·rem ≤ (log b)²·𝓑。该不等式来自对定酉群上整自守形式长度的两个估计的相互权衡。定理 3（§3）提供短形式：它们是整的分歧源形式在投影 Poincaré 映射 𝔓_s 的某个倍数下的像，其 theta 提升链很小。定理 5（§5）断言整形式是长的，但这只对一个张成目标形式中除 4/b² 比例之外全部的族成立。定理 4（§4）弥合了这一缺口。它证明短形式足够多：对平移集 t ⊆ 𝖦 中的 s，其中 #t·dim 𝒞 ≤ 5·D_r·log(1 + b²)，像 𝔓_s(𝒞^ram) 张成目标空间 ℛ 中至少 (1 − 4/b²)·D_r 维。由于平移集很小，指数至多为 5·D_r·log(1 + b²)·𝓑。缺失的 4/b² 比例在最终不等式中只付出 O(x⁹⁹) 的代价。在此过程中，本节还证明了源空间 𝒞 与目标空间 ℛ 都非零，特别地 D_r > 0。
+*少量平移如何张成几乎全部目标形式？*
 
-新概念是铺展性。取一族线性映射 B_s : V → W 和一个参数 η。若对 W 中每个比例为 φ = dim F/dim W 的子空间 F ⊆ W，族中总有某个映射使 F 的原像在 V 中所占比例至多为 ((1+φ)/2 + η)，则称该族以参数 η 铺展。通俗地说，目标空间的任何子空间都不可能在每个映射下都截获源空间远多于一半的部分，因此总有某个映射能逃出 F。铺展性度量族 s ↦ 𝔓_s 在多大程度上避免被困于目标空间的任何真部分之中。与之配套的是对数势函数 ψ(t) = 5D·log(1 + u(t)/η)，其中 u(t) 是 W 中尚未被所选映射的像所张成的部分所覆盖的比例。该势函数将定性的逃逸性质转化为所需映射个数的计数。
+期刊分档：**技术性**
 
-单个映射 𝔓_s 定义在分歧形式 𝒞^ram ⊆ 𝒞 上，因此其像的维数至多为 dim 𝒞。于是即便在最好的情形下，也至少需要 D_r/dim 𝒞 个平移才能覆盖 ℛ。困难在于用一个显式的平移集接近这一平凡下界。本节做到了这一点：它将 ℛ 填满至只差 4/b² 的比例，而所用平移个数仅比下界多出一个因子 log(1 + b²)。本节还必须从全部源形式过渡到分歧形式 𝒞^ram = T(𝒞)，并且必须排除退化情形 D_r = 0。
+**陈述：**对容许数据，源空间 𝒞 与目标空间 ℛ 都非零。一个满足 #t·dim 𝒞 ≤ 5·D_r·log(1 + b²) 的平移集 t ⊆ 𝖦 就已足以使像 𝔓_s(𝒞^ram)（s ∈ t）张成 ℛ 中至少 (1 − 4/b²)·D_r 维。
 
-论证分三步。第一，投影平移 ρ(e₀)ρ(s)P 以参数 (19/2)b⁻⁴ 铺展。第二，预先复合分歧算子 T = ∏_{w∈S_N}(1 − z_w) 至多使原像增大 f/(N−1) ≤ f·b⁻⁹ 的比例，由于 N − 1 ≥ b⁹，这可以忽略。因此族 s ↦ 𝔓_s∘T 以参数 b⁻² 铺展。将此应用于 F = ℛ 本身即排除了 D_r = 0。第三，用贪心选择挑出平移。只要缺失比例 u 超过 4η，每添加一个平移就使势函数 5D·log(1 + u/η) 至少下降 dim 𝒞。由此用至多 5·D_r·log(1 + b²)/dim 𝒞 个平移得到比例至少为 1 − 4b⁻² 的张成。微妙之处在于，势函数和阈值都无法从命题的陈述中看出。函数 u ↦ (u/2 − η)/(u + η) 是递增的，并且在 u = 4η 处等于 1/5，这恰恰保证了每一步贪心选择都物有所值。贪心集也是间接得到的：利用升链条件，取为张成最大的容许集。第二个精细之处是对实际数据验证填充定理的假设。坏比例的界 Re(1 − g_i)(1) ≤ f·ε_i + b⁻⁹ ≤ b⁻⁸/2 来自有限域上标号的计数，并依赖于规模不等式 (S1)–(S3)。本节还用到了 Green 对有限域上 GL_r 不可约特征标的分类以及 Green 的次数公式。
+**为什么需要：**这一步为两项估计准备了足够多的共同对象。上一步比较同一族 theta 提升的余体积平方的上下界时，所选平移使这族提升张成目标空间的绝大部分，满足应用下界的要求。如果平移的数量得不到控制，指数项就可能过大，使比较无法给出所需的算术余项上界。
 
-全部深度都集中在唯一的小节中。定理 4.1（§4.1）是一个抽象的填充定理，通过对振幅和的二阶矩论证加以证明。它假设三件事：源向量的酉平移的 Gram 相关等于振幅和的某个正倍数；中心投影 R = ρ(g₀⊗g₁) 的坏比例很小，即 Re(1 − g_i)(1) ≤ b⁻⁸/2；R 的秩至多为质量界。在这些假设下，投影平移 R∘ρ(s)∘Q 以参数 (19/2)b⁻⁴ 铺展。取 R = ρ(e₀) 即得投影平移在全部源形式上的铺展性。本节随后补充了向分歧形式的过渡以及贪心计数。下面我们转向该填充定理。
+**怎么证** (*AI 测试所用的总结原文*)：[Data.classAut_columnLevel_eq_bot] 和 [Data.exists_besselSystem] 给出一个由类和 Bessel 坐标索引的非空源空间基，而 [Data.filling_fits] 使 [Filling.Fits.petersson_poincare] 能将平移后的 Gram 相关量表示为振幅之和乘以主层级体积。将各素数处的好元组幂等元之和作张量积，得到目标投影，而由特征标次数、多项式计数和欧拉函数计数得出的坏部分占比估计 [bad_share_le]，以及质量给出的秩界 [Data.finrank_rows_le_mass]，使得可以通过二阶矩 [Filling.Fits.exists_translate_finrank_comap_le] 对全体源形式上的原像给出上界。与缩放后的分歧算子作前复合给出所需的像，而 [Data.ramifyingOp_finrank_comap_and_short] 中中心缩放的类纤维将额外的原像占比限制在 f/(N−1) 以内，从而得到参数为 b⁻² 的分散性，这在零占比约定下迫使目标秩为正，并使 [exists_few_translates] 能利用贪心的对数势函数在预算内达到所需的张成空间。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**用对数势函数进行贪心选取**
+>
+> 证明的关键是在给定的平移次数上限内，把张成空间扩展到所需维数。每次平移的代价相同，但随着张成空间扩大，每一步能保证增加的维数越来越少。带对数势函数的贪心选取让未覆盖的比例越小，新增的每一维权重越大，因此在达到所需维数之前，每一步的势函数降幅都足以抵付一次平移的代价。
+
+#### 依赖 (16)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+AI 测试中还提供了：[引理 2.3.4.1.3.1.1a](../2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked/2.3.4.1_elementary-divisors-frobenius-twisted-hecke-operators/2.3.4.1.3_dimension-excess-free-forms-modulo-p/2.3.4.1.3.1_dimension-bound-via-cone-volume/2.3.4.1.3.1.1_root-lemma/paper.md#l-3-3-4-1-3-1-1a) · [定理 2.1 · 跷跷板恒等式](../2_short-forms/2.1_seesaw-identity/)
+
+**子定理 (1)**
+
+- [定理 3.1 · 抽象填充定理（二阶矩）：若源族的平移…](3.1_abstract-filling-theorem/) — *为何投影平移不能全挤进同一子空间 F？* — 填充定理。若 Poincaré 级数的平移的 Gram 矩阵为 κ·(振幅和)，中心幂等元的坏比例满足 Re(1 − g_i)(1) ≤ b⁻⁸/2，且 rank R ≤ |𝖦|·deg·mass_r，则族 R∘ρ(s)∘Q 以参数 (19/2)b⁻⁴ 铺展。取 R = ρ(e₀) 应用此定理，即得断言 2.1，即投影平移在全部源形式上的铺展性。
+
+**命题 (4)**
+
+- [命题 2.3.4.A12](../../../long_paper.md#a-Data-classAut_columnLevel_eq_bot) (**AI 测试中提供**) `Trivial source-level stabilizers` — 在源端层级 K₀，对每个 g ∈ U(𝔸_f)，都有 U(E) ∩ gK₀g⁻¹ = {1}。
+- [命题 2.1.1.A4](../../../long_paper.md#a-Data-filling_fits) (**AI 测试中提供**) `Global filling fit` — 容许填充数据与 Y₀ 及其格相容，具有指定的贝塞尔型、标准索引、幂等的型核以及所要求的基点分解。
+- [命题 3.A1](../../../long_paper.md#a-exists_few_translates) (**AI 测试中提供**) `exists_few_translates` — 对参数为 η 的分散线性映射族 B_s: V → W，存在有限 t ⊆ Θ，使 #t·dim V ≤ 5·dim W·log(1+1/η) 且 dim Σ_{s∈t} B_s(V) ≥ (1−4η)·dim W。
+- [命题 3.A5](../../../long_paper.md#a-Data-exists_besselSystem) (**AI 测试中提供**) `exists_besselSystem` — 对容许数据 D 及无穷位 v，实群 G₁ 上存在尺度为 b、计数为 f、类型为 (l_v, κ_v) 的 Bessel 系统。
+
+**引理 (11)**
+
+本节用到 11 个常规结果，在详细证明的附录 A 中证明。
+
+[命题 2.1.1.A4](../../../long_paper.md#a-Data-filling_fits) (**AI 测试中提供**) · [引理 2.1.1.A21](../../../long_paper.md#a-Data-hasGap_signsY_paramW) · [命题 2.3.4.A12](../../../long_paper.md#a-Data-classAut_columnLevel_eq_bot) (**AI 测试中提供**) · [引理 3.A2](../../../long_paper.md#a-Data-ramifyingOp_finrank_comap_and_short) · [引理 3.A3](../../../long_paper.md#a-Filling-Fits-petersson_poincare) · [引理 3.A4](../../../long_paper.md#a-bad_share_le) · [引理 3.A10](../../../long_paper.md#a-Data-isConjApart_chosen) · [引理 4.1.2.A10](../../../long_paper.md#a-Data-IsChosen-not_star) · [引理 4.1.A6](../../../long_paper.md#a-Data-instIsStdERowIndexSpaceWM) · [引理 4.1.A24](../../../long_paper.md#a-exists_isHCParam_of_hasGap) · [引理 4.4.1.1.A3](../../../long_paper.md#a-Data-hasGap_gridParam)
+
+[打开附录 A](../../../long_paper.md#app-4)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 - [support/](support) — original Lean declarations (definitions, library lemmas, bookkeeping) used only by this theorem and the theorems below it, placed here as their most specific common section; verbatim.
@@ -47,11 +106,11 @@ All the depth lies in the single subsection. Theorem 4.1 (§4.1) is an abstract 
 
 - `Data.enough_forms` — [units/0_riemann-hypothesis/3_enough-forms/Proof.lean:788](Proof.lean#L788)
 
-**Parent:** [Main Theorem: The Riemann Hypothesis](../)
+**Parent:** [Main Theorem · The Riemann Hypothesis](../)
 
 **Theorems below it:**
 
-- [Theorem 3.1: Abstract filling theorem (second moment): if translates of a family of source …](3.1_abstract-filling-theorem/)
+- [Theorem 3.1 · Abstract filling theorem (second moment): if translates of a family of source …](3.1_abstract-filling-theorem/)
 
 **Known results cited in this section** (not proved here; their Lean statement is in the folder):
 

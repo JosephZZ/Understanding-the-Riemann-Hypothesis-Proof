@@ -1,16 +1,16 @@
-<!-- Theorem 4.1.3.3.1 (§4.1.3.3.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../long_paper.md -->
+<!-- Theorem 4.1.3.3.1 (§4.1.3.3.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-1-3-3-1"></a>
 
 ###### 4.1.3.3.1. The one-prime tie at a Taylor–Wiles place
 
-**Theorem 4.1.3.3.1.** Let E be a CM field, V the standard positive definite hermitian space of dimension n ≥ 1 over E, and κ a weight. Fix base-level data, with its integral structure over the ring of integers O of ℚ̄_ℓ (scalars read through a fixed isomorphism ι: ℂ ≅ ℚ̄_ℓ) and its integer c, a common multiple of the stabiliser orders for which Higman's criterion ([Theorem 4.1.3.3.A2](../../../../../../../long_paper.md#a-BaseLevel-exists_higman_operator)) holds. Let Q = (w_i)_{i∈J} be Taylor–Wiles places of modulus ℓ^ν, all off the base level. They are split, q_{w_i} ≡ 1 mod ℓ^ν, and each w_i carries a chosen tame generator τ_i of inertia and a Frobenius element φ_i.
+**Theorem 4.1.3.3.1.** Let E be a CM field equipped with a CM type and Weil data, so that E contains a primitive 5040th root of unity. Let V the standard positive definite hermitian space of dimension n ≥ 1 over E, and κ a weight. Fix base-level data, with its integral structure over the ring of integers O of ℚ̄_ℓ (scalars read through a fixed isomorphism ι: ℂ ≅ ℚ̄_ℓ) and its integer c, a common multiple of the stabiliser orders |Γ_f ∩ uK₀u⁻¹| for all finite adelic unitary elements u. Here Γ_f is the image of the rational unitary group in the finite adelic group and K₀ is the standard integral compact subgroup. This is the divisibility used in Higman's criterion ([Theorem 4.1.3.3.A2](../../../../../../../long_paper.md#a-BaseLevel-exists_higman_operator)). Let Q = (w_i)_{i∈J} be Taylor–Wiles places of modulus ℓ^ν, all off the base level. They are pairwise distinct, pairwise nonconjugate split places, each with prime residue-field cardinality q_{w_i} ≡ 1 mod ℓ^ν, a chosen tame generator τ_i of inertia and a Frobenius element φ_i. Being off the base level means that every w_i and its conjugate lie outside the base-level support, every w_i lies away from ℓ, and the base-level forms in each eigensystem are spherical at every w_i with that eigensystem’s chosen Hecke eigenvalues.
 
 Let a: Gal(Ē/E) → O^× be a character, and for each eigensystem x let N_x = a ⊗ ρ_x be the twisted Galois representation. Assume a(τ_i) = 1 for every i ∈ J. This holds in particular when a is unramified at every w_i.
 
 Fix j ∈ J and put w = w_j and q = q_w. Let e ∈ O[X], t ≥ 1, and T an element of the Hecke algebra 𝕋 of level Q. Assume the following: for every eigensystem x of level Q that occurs in the base-level forms and has T(x) ≠ 0, the Hecke polynomial P_x of x at w satisfies P_x(a(φ_j)^{-1}X) = ∏_{0≤i<t}(X − q^i)·S for some S ∈ ℂ[X] dividing e.
 
-Let σ: ℰ → R be a ring homomorphism from the algebra ℰ of integral operators on forms of level Q to a ring R, with σ(ℓ^ν) = 0. Let ρ: GL_n(k_w) → ℰ be the action of the j-th factor of Γ_all = ∏_i GL_n(k_{w_i}). Put N = Σ_{g∈GL_n(k_w)} ρ(g) and N_all = Σ_{g∈Γ_all} ρ_all(g).
+The forms of level Q are the forms in the subspace specified by the base-level data that are fixed by the principal-level subgroup of K₀ at the w_i, acting through its components outside the base-level support and its conjugate. Let σ: ℰ → R be a ring homomorphism from the algebra ℰ of integral operators on forms of level Q to a ring R, with σ(ℓ^ν) = 0. Let ρ: GL_n(k_w) → ℰ be the action of the j-th factor of Γ_all = ∏_i GL_n(k_{w_i}). Put N = Σ_{g∈GL_n(k_w)} ρ(g) and N_all = Σ_{g∈Γ_all} ρ_all(g).
 
 Then there is an integral local operator F at w with the following two properties.
 (i) For every g ∈ GL_n(k_w) there is Z ∈ ℰ with σ(c·F·(ρ(g)−1)) = σ(N·Z) and h(T)·N_all·Z = 0.
@@ -18,7 +18,7 @@ Then there is an integral local operator F at w with the following two propertie
 2·n!·σ(F)·r = 2·n!·σ(N)·σ(h(x ↦ tr((N_x(φ_j)−1)e(N_x(φ_j))N_x(g)))).
 Here h(s) is the integral operator multiplying the forms of each eigensystem x by ι^{-1}(s(x)).
 
-This section works at a single Taylor–Wiles place w = w_j. It constructs an integral local operator F at w that ties two things together modulo ℓ^ν. The first is the inertia trace tr((N(τ)−1)N(g)), where τ = τ_j is the tame generator. The second is the Frobenius trace tr((N(φ)−1)e(N(φ))N(g)), multiplied by the group sum N, where φ = φ_j. The tie holds up to the harmless factor 2·n!. At the same time F is almost GL_n(k_w)-equivariant: c·F(ρ(g)−1) is a multiple N·Z of the group sum whose error Z is killed by h(T)·N_all.
+Under the hypotheses of the precise statement, this section works at a single Taylor–Wiles place w = w_j. The w_i are pairwise distinct, pairwise nonconjugate split places with prime residue-field cardinalities q_{w_i} ≡ 1 mod ℓ^ν. It constructs an integral local operator F at w that ties two things together modulo ℓ^ν. The first is the inertia trace tr((N(τ)−1)N(g)), where τ = τ_j is the tame generator. The second is the Frobenius trace tr((N(φ)−1)e(N(φ))N(g)), multiplied by the group sum N, where φ = φ_j. The tie holds up to the harmless factor 2·n!. At the same time F is almost GL_n(k_w)-equivariant: c·F(ρ(g)−1) is a multiple N·Z of the group sum whose error Z is killed by h(T)·N_all.
 
 The idea is as follows. On principal-level forms the finite group Γ = GL_n(k_w) acts. Inertia at w acts on the Galois side through characters of k_w^×, which on the automorphic side appear as characters of Γ and of its line stabiliser K. We weight sums over K by the character λ (the logarithm of the top-left entry) and over Γ by its transfer λ^tr = d∘det. Two identities then hold.
 - On λ-eigenvectors, local–global compatibility for the line-stabiliser type turns the inertia trace into a Frobenius trace, at the cost of a Hecke polynomial G(U_ϖ) ([Claim 4.1.3.3.1g](#l-5-1-3-3-1g)).
@@ -30,8 +30,10 @@ The operators B(f) = G(U_ϖ)∘(λ-weighted K-sum) are orthogonal to all base-le
 
 O is the ring of integers of ℚ̄_ℓ, and ι: ℂ ≅ ℚ̄_ℓ is fixed. An element of O acts on complex spaces through ι^{-1}.
 
+Fix base-level data and a weight for the standard positive definite hermitian space of dimension n ≥ 1 over a CM field E equipped with a CM type and Weil data. In particular, E contains a primitive 5040th root of unity. The integer c in the base-level data is a common multiple of the stabiliser orders |Γ_f ∩ uK₀u⁻¹| for all finite adelic unitary elements u, where Γ_f is the image of the rational unitary group in the finite adelic group and K₀ is the standard integral compact subgroup.
+
 Forms and operators.
-- S is the space of forms of level Q, that is, of principal level at the w_i and of base level elsewhere.
+- S is the space of forms of level Q, that is, the forms in the subspace specified by the base-level data that are fixed by the principal-level subgroup of K₀ at the w_i, acting through its components outside the base-level support and its conjugate.
 - S⁰ ⊂ S is the space of base-level forms ([Theorem 4.1.3.A5](../../../../../../../long_paper.md#a-BaseLevel-formsOfLevel_base_le)).
 - For an eigensystem x, S_x is its isotypic part.
 - ℰ is the O-algebra of integral operators on S: the ℂ-linear endomorphisms preserving the integral forms.
@@ -53,7 +55,7 @@ Weighted sums. For a finite group Γ′, a homomorphism ρ′: Γ′ → ℰ, a 
 
 Trace elements. For p ∈ O[X] and Galois elements h₁, g, let 𝔱(p; h₁, g) ∈ 𝕋 be x ↦ tr(p(N_x(h₁))·N_x(g)). For a finite-index subgroup H of a group, the transfer of a homomorphism λ: H → ℤ/m is written λ^tr. If {r_η} is a set of representatives of the left cosets and g r_η = r_{gη}h_η(g) with h_η(g) ∈ H, then λ^tr(g) = Σ_η λ(h_η(g)).
 
-We prove the theorem stated above (precise statement). Recall the two standing assumptions: all w_i are off the base level, and a(τ_i) = 1 at the chosen tame generators.
+We prove the theorem stated above (precise statement). Recall that all w_i are off the base level and that a(τ_i) = 1 at the chosen tame generators. Being off the base level means that every w_i and its conjugate lie outside the base-level support, every w_i lies away from ℓ, and the base-level forms in each eigensystem are spherical at every w_i with that eigensystem’s chosen Hecke eigenvalues.
 
 **1. Local data at w**
 

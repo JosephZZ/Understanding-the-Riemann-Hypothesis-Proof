@@ -2,3 +2,5 @@
 .local/
 tools/reorg/state/
 __pycache__/
+
+*.bak-*

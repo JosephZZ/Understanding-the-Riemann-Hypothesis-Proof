@@ -1,4 +1,4 @@
-<!-- Theorem 2.3.4 (§2.3.4): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../long_paper.md -->
+<!-- Theorem 2.3.4 (§2.3.4): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../long_paper.md -->
 
 <a id="u-U0-3-3-3"></a>
 
@@ -104,7 +104,7 @@ Let 𝒳 and H be finite sets, and I a finite set with a bijection I ≅ (ℤ/N 
 
 src : 𝒳 × GL_k(𝒲)/𝒫_r → 𝒳,  g : 𝒳 × GL_k(𝒲)/𝒫_r → GL_k(𝒲),  u : 𝒳 × GL_k(𝒲)/𝒫_r → GL_H(R)
 
-be maps such that e ↦ (src(e), (g_eᵀ)⁻¹𝒫_r) is injective. Fix a representative b̃ of each coset b, and suppose Y(f(F)) = f(AF) for all F, where
+be maps such that e ↦ (src(e), (g_eᵀ)⁻¹𝒫_r) is injective. For each coset b, let b̃ be the representative selected by the fixed classical choice operator from the fiber over b of the quotient map. Suppose Y(f(F)) = f(AF) for all F, where
 
 (AF)(x, ξ) = Σ_b Σ_η u_{(x,b)}(ξ_H, η_H)·[ρ_n(g_{(x,b)})·diag(p^{depth_r})·ρ_n(b̃⁻¹)]_{η_M, ξ_M}·F(src(x,b), η).
 
@@ -160,7 +160,7 @@ Write y = x̄ in the first case and y = x in the second. In both cases the congr
 
 This is [Lemma 2.3.4.A6](../../../../../long_paper.md#a-Parameters-frob_ext) with c = c_∞, sign −1, n = o and v = −p^o. The first condition there holds because g_{−p^o} is the automorphism named by (−1)·p^o. The second condition reads χ_K(p)^o·(−1)·φ(√−d) = (−1)^o·(−1)·φ(√−d) = φ(√−d), which is true because o is odd.
 
-**Step 4: coordinates at integral class representatives.** Choose representatives ρ_x (x ∈ 𝒳) of 𝒳 that are integral at all primes above p ([Theorem 2.3.4.A23](../../../../../long_paper.md#a-exists_reps_integralAbove)). All stabilisers U(E) ∩ gK₀g⁻¹ are trivial ([Lemma 2.3.4.A12](../../../../../long_paper.md#a-Data-classAut_columnLevel_eq_bot)). Consequently evaluation φ ↦ (φ(ρ_x))_x is an isomorphism V → S^𝒳:
+**Step 4: coordinates at integral class representatives.** Choose representatives ρ_x (x ∈ 𝒳) of 𝒳 that are integral at all primes above p ([Theorem 2.3.4.A23](../../../../../long_paper.md#a-exists_reps_integralAbove)). All stabilisers U(E) ∩ gK₀g⁻¹ are trivial ([Proposition 2.3.4.A12](../../../../../long_paper.md#a-Data-classAut_columnLevel_eq_bot)). Consequently evaluation φ ↦ (φ(ρ_x))_x is an isomorphism V → S^𝒳:
 
 - it is injective by [Theorem 2.3.4.A20](../../../../../long_paper.md#a-eq_of_eq_on_class_reps);
 - it is surjective: given (v_x), the function φ(γρ_xκ) = ρ(γ)v_x is well defined and lies in V. Indeed, if γρ_xκ = γ'ρ_xκ', then γ'⁻¹γ ∈ U(E) ∩ ρ_xK₀ρ_x⁻¹ = {1}.
@@ -242,7 +242,7 @@ First, γ_eγ_{e'}⁻¹ has l-component in K_l. By Step 5(i), γ_eγ_{e'}⁻¹ =
 
 Next, y := ρ_{x'}⁻¹γ_{e'}γ_e⁻¹ρ_x lies in K₀. From the decompositions, y = ι_l(y_{b'})κ_{e'}⁻¹κ_eι_l(y_b)⁻¹. Put κ := κ_{e'}⁻¹κ_e ∈ K₀. Away from v, y agrees with κ. At v, the l-component of y is ρ_{x',l}⁻¹(γ_{e'}γ_e⁻¹)_lρ_{x,l}, which lies in K_l by the previous paragraph and the integrality of the representatives. Hence y = ι_l(k)·κ with k = y_lκ_l⁻¹ ∈ K_l; here κ_l ∈ K_l because K₀ ⊆ K_max. By [Lemma 2.3.4.A11](../../../../../long_paper.md#a-Data-IsMarked-maxCompactAt_le_columnLevel), ι_l(k) ∈ K₀, and therefore y ∈ K₀.
 
-Thus γ_{e'}γ_e⁻¹ρ_xK₀ = ρ_{x'}K₀. Since all stabilisers are trivial ([Lemma 2.3.4.A12](../../../../../long_paper.md#a-Data-classAut_columnLevel_eq_bot)), [Theorem 2.3.4.A19](../../../../../long_paper.md#a-eq_and_eq_one_of_doubleCoset_rep) gives x = x' and γ_e = γ_{e'}. Then b̃Δg_e = b̃'Δg_{e'}, so Δ⁻¹(b̃⁻¹b̃')Δ = g_eg_{e'}⁻¹ ∈ GL_k(R_l) ⊆ K_l. By (5.1), b̃⁻¹b̃' ∈ 𝒫, that is, b = b'.
+Thus γ_{e'}γ_e⁻¹ρ_xK₀ = ρ_{x'}K₀. Since all stabilisers are trivial ([Proposition 2.3.4.A12](../../../../../long_paper.md#a-Data-classAut_columnLevel_eq_bot)), [Theorem 2.3.4.A19](../../../../../long_paper.md#a-eq_and_eq_one_of_doubleCoset_rep) gives x = x' and γ_e = γ_{e'}. Then b̃Δg_e = b̃'Δg_{e'}, so Δ⁻¹(b̃⁻¹b̃')Δ = g_eg_{e'}⁻¹ ∈ GL_k(R_l) ⊆ K_l. By (5.1), b̃⁻¹b̃' ∈ 𝒫, that is, b = b'.
 
 **Step 8: the size conditions.** Apply [Theorem 2.3.4.1](2.3.4.1_elementary-divisors-frobenius-twisted-hecke-operators/paper.md) with the following parameters: P = p^o, exponent o, N letters, rank k, n = a, r = 𝔯, ℓ as in Step 2, κ = x^{−14}, y = x^{40}, z = 128A_l·log b/(mp), and c₀ = 2k(k+1)oN² + 2. We use the bounds of [Lemma 2.3.4.A13](../../../../../long_paper.md#a-size_bounds):
 

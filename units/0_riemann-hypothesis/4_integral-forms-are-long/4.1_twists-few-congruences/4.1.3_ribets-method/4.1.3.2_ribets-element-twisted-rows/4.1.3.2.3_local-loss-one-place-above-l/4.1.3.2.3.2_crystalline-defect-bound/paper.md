@@ -1,4 +1,4 @@
-<!-- Theorem 4.1.3.2.3.2 (§4.1.3.2.3.2): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../long_paper.md -->
+<!-- Theorem 4.1.3.2.3.2 (§4.1.3.2.3.2): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-1-3-2-2-2-2"></a>
 
@@ -6,7 +6,7 @@
 
 This section bounds the crystalline cocycles Z_f(L) modulo those that are cup-orthogonal to a class 𝒬 of crystalline lattices. Here L is a crystalline lattice of a group Γ over the local Galois group, and the Hodge–Tate jumps of L and of the lattices of 𝒬 lie in *opposite* low-plus-far windows. The bound is ι·y, where ι = [G_{ℚ_ℓ} : j(Γ)] and y ≥ 10⁵(rk L·⌊2λ/Q⌋·m + μλ). Here λ = λ_ℓ(h,b) is the factorial loss and μ bounds the number of low jumps of L at each embedding.
 
-**Strategy.** We first prove a *rank-free* exponent statement: for an exponent E ≤ 10⁴·⌊2λ/Q⌋·m that does not depend on any lattice, ℓ^E times every crystalline cup product is a continuous coboundary. Cup-orthogonality is tested against all lattices of 𝒬 ([Lemma 4.1.3.2.3.1.A8](../../../../../../../../long_paper.md#a-Lift-KummerChart-mem_cupOrthogonal_of_scaledCupBounds)), so such an E gives ℓ^E·Z_f(L) ⊂ L^{⊥𝒬}. The crystalline defect estimate ([Lemma 4.1.3.2.3.A20](../../../../../../../../long_paper.md#a-normLength_defect_le)) turns this inclusion into a bound linear in rk L. The exponent statements come from the cut-window theorem ([Theorem 4.1.3.2.3.2.2](4.1.3.2.3.2.2_exponent-bounds-cuts/paper.md)). We use it in two regimes, recorded in Claims [4.1.3.2.3.2b](#l-5-1-3-2-3-2b) and [4.1.3.2.3.2c](#l-5-1-3-2-3-2c).
+**Strategy.** We first prove a *rank-free* exponent statement: for an exponent E ≤ 10⁴·⌊2λ/Q⌋·m that does not depend on any lattice, ℓ^E times every crystalline cup product is a continuous coboundary. Cup-orthogonality is tested against all lattices of 𝒬 ([Proposition 4.1.3.2.3.1.A8](../../../../../../../../long_paper.md#a-Lift-KummerChart-mem_cupOrthogonal_of_scaledCupBounds)), so such an E gives ℓ^E·Z_f(L) ⊂ L^{⊥𝒬}. The crystalline defect estimate ([Proposition 4.1.3.2.3.A20](../../../../../../../../long_paper.md#a-normLength_defect_le)) turns this inclusion into a bound linear in rk L. The exponent statements come from the cut-window theorem ([Theorem 4.1.3.2.3.2.2](4.1.3.2.3.2.2_exponent-bounds-cuts/paper.md)). We use it in two regimes, recorded in Claims [4.1.3.2.3.2b](#l-5-1-3-2-3-2b) and [4.1.3.2.3.2c](#l-5-1-3-2-3-2c).
 
 - **Case A, ℓ ≤ Q.** The thin far windows are absorbed into an enlarged low window of radius 2G. The sparsity hypothesis on thick letters then places the cuts.
 - **Case B, ℓ > Q.** Here ℓ ≥ 7 and the chart is unramified. If λ ≥ h³, there are two weight sizes, b+δ and G+δ, and [Claim 4.1.3.2.3.2c](#l-5-1-3-2-3-2c) applies. If λ < h³, the factorial loss forces ℓ > 9G and keeps ℓ away from every nonzero multiple near the weights. The few-low-jumps theorem ([Theorem 4.1.3.2.3.2.3](4.1.3.2.3.2.3_crystalline-classes-few-low-jumps/paper.md)) then gives either zero defect or a bound by the number of low jumps.
@@ -89,9 +89,9 @@ Assume:
 
 Then the scaled cup bound with exponent E holds for all classes c, c' of the two sides.
 
-**Theorem 4.1.3.2.3.2.3 (few low jumps; proved in the section on few low jumps).** Assume:
+**Theorem 4.1.3.2.3.2.3 (few low jumps; proved in the section on few low jumps).** For this theorem, O may be the ring of integers of any finite extension of ℚ_ℓ. Assume:
 
-- the chart is unramified and ℓ ≥ 5;
+- the chart is unramified with Eisenstein element E = z + ℓ in its chart coordinate z, and ℓ ≥ 5;
 - L is crystalline with jumps in U';
 - η ≥ 1, and a, W are natural numbers;
 - for each letter i there are b_i ∈ ℕ and a sign ε_i such that:
@@ -277,7 +277,7 @@ Throughout, λ = λ_ℓ(h,b) and K = ⌊2λ/Q⌋. Hypothesis 1 gives h ≥ 99, Q
 
 Then ‖[Z_f(L) : L^{⊥𝒬_U}]‖ ≤ ι·y.
 
-*Proof.* By [Lemma 4.1.3.2.3.1.A8](../../../../../../../../long_paper.md#a-Lift-KummerChart-mem_cupOrthogonal_of_scaledCupBounds), ℓ^{10⁴Kx}·Z_f(L) ⊂ L^{⊥𝒬_U}. [Lemma 4.1.3.2.3.A20](../../../../../../../../long_paper.md#a-normLength_defect_le), with k = 10⁴Kx, bounds the normalised length by ι·2·10⁴Kx·rk L ≤ ι·2·10⁴·rk L·K·m ≤ ι·y. ∎
+*Proof.* By [Proposition 4.1.3.2.3.1.A8](../../../../../../../../long_paper.md#a-Lift-KummerChart-mem_cupOrthogonal_of_scaledCupBounds), ℓ^{10⁴Kx}·Z_f(L) ⊂ L^{⊥𝒬_U}. [Proposition 4.1.3.2.3.A20](../../../../../../../../long_paper.md#a-normLength_defect_le), with k = 10⁴Kx, bounds the normalised length by ι·2·10⁴Kx·rk L ≤ ι·2·10⁴·rk L·K·m ≤ ι·y. ∎
 
 The universal side of Y has letter jump sets 𝒰_i, and that of L has letter jump sets 𝒰'_i. So [Lemma 4.1.3.2.3.2d](#l-5-1-3-2-3-2d) supplies the window hypotheses for Claims [4.1.3.2.3.2b](#l-5-1-3-2-3-2b) and [4.1.3.2.3.2c](#l-5-1-3-2-3-2c) and for [Theorem 4.1.3.2.3.2.3](4.1.3.2.3.2.3_crystalline-classes-few-low-jumps/paper.md), with signs ε_i = s(z_i) and thickness T_i = T(z_i). By hypothesis 8, either ℓ ≤ Q and then (unramified ∧ ℓ ≥ 7) or s is constant, or Q < ℓ and then the chart is unramified and ℓ ≥ 7.
 

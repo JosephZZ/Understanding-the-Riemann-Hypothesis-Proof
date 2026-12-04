@@ -1,44 +1,101 @@
-# 4.3 The cost of one lift
+# Theorem 4.3 · The cost of one lift
 
-*Theorem 4.3* · `U0.5.3`
+*How is the height cost of twisting one lift bounded?*
 
-**Question.** How is the height cost of twisting one lift bounded?
+`U0.5.3` · Journal tier: **routine** · on the crux path
 
-**Statement.** The cost of one lift: for a regular family of twists θ and 1 ≤ j ≤ m, the ratio λ_j(1)/λ_j(θ_ι^j) of the untwisted to the twisted determinant of the j-th lift has height at most D_r·k·(B₀·log b − U).
+**Statement:** For a regular family of twists θ and each lift index 1 ≤ j ≤ m, the family of ratios λ_j(1)/λ_j(θ_ι^j), comparing the untwisted and twisted determinants det(u*u) of the j-th good theta lift, has height at most D_r·k·(B₀·log b − U).
 
-**Summary (core idea).** Integral comparison forms Ξ_ϑ on V_j see the twist only through one scalar, u_ϑ*Ξ_ϑ = γ_ϑ·A with |γ_ϑ/γ_1|² a ratio Γ_j(ϑ)/Γ_j(1) of products of Hecke L-values, so the volume ratio λ_j(1)/λ_j(ϑ) equals (Γ_j(1)/Γ_j(ϑ))^{D_r} times the ratio of the determinants of the compressed Gram operators h·pr Ξ_ϑΞ_ϑ* on the image of the lift. That determinant is bounded at every archimedean place by the size of the untwisted comparison forms and at every ℓ by their integrality together with the few-congruences condition of the regular family, while the ratios of twisted to untwisted Hecke values repay the cost U of each of the k directions; comparing the resulting errors with the sizes of the parameters gives D_r·k·(B₀·log b − U).
+**Why it is needed:** This step works out how much each stage contributes to the final lower bound. After factoring the chain determinant ratio into single-lift ratios, the parent proof uses these estimates to bound the height of the reciprocal squared ratio. Without the contributions from the individual lifts, the product-formula argument would lose its negative leading term.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): The comparison forms [Theorem 4.3.1 · Comparison forms: for the j-th lift there are integral forms Ξ_ϑ on V_j …](4.3.1_comparison-forms/) isolate the Hecke-value dependence in a scalar, so [Lemma 4.3.A2](../../../../long_paper.md#a-Data-det_compressedGramOp) factors the untwisted-to-twisted lift determinant ratio as the twisted-to-untwisted compressed Gram determinant ratio times the untwisted-to-twisted Hecke-value ratio raised to D_r, the image dimension by lift injectivity and `Data.finrank_rows_eq_finrank_goodForms`. Use the untwisted Gram determinant as the height witness, with [Proposition 4.3.A3](../../../../long_paper.md#a-Data-norm_det_compressedGramOp_arch_le) bounding its conjugates and [Proposition 4.3.A4](../../../../long_paper.md#a-Data-norm_det_compressedGramOp_padic_le) bounding the twisted determinants ℓ-adically using regularity’s denominator bounds and the integrality from modulus coprimality, giving Gram-ratio height at most 3D_r·r·B₀. The inverse Hecke-value estimate [Theorem 4.3.2 · Twisted Hecke values repay the directions](4.3.2_twisted-hecke-values-repay-directions/) contributes the term −kU per dimension, and the admissible scales absorb the remaining errors to give D_r·k·(B₀·log b − U).
 
-In the parent result, Theorem 5 (§5), the height of the inverse family Z(1)/Z(θ_ι) of chain determinants is bounded by factoring the chain into single lifts and paying for each lift separately. That proof therefore needs a height bound for every single-lift ratio λ_j(1)/λ_j(θ_ι^j), which compares the untwisted and twisted determinants det(u*u) of the j-th good theta lift. Theorem 5.3 (§5.3) supplies it. For a regular family of twists θ and each 1 ≤ j ≤ m, this family of ratios has height at most D_r·k·(B₀·log b − U). Each twisted lift is thus larger than the untwisted one by about e^{D_r·k·U}, up to the budget. Multiplied over the m lifts, this yields D_r·(log b·𝓑 − h_main), and this is where h_main enters the parent inequality with a negative sign.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is the compressed Gram operator G_ϑ. For a twist ϑ, it is the endomorphism z ↦ h·pr(Ξ_ϑΞ_ϑ* z) of the range L_ϑ of the j-th lift. Here Ξ_ϑ are comparison maps from tables to forms, h is the hook number, and pr is orthogonal projection onto L_ϑ. Its determinant g(ϑ) = det G_ϑ is tied to the covolume λ(ϑ) = det(u_ϑ*u_ϑ) of the lift by the identity λ(ϑ)·g(ϑ) = h^D·|γ_ϑ|^{2D}·det(AA*). The Gram determinant therefore absorbs everything about λ(ϑ) except the single scalar |γ_ϑ|².
+> **The crux** · sub-problem: **Construction of the comparison forms** → [Theorem 4.3.1 · Comparison forms: for the j-th lift there are integral forms Ξ_ϑ on V_j …](4.3.1_comparison-forms/)
+>
+> The proof hinges on isolating the saving from the Hecke values in the ratio of the two lift determinants. If the comparison introduced a different determinant factor for each twist, the height of that extra factor could swallow the saving. [Theorem 4.3.1](4.3.1_comparison-forms/) gives both lifts a common reference so that factor cancels, and lets the proof bound the remaining Gram correction using the untwisted determinant at infinity and the twisted one at the relevant primes.
 
-The ratio λ(1)/λ(ϑ) has no direct handle. This section splits it into two factors that can be estimated independently. The first is an inverse ratio of products of Hecke L-values, (Γ(ϑ)/Γ(1))^{−D}, whose height is already bounded. The second is a ratio g(ϑ)/g(1) of Gram determinants. The untwisted determinant is controlled archimedeanly by an explicit size bound. The twisted one is controlled ℓ-adically by the congruence-number bound in the definition of regularity. The section then checks that all error terms, 3rB₀ + 6kB₀ + 10m·x^{999}, fit into the budget k·B₀·log b.
+### Depends on (11)
 
-The key point is that the twisted determinant can be compared with the untwisted one through forms that see the twist only through a single number. Since u_ϑ*Ξ_ϑ = γ_ϑ·A, a Cauchy–Binet-type identity gives the relation between λ(ϑ) and det G_ϑ stated above. Dividing the cases ϑ = 1 and ϑ = θ^j gives λ(1)/λ(ϑ) = (g(ϑ)/g(1))·(Γ(ϑ)/Γ(1))^{−D}. In the height of g(θ^j)/g(1), the roles are deliberately split. The auxiliary number g(1) needs only archimedean control, through eigenvalue estimates combining Cauchy–Schwarz with a projection inequality for tested forms. The twisted g(θ^j) needs only ℓ-adic control, through an Auerbach basis and the denominator bound β_ℓ. Together these give 3DrB₀. One subtlety is that the archimedean bound must hold at every σ ∈ Aut(ℂ), not only the identity; this requires an auxiliary table ζ′ with σ̄∘ζ′ = σ∘ζ. The final budget check relies on the enormous size relations among x, b, m, r and k imposed by admissibility. Half the budget absorbs 3rB₀ + 6kB₀, and the other half absorbs 10m·x^{999}.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
-Two subsections supply the inputs. Theorem 5.3.1 (§5.3.1) provides the comparison data. It gives scalars γ_ϑ with |γ_ϑ/γ_1|² = Γ(ϑ)/Γ(1), a surjection A onto the good forms, and maps Ξ_ϑ with u_ϑ*Ξ_ϑ = γ_ϑA. Their values Ξ_ϑ(A*y) are orthogonal to false lifts, and the maps are integral away from the conductor and of size at most exp(2rB₀) at the trivial twist. These are exactly what the identity and the two Gram bounds require. Theorem 5.3.2 (§5.3.2) bounds the height of the inverse Hecke-value ratios by 10m·x^{999} + k(6B₀ − U). Raised to the power D, this controls the scalar factor and is the source of the cost −kU. We take them in this order before turning to the crude rows of Theorem 5.4 (§5.4).
+Also given to the AI: `Data.finrank_rows_eq_finrank_goodForms`
+
+**Sub-theorems (2)**
+
+- [Theorem 4.3.1 · Comparison forms: for the j-th lift there are integral forms Ξ_ϑ on V_j …](4.3.1_comparison-forms/) — *How do comparison forms isolate the twist in one scalar?* — Supplies the comparison data (Theorem 4.3.1): scalars γ_ϑ with |γ_ϑ/γ_1|² = Γ(ϑ)/Γ(1), a surjection A onto the good forms, and maps Ξ_ϑ with u_ϑ*Ξ_ϑ = γ_ϑA.
+- [Theorem 4.3.2 · Twisted Hecke values repay the directions](4.3.2_twisted-hecke-values-repay-directions/) — *How do twisted Hecke L-values repay the cost of each direction?* — Supplies Theorem 4.3.2: the family of inverse Hecke-value ratios (Γ(θ_ι^j)/Γ(1))^{−1} has height at most 10m·x^{999} + k(6B₀ − U).
+
+**Propositions (2)**
+
+- [Proposition 4.3.A3](../../../../long_paper.md#a-Data-norm_det_compressedGramOp_arch_le) (**given to the AI**) `archimedean Gram bound` — With G: z ↦ h_j·pr_L(ΞΞ^*z) on the range L of the j-th good lift and Ξ satisfying the norm bound with e^β, |σ(det G)| ≤ exp(dim L·β) for all σ ∈ Aut(ℂ).
+- [Proposition 4.3.A4](../../../../long_paper.md#a-Data-norm_det_compressedGramOp_padic_le) (**given to the AI**) `ℓ-adic Gram bound` — Under the integrality and testing hypotheses on Ξ, if the lift range L has ι-adic denominator ≤ β, then G = hⱼ·pr_L ΞΞ* on L satisfies |ι(det G)| ≤ exp(dim L·r·β).
+
+**Lemmas (7)**
+
+7 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 4.3.A1](../../../../long_paper.md#a-Data-adjoint_comp_eq_conj_smul) · [Lemma 4.3.A2](../../../../long_paper.md#a-Data-det_compressedGramOp) · [Lemma 4.3.2.A2](../../../../long_paper.md#a-HeightLe-mul) · [Lemma 4.3.2.A4](../../../../long_paper.md#a-HeightLe-pow) · [Lemma 4.3.2.A5](../../../../long_paper.md#a-Data-IsFitFamily-heightLe_of_eq_zpow_mul) · [Proposition 4.3.A3](../../../../long_paper.md#a-Data-norm_det_compressedGramOp_arch_le) (**given to the AI**) · [Proposition 4.3.A4](../../../../long_paper.md#a-Data-norm_det_compressedGramOp_padic_le) (**given to the AI**)
+
+[Open Appendix A](../../../../long_paper.md#app-5-3)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.3>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.3)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../long_paper.md#u-U0-5-3))
+- Lean: `Data.heightLe_liftVolume_ratio` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 扭转单个提升的高度代价如何控制？
+#### 定理 4.3 · 单次提升的代价
 
-在上级结果定理 5（§5）中，链行列式的逆族 Z(1)/Z(θ_ι) 的高度是这样界定的：把链分解为单个提升，并对每个提升分别付出代价。因此，该证明需要对每一个单提升比值 λ_j(1)/λ_j(θ_ι^j) 给出高度界，该比值比较的是第 j 个好 theta 提升的未扭曲行列式与扭曲行列式 det(u*u)。定理 5.3（§5.3）提供了这一界。对于正则的扭曲族 θ 以及每个 1 ≤ j ≤ m，这一比值族的高度至多为 D_r·k·(B₀·log b − U)。于是，在预算允许的误差范围内，每个扭曲提升都比未扭曲提升大约 e^{D_r·k·U} 倍。对 m 个提升取乘积，即得到 D_r·(log b·𝓑 − h_main)，h_main 正是由此以负号进入上级不等式的。
+*扭转单个提升的高度代价如何控制？*
 
-新引入的对象是压缩 Gram 算子 G_ϑ。对于扭曲 ϑ，它是第 j 个提升的像空间 L_ϑ 上的自同态 z ↦ h·pr(Ξ_ϑΞ_ϑ* z)。其中 Ξ_ϑ 是从表到形式的比较映射，h 是钩数，pr 是到 L_ϑ 上的正交投影。其行列式 g(ϑ) = det G_ϑ 通过恒等式 λ(ϑ)·g(ϑ) = h^D·|γ_ϑ|^{2D}·det(AA*) 与提升的余体积 λ(ϑ) = det(u_ϑ*u_ϑ) 相联系。因此，除单个标量 |γ_ϑ|² 之外，λ(ϑ) 的全部信息都被这一 Gram 行列式吸收。
+期刊分档：**例行** · 在难点主线上
 
-比值 λ(1)/λ(ϑ) 无法直接处理。本节将其拆分为两个可以独立估计的因子。第一个是 Hecke L 值乘积的逆比值 (Γ(ϑ)/Γ(1))^{−D}，其高度已有界。第二个是 Gram 行列式的比值 g(ϑ)/g(1)。未扭曲的行列式由一个显式的大小界在阿基米德意义下控制；扭曲的行列式则由正则性定义中的同余数界在 ℓ-adic 意义下控制。随后本节验证全部误差项 3rB₀ + 6kB₀ + 10m·x^{999} 都能纳入预算 k·B₀·log b 之内。
+**陈述：**对于正则的扭曲族 θ 以及每个提升指标 1 ≤ j ≤ m，比较第 j 个好 theta 提升的未扭曲行列式与扭曲行列式 det(u*u) 的比值族 λ_j(1)/λ_j(θ_ι^j)，其高度至多为 D_r·k·(B₀·log b − U)。
 
-关键在于，扭曲行列式可以通过一些只经由单个数感知扭曲的形式与未扭曲行列式相比较。由于 u_ϑ*Ξ_ϑ = γ_ϑ·A，一个 Cauchy–Binet 型恒等式给出上述 λ(ϑ) 与 det G_ϑ 之间的关系。将 ϑ = 1 与 ϑ = θ^j 两种情形相除，得到 λ(1)/λ(ϑ) = (g(ϑ)/g(1))·(Γ(ϑ)/Γ(1))^{−D}。在 g(θ^j)/g(1) 的高度中，两者的角色是有意分开的。辅助数 g(1) 只需要阿基米德控制，这通过将 Cauchy–Schwarz 不等式与受检验形式的投影不等式相结合的特征值估计实现。扭曲的 g(θ^j) 只需要 ℓ-adic 控制，这通过 Auerbach 基和分母界 β_ℓ 实现。两者合起来给出 3DrB₀。一个微妙之处在于，阿基米德界必须对每个 σ ∈ Aut(ℂ) 成立，而不仅仅是恒等映射；这需要一个满足 σ̄∘ζ′ = σ∘ζ 的辅助表 ζ′。最后的预算检验依赖于可容许性所施加的 x、b、m、r、k 之间极其悬殊的大小关系。一半预算吸收 3rB₀ + 6kB₀，另一半吸收 10m·x^{999}。
+**为什么需要：**这一步算出每个环节对最终下界的贡献。上一级证明把提升链的行列式之比分解为各步提升的行列式之比，再用这些估计给该比值平方的倒数的高度定出上界。若缺少各步提升的贡献，运用乘积公式时就会失去带负号的主项。
 
-两个小节提供所需的输入。定理 5.3.1（§5.3.1）提供比较数据。它给出满足 |γ_ϑ/γ_1|² = Γ(ϑ)/Γ(1) 的标量 γ_ϑ、到好形式上的满射 A，以及满足 u_ϑ*Ξ_ϑ = γ_ϑA 的映射 Ξ_ϑ。这些映射的值 Ξ_ϑ(A*y) 与伪提升正交，映射在导子之外是整的，且在平凡扭曲处的大小至多为 exp(2rB₀)。这些恰好是上述恒等式及两个 Gram 界所需要的。定理 5.3.2（§5.3.2）将 Hecke 值逆比值的高度界定为 10m·x^{999} + k(6B₀ − U)。取 D 次幂后，它控制标量因子，并且是代价 −kU 的来源。我们按此顺序处理这两部分，然后再转向定理 5.4（§5.4）的粗略行。
+**怎么证** (*AI 测试所用的总结原文*)：比较形式 [exists_comparison_forms] 将对 Hecke 值的依赖集中在一个标量中，因此 [Data.det_compressedGramOp] 将未扭曲与扭曲提升的行列式之比写成扭曲与未扭曲压缩 Gram 行列式之比乘以未扭曲与扭曲 Hecke 值之比的 D_r 次幂，由提升的单射性和 [Data.finrank_rows_eq_finrank_goodForms]，D_r 是像的维数。以未扭曲 Gram 行列式作为高度见证，由 [Data.norm_det_compressedGramOp_arch_le] 约束其共轭，并由 [Data.norm_det_compressedGramOp_padic_le] 利用正则性给出的分母界和模数互素所保证的整性，在 ℓ-进意义下约束扭曲行列式，从而得到至多为 3D_r·r·B₀ 的 Gram 比值高度。Hecke 值倒数的估计 [Data.heightLe_inv_heckeValueProd_div] 在每一维贡献 −kU 项，而容许的尺度吸收其余误差，得到 D_r·k·(B₀·log b − U)。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 子问题：**比较形式的构造** → [定理 4.3.1 · 比较形式：对第 j 个提升，存在 V_j 上的整形式 Ξ_ϑ…](4.3.1_comparison-forms/)
+>
+> 证明的关键是从两个提升的行列式之比中分离出 Hecke 值带来的高度节省。若比较时引入的额外行列式因子随扭曲而变，它在比值中贡献的高度就可能抵消这部分节省。[定理 4.3.1](4.3.1_comparison-forms/) 为两个提升提供同一个比较基准，使该因子约去，并使余下的 Gram 修正项可以通过在无穷处估计未扭曲的 Gram 行列式、在相应素数处估计扭曲后的 Gram 行列式来控制。
+
+#### 依赖 (11)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+AI 测试中还提供了：`Data.finrank_rows_eq_finrank_goodForms`
+
+**子定理 (2)**
+
+- [定理 4.3.1 · 比较形式：对第 j 个提升，存在 V_j 上的整形式 Ξ_ϑ…](4.3.1_comparison-forms/) — *比较形式如何把扭曲的影响归结为一个标量？* — 提供比较数据（定理 4.3.1）：满足 |γ_ϑ/γ_1|² = Γ(ϑ)/Γ(1) 的标量 γ_ϑ、到好形式上的满射 A，以及满足 u_ϑ*Ξ_ϑ = γ_ϑA 的映射 Ξ_ϑ。这些映射针对 L_ϑ^⊥ 经过检验，在导子之外是整的，且在平凡扭曲处的大小至多为 exp(2rB₀)。这些恰好是恒等式 (3.1) 以及阿基米德与 ℓ-adic Gram 界所需的输入；它还给出 dim G_j = …
+- [定理 4.3.2 · 扭 Hecke 值补偿方向](4.3.2_twisted-hecke-values-repay-directions/) — *扭曲 Hecke L 值如何偿还每个方向的代价？* — 提供定理 4.3.2：Hecke 值逆比值族 (Γ(θ_ι^j)/Γ(1))^{−1} 的高度至多为 10m·x^{999} + k(6B₀ − U)。取 D 次幂后，它界定 (3.2) 中的标量因子，并且是代价 −kU 的来源。它还提供高度演算的引理（乘积、幂、单调性）。
+
+**命题 (2)**
+
+- [命题 4.3.A3](../../../../long_paper.md#a-Data-norm_det_compressedGramOp_arch_le) (**AI 测试中提供**) `archimedean Gram bound` — 设 L 为第 j 个好提升的像，G: z ↦ h_j·pr_L(ΞΞ^*z)，Ξ 满足含 e^β 的范数界，则对所有 σ ∈ Aut(ℂ) 有 |σ(det G)| ≤ exp(dim L·β)。
+- [命题 4.3.A4](../../../../long_paper.md#a-Data-norm_det_compressedGramOp_padic_le) (**AI 测试中提供**) `ℓ-adic Gram bound` — 在 Ξ 的整性与检验假设下，若提升像空间 L 的 ι-进分母 ≤ β，则 L 上的 G = hⱼ·pr_L ΞΞ* 满足 |ι(det G)| ≤ exp(dim L·r·β)。
+
+**引理 (7)**
+
+本节用到 7 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 4.3.A1](../../../../long_paper.md#a-Data-adjoint_comp_eq_conj_smul) · [引理 4.3.A2](../../../../long_paper.md#a-Data-det_compressedGramOp) · [引理 4.3.2.A2](../../../../long_paper.md#a-HeightLe-mul) · [引理 4.3.2.A4](../../../../long_paper.md#a-HeightLe-pow) · [引理 4.3.2.A5](../../../../long_paper.md#a-Data-IsFitFamily-heightLe_of_eq_zpow_mul) · [命题 4.3.A3](../../../../long_paper.md#a-Data-norm_det_compressedGramOp_arch_le) (**AI 测试中提供**) · [命题 4.3.A4](../../../../long_paper.md#a-Data-norm_det_compressedGramOp_padic_le) (**AI 测试中提供**)
+
+[打开附录 A](../../../../long_paper.md#app-5-3)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 - [support/](support) — original Lean declarations (definitions, library lemmas, bookkeeping) used only by this theorem and the theorems below it, placed here as their most specific common section; verbatim.
@@ -47,11 +104,11 @@ Two subsections supply the inputs. Theorem 5.3.1 (§5.3.1) provides the comparis
 
 - `Data.heightLe_liftVolume_ratio` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/Proof.lean:808](Proof.lean#L808)
 
-**Parent:** [Theorem 4: Integral forms are long](../)
+**Parent:** [Theorem 4 · Integral forms are long](../)
 
 **Theorems below it:**
 
-- [Theorem 4.3.1: Comparison forms: for the j-th lift there are integral forms Ξ_ϑ on V_j …](4.3.1_comparison-forms/)
-- [Theorem 4.3.2: Twisted Hecke values repay the directions](4.3.2_twisted-hecke-values-repay-directions/)
+- [Theorem 4.3.1 · Comparison forms: for the j-th lift there are integral forms Ξ_ϑ on V_j …](4.3.1_comparison-forms/)
+- [Theorem 4.3.2 · Twisted Hecke values repay the directions](4.3.2_twisted-hecke-values-repay-directions/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift`.

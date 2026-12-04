@@ -1,10 +1,10 @@
-<!-- Theorem 4.1.3.2.3.2.2.1 (§4.1.3.2.3.2.2.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../../../long_paper.md -->
+<!-- Theorem 4.1.3.2.3.2.2.1 (§4.1.3.2.3.2.2.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-1-3-2-2-2-2-2-1"></a>
 
 ###### 4.1.3.2.3.2.2.1. Long gap: over an unramified chart, suppose ℓ^κ kills the cokernel l letters …
 
-**What this section proves.** We construct, over an unramified chart, a point over a fixed multiple of a class c whose depth at E is a prescribed large integer A. Two ingredients go in. The first is a cokernel killer of the form E^s at the letter i, which gives a point over c that is integral up to the power E^{−s}. The second is a pure ℓ-power killer ℓ^κ at the letter σ^{−l}(i), l steps earlier. The price is a factor ℓ^{4δ}, where A ≤ ℓ^l δ, together with an exponent bound min(A, −u−N) at E. Here N = s + g(1+ℓ+⋯+ℓ^{l−1}) measures the length of the gap: g bounds the jumps at the l letters in between.
+**What this section proves.** We construct, over an unramified chart, a point x ∈ N_loc(Ỹ) over a fixed multiple of a class c at the letter i, where Ỹ is the extension lattice of the pairing side S. For a prescribed large integer A, we have gx − x ∈ M_i(s_l[A]) for every g ∈ Γ′. Two ingredients go in. The first is a cokernel killer of the form E^s at the letter i, which gives a point over c that is integral up to the power E^{−s}. The second is a pure ℓ-power killer ℓ^κ at the letter σ^{−l}(i), l steps earlier. The price is a factor ℓ^{4δ}, where A ≤ ℓ^l δ, together with an exponent bound min(A, −u−N) at E. Here N = s + g(1+ℓ+⋯+ℓ^{l−1}) measures the length of the gap: g bounds the jumps at the l letters in between.
 
 The idea is to push the point over c into φ^l(M) by multiplying it by a monic polynomial in E of degree N. The frame theorem (Kisin's theory) then provides 𝔖-generators of φ^l(M) that are Galois-invariant modulo Fil^A. The decisive step extracts the N-th E-adic digit of the resulting expansion. Since the polynomial is monic of degree N, this digit still maps to ℓ^{4δ}c_i in the trivial part, up to an error of depth A. It is also invariant modulo depth A, and wherever its exponent at E is positive, the improvement lemma for deep elements raises that exponent to A. The error left in the trivial part is divisible by E^A. Once divided by E^A it lies in the localised letter part of level l, and there the ℓ^κ-killer from l letters back lifts it. The depth of the argument lies in the frame theorem (an external input, [Theorem 4.1.3.2.3.2.2.1.A3](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-frame_theorem)) and in the digit-extraction lemma ([Proposition 4.1.3.2.3.2.2.1.A13](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-coeff_mem_constantsModE)).
 
@@ -37,7 +37,7 @@ The element ℓ^κE^s kills the cokernel at i if ℓ^κE^s ∈ J^0_i. A point ov
 
 *Proof.*
 
-**Step 1 (a point over c).** Since E^s kills the cokernel at i, [Lemma 4.1.3.2.3.2.3.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) (applied with κ = 0) gives y ∈ N_loc(Ỹ) with π(y) = c_i and y ∈ M_i(ρ_{−s}). Its exponents are thus −s−u at level 0 and −u at all levels a ≥ 1. (That lemma also gives the same profile ρ_{−s} as a depth bound for the differences gy − y. We do not need this, because the depth of the final point will come from the frame theorem.)
+**Step 1 (a point over c).** Since E^s kills the cokernel at i, [Proposition 4.1.3.2.3.2.3.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) (applied with κ = 0) gives y ∈ N_loc(Ỹ) with π(y) = c_i and y ∈ M_i(ρ_{−s}). Its exponents are thus −s−u at level 0 and −u at all levels a ≥ 1. (That lemma also gives the same profile ρ_{−s} as a depth bound for the differences gy − y. We do not need this, because the depth of the final point will come from the frame theorem.)
 
 **Step 2 (a monic polynomial pushing y forward).** For t ≥ 0 put F_t(X) = (X − ℓ)^{ℓ^t} + ℓ ∈ ℤ[X]. Since ℓ^t ≥ 1, F_t is monic of degree ℓ^t. Because E = z + ℓ and φ^t(z) = z^{ℓ^t} ([Theorem 4.1.3.2.3.2.2.1.A2](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-phi_pow_smul_z)), we have φ^t(E) = z^{ℓ^t} + ℓ = (E − ℓ)^{ℓ^t} + ℓ = F_t(E).
 
@@ -47,7 +47,7 @@ For m ≥ 0 put f_m = X^s ∏_{t<m} F_t^g and N_m = s + g Σ_{t<m} ℓ^t. Let o_
 
 Put f = f_l and note that N_l = N. Then f is monic of degree N and f(E)y ∈ M_i(o_l), where o_l(a,u) = g − u for a < l and o_l(a,u) = −u for a ≥ l.
 
-**Step 3 (applying the frame theorem).** By the jump hypothesis, for a < l and u ∈ U_{σ^{−a}(i)} we have s_l(a,u) = 0 ≤ g − u = o_l(a,u); for a ≥ l the two profiles agree. Hence f(E)y ∈ M_i(s_l) by [Lemma 4.1.3.2.3.2.3.1.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_le). By [Lemma 4.1.3.2.3.2.2.1.A6](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_stdExponent_iff), x₀ := f(E)y lies in φ^l(M(Ỹ)) and in the letter-i part. Since N_loc(Ỹ) is an 𝔖-module, x₀ ∈ N_loc(Ỹ), so x₀ is a value-field point of φ^l(M(Ỹ)). We have e = 1, 3 ≤ ℓ^l and A ≤ ℓ^lδ, so the frame theorem ([Theorem 4.1.3.2.3.2.2.1.A3](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-frame_theorem)) applies:
+**Step 3 (applying the frame theorem).** By the jump hypothesis, for a < l and u ∈ U_{σ^{−a}(i)} we have s_l(a,u) = 0 ≤ g − u = o_l(a,u); for a ≥ l the two profiles agree. Hence f(E)y ∈ M_i(s_l) by [Lemma 4.1.3.2.3.2.3.1.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_le). By [Proposition 4.1.3.2.3.2.2.1.A6](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_stdExponent_iff), x₀ := f(E)y lies in φ^l(M(Ỹ)) and in the letter-i part. Since N_loc(Ỹ) is an 𝔖-module, x₀ ∈ N_loc(Ỹ), so x₀ is a value-field point of φ^l(M(Ỹ)). We have e = 1, 3 ≤ ℓ^l and A ≤ ℓ^lδ, so the frame theorem ([Theorem 4.1.3.2.3.2.2.1.A3](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-frame_theorem)) applies:
 
 ℓ^{4δ}·x₀ = Σ_{a=1}^{m} r_a v_a, with r_a ∈ 𝔖,
 
@@ -87,7 +87,7 @@ lies in C^{l,A}_i(C) and in M_i^C(s_l[A]).
 
 **Step 5 (lifting the error with the ℓ^κ-killer).** By [Lemma 4.1.3.2.3.2.3.1.1.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-frobEUnit_zpow_smul_mem_kisinLoc), E^{−A}d₂ ∈ N_loc(C). By [Lemma 4.1.3.2.3.2.3.1.1.A3](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-frobEUnit_zpow_mem_withExponents) with b = 0 and m = −A, E^{−A}d₂ ∈ M_i^C(s_l), since s_l(0,u) = 0 = A − A. Hence E^{−A}d₂ ∈ P^l_i(C).
 
-By hypothesis ℓ^κ ∈ I_{0,0,σ^{−l}(i)}. [Lemma 4.1.3.2.3.2.2.1.A10](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_mem_liftIdeal_iff) then gives ℓ^κ = φ^l(ℓ^κ) ∈ I_{0,l,σ^l σ^{−l}(i)} = I_{0,l,i}. By [Lemma 4.1.3.2.3.2.2.1.A12](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_lift_of_mem_liftIdeal) with r = 0 there is v ∈ P^l_i(Ỹ) with π(v) = ℓ^κ·E^{−A}d₂.
+By hypothesis ℓ^κ ∈ I_{0,0,σ^{−l}(i)}. [Lemma 4.1.3.2.3.2.2.1.A10](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_mem_liftIdeal_iff) then gives ℓ^κ = φ^l(ℓ^κ) ∈ I_{0,l,σ^l σ^{−l}(i)} = I_{0,l,i}. By [Proposition 4.1.3.2.3.2.2.1.A12](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_lift_of_mem_liftIdeal) with r = 0 there is v ∈ P^l_i(Ỹ) with π(v) = ℓ^κ·E^{−A}d₂.
 
 **Step 6 (the point).** Put x := ℓ^κ d₁ − E^A v. We check the four conditions.
 

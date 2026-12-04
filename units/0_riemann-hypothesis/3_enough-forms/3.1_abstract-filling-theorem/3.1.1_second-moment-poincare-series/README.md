@@ -1,40 +1,95 @@
-# 3.1.1 Second moment of the Poincaré series: the vector-fixer bootstrap
+# Theorem 3.1.1 · Second moment of the Poincaré series: the vector-fixer bootstrap
 
-*Theorem 3.1.1* · `U0.4.1.1`
+*How is the second moment of the translates bounded?*
 
-**Question.** How is the second moment of the translates bounded?
+`U0.4.1.1` · Journal tier: **key idea**
 
-**Statement.** Second moment of the Poincaré series: a nonnegative function of positive type on 𝖦 that is dominated on every subset by the energy of the amplitude sums has total mass at most (1 + 9b⁻⁴) times the main energy, with a further saving b^{-6k} for each chosen place at which it is supported on the fixer of a vector.
+**Statement:** A nonnegative function Θ of positive type on the finite group 𝖦 whose mass on every subset Ω is at most the energy E(Ω) of the amplitude sums has total mass at most (1 + 9b⁻⁴)·𝖽, improved by a factor b^{−6k} for each chosen place above q₀ at which Θ is supported on the fixer of a nonzero frame vector.
 
-**Summary (core idea).** Induct downward on the set of places where Θ is supported on a vector fixer: the main-term estimate bounds the energy, hence the Θ-mass, of the elements whose frame Gram matrix has all leading minors nonzero at some place by (1 − b⁻⁴) times the target bound. The remaining mass sits on a locus where a leading minor vanishes at a place w not yet used; the standard finite-field Fourier bound for determinantal loci controls it by the Θ-masses of vector fixers at w, which the induction hypothesis (one more place, Θ restricted to the fixer) shows to be smaller by b^{−6k}, so this part costs only a share b⁻⁴.
+**Why it is needed:** This step controls how much the shifted copies overlap on average. In the parent’s tensor averaging argument, the case with no chosen places bounds the total correlation energy, which supplies one factor in Cauchy–Schwarz. Without that bound, the argument could not control the average mass that the normalized translates put into F.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Induct by reverse inclusion on the chosen fixer places, using [Theorem 3.1.1.1 · The main-term estimate on a fixing set](3.1.1.1_main-term-estimate-fixing-set/) to bound the mass on the fixing set with enough slack to absorb the complement, which is empty on the support in the base case. At an unused place, cover the complement on the support by vanishing leading minors and apply [Proposition 3.1.1.A5](../../../../../long_paper.md#a-card_mul_sum_det_le) to the truncated frame and its Gram image, so the Fourier error is controlled by vector-fixer masses on both sides. Tensoring the positive-type vectors with orbit basis vectors preserves positive type under either fixer restriction, so in a counterexample induction at the enlarged set bounds those masses relative to the total, with a saving that absorbs the Fourier loss because the frame is small relative to the rank, leaving a field-size gain sufficient to sum over the minors.
 
-Theorem 4.1 (§4.1) bounds the averaged Hilbert–Schmidt mass that the normalised translates ρ(s)P put into a subspace F. It writes this mass as an inner product of tensors and applies Cauchy–Schwarz, and one factor in that inequality is the second moment of the translates. This section supplies that factor. Applied with no places to the Gram function Θ(s) = E({s}) of the translated tensors, Theorem 4.1.1 gives Σ_s Θ(s) ≤ (1 + 9b⁻⁴)𝖽, which is the main term in the parent's estimate |𝖦|D_c√((1+9b⁻⁴)φ).
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The theorem concerns a nonnegative function Θ of positive type on 𝖦 whose mass on every subset Ω is at most the energy E(Ω) of the amplitude sums. For such Θ the total mass is at most (1 + 9b⁻⁴)𝖽, and it improves by a factor b^{−6k} for each chosen place above q₀ at which Θ is supported on a vector fixer. At such a place w the frame is f = (e₁, …, e_ϱ, z) in V_w = k_w^n, with frame Gram matrix Z(γ) = (h(f_j, γ f_l)). A vector fixer is the set of s whose component s_w, or its inverse adjoint, fixes a given nonzero frame combination f d. A fixing set imposes all these conditions and, unless every place is used, also asks for some place where all leading principal minors of Z(s_w′) are nonzero.
+> **The crux** · technique: **Fourier estimate and induction on vector fixers**
+>
+> The proof hinges on keeping the mass where a minor vanishes at a new place within the slack in the main estimate. Even a small set of group elements could carry enough weight to exhaust that slack. A finite-field Fourier estimate controls this mass with an error that amplifies the masses of vector fixers. Tensoring with orbit basis vectors preserves positive type under restriction to each fixer, so induction with one more place gives a saving large enough to absorb the Fourier loss.
 
-The main-term estimate controls only the energy of fixing sets, so Θ might hide mass where some minor vanishes at every place. The proof is a descending induction on the set A of places carrying fixer conditions. Off the fixing set, some minor D_l(Z(s_w)) = det(F₁ᵀ s_w F₀) vanishes at a new place w. A Fourier/character argument for positive-type weights bounds q₀ times the mass of this event by 2M plus q₀^{l+n/2} times the largest vector-fixer mass at w. Restricting Θ to such a fixer preserves positive type, so the induction hypothesis for A ∪ {w} bounds those masses by M·b^{−6k}. This saving beats the Fourier loss because 1000(2ϱ + 2) ≤ k. The subtle point is that the induction must be stated for all inner product spaces at once, since the restricted weight lives in ℓ²(k_w^n) ⊗ H. The trivial frequencies produce the 2M term, which is why the fiber bound is 3M/b¹⁰.
+### Depends on (9)
 
-The single subsection, Theorem 4.1.1.1 (§4.1.1.1), is the main-term estimate. It bounds the energy of a fixing set, and hence its Θ-mass, by (1 − b⁻⁴) times the target. The theorem then reduces to showing that the complement carries at most a b⁻⁴ share, which is what the induction above proves. We turn to that estimate next.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Sub-theorems (1)**
+
+- [Theorem 3.1.1.1 · The main-term estimate on a fixing set](3.1.1.1_main-term-estimate-fixing-set/) — *How small is the amplitude energy on the fixing set?* — Main-term estimate (Theorem 3.1.1.1): bounds E(Fix(A, D)), and hence through hypothesis (i) the Θ-mass of the fixing set, by (1 − b⁻⁴)T_A.
+
+**Propositions (2)**
+
+- [Proposition 3.1.1.1.A5](../../../../../long_paper.md#a-Filling-ϱ_le_k) (**given to the AI**) `Rank growth bound` — 1000(2ϱ + 2) ≤ k.
+- [Proposition 3.1.1.A5](../../../../../long_paper.md#a-card_mul_sum_det_le) (**given to the AI**) `determinantal Fourier bound` — For Θ ≥ 0 of positive type with fixed-vector sums ≤ Y, q·Σ{Θ(s) : det(F₁ᵀπ(s)F₀) = 0} ≤ 2·Σ_{s∈G}Θ(s) + q^m·√(q^n)·Y.
+
+**Lemmas (6)**
+
+6 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 3.1.1.A1](../../../../../long_paper.md#a-Filling-k_le_b) · [Lemma 3.1.1.1.A2](../../../../../long_paper.md#a-Filling-le_levelPrime) · [Proposition 3.1.1.1.A5](../../../../../long_paper.md#a-Filling-ϱ_le_k) (**given to the AI**) · [Lemma 3.1.1.A2](../../../../../long_paper.md#a-Filling-levelPrime_le) · [Lemma 3.1.1.A3](../../../../../long_paper.md#a-Filling-thousand_le_b) · [Lemma 3.1.1.A4](../../../../../long_paper.md#a-Filling-transpose_splitGram)
+
+[Open Appendix A](../../../../../long_paper.md#app-4-1-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.4.1.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-3.1.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../long_paper.md#u-U0-4-1-1))
+- Lean: `Filling.sum_le_of_positive_type` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 平移族的二阶矩如何被控制？
+#### 定理 3.1.1 · Poincaré 级数的二阶矩：向量稳定子自举
 
-定理 4.1（§4.1）给出了归一化平移 ρ(s)P 投入子空间 F 中的平均 Hilbert–Schmidt 质量的上界。它将这一质量写成张量的内积，再应用 Cauchy–Schwarz 不等式，而该不等式中的一个因子正是这些平移的二阶矩。本节提供的就是这个因子。将定理 4.1.1 在不取任何位的情形下应用于平移张量的 Gram 函数 Θ(s) = E({s})，可得 Σ_s Θ(s) ≤ (1 + 9b⁻⁴)𝖽，这正是上级定理估计 |𝖦|D_c√((1+9b⁻⁴)φ) 中的主项。
+*平移族的二阶矩如何被控制？*
 
-该定理讨论 𝖦 上的非负正型函数 Θ，并要求它在每个子集 Ω 上的质量至多为振幅和的能量 E(Ω)。对这样的 Θ，其总质量至多为 (1 + 9b⁻⁴)𝖽；并且，对于每个选定的、位于 q₀ 之上且 Θ 在该处支撑于某个向量稳定集（vector fixer）上的位，此界改进一个因子 b^{−6k}。在这样的位 w 处，标架为 V_w = k_w^n 中的 f = (e₁, …, e_ϱ, z)，标架 Gram 矩阵为 Z(γ) = (h(f_j, γ f_l))。向量稳定集是指这样的 s 构成的集合：其分量 s_w 或其逆伴随固定某个给定的非零标架组合 f d。固定集（fixing set）施加所有这些条件；并且，除非所有位都被使用，它还要求存在某个位，使得 Z(s_w′) 的所有顺序主子式均非零。
+期刊分档：**关键**
 
-主项估计只控制固定集的能量，因此 Θ 可能把质量藏在每个位上都有某个主子式为零的地方。证明对承载稳定条件的位集 A 作递降归纳。在固定集之外，某个主子式 D_l(Z(s_w)) = det(F₁ᵀ s_w F₀) 在一个新位 w 处为零。一个针对正型权的 Fourier/特征标论证将该事件质量的 q₀ 倍界定为 2M 加上 q₀^{l+n/2} 乘以 w 处最大的向量稳定集质量。将 Θ 限制到这样的稳定集上保持正型性，因此关于 A ∪ {w} 的归纳假设将这些质量界定为 M·b^{−6k}。由于 1000(2ϱ + 2) ≤ k，这一节省胜过 Fourier 论证中的损失。微妙之处在于，归纳必须对所有内积空间同时陈述，因为限制后的权位于 ℓ²(k_w^n) ⊗ H 中。平凡频率产生 2M 项，这就是纤维界为 3M/b¹⁰ 的原因。
+**陈述：**有限群 𝖦 上的非负正型函数 Θ，若其在每个子集 Ω 上的质量至多为振幅和的能量 E(Ω)，则其总质量至多为 (1 + 9b⁻⁴)·𝖽；并且对于每个选定的、位于 q₀ 之上且 Θ 在该处支撑于某个非零标架向量的稳定集上的位，此界改进一个因子 b^{−6k}。
 
-唯一的小节，即定理 4.1.1.1（§4.1.1.1），是主项估计。它将固定集的能量，从而其 Θ-质量，界定为目标值的 (1 − b⁻⁴) 倍。于是定理归结为证明补集至多承载 b⁻⁴ 的份额，而这正是上述归纳所证明的。下面我们转向该估计。
+**为什么需要：**这一步控制各个平移后的副本平均有多大的重叠。上一步在不选取任何位点的情形下应用这一结果，为张量平均论证中柯西–施瓦茨不等式所需的一项因子提供总相关能量的上界。缺少这个上界，就无法通过该论证控制归一化后的平移落入 F 的平均质量。
+
+**怎么证** (*AI 测试所用的总结原文*)：按所选固定子位的逆包含关系进行归纳，利用 [Filling.energy_fixingSet_le] 为固定集合上的质量给出上界，并留出足够的余量来吸收补集上的质量，在归纳基例中该补集与支撑的交为空。在一个尚未使用的位上，用前导子式的零点集覆盖补集与支撑的交，并对截断后的标架及其 Gram 像应用 [card_mul_sum_det_le]，从而用两侧向量固定子的质量控制 Fourier 误差。将正型向量与轨道基向量作张量积，在任一侧施加固定子限制时都保持正型性。因此，在反例中，对扩大的集合应用归纳假设，可得到这些质量相对于总质量的上界。由于标架相对于秩较小，所得节省足以吸收 Fourier 损失，剩余的域大小增益足以对各子式求和。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**有限域傅里叶估计与向量固定子归纳**
+>
+> 证明的关键是，在一个新的位置上，至少有一个子式为零的群元素所承载的质量，必须压在主项估计留出的余量之内。即使这类群元素很少，权重也可能集中在它们上面，耗尽这点余量。有限域上的傅里叶估计能够控制这部分质量，但误差项会放大向量稳定子的质量。借助以轨道元素为指标的基向量作张量积，权重限制到每个稳定子后仍保持正型，因此可以在多加一个位置后应用归纳假设，所得的节省足以抵消傅里叶估计的损失。
+
+#### 依赖 (9)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**子定理 (1)**
+
+- [定理 3.1.1.1 · 固定集上的主项估计](3.1.1.1_main-term-estimate-fixing-set/) — *固定集上的振幅能量有多小？* — 主项估计（定理 3.1.1.1）：将 E(Fix(A, D))，从而通过假设 (i) 将固定集的 Θ-质量，界定为 (1 − b⁻⁴)T_A。这将定理归结为证明固定集的补集至多承载总质量的 b⁻⁴ 份额。
+
+**命题 (2)**
+
+- [命题 3.1.1.1.A5](../../../../../long_paper.md#a-Filling-ϱ_le_k) (**AI 测试中提供**) `Rank growth bound` — 1000(2ϱ + 2) ≤ k。
+- [命题 3.1.1.A5](../../../../../long_paper.md#a-card_mul_sum_det_le) (**AI 测试中提供**) `determinantal Fourier bound` — 对正型的 Θ ≥ 0 且不动向量和 ≤ Y，有 q·Σ{Θ(s) : det(F₁ᵀπ(s)F₀) = 0} ≤ 2·Σ_{s∈G}Θ(s) + q^m·√(q^n)·Y。
+
+**引理 (6)**
+
+本节用到 6 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 3.1.1.A1](../../../../../long_paper.md#a-Filling-k_le_b) · [引理 3.1.1.1.A2](../../../../../long_paper.md#a-Filling-le_levelPrime) · [命题 3.1.1.1.A5](../../../../../long_paper.md#a-Filling-ϱ_le_k) (**AI 测试中提供**) · [引理 3.1.1.A2](../../../../../long_paper.md#a-Filling-levelPrime_le) · [引理 3.1.1.A3](../../../../../long_paper.md#a-Filling-thousand_le_b) · [引理 3.1.1.A4](../../../../../long_paper.md#a-Filling-transpose_splitGram)
+
+[打开附录 A](../../../../../long_paper.md#app-4-1-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 - [support/](support) — original Lean declarations (definitions, library lemmas, bookkeeping) used only by this theorem and the theorems below it, placed here as their most specific common section; verbatim.
@@ -43,10 +98,10 @@ The single subsection, Theorem 4.1.1.1 (§4.1.1.1), is the main-term estimate. I
 
 - `Filling.sum_le_of_positive_type` — [units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/Proof.lean:329](Proof.lean#L329)
 
-**Parent:** [Theorem 3.1: Abstract filling theorem (second moment): if translates of a family of source …](../)
+**Parent:** [Theorem 3.1 · Abstract filling theorem (second moment): if translates of a family of source …](../)
 
 **Theorems below it:**
 
-- [Theorem 3.1.1.1: The main-term estimate on a fixing set](3.1.1.1_main-term-estimate-fixing-set/)
+- [Theorem 3.1.1.1 · The main-term estimate on a fixing set](3.1.1.1_main-term-estimate-fixing-set/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series`.

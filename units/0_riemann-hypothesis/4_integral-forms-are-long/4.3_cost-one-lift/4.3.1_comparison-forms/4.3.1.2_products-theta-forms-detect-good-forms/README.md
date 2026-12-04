@@ -1,36 +1,91 @@
-# 4.3.1.2 Products of theta forms detect good forms
+# Theorem 4.3.1.2 · Products of theta forms detect good forms
 
-*Theorem 4.3.1.2* · `U0.5.3.1.4`
+*Why is a good form orthogonal to all theta products zero?*
 
-**Question.** Why is a good form orthogonal to all theta products zero?
+`U0.5.3.1.4` · Journal tier: **key idea** · on the crux path
 
-**Statement.** Products of theta forms detect all good forms: a good form on U(W_j) orthogonal to every product of a carrier theta form F♮_i with a table theta series vanishes.
+**Statement:** For 1 ≤ j ≤ m, a good form F on U(W_j) whose pairings with all products F♮_i·θ°_ζ (carrier theta form times table theta series) vanish must be zero; in fact finitely many single-class families ζ already suffice.
 
-**Summary (core idea).** The complex conjugate of a good form is a theta lift with holomorphic archimedean data, hence holomorphic; if it were nonzero, Siegel's argument would put its near-maximal points away from the cusp, and there combinations of the carrier theta forms approximate a fixed holomorphic kernel K₀ with K₀(1) large. The reproducing formula of the stable-range basis problem turns the weighted integral of F against such a combination over the real group into a combination of the given pairings with table theta series, which vanish by hypothesis, so the isolation estimate forces K₀(1) to be small, a contradiction.
+**Why it is needed:** This step makes sure the comparison reaches every case it needs to cover. After unfolding the pairing, the parent uses tables supported at one carrier index at a time to test the good forms orthogonal to the common image. Ruling out a nonzero form in that orthogonal complement makes the common map surjective. The same test rules out a zero twist scalar, since that would make every carrier form vanish and force the whole good-form space to be zero.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): [Proposition 4.3.1.2.A3](../../../../../../long_paper.md#a-Data-auxLift_injective) makes θ_jθ_j^* surjective in finite dimension, realizing F as a theta lift whose conjugate is adelic-holomorphic because [Theorem 4.3.1.2.A19](../../../../../../long_paper.md#a-mem_holomorphicData_of_highestVector) extends joint-harmonic holomorphy to all class vectors by compact equivariance and distinct Harish-Chandra entries, and [Theorem 4.3.1.2.A16](../../../../../../long_paper.md#a-isAdelicHol_pairTheta) transfers it to the kernels. If F is nonzero, [Theorem 4.3.1.2.A14](../../../../../../long_paper.md#a-exists_near_max) bounds the first minimum from below at near-maximal points, where [Proposition 4.3.1.2.A5](../../../../../../long_paper.md#a-Data-exists_fNatural_approx) supplies translated carrier combinations approximating K₀ with a strict lower bound on |K₀(1)| and [Proposition 4.3.1.2.A10](../../../../../../long_paper.md#a-Data-mul_fNatural_mem_rapidOfLevel_and_hol) supplies carrier holomorphy and product decay. Under the integrability premise for m_κ, [Theorem 4.3.1.2.A26](../../../../../../long_paper.md#a-reproducing_formula_modKernel) uses a negative-letter highest-vector seed made holomorphic by [Theorem 4.3.1.2.A18](../../../../../../long_paper.md#a-letterPoly_highestVector_holomorphic), with compact translates in the tableau span by Weil substitution and Schur re-expansion, to express the weighted integral through conjugates of single-class pairings, whose vanishing gives [Proposition 4.3.1.2.A17](../../../../../../long_paper.md#a-isolation)’s contradictory upper bound on |K₀(1)|.
 
-We are inside Theorem 5.3.1 (§5.3.1), which builds comparison forms for the j-th lift and shows that the pulled-back maps u_ϑ*Ξ_ϑ are all proportional to a single map A = u₁*Ξ₁ onto the good forms on U(W_j). The previous subsection placed the twisted theta forms of one lift on one line, with a twist scalar κ. The parent unfolds the comparison pairing to obtain conj(κ)·⟨F, u*Ξζ⟩ = R(F, ζ), where R is assembled from products of F with carrier theta forms F♮ᵢ and table theta series θ°. Two facts remain open: that κ is nonzero, and that A is surjective. Both follow from the detection statement proved here.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new ingredient is non-degeneracy. The carrier theta forms F♮ᵢ are theta integrals of the carrier form over a unitary group of signature (2m, m). The table theta series θ° are sums, over the classes of the definite space V°, of conjugated theta kernels carrying Fock polynomials. Proposition 5.3.1.2 asserts that, for 1 ≤ j ≤ m, a good form on U(W_j) whose pairings with all products F♮ᵢ·θ° vanish is zero; in fact finitely many single-class families of tables already suffice. If F is good and orthogonal to the image of A, it annihilates these products and so vanishes. This gives surjectivity. Because the space of good forms is nonzero, the same argument forbids κ = 0.
+> **The crux** · technique: **Stable-range reproducing formula**
+>
+> The proof hinges on the weighted integral vanishing exactly at every point where |F| is near its maximum. The carrier approximation controls the error in the test function, but even one theta term beyond the prescribed pairings could leave a contribution that blocks the isolation estimate. The stable-range reproducing formula gives an exact expansion: the tableau polynomials span the compact translates of the seed, and single-class tables identify the resulting pairings as conjugates of the prescribed zero pairings.
 
-The proof argues by contradiction. A good F is itself a theta lift: θⱼθⱼ* is injective on a finite-dimensional space of principal-level forms, hence surjective. So conj F is holomorphic of weight Λ. Siegel's argument then gives a point z with |F| ≤ 2|F(z)|. Every point where |F| reaches at least |F(z)| stays away from the cusp, in the sense that its first minimum is bounded below. Near such a point, a combination K of carrier theta forms approximates a target K₀. The stable-range reproducing formula, Theorem 5.3.1.2.A26, applies because the rank of V° exceeds 2r. It turns the weighted integral ∫F(xh)K(h)mκ(h)dh, with mκ a highest-vector holomorphic discrete series coefficient, into a combination of the hypothesised vanishing integrals. An isolation estimate then bounds |K₀(1)| by a small quantity, contradicting the choice of K₀. The substance lies in the cited theorems. What remains is careful verification: holomorphy of conj F via joint harmonics, the stable range, keeping compact translates of the seed polynomial in the right span, and the conjugation bookkeeping that matches reproduced integrals to the hypothesis. The next subsection turns to integrality and size of the line multipliers.
+### Depends on (15)
+
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Propositions (4)**
+
+- [Proposition 4.3.1.2.A3](../../../../../../long_paper.md#a-Data-auxLift_injective) (**given to the AI**) `adjoint-lift injectivity` — For every tame twist, the adjoint lift θ_j^* from principal-level forms on U(W_j) to forms on V_j is injective.
+- [Proposition 4.3.1.2.A5](../../../../../../long_paper.md#a-Data-exists_fNatural_approx) (**given to the AI**) `exists_fNatural_approx` — For 1 ≤ j ≤ m there are bounded K₀ and ε with 4ε(5b)^{7ν}+ε < |K₀(1)| such that Σ_a c_a F♮_a(g·y) approximates K₀(y) within ‖y‖^{6ν}ε for suitable g.
+- [Proposition 4.3.1.2.A10](../../../../../../long_paper.md#a-Data-mul_fNatural_mem_rapidOfLevel_and_hol) (**given to the AI**) `Carrier holomorphy and decay` — For a good form F on U(Wⱼ), each F·F♮_i is rapidly decreasing of level ϖ², and F♮_i is adelic-holomorphic of weight Λ − κ.
+- [Proposition 4.3.1.2.A17](../../../../../../long_paper.md#a-isolation) (**given to the AI**) `isolation` — If every x with |Φ(x)| ≥ |Φ(z)| admits holomorphic K within ‖h‖^{6ν}ε of K₀ with ∫ conj Φ(xh)K(h)m_w(h)dh = 0, then |K₀(1)| ≤ 4εB^{7ν} + ε.
+
+**Lemmas (11)**
+
+11 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 4.3.1.2.A1](../../../../../../long_paper.md#a-AuxPair-FitsParams-exists_isJointHarmonic) · [Lemma 4.3.1.2.A2](../../../../../../long_paper.md#a-AuxPair-realPairWeil_harmonicPoly) · [Proposition 4.3.1.2.A3](../../../../../../long_paper.md#a-Data-auxLift_injective) (**given to the AI**) · [Lemma 4.3.1.2.A4](../../../../../../long_paper.md#a-Data-conjHolWeight_kernelWeight_bounds) · [Lemma 4.3.1.2.A6](../../../../../../long_paper.md#a-Data-exists_theta_to_principalForms) · [Lemma 4.3.1.2.A7](../../../../../../long_paper.md#a-Data-fitsParams_auxPair) · [Lemma 4.3.1.2.A8](../../../../../../long_paper.md#a-Data-goodForms_mem_rapidOfLevel) · [Lemma 4.3.1.2.A9](../../../../../../long_paper.md#a-Data-isPosFirstOrder_orderW) · [Proposition 4.3.1.2.A10](../../../../../../long_paper.md#a-Data-mul_fNatural_mem_rapidOfLevel_and_hol) (**given to the AI**) · [Lemma 4.3.1.2.A11](../../../../../../long_paper.md#a-Data-paramW_lt_of_orderW_lt) · [Lemma 4.3.1.2.A25](../../../../../../long_paper.md#a-realPairWeil_fockLetters)
+
+[Open Appendix A](../../../../../../long_paper.md#app-5-3-1-2)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.3.1.4>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.3.1.2)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../long_paper.md#u-U0-5-3-1-4))
+- Lean: `Data.eq_zero_of_integral_fNatural_tableTheta` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 为何与所有 theta 乘积正交的好形式为零？
+#### 定理 4.3.1.2 · theta 形式之积检测好形式
 
-我们处于定理 5.3.1（§5.3.1）之中。该定理为第 j 个提升构造比较形式，并证明拉回映射 u_ϑ*Ξ_ϑ 都与同一个映射 A = u₁*Ξ₁ 成比例，其中 A 映到 U(W_j) 上的好形式。上一小节已将同一提升的扭曲 theta 形式置于同一条直线上，比例由扭曲标量 κ 给出。上级定理展开比较配对，得到 conj(κ)·⟨F, u*Ξζ⟩ = R(F, ζ)，其中 R 由 F 与载体 theta 形式 F♮ᵢ 及表 theta 级数 θ° 的乘积组装而成。尚有两件事未解决：κ 非零，以及 A 是满射。二者都由此处证明的检测命题推出。
+*为何与所有 theta 乘积正交的好形式为零？*
 
-新的要素是非退化性。载体 theta 形式 F♮ᵢ 是载体形式在符号为 (2m, m) 的酉群上的 theta 积分。表 theta 级数 θ° 是对定空间 V° 的各个类求和，被加项为带有 Fock 多项式的共轭 theta 核。命题 5.3.1.2 断言：当 1 ≤ j ≤ m 时，U(W_j) 上的好形式若与所有乘积 F♮ᵢ·θ° 的配对都为零，则它为零；事实上，有限多个单类表族就已足够。若 F 是好形式且与 A 的像正交，则它零化这些乘积，从而为零。由此得到满射性。由于好形式空间非零，同一论证排除了 κ = 0。
+期刊分档：**关键** · 在难点主线上
 
-证明采用反证法。好形式 F 本身是一个 theta 提升：θⱼθⱼ* 在主水平形式构成的有限维空间上是单射，因而是满射。于是 conj F 是权为 Λ 的全纯形式。随后 Siegel 的论证给出一点 z，使得 |F| ≤ 2|F(z)|。凡是 |F| 至少达到 |F(z)| 的点都远离尖点，意即其第一极小有下界。在这样的点附近，载体 theta 形式的某个组合 K 逼近目标 K₀。由于 V° 的秩超过 2r，稳定域再生公式（定理 5.3.1.2.A26）适用。它把加权积分 ∫F(xh)K(h)mκ(h)dh（其中 mκ 是全纯离散序列的最高向量系数）化为假设中为零的那些积分的组合。随后一个孤立估计用一个很小的量界住 |K₀(1)|，与 K₀ 的选取矛盾。实质内容在于所引用的定理。余下的是细致的验证：借助联合调和多项式证明 conj F 的全纯性，验证稳定域条件，保证种子多项式的紧群平移留在正确的张成空间中，以及通过共轭的簿记使再生出的积分与假设相匹配。下一小节转向线乘子的整性与大小。
+**陈述：**当 1 ≤ j ≤ m 时，U(W_j) 上的好形式 F 若与所有乘积 F♮_i·θ°_ζ（载体 theta 形式乘以表 theta 级数）的配对都为零，则必为零；事实上，有限多个单类族 ζ 就已足够。
+
+**为什么需要：**这一步保证比较能够覆盖所需的全部情形。上一级证明展开配对后，用每次只在一个载体指标上取非零值的表来检验与共同像正交的好形式。排除这个正交补中的非零好形式，就得到共同映射的满射性。同一检验也排除了扭曲标量为零的可能，因为标量为零会使所有载体形式消失，进而迫使整个好形式空间为零。
+
+**怎么证** (*AI 测试所用的总结原文*)：[Data.auxLift_injective] 使 θ_jθ_j^* 在有限维情形下为满射，从而将 F 实现为一个 theta 提升。该提升的共轭是阿代尔全纯的，因为 [mem_holomorphicData_of_highestVector] 利用紧群等变性和互异的 Harish-Chandra 参数分量，将联合调和向量的全纯性推广到所有类向量，而 [isAdelicHol_pairTheta] 将这一全纯性传递给各个核。若 F 非零，则 [exists_near_max] 在接近最大值的点给出第一极小值的下界。在这些点，[Data.exists_fNatural_approx] 提供逼近 K₀ 的经平移的载体组合，并给出 |K₀(1)| 的严格下界，而 [Data.mul_fNatural_mem_rapidOfLevel_and_hol] 给出载体的全纯性及乘积的衰减性。在 m_κ 的可积性假设下，[reproducing_formula_modKernel] 采用一个由 [letterPoly_highestVector_holomorphic] 保证全纯的负字母最高权向量作为种子。经 Weil 代换和 Schur 重新展开，该向量在紧群下的平移落在诸表所张成的空间中，从而可用单类配对的共轭表示加权积分。这些配对的消失给出 [isolation] 中导致矛盾的 |K₀(1)| 上界。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**稳定范围内的再生公式**
+>
+> 证明的关口在于，凡是 |F| 接近最大值的点，加权积分都必须恰好为零。载体 theta 形式的逼近只控制测试函数的误差，展开中哪怕有一项超出给定配对的范围，也可能留下无法控制的贡献，使隔离估计无法应用。稳定范围内的再生公式给出精确展开，其中种子多项式在紧群作用下的平移都落在杨表多项式的张成空间内，而只支撑在单个类上的表保证展开所得的配对恰是已知为零的配对的复共轭。
+
+#### 依赖 (15)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**命题 (4)**
+
+- [命题 4.3.1.2.A3](../../../../../../long_paper.md#a-Data-auxLift_injective) (**AI 测试中提供**) `adjoint-lift injectivity` — 对每个驯顺扭，从 U(W_j) 上主层级形式到 V_j 上形式的伴随提升 θ_j^* 是单射。
+- [命题 4.3.1.2.A5](../../../../../../long_paper.md#a-Data-exists_fNatural_approx) (**AI 测试中提供**) `exists_fNatural_approx` — 对 1 ≤ j ≤ m，存在有界 K₀ 及 ε，满足 4ε(5b)^{7ν}+ε < |K₀(1)|，使对合适的 g，Σ_a c_a F♮_a(g·y) 以误差 ‖y‖^{6ν}ε 逼近 K₀(y)。
+- [命题 4.3.1.2.A10](../../../../../../long_paper.md#a-Data-mul_fNatural_mem_rapidOfLevel_and_hol) (**AI 测试中提供**) `Carrier holomorphy and decay` — 对 U(Wⱼ) 上的良好形式 F，每个 F·F♮_i 都是层级 ϖ² 的快速衰减形式，且 F♮_i 是权 Λ − κ 的阿代尔全纯形式。
+- [命题 4.3.1.2.A17](../../../../../../long_paper.md#a-isolation) (**AI 测试中提供**) `isolation` — 若每个 |Φ(x)| ≥ |Φ(z)| 的 x 都有与 K₀ 相差不超过 ‖h‖^{6ν}ε 且 ∫ conj Φ(xh)K(h)m_w(h)dh = 0 的全纯 K，则 |K₀(1)| ≤ 4εB^{7ν} + ε。
+
+**引理 (11)**
+
+本节用到 11 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 4.3.1.2.A1](../../../../../../long_paper.md#a-AuxPair-FitsParams-exists_isJointHarmonic) · [引理 4.3.1.2.A2](../../../../../../long_paper.md#a-AuxPair-realPairWeil_harmonicPoly) · [命题 4.3.1.2.A3](../../../../../../long_paper.md#a-Data-auxLift_injective) (**AI 测试中提供**) · [引理 4.3.1.2.A4](../../../../../../long_paper.md#a-Data-conjHolWeight_kernelWeight_bounds) · [引理 4.3.1.2.A6](../../../../../../long_paper.md#a-Data-exists_theta_to_principalForms) · [引理 4.3.1.2.A7](../../../../../../long_paper.md#a-Data-fitsParams_auxPair) · [引理 4.3.1.2.A8](../../../../../../long_paper.md#a-Data-goodForms_mem_rapidOfLevel) · [引理 4.3.1.2.A9](../../../../../../long_paper.md#a-Data-isPosFirstOrder_orderW) · [命题 4.3.1.2.A10](../../../../../../long_paper.md#a-Data-mul_fNatural_mem_rapidOfLevel_and_hol) (**AI 测试中提供**) · [引理 4.3.1.2.A11](../../../../../../long_paper.md#a-Data-paramW_lt_of_orderW_lt) · [引理 4.3.1.2.A25](../../../../../../long_paper.md#a-realPairWeil_fockLetters)
+
+[打开附录 A](../../../../../../long_paper.md#app-5-3-1-2)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 - [support/](support) — original Lean declarations (definitions, library lemmas, bookkeeping) used only by this theorem and the theorems below it, placed here as their most specific common section; verbatim.
@@ -39,6 +94,6 @@ The proof argues by contradiction. A good F is itself a theta lift: θⱼθⱼ* 
 
 - `Data.eq_zero_of_integral_fNatural_tableTheta` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.2_products-theta-forms-detect-good-forms/Proof.lean:498](Proof.lean#L498)
 
-**Parent:** [Theorem 4.3.1: Comparison forms: for the j-th lift there are integral forms Ξ_ϑ on V_j …](../)
+**Parent:** [Theorem 4.3.1 · Comparison forms: for the j-th lift there are integral forms Ξ_ϑ on V_j …](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.2_products-theta-forms-detect-good-forms`.

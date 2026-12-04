@@ -1,40 +1,95 @@
-# 2.1.1.1 Finite cuts with controlled cover multiplicities
+# Theorem 2.1.1.1 · Finite cuts with controlled cover multiplicities
 
-*Theorem 2.1.1.1* · `U0.3.1.3.1`
+*How to choose a finite cut with weights integral away from n?*
 
-**Question.** How to choose a finite cut with weights integral away from n?
+`U0.3.1.3.1` · Journal tier: **technical**
 
-**Statement.** At every stage k of the chain there is a compact open subgroup A of U(Y_k)(𝔸_f), containing the column level, such that for every twist there is a finite set of cosets of the stage-k level (a cut) with three properties. The cut is stable under the finite Bessel group inside A. Its classes are integral away from the norm n of the twist's conductor, and lie in the chosen level at stage 0. Every class of the cut, and every class where an unfolded function of stage k is non-zero, has cover multiplicity dividing a power of n.
+**Statement:** At each stage k there is a compact open subgroup A ⊇ ι(K_k) of G = U(Y_k)(𝔸_f) such that, for every twist ϑ, a finite set T of 𝒥-cosets exists that is stable under B_k ∩ A, consists of points integral away from the conductor norm n (and in K(g) when k = 0), and on which, as well as on the support of every stage-k unfolded function, the cover multiplicity divides a power of n.
 
-**Summary (core idea).** Suppose every relevant class can be moved by the finite Bessel group into a fixed compact set C, and conjugation by each point of C sends some n-power of the level into A. Then one (B∩A)-orbit of classes for each Bessel orbit meeting C gives a finite cut, and each cover multiplicity is the index of a group in which every element has order dividing a power of n, so it divides a power of n. At stage 0 the set C is the chosen level, which contains the support of the Bessel coefficient up to Bessel translation. At stage k ≥ 1, non-vanishing of the unfolded function keeps the lines of the lattice of a point within k valuation steps of their reference position at the conductor places, and fixes them exactly elsewhere. Since equal lines mean the same Bessel orbit, C can be taken as finitely many translates of the maximal compact subgroup by points supported on the conductor places.
+**Why it is needed:** This step makes a finite calculation possible and keeps the divisions it introduces under control. In each inductive step, the parent uses the cut to replace the remaining Bessel integral by a weighted sum and absorbs that sum into a new data function. The cut must meet every orbit contributing to the integral, and the reciprocal weights must stay integral away from the twist conductor for the size estimate. Stability lets the parent reindex the sum under the column level to obtain the level invariance needed for the induction.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): At stage zero take A=C=K(g), using [Lemma 2.1.1.1.A9](../../../../../../long_paper.md#a-Filling-Fits-exists_besselFin_mul_mem_of_ne_zero) to absorb the cutoff’s Bessel shift into the Poincaré translate and move support into C. At positive stages take A=K_f and truncate representatives of attained profiles in the finite box from [Theorem 2.1.1.1.1 · Support of the unfolded functions](2.1.1.1.1_support-unfolded-functions/) to Q∪Q̄, matching support valuations by [Lemma 2.1.1.1.A15](../../../../../../long_paper.md#a-Grading-IsAdaptedBasis-ideleLogVal_eq) and the identity’s reference valuations from [Lemma 2.1.1.1.A16](../../../../../../long_paper.md#a-Grading-hasNearLines_zero), so the resulting K_f-cosets form a compact C integral away from n and meeting support orbits by [Proposition 2.1.1.1.A26](../../../../../../long_paper.md#a-Grading-IsAdaptedAt-exists_mem_besselFin). Saturating one class from C per Bessel orbit by B∩A gives a finite cut whose multiplicities are stabiliser indices dividing finite normal-core quotient orders, with exponent dividing a power of n because for each c∈C a single n-power sends the c-conjugated level into A, automatically at stage zero and by [Theorem 2.1.1.1.A25](../../../../../../long_paper.md#a-pow_pow_mem_localCongruence) at Q and conjugation symmetry at Q̄ thereafter, so [Cauchy’s theorem] gives divisibility by a power of n.
 
-We are inside the inductive proof of Theorem 3.1.1 (§3.1.1), which shows that at every stage k ≤ m the period of the k-fold theta lift of a Poincaré series equals κ·L(w), with w a level-invariant admissible combination of size at most N^k. Each inductive step integrates over a stage cut T, rewriting a stage-k Bessel integral as a weighted sum Σ_{t∈T} c(t)⁻¹(…) and absorbing this sum into a new function S′. For that step to work, the weights 1/c(t) must introduce no denominators away from the conductor norm n of the twist, which gives the per-step size factor, and the cut must be stable under the column level, which gives the level invariance of w. Theorem 3.1.1.1 (§3.1.1.1) supplies exactly such cuts.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-A cut is a finite set T of cosets of the stage-k level 𝒥 that meets every Bessel orbit relevant to the unfolded functions. Its cover multiplicity c(t) counts how many cosets r(B_k ∩ A), with r a Bessel element, carry t back into T; this is the weight 1/c(t) attached to each class once a Bessel integral becomes a finite sum. The section shows that c(t) equals an index [H : H∩A], where H = B_k ∩ x𝒥x⁻¹. A priori the support of an unfolded function could meet infinitely many orbits, and these indices could have arbitrary prime factors. The theorem produces, for every twist, a finite cut stable under B_k ∩ A, integral away from n (and in K(g) when k = 0), whose multiplicities divide a power of n, both on the cut and on the whole support.
+> **The crux** · technique: **The stabilizer’s action on cosets**
+>
+> Every prime dividing the cover multiplicity must divide n, or the reciprocal weight introduces an unwanted denominator. The local power bound sends elements into a possibly nonnormal subgroup, so applying Cauchy’s theorem to control the index takes another step. The stabilizer’s action on cosets makes the index divide the order of a finite permutation group. The bound applies to every conjugate, so a single power of n makes every permutation the identity, and Cauchy’s theorem rules out primes outside n.
 
-The engine is an abstract cut lemma: pick one representative in each Bessel orbit meeting a compact set D, then saturate by B_k ∩ A. If the conjugates x𝒥x⁻¹ are n-power torsion modulo A, then H modulo the normal core of H∩A is a finite group whose elements all have n-power order, so by Cauchy's theorem its order divides a power of n. At stage 0 one takes D = A = K(g). At stages k ≥ 1 the subtle point is that the centres z_v from which the cut is built have bounded but non-zero denominators at Q ∪ Q̄, so x𝒥x⁻¹ lands in K_f only after raising to an n-power; this forces A = K_f, and one takes D = Z·K_f, with lifting the exponent at the places of Q supplying the torsion and Witt's theorem showing that equal string valuations give the same B_k·K_f-orbit.
+### Depends on (17)
 
-What remains is to verify that the support of the unfolded functions really lies in the Bessel saturation of Z·K_f. This is the role of the one subsection, Proposition 3.1.1.1.1 (§3.1.1.1.1): wherever the stage-k unfolded function of a ramified source form is non-zero, the string lines sit at their reference position at every finite place outside Q ∪ Q̄ and within k valuation steps of it on Q ∪ Q̄. That places the valuation vector in the box {−k,…,k}^{I×(Q∪Q̄)}, so by the equal-lines lemma a Bessel element moves the point into Z·K_f, which is precisely hypothesis (H2) of the cut lemma for k ≥ 1. We turn to it now.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Sub-theorems (1)**
+
+- [Theorem 2.1.1.1.1 · Support of the unfolded functions](2.1.1.1.1_support-unfolded-functions/) — *Where can the stage-k unfolded function P_k be non-zero?* — Theorem 2.1.1.1.1 (support of the unfolded functions): a point in the support of a stage-k unfolded function has string valuations equal to the reference values outside Q ∪ Q̄ and within k of them on …
+
+**Propositions (2)**
+
+- [Proposition 2.1.1.A4](../../../../../../long_paper.md#a-Data-filling_fits) (**given to the AI**) `Global filling fit` — Admissible filling data fit Y₀ and its lattice, with prescribed Bessel types, standard indexing, an idempotent type kernel and the required base-point factorization.
+- [Proposition 2.1.1.1.A26](../../../../../../long_paper.md#a-Grading-IsAdaptedAt-exists_mem_besselFin) (**given to the AI**) `exists_mem_besselFin` — Equal lines, same orbit. If adapted bases at x, x′ have v_w(β′_i) = v_w(β_i) (finite w, i ≤ rev(i)), then x′κx⁻¹ lies in the finite Bessel group for some κ ∈ K_f.
+
+**Lemmas (14)**
+
+14 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 2.1.1.1.A4](../../../../../../long_paper.md#a-Filling-Fits-finiteEquiv_inclX) · [Lemma 2.1.1.1.A5](../../../../../../long_paper.md#a-Filling-Fits-mem_stdPrincipalLevel_iff) · [Lemma 2.1.1.1.A6](../../../../../../long_paper.md#a-Data-columnLevel_zero_eq_comap) · [Lemma 2.1.1.1.A7](../../../../../../long_paper.md#a-Data-levelY_le_chosenLevel) · [Lemma 2.1.1.1.A9](../../../../../../long_paper.md#a-Filling-Fits-exists_besselFin_mul_mem_of_ne_zero) · [Lemma 2.1.1.1.A10](../../../../../../long_paper.md#a-Data-spansLattice_gradingY) · [Lemma 2.1.1.1.A11](../../../../../../long_paper.md#a-Data-piIdele_spec) · [Lemma 2.1.1.1.A12](../../../../../../long_paper.md#a-Grading-inclXFin_mem_Kf) · [Lemma 2.1.1.1.A14](../../../../../../long_paper.md#a-Grading-exists_isAdaptedAt) · [Lemma 2.1.1.1.A15](../../../../../../long_paper.md#a-Grading-IsAdaptedBasis-ideleLogVal_eq) · [Lemma 2.1.1.1.A16](../../../../../../long_paper.md#a-Grading-hasNearLines_zero) · [Lemma 2.1.1.1.A17](../../../../../../long_paper.md#a-Data-levelNorm_mem_and_notMem_of_mem_Q) · [Proposition 2.1.1.A4](../../../../../../long_paper.md#a-Data-filling_fits) (**given to the AI**) · [Lemma 2.1.1.A17](../../../../../../long_paper.md#a-coverMultiplicity_smul)
+
+[Open Appendix A](../../../../../../long_paper.md#app-3-1-1-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.3.1.3.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-2.1.1.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../long_paper.md#u-U0-3-1-3-1))
+- Lean: `Data.exists_stage_cut` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 如何选取权重仅含 n 幂分母的有限切割?
+#### 定理 2.1.1.1 · 覆盖重数受控的有限割
 
-我们正处于定理 3.1.1（§3.1.1）的归纳证明之中。该定理表明：在每个阶段 k ≤ m，Poincaré 级数的 k 重 theta 提升的周期等于 κ·L(w)，其中 w 是一个水平不变、规模至多为 N^k 的容许组合。每一步归纳都在一个阶段截集 T 上积分，把第 k 阶段的 Bessel 积分改写为加权和 Σ_{t∈T} c(t)⁻¹(…)，并将这个和吸收进一个新函数 S′ 中。要使这一步行得通，权重 1/c(t) 除了扭曲的导子范数 n 之外不能引入任何分母，由此得到每一步的规模因子；同时截集必须在列水平下稳定，由此得到 w 的水平不变性。定理 3.1.1.1（§3.1.1.1）恰好提供了这样的截集。
+*如何选取权重仅含 n 幂分母的有限切割?*
 
-截集是第 k 阶段水平 𝒥 的陪集组成的有限集 T，它与展开函数所涉及的每一个 Bessel 轨道都相交。其覆盖重数 c(t) 计数有多少个陪集 r(B_k ∩ A)（其中 r 为 Bessel 元）把 t 带回 T 中；一旦 Bessel 积分化为有限和，这就是附在每个类上的权重 1/c(t)。本节证明 c(t) 等于一个指数 [H : H∩A]，其中 H = B_k ∩ x𝒥x⁻¹。先验地，展开函数的支集可能与无穷多个轨道相交，而这些指数也可能具有任意的素因子。该定理对每个扭曲构造出一个有限截集，它在 B_k ∩ A 下稳定，在 n 之外是整的（当 k = 0 时还位于 K(g) 中），并且无论在截集上还是在整个支集上，其覆盖重数都整除 n 的某个幂。
+期刊分档：**技术性**
 
-核心工具是一个抽象截集引理：在与紧集 D 相交的每个 Bessel 轨道中选取一个代表元，然后用 B_k ∩ A 进行饱和化。若共轭 x𝒥x⁻¹ 模 A 是 n 幂挠的，则 H 模 H∩A 的正规核是一个有限群，其所有元素的阶都是 n 的幂，于是由 Cauchy 定理，其阶整除 n 的某个幂。在第 0 阶段取 D = A = K(g)。在第 k ≥ 1 阶段，微妙之处在于：用以构造截集的中心 z_v 在 Q ∪ Q̄ 处具有有界但非零的分母，因此 x𝒥x⁻¹ 只有在升到某个 n 次幂之后才落入 K_f；这迫使取 A = K_f，并取 D = Z·K_f，其中在 Q 的位处的升幂提供了挠性，而 Witt 定理表明弦赋值相等则给出同一个 B_k·K_f-轨道。
+**陈述：**在每个阶段 k，存在 G = U(Y_k)(𝔸_f) 的紧开子群 A ⊇ ι(K_k)，使得对每个扭曲 ϑ，都存在一个由 𝒥-陪集组成的有限集 T：它在 B_k ∩ A 下稳定，由在导子范数 n 之外为整的点组成（当 k = 0 时还位于 K(g) 中），并且在 T 上以及在每个第 k 阶段展开函数的支集上，覆盖重数都整除 n 的某个幂。
 
-剩下要验证的是：展开函数的支集确实落在 Z·K_f 的 Bessel 饱和之中。这正是唯一的子节命题 3.1.1.1.1（§3.1.1.1.1）的作用：在分歧源形式的第 k 阶段展开函数不为零之处，弦线在 Q ∪ Q̄ 之外的每个有限位处都位于其参考位置，而在 Q ∪ Q̄ 上与参考位置相差不超过 k 个赋值步长。这使赋值向量落入方盒 {−k,…,k}^{I×(Q∪Q̄)} 中，于是由等线引理，某个 Bessel 元把该点移入 Z·K_f，而这恰是 k ≥ 1 时截集引理的假设 (H2)。我们现在转向这一命题。
+**为什么需要：**这一步把计算化为有限求和，并控制求和时引入的分母。父节点在每一步归纳中都用截集把剩余的贝塞尔积分化为加权和，再把这个和纳入新的数据函数。截集必须遇到每条对积分有贡献的轨道，而覆盖重数的倒数必须在扭曲导子之外保持整性，才能得到所需的大小估计。截集的稳定性使父节点能通过替换求和指标吸收列水平群的作用，从而得到归纳所需的水平不变性。
+
+**怎么证** (*AI 测试所用的总结原文*)：在第零阶段取 A=C=K(g)，利用 [Filling.Fits.exists_besselFin_mul_mem_of_ne_zero] 将截断函数的 Bessel 平移吸收到 Poincaré 平移中，并将支集移入 C。在正阶段取 A=K_f，将 [Data.hasNearLines_of_unfoldStage_ne_zero] 给出的有限盒中已实现的型的代表元截断到 Q∪Q̄，借助 [Grading.IsAdaptedBasis.ideleLogVal_eq] 和 [Grading.hasNearLines_zero] 给出的单位元的参考赋值匹配支集上的赋值。所得 K_f-陪集构成紧集 C，它在 n 之外整，并由 [Grading.IsAdaptedAt.exists_mem_besselFin] 可知它与支集轨道相交。对每个 Bessel 轨道取 C 中的一个类，再用 B∩A 将其饱和，得到一个有限截集，其重数是稳定子的指数，整除相应的有限正规核商群的阶，而这些商群的指数整除 n 的某个幂。这是因为对每个 c∈C，存在 n 的一个幂，使经 c 共轭的层级子群中的所有元素取该次幂后都落入 A。这在第零阶段自动成立，此后的阶段在 Q 处由 [pow_pow_mem_localCongruence] 保证，在 Q̄ 处由共轭对称性保证。因此，由 [Cauchy’s theorem] 可知这些重数整除 n 的某个幂。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**稳定子在陪集上的作用**
+>
+> 覆盖重数的每个素因子都必须整除 n，否则取倒数作权重时，分母就会引入不整除 n 的素因子。局部同余只能保证元素取幂后落入一个可能不正规的子群，要用柯西定理控制这个指数，还需要一步。稳定子在陪集上的作用使这个指数整除一个有限置换群的阶。幂次界对所有共轭元都成立，因此用 n 的同一个幂作指数，就能把每个置换化为恒等置换，再由柯西定理排除不整除 n 的素因子。
+
+#### 依赖 (17)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**子定理 (1)**
+
+- [定理 2.1.1.1.1 · 展开函数的支集](2.1.1.1.1_support-unfolded-functions/) — *第 k 步展开函数 P_k 何处可非零？* — 定理 2.1.1.1.1（展开函数的支集）：第 k 阶段展开函数支集中的点，其弦赋值在 Q ∪ Q̄ 之外等于参考值，在 Q ∪ Q̄ 上与参考值相差不超过 k。这使其赋值向量落入 Box_k，于是由等线引理，某个 Bessel 元把它移入 Z·K_f，而这正是 k ≥ 1 时截集引理的假设 (H2)。
+
+**命题 (2)**
+
+- [命题 2.1.1.A4](../../../../../../long_paper.md#a-Data-filling_fits) (**AI 测试中提供**) `Global filling fit` — 容许填充数据与 Y₀ 及其格相容，具有指定的贝塞尔型、标准索引、幂等的型核以及所要求的基点分解。
+- [命题 2.1.1.1.A26](../../../../../../long_paper.md#a-Grading-IsAdaptedAt-exists_mem_besselFin) (**AI 测试中提供**) `exists_mem_besselFin` — 线相同则轨道相同。若 x、x′ 处的适配基满足 v_w(β′_i) = v_w(β_i)（有限 w，i ≤ rev(i)），则对某 κ ∈ K_f，x′κx⁻¹ 属于有限 Bessel 群。
+
+**引理 (14)**
+
+本节用到 14 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 2.1.1.1.A4](../../../../../../long_paper.md#a-Filling-Fits-finiteEquiv_inclX) · [引理 2.1.1.1.A5](../../../../../../long_paper.md#a-Filling-Fits-mem_stdPrincipalLevel_iff) · [引理 2.1.1.1.A6](../../../../../../long_paper.md#a-Data-columnLevel_zero_eq_comap) · [引理 2.1.1.1.A7](../../../../../../long_paper.md#a-Data-levelY_le_chosenLevel) · [引理 2.1.1.1.A9](../../../../../../long_paper.md#a-Filling-Fits-exists_besselFin_mul_mem_of_ne_zero) · [引理 2.1.1.1.A10](../../../../../../long_paper.md#a-Data-spansLattice_gradingY) · [引理 2.1.1.1.A11](../../../../../../long_paper.md#a-Data-piIdele_spec) · [引理 2.1.1.1.A12](../../../../../../long_paper.md#a-Grading-inclXFin_mem_Kf) · [引理 2.1.1.1.A14](../../../../../../long_paper.md#a-Grading-exists_isAdaptedAt) · [引理 2.1.1.1.A15](../../../../../../long_paper.md#a-Grading-IsAdaptedBasis-ideleLogVal_eq) · [引理 2.1.1.1.A16](../../../../../../long_paper.md#a-Grading-hasNearLines_zero) · [引理 2.1.1.1.A17](../../../../../../long_paper.md#a-Data-levelNorm_mem_and_notMem_of_mem_Q) · [命题 2.1.1.A4](../../../../../../long_paper.md#a-Data-filling_fits) (**AI 测试中提供**) · [引理 2.1.1.A17](../../../../../../long_paper.md#a-coverMultiplicity_smul)
+
+[打开附录 A](../../../../../../long_paper.md#app-3-1-1-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -44,10 +99,10 @@ What remains is to verify that the support of the unfolded functions really lies
 
 Other declarations of the own layer: 1 (see [index.tsv](../../../../../../index.tsv)).
 
-**Parent:** [Theorem 2.1.1: The iterated unfolding identity](../)
+**Parent:** [Theorem 2.1.1 · The iterated unfolding identity](../)
 
 **Theorems below it:**
 
-- [Theorem 2.1.1.1.1: Support of the unfolded functions](2.1.1.1.1_support-unfolded-functions/)
+- [Theorem 2.1.1.1.1 · Support of the unfolded functions](2.1.1.1.1_support-unfolded-functions/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities`.

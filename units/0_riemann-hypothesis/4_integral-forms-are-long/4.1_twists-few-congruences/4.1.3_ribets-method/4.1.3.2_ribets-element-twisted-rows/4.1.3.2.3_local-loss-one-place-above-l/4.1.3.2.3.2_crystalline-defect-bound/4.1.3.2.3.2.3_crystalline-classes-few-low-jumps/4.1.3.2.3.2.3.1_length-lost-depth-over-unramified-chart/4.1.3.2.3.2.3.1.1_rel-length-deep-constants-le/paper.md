@@ -1,4 +1,4 @@
-<!-- Theorem 4.1.3.2.3.2.3.1.1 (§4.1.3.2.3.2.3.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../../../../long_paper.md -->
+<!-- Theorem 4.1.3.2.3.2.3.1.1 (§4.1.3.2.3.2.3.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-1-3-2-2-2-2-3-1-1"></a>
 
@@ -106,7 +106,7 @@ Hence Φx ∈ X₁. Moreover ℓ^T x − Φx ∈ 𝒩 ∩ K_i(c) by the definiti
 
 Let x_1, …, x_{N+1} ∈ X with ℓx_j ∈ X′. We must find β_j ∈ ℤ_ℓ, one of them equal to 1, with Σ β_j x_j ∈ X′.
 
-*4a. Splitting the ℓx_j.* Write ℓx_j = x′_j + w_j with x′_j ∈ X₁ and w_j ∈ 𝒩 ∩ K_i(c). By strictness ([Lemma 4.1.3.2.3.2.3.1.1.A8](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_inclKer_eq_of_projTriv_eq_zero)) there are y_j ∈ 𝒩_Y ∩ M^Y_i(c) with ι y_j = w_j.
+*4a. Splitting the ℓx_j.* Write ℓx_j = x′_j + w_j with x′_j ∈ X₁ and w_j ∈ 𝒩 ∩ K_i(c). By strictness ([Proposition 4.1.3.2.3.2.3.1.1.A8](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_inclKer_eq_of_projTriv_eq_zero)) there are y_j ∈ 𝒩_Y ∩ M^Y_i(c) with ι y_j = w_j.
 
 *4b. The counting lemma.* Apply [Proposition 4.1.3.2.3.2.3.1.A10](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-exists_comb_of_jumpMultiplicity_le) to the lattice Y, which has the same jump sets as the side. We use the letter i, the level a with σ^{−a}i = i′, the jump u with multiplicity m_{i′}(u), the profile c, and the fN+1 elements y_j. The required inequality c(a,u) < c(a,v) for v < u is (6). It gives β_j ∈ ℤ_ℓ with some β_{j₀} = 1 and a decomposition
 

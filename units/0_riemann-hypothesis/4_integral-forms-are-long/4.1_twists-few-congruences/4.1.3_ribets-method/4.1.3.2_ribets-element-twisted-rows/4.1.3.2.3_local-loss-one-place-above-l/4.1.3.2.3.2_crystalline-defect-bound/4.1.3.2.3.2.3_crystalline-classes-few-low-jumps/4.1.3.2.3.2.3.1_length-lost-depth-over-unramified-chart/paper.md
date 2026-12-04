@@ -1,4 +1,4 @@
-<!-- Theorem 4.1.3.2.3.2.3.1 (§4.1.3.2.3.2.3.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../../../long_paper.md -->
+<!-- Theorem 4.1.3.2.3.2.3.1 (§4.1.3.2.3.2.3.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-1-3-2-2-2-2-3-1"></a>
 
@@ -76,7 +76,7 @@ Then λ(K_i(0, c), K_i(0, c′)) ≤ A·r_{i′} + B·n_{i′}, with n, r as in 
 - If u ∈ [−b_{i′}−W, −b_{i′}], then 0 ≤ n − b_{i′} ≤ 2W.
 - If u ∈ [b_{i′}, b_{i′}+W], then −W ≤ n + b_{i′} ≤ W.
 
-*Proof.* Each range follows by substituting the bounds on u. All the bounds involved are at most 2a+2η+W ≤ R₀ in absolute value. ∎
+*Proof.* Each range follows by substituting the bounds on u. All the bounds involved are at most max(2a+2η+W, 2W) ≤ R₀ in absolute value. ∎
 
 By (G), every integer in [Lemma 4.1.3.2.3.2.3.1a](#l-5-1-3-2-3-2-3-1a) that is divisible by ℓ is 0.
 <a id="l-5-1-3-2-3-2-3-1b"></a>
@@ -100,9 +100,9 @@ For the bound, Legendre's formula gives (ℓ−1)·v_ℓ(Q!) = Q − s_ℓ(Q) �
 
 *The jump bound.* Let j be a letter and u ∈ U_j. By (W), u ≤ η or u ≤ b_j + W. By (B), both are at most (ℓ−3)a = (ℓ−3)(s + (a−s)).
 
-*An exact lift.* By [Proposition 4.1.3.2.3.2.3.1.A7](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-killsCokernel_of_isUnramified), applied with the pair (s, a−s), the element ℓ^s E^{a−s} kills the cokernel at i. By [Lemma 4.1.3.2.3.2.3.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel), there is a point x₀ over ℓ^s d at i with own exponents and depth both equal to ρ_{−(a−s)}.
+*An exact lift.* By [Proposition 4.1.3.2.3.2.3.1.A7](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-killsCokernel_of_isUnramified), applied with the pair (s, a−s), the element ℓ^s E^{a−s} kills the cokernel at i. By [Proposition 4.1.3.2.3.2.3.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel), there is a point x₀ over ℓ^s d at i with own exponents and depth both equal to ρ_{−(a−s)}.
 
-*Raising the depth for free.* Apply [Lemma 4.1.3.2.3.2.3.1.A9](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_noMultipleNear) with radius R₀, centre b_i and target depth hi = ρ_{2a+η}. Its hypothesis (G) at i is our gap hypothesis. On lines of level k ≥ 1, ρ_{−(a−s)} and hi agree, so there are no steps to raise. On level 0 the steps are the integers y with −(a−s)−u ≤ y < 2a+η−u for u ∈ U_i. By [Lemma 4.1.3.2.3.2.3.1a](#l-5-1-3-2-3-2-3-1a)(a), they lie within R₀ of 0, b_i or −b_i. Since d = 0, [Lemma 4.1.3.2.3.2.3.1.A9](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_noMultipleNear) gives a point x over ℓ^s d at i with own exponents ρ_{−(a−s)} ⋆ ρ_{2a+η} and depth ρ_{2a+η}.
+*Raising the depth for free.* Apply [Proposition 4.1.3.2.3.2.3.1.A9](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_noMultipleNear) with radius R₀, centre b_i and target depth hi = ρ_{2a+η}. Its hypothesis (G) at i is our gap hypothesis. On lines of level k ≥ 1, ρ_{−(a−s)} and hi agree, so there are no steps to raise. On level 0 the steps are the integers y with −(a−s)−u ≤ y < 2a+η−u for u ∈ U_i. By [Lemma 4.1.3.2.3.2.3.1a](#l-5-1-3-2-3-2-3-1a)(a), they lie within R₀ of 0, b_i or −b_i. Since d = 0, [Proposition 4.1.3.2.3.2.3.1.A9](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_noMultipleNear) gives a point x over ℓ^s d at i with own exponents ρ_{−(a−s)} ⋆ ρ_{2a+η} and depth ρ_{2a+η}.
 
 *Conclusion.* We have x ∈ 𝒩 and π(x) = ℓ^s κ_i(d) ∈ K_i. Also g x − x ∈ M_i(ρ_{2a+η}) for all g ∈ Γ′, so x ∈ D_i(ρ_{2a+η}). By the hypothesis on m and [Lemma 4.1.3.2.3.2.3.1.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_le), x ∈ M_i(ρ_{−(a−s)} ⋆ ρ_{2a+η}) ⊆ M_i(ρ_m). Hence ℓ^s κ_i(d) = π(x) ∈ K_i(m, ρ_{2a+η}). ∎
 

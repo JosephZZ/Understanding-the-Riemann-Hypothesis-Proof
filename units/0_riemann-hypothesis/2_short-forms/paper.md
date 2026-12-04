@@ -1,4 +1,4 @@
-<!-- Theorem 2 (§2): the section of the Full Proof for this theorem; the whole Full Proof is ../../../long_paper.md -->
+<!-- Theorem 2 (§2): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../long_paper.md -->
 
 <a id="u-U0-3"></a>
 
@@ -72,7 +72,7 @@ For each prime ℓ also put β_ℓ := −g_ℓ = ⌈g̃(ℓ) − err(ℓ)⌉. Th
 
 **2. Proof of (a).**
 
-Let S₀ be the set of exp(𝓑)-short ramified source forms. By [Lemma 2.A4](../../../long_paper.md#a-Data-span_short_ramifiedColumns), S₀ spans 𝒞^ram over ℂ. A short form is in particular integral, so S₀ ⊆ 𝒞^ram_int. It therefore suffices to show that every φ ∈ S₀ satisfies the size bound in (a) for all s and σ. Then S₀ is contained in the set described in (a), and that set spans 𝒞^ram.
+Let S₀ be the set of exp(𝓑)-short ramified source forms. By [Proposition 2.A4](../../../long_paper.md#a-Data-span_short_ramifiedColumns), S₀ spans 𝒞^ram over ℂ. A short form is in particular integral, so S₀ ⊆ 𝒞^ram_int. It therefore suffices to show that every φ ∈ S₀ satisfies the size bound in (a) for all s and σ. Then S₀ is contained in the set described in (a), and that set spans 𝒞^ram.
 
 Fix φ ∈ S₀, s ∈ 𝖦 and σ ∈ Aut(ℂ).
 
@@ -82,7 +82,7 @@ Fix φ ∈ S₀, s ∈ 𝖦 and σ ∈ Aut(ℂ).
 *Size of the composite lift.* [Theorem 2.1](2.1_seesaw-identity/paper.md) with ϑ = 1, applied to the ramified form qφ, gives Θ₁(P(c·qφ)) = B^{Ψ₁}_1(qφ). [Theorem 2.2](2.2_size-composite-lift/paper.md) with B = 2 log q + 𝓑 then shows that every value of σΘ₁(z), where z := P(c·qφ), has squared norm at most e^{B′}, with
 B′ = 2 log q + 𝓑 + h₀ + 2Σ_{p∈𝒩} gain(p) log p + 𝓑.
 
-*Projection to the good part.* Since B_s φ = |𝖦|·e₀ s z, [Lemma 2.A7](../../../long_paper.md#a-Data-normSqAt_goodProjTranslate_le) gives
+*Projection to the good part.* Since B_s φ = |𝖦|·e₀ s z, [Proposition 2.A7](../../../long_paper.md#a-Data-normSqAt_goodProjTranslate_le) gives
 (2.1) ‖Θ₁(B_s φ)‖²_σ ≤ exp(x^{99} + B′).
 
 *The exponent.* By (1.1) and g_ℓ ≤ err(ℓ) − g̃(ℓ), together with log ℓ ≥ 0 and the fact that g̃ is supported on 𝒩 ⊆ T,

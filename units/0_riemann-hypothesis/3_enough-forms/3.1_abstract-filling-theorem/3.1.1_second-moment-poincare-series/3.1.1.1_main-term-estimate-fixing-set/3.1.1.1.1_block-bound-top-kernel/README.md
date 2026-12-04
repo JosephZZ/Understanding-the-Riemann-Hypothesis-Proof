@@ -1,40 +1,91 @@
-# 3.1.1.1.1 Block bound by the top kernel: for open-cell data sharing the same top entry t …
+# Theorem 3.1.1.1.1 · Block bound by the top kernel: for open-cell data sharing the same top entry t …
 
-*Theorem 3.1.1.1.1* · `U0.4.1.1.1.3`
+*Why does the top kernel bound all blocks with entry t?*
 
-**Question.** Why does the top kernel bound all blocks with entry t?
+`U0.4.1.1.1.3` · Journal tier: **technical**
 
-**Statement.** Block bound by the top kernel: for open-cell data sharing the same top entry t, the sum over the blocks of the squared coset sums is, for every sufficiently small compact open neighbourhood L of 0 at T, at most (1 + b⁻⁶) times the packet constant times the top-kernel quadratic form of the common Gram matrix, divided by vol(L) and the mass ratio.
+**Statement:** For a family of open-cell blocks sharing a common top entry t, the total of their squared coset sums Y_i is bounded, for every small enough compact open neighbourhood L of 0 at T, by (1+b⁻⁶)·C_pack·Re∑_{p,q}R_{pq}K_L(ω_p,ω_q)/(vol(L)·μ_Z), a quadratic form in the top kernel.
 
-**Summary (core idea).** Group the blocks by the rational vector y formed by the X₀-coordinates of γz, which lies on the hermitian quadric N·y*y = t t̄ − N²: Siegel's formula bounds any class-weighted sum over rational points of this quadric by (1 + b⁻⁶)·#Cl·(Siegel constant)·∏_v(|t|_v² − N²)^{k−1} times the integral of a local majorant over the slice h(z,e) ∈ t + L of the quadric at T. At each point the unfolding identity writes every coset amplitude as the product of the local correlation at T and the archimedean Bessel correlation, so the blocks over that point (distinct data occupying disjoint packets) are dominated by the local energy, whose integral over the slice is at most the top-kernel quadratic form; the volume normalisations then assemble into the packet constant.
+**Why it is needed:** This step lets the proof estimate many contributions together. Once the parent has a common Gram matrix and normalization for the blocks with a given top entry, it uses this estimate to pass from the individual block energies to one top-kernel quadratic form. Without that passage, the parent would lack a single form at each top entry to sum by sieved one-sided Poisson summation.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Group blocks by left class and the X₀-coordinates of γ_i z, forming packets from inverse local term positions and coset pairs (β, A_i(β)) with (n_i)_T⁻¹β̂ in A_i(β), so [Proposition 3.1.1.1.1.A27](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-correlation_smul_eq_cosetAmplitude) gives each packet’s Gram contribution as G·𝖬(K(g))² times its block’s r²-weighted squared coset sum. In a collision, [Proposition 3.1.1.1.1.A25](../../../../../../../long_paper.md#a-Filling-eq_and_mem_classUnip_of_besselS) identifies the right classes and makes the principal-level last-floor quotient Bessel unipotent and hence trivial, while the coset pair recovers the reduction, so [Proposition 3.1.1.1.1.A26](../../../../../../../long_paper.md#a-IntegralPlace-IsStdLevel-eventually_sum_packets_le_energy) bounds the normalized fibre weights by energy on orbits of nearby tail points using coset multiplicity and mass identities. [Proposition 3.1.1.1.1.A19](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-siegel_sum_le_lintegral_quadric) bounds the weighted count by the slice energy integral, which [Lemma 3.1.1.1.1.A28](../../../../../../../long_paper.md#a-IntegralPlace-IsStdLevel-lintegral_energy_le_topKernel) bounds by the top-kernel quadratic form using disintegration, the common top entry and Gram positivity.
 
-Theorem 4.1.1.1 (§4.1.1.1) bounds the energy of the amplitude sums over a fixing set by (1 − b⁻⁴)(1 + 9b⁻⁴)·𝖽·b^{−6k|Σ|}. In its plan, every surviving link block lies on the open cell and is written as a sum over p of coset amplitudes at w_{p,t}σ, and after normalisation the Gram matrix of these blocks depends only on the top entry t. At this point the parent needs one bound for all blocks that share t, given by a single quadratic form. Proposition 4.1.1.1.1 (§4.1.1.1.1) supplies it. The parent then sums this bound over all frequencies (t, p) by one-sided Poisson summation and the vector-fixing sieve system.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The result is a packet bound for one frequency class t. Each block's squared coset sum Yᵢ = r²‖∑ₚ Aₚ⁽ⁱ⁾‖² is rewritten as a quadratic form v*Rv in local correlations at T, which are computed from the local Bessel vector. The auxiliary object is the local energy 𝓔(e) at a point e of the floor quadric. It is the infimum, over l ∈ H_ϱ(𝔸) with l⁻¹z = e, of ∫∑ₓ (Re v*Rv)⁺ dμ_H, and it measures how much correlation mass sits over e. The conclusion holds for every small enough compact open neighbourhood L of 0 at T: ∑ Yᵢ ≤ (1 + b⁻⁶)·C_pack·Re∑_{p,q} R_{pq} K_L(ω_p, ω_q)/(vol(L)·μ_Z). Here the top kernel K_L integrates ⟨𝒥(ω,l), 𝒥(ω′,l)⟩ over those l with h(z, l⁻¹z) − ω(ϱ) ∈ L.
+> **The crux** · technique: **Disjointness from floor-group rigidity**
+>
+> The proof hinges on showing that packets with the same left class and X₀-coordinates occupy disjoint parts of the local energy integral. If two packets in that group overlap, adding their contributions could count the same energy twice and invalidate the bound. Floor-group rigidity uses the matching orbit data and the level congruence to put the quotient of the rational representatives in two subgroups whose only common element is the identity. The matching coset labels then give the same reduction, so the two packets must coincide.
 
-The blocks with top entry t differ in class, tail vector and coset data. They must be bounded collectively, and with exactly the right constant, rather than one at a time. This has two parts. First, distinct blocks must occupy disjoint pieces of the local energy, so that nothing is counted twice. Second, the mass ratio μ_Z = 𝖬(Z)𝖬(K(g))/v² must convert into the packet constant C_pack = |S̄|·u·#Cl·c_* with no loss.
+### Depends on (21)
 
-Each coset amplitude unfolds as a local correlation at T times an archimedean Bessel correlation. For a fixed tail vector, the blocks and their translates over the |Z/K(g)| cosets of K(g) in Z therefore form disjoint packets inside the integral that defines the energy. The energy at every nearby orbit point dominates their total. Disjointness, Lemma 4.1.1.1.1a, is the delicate step. It rests on a rigidity property of rational elements of the Bessel subgroup: a chain of floor-group facts ending in H_n ∩ 𝖴 = {1}, together with uniqueness of double-coset representatives. Siegel's class-sum formula at T then turns the sum over tail vectors into an integral of the energy over a thin slice {h(z,e) − t ∈ L} of the floor quadric, and the top kernel bounds this integral. The constants match exactly because each block contributes |Z/K(g)| identical packets, and this factor cancels the covering bound 𝖬(Z) ≤ |Z/K(g)|𝖬(K(g)) via two index formulas and u·v = 1. The squared coset sums do not depend on the coset, so this factor appears exactly once on each side; for the count to work, H̄ must be read as the reduction of H(𝔸_f) ∩ K_f.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Propositions (4)**
+
+- [Proposition 3.1.1.1.1.A19](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-siegel_sum_le_lintegral_quadric) (**given to the AI**) `siegel_sum_le_lintegral_quadric` — Siegel's formula at T, inequality form: for small clopen L ∋ 0, (Σ_z c(z))·vol(L) ≤ (1+b⁻⁶)·#Cl·c_*·(∏_v(|t|_v²−N²))^{k−1}·∫_{h(z,e)∈t+L} f dν.
+- [Proposition 3.1.1.1.1.A25](../../../../../../../long_paper.md#a-Filling-eq_and_mem_classUnip_of_besselS) (**given to the AI**) `Principal-level class rigidity` — For admissible filling data, if γ ∈ S is rational and h_c⁻¹γh_d lies in the principal level, then c = d and γ ∈ 𝖴_c(g).
+- [Proposition 3.1.1.1.1.A26](../../../../../../../long_paper.md#a-IntegralPlace-IsStdLevel-eventually_sum_packets_le_energy) (**given to the AI**) `energy dominates packets` — Energy dominates disjoint packets: μ_H(K(g))·Σ_θ(Re v_θ*Rv_θ)⁺ ≤ 𝓔(y′) for all e′ near e, k ∈ H_T ∩ K(g) and y′ with ky′ = e′.
+- [Proposition 3.1.1.1.1.A27](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-correlation_smul_eq_cosetAmplitude) (**given to the AI**) `unfolding identity` — Unfolding identity on the open cell: 𝒥(q, ((h_c⁻¹σh_{c′})_T)⁻¹)_{(a,b)}·J_∞(γ) = κ_ϱ(q,1)·𝖬(K(g))·A(c, k̄, c′; γ).
+
+**Lemmas (17)**
+
+17 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 3.1.1.1.1.A1](../../../../../../../long_paper.md#a-Level-IntermediateGroup-exists_coset) · [Lemma 3.1.1.1.1.A2](../../../../../../../long_paper.md#a-Level-isMulRightInvariant_groupMeasure) · [Lemma 3.1.1.1.1.A4](../../../../../../../long_paper.md#a-Filling-termPosition_floorGroup_spec) · [Lemma 3.1.1.1.1.A5](../../../../../../../long_paper.md#a-Membership-mem-map_mem_unitriangularOn) · [Lemma 3.1.1.1.1.A6](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-mem_principalLevel_iff) · [Lemma 3.1.1.1.1.A7](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-reduction_eq_iff) · [Lemma 3.1.1.1.1.A8](../../../../../../../long_paper.md#a-Filling-exists_toPlaces_eq) · [Lemma 3.1.1.1.1.A9](../../../../../../../long_paper.md#a-Level-measureH_spec) · [Lemma 3.1.1.1.1.A10](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-card_reducedImage_mul) · [Lemma 3.1.1.1.1.A11](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-g_pow_mul_unipotentMass) · [Lemma 3.1.1.1.1.A12](../../../../../../../long_paper.md#a-Filling-card_reducedImage_besselS) · [Lemma 3.1.1.1.1.A13](../../../../../../../long_paper.md#a-IntegralPlace-unitaryLevel_le_unitaryLevel_one) · [Lemma 3.1.1.1.1.A14](../../../../../../../long_paper.md#a-IntegralPlace-IsStdLevel-groupMeasure_ne_top) · [Lemma 3.1.1.1.1.A15](../../../../../../../long_paper.md#a-IntegralPlace-IsStdLevel-massRatio_ne_zero_and_ne_top) · [Lemma 3.1.1.1.1.A18](../../../../../../../long_paper.md#a-Filling-N_prime) · [Proposition 3.1.1.1.1.A25](../../../../../../../long_paper.md#a-Filling-eq_and_mem_classUnip_of_besselS) (**given to the AI**) · [Lemma 3.1.1.1.1.A28](../../../../../../../long_paper.md#a-IntegralPlace-IsStdLevel-lintegral_energy_le_topKernel)
+
+[Open Appendix A](../../../../../../../long_paper.md#app-4-1-1-1-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.4.1.1.1.3>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-3.1.1.1.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../long_paper.md#u-U0-4-1-1-1-3))
+- Lean: `Filling.IsFillingLevel.sum_blocks_le_topKernel` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 为何顶核能控制所有顶项为 t 的块？
+#### 定理 3.1.1.1.1 · 由顶核给出的块界：对共享同一顶项 t 的开胞数据…
 
-定理 4.1.1.1（§4.1.1.1）将固定集上振幅和的能量界定为 (1 − b⁻⁴)(1 + 9b⁻⁴)·𝖽·b^{−6k|Σ|}。在其证明方案中，每个保留下来的链接块都位于开胞腔上，并写成 w_{p,t}σ 处陪集振幅关于 p 的和；经过归一化后，这些块的 Gram 矩阵只依赖于顶端分量 t。此时，上级结果需要对所有共享同一个 t 的块给出一个统一的界，且该界由单个二次型给出。命题 4.1.1.1.1（§4.1.1.1.1）提供了这一界。随后，上级结果借助单边 Poisson 求和与向量固定筛系统，将此界对所有频率 (t, p) 求和。
+*为何顶核能控制所有顶项为 t 的块？*
 
-该结果是针对单个频率类 t 的包界。每个块的陪集和平方 Yᵢ = r²‖∑ₚ Aₚ⁽ⁱ⁾‖² 被改写为 T 处局部相关的二次型 v*Rv，这些局部相关由局部 Bessel 向量计算得到。辅助对象是底层二次曲面上一点 e 处的局部能量 𝓔(e)。它定义为在满足 l⁻¹z = e 的 l ∈ H_ϱ(𝔸) 上，∫∑ₓ (Re v*Rv)⁺ dμ_H 的下确界，度量了位于 e 之上的相关质量的多少。结论对 T 处 0 的每个足够小的紧开邻域 L 成立：∑ Yᵢ ≤ (1 + b⁻⁶)·C_pack·Re∑_{p,q} R_{pq} K_L(ω_p, ω_q)/(vol(L)·μ_Z)。这里顶核 K_L 是 ⟨𝒥(ω,l), 𝒥(ω′,l)⟩ 在满足 h(z, l⁻¹z) − ω(ϱ) ∈ L 的那些 l 上的积分。
+期刊分档：**技术性**
 
-顶端分量为 t 的各个块在类、尾向量和陪集数据上互不相同。必须对它们整体地、并以恰好正确的常数加以控制，而不是逐个估计。这包含两部分。第一，不同的块必须占据局部能量中互不相交的部分，从而不会有任何重复计数。第二，质量比 μ_Z = 𝖬(Z)𝖬(K(g))/v² 必须无损地转化为包常数 C_pack = |S̄|·u·#Cl·c_*。
+**陈述：**对于一族共享同一顶端分量 t 的开胞腔块，其陪集和平方 Y_i 的总和，对 T 处 0 的每个足够小的紧开邻域 L，都以 (1+b⁻⁶)·C_pack·Re∑_{p,q}R_{pq}K_L(ω_p,ω_q)/(vol(L)·μ_Z) 为界，这是顶核的一个二次型。
 
-每个陪集振幅都展开为 T 处的局部相关与一个阿基米德 Bessel 相关的乘积。因此，对固定的尾向量，这些块及其在 Z 中 K(g) 的 |Z/K(g)| 个陪集上的平移，在定义能量的积分中构成互不相交的包。每个邻近轨道点处的能量都控制它们的总和。不相交性，即引理 4.1.1.1.1a，是其中的精细步骤。它依赖于 Bessel 子群中有理元的一个刚性性质：一串关于底层群的事实，最终得到 H_n ∩ 𝖴 = {1}，再加上双陪集代表元的唯一性。随后，T 处的 Siegel 类和公式将关于尾向量的和转化为能量在底层二次曲面的薄片 {h(z,e) − t ∈ L} 上的积分，而顶核控制这一积分。常数之所以恰好吻合，是因为每个块贡献 |Z/K(g)| 个相同的包，这一因子通过两个指数公式以及 u·v = 1 与覆盖界 𝖬(Z) ≤ |Z/K(g)|𝖬(K(g)) 相抵消。陪集和平方不依赖于陪集，因此这一因子在两边各恰好出现一次；为使计数成立，H̄ 必须理解为 H(𝔸_f) ∩ K_f 的约化。
+**为什么需要：**这一步让证明可以把许多项的贡献合在一起估计。上一步为顶层分量相同的各块得到共同的格拉姆矩阵和归一化关系后，就用这里的估计把各块的能量汇总到一个顶层核二次型中。缺少这一步，上一步就无法对每个顶层分量得到一个可用带筛的单边泊松求和统一处理的二次型。
+
+**怎么证** (*AI 测试所用的总结原文*)：按左类和 γ_i z 的 X₀ 坐标对块分组，再按逆局部项的位置以及满足 (n_i)_T⁻¹β̂ 属于 A_i(β) 的陪集对 (β, A_i(β)) 组成包。于是，[Filling.IsFillingLevel.correlation_smul_eq_cosetAmplitude] 将每个包的 Gram 贡献表示为 G·𝖬(K(g))² 乘以其所在块的陪集和的平方，再以 r² 加权。发生碰撞时，[Filling.eq_and_mem_classUnip_of_besselS] 表明右类相同，并说明主层级的末层商是 Bessel 幺幂的，因而是平凡的，而陪集对可恢复约化结果。由此，[IntegralPlace.IsStdLevel.eventually_sum_packets_le_energy] 利用陪集重数和质量恒等式，以邻近尾部点的轨道上的能量为归一化纤维权重给出上界。[Filling.IsFillingLevel.siegel_sum_le_lintegral_quadric] 以切片能量积分为加权计数给出上界，而 [IntegralPlace.IsStdLevel.lintegral_energy_le_topKernel] 利用测度分解、共同的顶层条目和 Gram 正性，以顶层核的二次型为该积分给出上界。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**用底层群的刚性证明数据包互不相交**
+>
+> 证明的关键是，左类和 X₀ 坐标都相同的各个包在局部能量积分中必须互不重叠。若同一组内的两个包有重叠，相加时就可能把同一份能量算两次，使上界失去依据。层群刚性利用相同的轨道数据和给定层的同余条件，迫使两个有理代表元之商同时落在两个子群中，而它们的交集只有单位元。相同的陪集标签又保证约化结果一致，因此发生重叠的两个包必是同一个包。
+
+#### 依赖 (21)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**命题 (4)**
+
+- [命题 3.1.1.1.1.A19](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-siegel_sum_le_lintegral_quadric) (**AI 测试中提供**) `siegel_sum_le_lintegral_quadric` — T 处 Siegel 公式的不等式形式：对足够小的含 0 开闭集 L，(Σ_z c(z))·vol(L) ≤ (1+b⁻⁶)·#Cl·c_*·(∏_v(|t|_v²−N²))^{k−1}·∫_{h(z,e)∈t+L} f dν。
+- [命题 3.1.1.1.1.A25](../../../../../../../long_paper.md#a-Filling-eq_and_mem_classUnip_of_besselS) (**AI 测试中提供**) `Principal-level class rigidity` — 对容许填充数据，若 γ ∈ S 是有理元且 h_c⁻¹γh_d 属于主层级，则 c = d 且 γ ∈ 𝖴_c(g)。
+- [命题 3.1.1.1.1.A26](../../../../../../../long_paper.md#a-IntegralPlace-IsStdLevel-eventually_sum_packets_le_energy) (**AI 测试中提供**) `energy dominates packets` — 能量控制不交包：对 e 附近的所有 e′、k ∈ H_T ∩ K(g) 及满足 ky′ = e′ 的 y′，有 μ_H(K(g))·Σ_θ(Re v_θ*Rv_θ)⁺ ≤ 𝓔(y′)。
+- [命题 3.1.1.1.1.A27](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-correlation_smul_eq_cosetAmplitude) (**AI 测试中提供**) `unfolding identity` — 开胞腔上的展开恒等式：𝒥(q, ((h_c⁻¹σh_{c′})_T)⁻¹)_{(a,b)}·J_∞(γ) = κ_ϱ(q,1)·𝖬(K(g))·A(c, k̄, c′; γ)。
+
+**引理 (17)**
+
+本节用到 17 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 3.1.1.1.1.A1](../../../../../../../long_paper.md#a-Level-IntermediateGroup-exists_coset) · [引理 3.1.1.1.1.A2](../../../../../../../long_paper.md#a-Level-isMulRightInvariant_groupMeasure) · [引理 3.1.1.1.1.A4](../../../../../../../long_paper.md#a-Filling-termPosition_floorGroup_spec) · [引理 3.1.1.1.1.A5](../../../../../../../long_paper.md#a-Membership-mem-map_mem_unitriangularOn) · [引理 3.1.1.1.1.A6](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-mem_principalLevel_iff) · [引理 3.1.1.1.1.A7](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-reduction_eq_iff) · [引理 3.1.1.1.1.A8](../../../../../../../long_paper.md#a-Filling-exists_toPlaces_eq) · [引理 3.1.1.1.1.A9](../../../../../../../long_paper.md#a-Level-measureH_spec) · [引理 3.1.1.1.1.A10](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-card_reducedImage_mul) · [引理 3.1.1.1.1.A11](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-g_pow_mul_unipotentMass) · [引理 3.1.1.1.1.A12](../../../../../../../long_paper.md#a-Filling-card_reducedImage_besselS) · [引理 3.1.1.1.1.A13](../../../../../../../long_paper.md#a-IntegralPlace-unitaryLevel_le_unitaryLevel_one) · [引理 3.1.1.1.1.A14](../../../../../../../long_paper.md#a-IntegralPlace-IsStdLevel-groupMeasure_ne_top) · [引理 3.1.1.1.1.A15](../../../../../../../long_paper.md#a-IntegralPlace-IsStdLevel-massRatio_ne_zero_and_ne_top) · [引理 3.1.1.1.1.A18](../../../../../../../long_paper.md#a-Filling-N_prime) · [命题 3.1.1.1.1.A25](../../../../../../../long_paper.md#a-Filling-eq_and_mem_classUnip_of_besselS) (**AI 测试中提供**) · [引理 3.1.1.1.1.A28](../../../../../../../long_paper.md#a-IntegralPlace-IsStdLevel-lintegral_energy_le_topKernel)
+
+[打开附录 A](../../../../../../../long_paper.md#app-4-1-1-1-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 - [support/](support) — original Lean declarations (definitions, library lemmas, bookkeeping) used only by this theorem and the theorems below it, placed here as their most specific common section; verbatim.
@@ -43,6 +94,6 @@ Each coset amplitude unfolds as a local correlation at T times an archimedean Be
 
 - `Filling.IsFillingLevel.sum_blocks_le_topKernel` — [units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.1_block-bound-top-kernel/Proof.lean:284](Proof.lean#L284)
 
-**Parent:** [Theorem 3.1.1.1: The main-term estimate on a fixing set](../)
+**Parent:** [Theorem 3.1.1.1 · The main-term estimate on a fixing set](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.1_block-bound-top-kernel`.

@@ -1,40 +1,73 @@
-# 4.1.3.2.3.2.1.1 Safety criterion: if elements x, w over ℓ^{e₁}c and x' over ℓ^{e₂}c' of the …
+# Theorem 4.1.3.2.3.2.1.1 · Safety criterion: if elements x, w over ℓ^{e₁}c and x' over ℓ^{e₂}c' of the …
 
-*Theorem 4.1.3.2.3.2.1.1* · `U0.5.1.3.2.2.2.2.1.1`
+*Why do safe pairings make the scaled cup product vanish?*
 
-**Question.** Why do safe pairings make the scaled cup product vanish?
+`U0.5.1.3.2.2.2.2.1.1` · Journal tier: **key idea**
 
-**Statement.** Safety criterion: if elements x, w over ℓ^{e₁}c and x' over ℓ^{e₂}c' of the extension lattices tensored with W(C^♭) have safe Galois and Frobenius defects against each other, then the cup product of c with ℓ^{e}c' is a continuous coboundary for every e ≥ e₁+e₂+e₃.
+**Statement:** This section proves the safety criterion: if lifts x, w of ℓ^{e₁}c and x′ of ℓ^{e₂}c′ to W(C^♭)-tensored extension lattices make four explicit pairings e₃-safe on Γ′, then the cup-product cochain f(g,h) = ζ(⟨α(c)(g), g·ℓ^e α′(c′)(h)⟩) is a continuous coboundary for every e ≥ e₁+e₂+e₃.
 
-**Summary (core idea).** Over W(C^♭) the two classes become coboundaries up to their defects, so the ℓ^{e₁+e₂+e₃}-scaled cup product equals the (safe) cup product of the Galois defects (S0) plus the coboundary of an explicit W(C^♭)⊗ℤ/ℓ^m(1)-valued cochain D. The Frobenius defects (S1)–(S3) make (φ−1)D small, so the Artin–Schreier–Witt sequence over the tilt replaces D, modulo the small part (which meets ℤ/ℓ^m(1) trivially), by a continuous ℤ/ℓ^m(1)-valued cochain κ. This kills the scaled cup product on the subgroup Γ', and restriction–corestriction to Γ', whose index is prime to ℓ, then kills the ℓ^m-torsion class on all of Γ.
+**Why it is needed:** This step turns checks at individual positions into the bound the proof needs. The walk along cuts uses it after verifying (S0)–(S3) letter by letter for the lifts X, W, X′. Without this step, the parent would have all four checks in hand but still need to show that the scaled cup product has a continuous primitive.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Over W(C^♭) the two classes become coboundaries up to their defects, so the ℓ^{e₁+e₂+e₃}-scaled cup product equals the (safe) cup product of the Galois defects (S0) plus the coboundary of an explicit W(C^♭)⊗ℤ/ℓ^m(1)-valued cochain D. The Frobenius defects (S1)–(S3) make (φ−1)D small, so the Artin–Schreier–Witt sequence over the tilt replaces D, modulo the small part (which meets ℤ/ℓ^m(1) trivially), by a continuous ℤ/ℓ^m(1)-valued cochain κ. This kills the scaled cup product on the subgroup Γ', and restriction–corestriction to Γ', whose index is prime to ℓ, then kills the ℓ^m-torsion class on all of Γ.
 
-We are at the final step of the walk along cuts. The parent result, Theorem 5.1.3.2.3.2.1 (§5.1.3.2.3.2.1), carries the deep points chosen at each cut forward by Frobenius and sums them into lifts X, W, X′. It then checks, letter by letter, that four pairings (S0)–(S3) of these lifts are safe. Proposition 5.1.3.2.3.2.1.1 converts those four conditions into the conclusion: if x, w lift ℓ^{e₁}c and x′ lifts ℓ^{e₂}c′, and the four pairings are e₃-safe on the open subgroup Γ′, then the cup product of c with ℓ^e c′ is a continuous coboundary for every e ≥ e₁ + e₂ + e₃.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new notion is safety. Inside M = W(C^♭) ⊗ ℤ/ℓ^m(1), one singles out the small part 𝒮 = W(𝔪^♭)·(1⊗1), the Witt vectors whose components all lie in the maximal ideal of the tilt. A pair (u, v) is e₃-safe if ℓ^{e₃}⟨π₁u, π₁v⟩ lies in 𝒮. The point of this notion is that 𝒮 meets the constants ℤ/ℓ^m(1) only in 0. An identity between constants that holds modulo 𝒮 is therefore exact.
+> **The crux** · technique: **Artin–Schreier–Witt correction**
+>
+> The proof needs a single cochain whose coboundary gives the scaled cup product and whose values are fixed by Frobenius, both modulo the small part. A Frobenius defect outside the small part would prevent those values from having constant representatives, blocking an exact identity in the original coefficients. The Artin–Schreier–Witt correction adds a coboundary that contributes zero to the cup-product calculation and is chosen using the second lift so that the Frobenius defect becomes a signed sum of safe pairings.
 
-The hypotheses are smallness conditions on finitely many pairings over a period ring. The conclusion is an exact vanishing in Galois cohomology. To bridge the two, one needs a single cochain g ↦ D_g with values in M that does two things at once, each only modulo 𝒮. It must be a primitive of ℓ^{e₁+e₂+e₃} times the cup-product cocycle, and it must be Frobenius-invariant. Once both hold, Artin–Schreier–Witt theory over the tilt forces D_g to be a constant modulo 𝒮.
+### Depends on (2)
 
-The trick is to build an auxiliary element y into D_g. This y solves the Artin–Schreier–Witt equation φy − y = Q(w̄, (φ−1)x̄′), which is solvable because φ − 1 is surjective on M. With this choice, φD_g − D_g and the coboundary defect of D_g are each, exactly, sums of error terms. These error terms are precisely the four safety hypotheses. The verification is a term-by-term cancellation ending in the operator identity −(φ−1) + g(φ−1) − (g−1)φ + (g−1) = 0. A subtle point is that 𝒮 is not a W(C^♭)-module, so the argument may use only that 𝒮 is an additive, Γ-stable subgroup. Replacing D_g by a constant gives an exact coboundary identity on Γ′. Continuity follows from Theorem 5.1.3.2.3.2.1.1.A7 and the behaviour of crystalline cocycles near 1. Finally, restriction–corestriction transports the vanishing to Γ: corestriction after restriction is multiplication by [Γ:Γ′], which is prime to ℓ, and the class is killed by ℓ^m.
+**Lemmas (2)**
+
+2 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 4.1.3.2.3.2.1.1.A5](../../../../../../../../../../long_paper.md#a-Lift-Pairing-smul_wittPairing) · [Lemma 4.1.3.2.3.2.1.1.A6](../../../../../../../../../../long_paper.md#a-Lift-wittFst_smul)
+
+[Open Appendix A](../../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-1-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.1.3.2.2.2.2.1.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.1.3.2.3.2.1.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../../../../long_paper.md#u-U0-5-1-3-2-2-2-2-1-1))
+- Lean: `Lift.Pairing.ScaledCupBounds.of_isSafe` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 为何安全配对迫使缩放杯积消失？
+#### 定理 4.1.3.2.3.2.1.1 · 安全判据：若…中位于 ℓ^{e₁}c 上的元素 x, w 与位于 ℓ^{e₂}c' 上的 x'…
 
-我们来到沿割点行进的最后一步。上级结果定理 5.1.3.2.3.2.1（§5.1.3.2.3.2.1）将在每个割点处选取的深点经 Frobenius 向前传递，并将它们求和得到提升 X、W、X′。随后它逐个字母地验证这些提升的四个配对 (S0)–(S3) 是安全的。命题 5.1.3.2.3.2.1.1 将这四个条件转化为结论：若 x、w 是 ℓ^{e₁}c 的提升，x′ 是 ℓ^{e₂}c′ 的提升，且这四个配对在开子群 Γ′ 上是 e₃-安全的，则对每个 e ≥ e₁ + e₂ + e₃，c 与 ℓ^e c′ 的杯积是一个连续上边缘。
+*为何安全配对迫使缩放杯积消失？*
 
-新的概念是安全性。在 M = W(C^♭) ⊗ ℤ/ℓ^m(1) 中，取出其小部分 𝒮 = W(𝔪^♭)·(1⊗1)，即所有分量都落在倾斜的极大理想中的 Witt 向量。若 ℓ^{e₃}⟨π₁u, π₁v⟩ 属于 𝒮，则称一对 (u, v) 是 e₃-安全的。这一概念的要点在于，𝒮 与常数 ℤ/ℓ^m(1) 的交仅为 0。因此，常数之间模 𝒮 成立的恒等式实际上是精确成立的。
+期刊分档：**关键**
 
-假设是周期环上有限多个配对的小性条件，结论则是 Galois 上同调中的精确消没。为了在两者之间架起桥梁，需要一个取值于 M 的上链 g ↦ D_g，它同时满足两件事，且每件事都只需模 𝒮 成立：它必须是 ℓ^{e₁+e₂+e₃} 乘以杯积上闭链的一个原函数，并且必须是 Frobenius 不变的。一旦两者都成立，倾斜上的 Artin–Schreier–Witt 理论便迫使 D_g 模 𝒮 为一个常数。
+**陈述：**本节证明安全性判据：若 ℓ^{e₁}c 的提升 x、w 与 ℓ^{e₂}c′ 的提升 x′（提升到与 W(C^♭) 作张量的扩张格中）使四个显式配对在 Γ′ 上是 e₃-安全的，则对每个 e ≥ e₁+e₂+e₃，杯积上链 f(g,h) = ζ(⟨α(c)(g), g·ℓ^e α′(c′)(h)⟩) 是一个连续上边缘。
 
-技巧在于将一个辅助元素 y 嵌入 D_g。这个 y 解 Artin–Schreier–Witt 方程 φy − y = Q(w̄, (φ−1)x̄′)，该方程可解是因为 φ − 1 在 M 上是满射。在这一选取下，φD_g − D_g 与 D_g 的上边缘偏差都精确地等于若干误差项之和，而这些误差项恰好就是四个安全性假设。验证过程是逐项相消，最终归结为算子恒等式 −(φ−1) + g(φ−1) − (g−1)φ + (g−1) = 0。一个微妙之处在于 𝒮 不是 W(C^♭)-模，因此论证只能使用 𝒮 是加法的、Γ-稳定的子群这一事实。将 D_g 替换为常数，便得到 Γ′ 上精确的上边缘恒等式。连续性由定理 5.1.3.2.3.2.1.1.A7 以及晶体上闭链在 1 附近的行为得出。最后，借助限制–上限制将消没性传递到 Γ：限制之后再作上限制等于乘以 [Γ:Γ′]，它与 ℓ 互素，而该类被 ℓ^m 零化。
+**为什么需要：**这一步把各个位置上的检验汇成证明所需的上界。沿切点行走的证明对提升元 X、W、X′ 逐字母检验 (S0)–(S3)，随后用到这一步。缺少这一步，即使四项条件都已检验完毕，上层证明仍需证明乘上相应 ℓ 幂的杯积具有连续的原上链。
+
+**怎么证** (*AI 测试所用的总结原文*)：在 W(C^♭) 上，这两个类在相差其缺陷的意义下成为上边缘，因此 ℓ^{e₁+e₂+e₃} 倍缩放的杯积等于 Galois 缺陷的（安全的）杯积 (S0) 加上一个显式的取值于 W(C^♭)⊗ℤ/ℓ^m(1) 的上链 D 的上边缘。Frobenius 缺陷 (S1)–(S3) 使 (φ−1)D 很小，于是倾斜上的 Artin–Schreier–Witt 序列将 D（模去其小的部分，该部分与 ℤ/ℓ^m(1) 的交平凡）替换为一个连续的取值于 ℤ/ℓ^m(1) 的上链 κ。这在子群 Γ' 上消灭了缩放杯积，而由于 Γ' 的指数与 ℓ 互素，限制–余限制到 Γ' 随即在整个 Γ 上消灭该 ℓ^m-挠类。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**Artin–Schreier–Witt 修正**
+>
+> 证明的难点是构造同一个上链，使它的上边界等于缩放后的杯积，同时使它的取值在弗罗贝尼乌斯作用下不变，这两个条件都只需模小量部分成立。若弗罗贝尼乌斯偏差落在小量部分之外，就无法用常数代表这些取值，从而无法在原系数中得到精确等式。Artin–Schreier–Witt 修正加入一个上边界，它在计算杯积时的贡献为零，而利用第二个提升来选取这一修正项，恰能使弗罗贝尼乌斯偏差化为安全配对值的带符号和。
+
+#### 依赖 (2)
+
+**引理 (2)**
+
+本节用到 2 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 4.1.3.2.3.2.1.1.A5](../../../../../../../../../../long_paper.md#a-Lift-Pairing-smul_wittPairing) · [引理 4.1.3.2.3.2.1.1.A6](../../../../../../../../../../long_paper.md#a-Lift-wittFst_smul)
+
+[打开附录 A](../../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-1-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,6 +75,6 @@ The trick is to build an auxiliary element y into D_g. This y solves the Artin�
 
 - `Lift.Pairing.ScaledCupBounds.of_isSafe` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.1_walk-along-cuts/4.1.3.2.3.2.1.1_safety-criterion/Proof.lean:119](Proof.lean#L119)
 
-**Parent:** [Theorem 4.1.3.2.3.2.1: The walk along cuts](../)
+**Parent:** [Theorem 4.1.3.2.3.2.1 · The walk along cuts](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.1_walk-along-cuts/4.1.3.2.3.2.1.1_safety-criterion`.

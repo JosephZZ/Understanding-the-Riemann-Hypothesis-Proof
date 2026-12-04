@@ -1,4 +1,4 @@
-<!-- Theorem 4.3.2.1.3.1 (§4.3.2.1.3.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../long_paper.md -->
+<!-- Theorem 4.3.2.1.3.1 (§4.3.2.1.3.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-3-2-2-3-1"></a>
 
@@ -6,7 +6,7 @@
 
 This section proves the multi-variable form of the normal form of theta series at a prime p that does not split in K.
 
-After the rescaling z ↦ ϖz with |ϖ| = p^{−ρ_p}, a theta product Θ (a product of torsion translates of the theta function, evaluated at the linear forms given by a tight frame) has three properties.
+Fix a positive multiple N₀ of 18480 and a prime d ≡ N₀/2 − 1 (mod N₀). After the rescaling z ↦ ϖz with |ϖ| = p^{−ρ_p}, a theta product Θ (a product of torsion translates of the theta function, evaluated at the linear forms given by a finite tight frame in the lattice E_s ∩ αÔ(E_s), where α is the finite idele from the Weil data of E_s) has three properties.
 1. It stays integral after substitution of any family Z of integral series lying on the null cone, i.e. satisfying the Frobenius-coupling conditions modulo p and π.
 2. When p is inert and the scaling factor has absolute value 1, it equals exp(κΨ)·V with Ψ and V integral.
 3. In that case the reduction of each ∂Ψ/∂z_x has nonzero coefficients exactly at the monomials z_y^{p^j} with j odd and (−p^j)y = x.
@@ -19,7 +19,7 @@ and S is the inverse of X − X^{p^e} modulo π. Multiplying the factors gives �
 
 Modulo p and π one has S(λ) = λ + λ^{p^e} + λ^{p^{2e}} + ⋯. Hence the reduction of Ψ is a combination of the sums Σ_i λ_i^{p^a}λ_i^{p^b} with a + b odd, and each of these is a Frobenius power of a sum Σ_i λ_i^{p^c+1} with c odd.
 
-The depth of the section lies in [Proposition 4.3.2.1.3.1.A1](../../../../../../../../long_paper.md#a-Parameters-exists_frame_rows_frob). Because p does not split in K, raising a frame row to the power p^c with c odd is, modulo p, complex conjugation followed by the Galois element named by −p^c. The tight-frame relation then turns Σ_i λ_i^{p^c+1} into a unit multiple of the coupling Σ Z_{σ,k}^{p^c}Z_{(−p^c)σ,k}.
+The depth of the section lies in [Proposition 4.3.2.1.3.1.A1](../../../../../../../../long_paper.md#a-Parameters-exists_frame_rows_frob). Because p does not split in K and the frame vectors lie in the prescribed lattice, raising a frame row to the power p^c with c odd is, modulo p, complex conjugation followed by the Galois element named by −p^c. The tight-frame relation then turns Σ_i λ_i^{p^c+1} into a unit multiple of the coupling Σ Z_{σ,k}^{p^c}Z_{(−p^c)σ,k}.
 
 On the null cone the exponent Ψ is therefore divisible by π in all relevant degrees. Since |κ|·|π| = p^{−1/(p−1)} is exactly the radius at which the exponential series is integral, exp(κΨ) stays integral. Read with a unit scaling factor, the same identity gives the support of ∂Ψ̄/∂z_x.
 
@@ -57,7 +57,7 @@ On the null cone the exponent Ψ is therefore divisible by π in all relevant de
 Θ(z) = ∏_{(j,k)∈J×I} F_{y_{j,k}}( Σ_{σ∈Φ} ι(b·conj σ(w_j))·z_{σ,k} )
 
 in the variables z_{σ,k}, (σ,k) ∈ Φ×I. Here:
-- (w_j)_{j∈J} is a finite tight frame of length M with multiplicities 1, that is, w_j lies in the lattice of the frame definition and Σ_j σ(w_j)·conj σ′(w_j) = M·[σ = σ′] for σ, σ′ ∈ Φ;
+- (w_j)_{j∈J} is a finite tight frame of length M with multiplicities 1, that is, w_j lies in the lattice E ∩ αÔ(E) for the finite idele α from the Weil data of E and Σ_j σ(w_j)·conj σ′(w_j) = M·[σ = σ′] for σ, σ′ ∈ Φ;
 - b ∈ ℂ (an arbitrary complex number) satisfies |ι(b)| = r;
 - n ∈ ℕ satisfies n·y_{j,k} ∈ Λ for all (j,k);
 - p ∤ M and p ∤ n.
@@ -72,7 +72,7 @@ We use j > ⌊log_p B⌋ ⟹ p^j > B repeatedly; for B = 0 it holds because p^j 
 
 **The statement**
 
-**Theorem 4.3.2.1.3.1.** Let p be a prime with χ_K(p) ≠ 1. There are ϖ ∈ ℂ_p and π ∈ 𝔬 with |ϖ| = p^{−ρ_p} and |π| = p^{(χ−1)/2} such that, for every finite set I, every r ≤ 1 and every Θ ∈ 𝒯(r, I):
+**Theorem 4.3.2.1.3.1.** Fix a positive multiple N₀ of 18480 and a prime d ≡ N₀/2 − 1 (mod N₀). Let p be a prime with χ_K(p) ≠ 1. There are ϖ ∈ ℂ_p and π ∈ 𝔬 with |ϖ| = p^{−ρ_p} and |π| = p^{(χ−1)/2} such that, for every finite set I, every r ≤ 1 and every Θ ∈ 𝒯(r, I):
 
 (a) for every B ∈ ℕ, Θ is integral on the null cone up to degree B;
 
@@ -99,7 +99,7 @@ F_y(ϖX) = (exp(κψ)·V_y)(NX).
 
 **Proof of the Theorem**
 
-**Step 0: choices.** Since χ ≠ 1, we have p ≥ 13 ([Lemma 2.3.4.A2](../../../../../../../../long_paper.md#a-Parameters-thirteen_le_of_chiK_ne_one)), so [Theorem 4.3.2.1.3.1.1](4.3.2.1.3.1.1_normal-form-theta-series-nonsplit-primes/paper.md) applies. Take e, ϖ, π, S, E, u₀, u₁, u₂, R and ψ from it, and let ψ₀ ∈ 𝔬[[X]] be ψ regarded as a series over 𝔬. The constant term of ψ₀ is 0, because that of ψ is and 𝔬 ⊂ ℂ_p. These ϖ and π have the required absolute values; we show they work for all I, r and Θ.
+**Step 0: choices.** Under the restrictions on N₀ and d, χ ≠ 1 gives p ≥ 13 ([Lemma 2.3.4.A2](../../../../../../../../long_paper.md#a-Parameters-thirteen_le_of_chiK_ne_one)), so [Theorem 4.3.2.1.3.1.1](4.3.2.1.3.1.1_normal-form-theta-series-nonsplit-primes/paper.md) applies. Take e, ϖ, π, S, E, u₀, u₁, u₂, R and ψ from it, and let ψ₀ ∈ 𝔬[[X]] be ψ regarded as a series over 𝔬. The constant term of ψ₀ is 0, because that of ψ is and 𝔬 ⊂ ℂ_p. These ϖ and π have the required absolute values; we show they work for all I, r and Θ.
 
 Fix I, r ≤ 1 and Θ ∈ 𝒯(r, I) with data J, (w_j), M, n, b and (y_i)_{i∈J×I}. Since p ∤ n, [Theorem 4.3.2.1.3.1.1](4.3.2.1.3.1.1_normal-form-theta-series-nonsplit-primes/paper.md) gives N and κ, and for each i ∈ J×I a series V_i := V_{y_i} ∈ 𝔬[[X]] with
 
@@ -107,7 +107,7 @@ F_{y_i}(ϖX) = G_i(NX),  where G_i := exp(κψ)·V_i.
 
 Put β := N·ι(b). Then |β| = |N|·r ≤ 1, so β ∈ 𝔬.
 
-Apply [Proposition 4.3.2.1.3.1.A1](../../../../../../../../long_paper.md#a-Parameters-exists_frame_rows_frob) to the frame (w_j) and to β. For σ ∈ Φ and j ∈ J put
+By the definition of 𝒯(r, I), the frame vectors lie in E ∩ αÔ(E). Apply [Proposition 4.3.2.1.3.1.A1](../../../../../../../../long_paper.md#a-Parameters-exists_frame_rows_frob) to the frame (w_j) and to β. For σ ∈ Φ and j ∈ J put
 
 a_{σ,j} := β·ι(conj σ(w_j)).
 

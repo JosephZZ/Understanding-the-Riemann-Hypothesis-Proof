@@ -1,4 +1,4 @@
-<!-- Theorem 3.1.1.1.3.3 (§3.1.1.1.3.3): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../long_paper.md -->
+<!-- Theorem 3.1.1.1.3.3 (§3.1.1.1.3.3): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../long_paper.md -->
 
 <a id="u-U0-4-1-1-1-5-3"></a>
 

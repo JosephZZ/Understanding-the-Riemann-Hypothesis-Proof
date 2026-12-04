@@ -1,40 +1,85 @@
-# 4.4.2.1 Crossing a square
+# Theorem 4.4.2.1 · Crossing a square
 
-*Theorem 4.4.2.1* · `U0.5.4.1.2.1`
+*How does tidy data cross a square at cost two?*
 
-**Question.** How does tidy data cross a square at cost two?
+`U0.5.4.1.2.1` · Journal tier: **key idea**
 
-**Statement.** Crossing a square: if the functions attached to the two routes around a square of the grids satisfy the square law with character χ and constant C, then tidy data of order n on a set of edges containing the two incoming edges of the square can be replaced by tidy data of order n + 2 on the set with the two outgoing edges instead, so that the old data applied to the first route (Fourier transformed in the extra block T) equal C times the new data applied to the second route.
+**Statement:** Given functions M_j (incoming route) and L_j (outgoing route) around a square that satisfy the square law with character χ and constant C, a grid datum Λ tidy of order n for edges containing the incoming edges (p,v), (Q,U) can be replaced by a datum Φ tidy of order n + 2 for the edges with the outgoing edges (U,R), (v,r) in their place, so that Λ applied to the first route and Fourier transformed in the block T equals C·Φ applied to the second route.
 
-**Summary (core idea).** Define the new datum by replacing, in every edge datum, the two incoming matrices by all possible pairs of outgoing matrices, weighted by the kernel that inverts the square law pointwise times the additive character pairing the two T-blocks; the square law then converts the old period into C times the new one term by term. Equivariance of the new datum comes from the equivariance of this kernel together with the matching of edge characters around the square, and the short-sum property from an averaging over GL_[p] that replaces the kernel by a root-of-unity-valued one transmitting left invertibility from the old edges to the opposite new ones, each edge datum being replaced by at most (matrices per edge)² new ones, so the order grows by 2.
+**Why it is needed:** This step lets the proof change course one move at a time and keep track of the cost. Theorem 4.4.2 uses it to move the descent past the row lifts one square at a time and to carry the Fourier transform on the extra-line block where the grids join. Without it, the climb would lack the exchange identity needed to reach the next diagonal and the tidy-order bound of 4j + 2 for the stage.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Using the valuation-pair property from [Theorem 4.4.2.1.A2](../../../../../../long_paper.md#a-Modulus-isValuationPair_resRing), [Proposition 4.4.2.1.A6](../../../../../../long_paper.md#a-exists_partner_kernel) inverts the square law pointwise with factor C when an incoming μ-edge supplies a left-invertible row block, yielding a replacement sum that preserves the data on w and combines the kernel and Fourier variables into the outgoing matrices, with the Fourier variable supplying the T-block. [Lemma 4.4.2.1.A5](../../../../../../long_paper.md#a-graphKernel_equivariant) and the character relations give outgoing equivariance, and the same transformation at the identity family lets [Proposition 4.4.2.1.A6](../../../../../../long_paper.md#a-exists_partner_kernel) identify the unnormalized and normalized replacement functionals by averaging over right basis changes at p. The nonzero normalized kernel weights and the Fourier weights are roots of unity, and the normalized kernel transfers left invertibility to opposite outgoing blocks on its support, so [Lemma 4.4.2.1.A7](../../../../../../long_paper.md#a-Data-IsShortSum-bind) gives order n + 2 from at most B² outgoing matrix pairs.
 
-Proposition 5.4.2 (§5.4.2) climbs the grids 𝒱 and 𝒵 from path j to path j+1 through a chain of square identities. The j turns that push the descent at height j past the j lifts of a row (Lemma 4.1) are such identities, and so is the diagonal step, where one square law in 𝒱 swaps descent-then-lift for lift-then-descent. Each of these steps crosses one square of the grid. Proposition 5.4.2.1 (§5.4.2.1) handles the bookkeeping for a single crossing. Each square raises the order of tidy data by exactly two and carries a Fourier block across, and adding up these increments over all the climbs gives the total cost of 2j² for the route from path 0 to path j.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is the exchanged datum Φ. Suppose functions M_j on the incoming route and L_j on the outgoing route satisfy the square law with character χ and constant C. Then a datum Λ that is tidy of order n on edges containing the incoming edges (p,v), (Q,U) is replaced by a datum Φ that is tidy of order n+2, with the outgoing edges (U,R), (v,r) taking their place. The two data are linked by an exact identity: Λ applied to the first route and Fourier transformed in the block T equals C·Φ applied to the second route.
+> **The crux** · technique: **Normalizing the kernel by orbit averaging**
+>
+> The proof hinges on giving the outgoing datum a short-sum form while preserving the exact exchange formula. The kernel divides roots of unity by the size of the change-of-basis group, so its weights may fail the short sum’s root-of-unity requirement. **Orbit averaging** normalizes the kernel by keeping one input matrix per orbit and scaling its weights to cancel the denominator. Equivariance ensures that every change-of-basis translate of this reweighting gives the same datum, and averaging these translates recovers the original formula.
 
-The difficulty is that the square law holds only on average. It is a family of averaged identities, one for each partner pair, and none of them is a pointwise formula as it stands. Inverting it brings in a kernel δ whose coefficients are 1/|GL(I_p)| times roots of unity, so substituting δ directly does not visibly keep sums short. Yet Φ must transform by the correct edge characters, and it must be a sum of at most B^(n+2) terms with root-of-unity coefficients.
+### Depends on (5)
 
-The key move is to choose a good partner pair and invert the square law pointwise: M_j(y) = C Σ_x δ(x,y) L_j(x) whenever some row block of y has a left inverse. Because 𝔬 need not be local, completing such a y to an invertible matrix requires the valuation-pair property. Substituting the formula under Λ, the summation variable x = [x¹ | x²] and the Fourier variable K become the new edge matrices: x¹ sits on (v,r), and x² stacked over K sits on (U,R). Equivariance follows from the transformation rule of δ, since the character relations around the square cancel the scalars exactly. The subtle point is shortness. It is certified with the normalised kernel d·δ, whose non-zero values are roots of unity. This kernel agrees with δ only after averaging over GL(I_p), and the equivariance identity for the identity family supplies that average for free.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Propositions (1)**
+
+- [Proposition 4.4.2.1.A6](../../../../../../long_paper.md#a-exists_partner_kernel) (**given to the AI**) `partner kernel lemma` — There is d on Mat_{Ω×B} making d(y)δ(x,y) a root of unity when nonzero, with 𝔼_k d(yk)δ(x,y) = δ(x,y) and L′(y) = cΣ_x δ(x,y)L(x) for square-law pairs.
+
+**Lemmas (4)**
+
+4 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 4.4.2.1.A3](../../../../../../long_paper.md#a-injective_gl_inv_mul_mul) · [Lemma 4.4.2.1.A4](../../../../../../long_paper.md#a-graph-kernel-values) · [Lemma 4.4.2.1.A5](../../../../../../long_paper.md#a-graphKernel_equivariant) · [Lemma 4.4.2.1.A7](../../../../../../long_paper.md#a-Data-IsShortSum-bind)
+
+[Open Appendix A](../../../../../../long_paper.md#app-5-4-2-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.4.1.2.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.4.2.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../long_paper.md#u-U0-5-4-1-2-1))
+- Lean: `Data.IsTidy.exists_square_move` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 整齐数据如何以代价 2 越过一个方格？
+#### 定理 4.4.2.1 · 穿越一个方格
 
-命题 5.4.2（§5.4.2）借助一串方块恒等式，在网格 𝒱 与 𝒵 中从路径 j 攀升到路径 j+1。将高度 j 处的下降推过某一行的 j 个提升（引理 4.1）所需的 j 次转动都是这样的恒等式；对角步亦然，在这一步中，𝒱 中的一条方块律把“先下降后提升”换成“先提升后下降”。每一步都跨过网格中的一个方块。命题 5.4.2.1（§5.4.2.1）处理单次跨越的记账工作。每跨过一个方块，整齐数据的阶恰好升高二，并将一个 Fourier 块传递过去；把所有攀升中的这些增量加总，便得到从路径 0 到路径 j 这条路线的总代价 2j²。
+*整齐数据如何以代价 2 越过一个方格？*
 
-新对象是交换后的数据 Φ。设入路线上的函数 M_j 与出路线上的函数 L_j 满足带特征 χ 和常数 C 的方块律。那么，在包含入边 (p,v)、(Q,U) 的边上 n 阶整齐的数据 Λ，可以替换为一个 n+2 阶整齐的数据 Φ，其中出边 (U,R)、(v,r) 取代了入边的位置。两者由一个精确恒等式联系：Λ 作用于第一条路线并在块 T 中作 Fourier 变换，等于 C·Φ 作用于第二条路线。
+期刊分档：**关键**
 
-困难在于方块律只在平均意义下成立。它是一族平均恒等式，每个伙伴对对应一个，其中没有一个本身是逐点公式。对它求逆会引入一个核 δ，其系数是 1/|GL(I_p)| 乘以单位根，因此直接代入 δ 并不能明显地保持和式短小。然而 Φ 必须按正确的边特征变换，而且必须是至多 B^(n+2) 项、系数为单位根的和。
+**陈述：**设某方块周围的函数 M_j（入路线）与 L_j（出路线）满足带特征 χ 和常数 C 的方块律，则对包含入边 (p,v)、(Q,U) 的边 n 阶整齐的网格数据 Λ，可以替换为对以出边 (U,R)、(v,r) 取代入边后的边 n + 2 阶整齐的数据 Φ，使得 Λ 作用于第一条路线并在块 T 中作 Fourier 变换，等于 C·Φ 作用于第二条路线。
 
-关键一步是选取一个合适的伙伴对，逐点地对方块律求逆：只要 y 的某个行块有左逆，就有 M_j(y) = C Σ_x δ(x,y) L_j(x)。由于 𝔬 未必是局部环，把这样的 y 补全为可逆矩阵需要用到赋值对性质。将该公式代入 Λ 之下后，求和变量 x = [x¹ | x²] 与 Fourier 变量 K 成为新的边矩阵：x¹ 位于 (v,r) 上，x² 叠在 K 之上位于 (U,R) 上。等变性由 δ 的变换规则得出，因为方块周围的特征关系恰好使标量相互抵消。微妙之处在于短小性。它是借助归一化核 d·δ 来证实的，该核的非零值均为单位根。这个核只有在对 GL(I_p) 取平均之后才与 δ 一致，而恒等族的等变性恒等式恰好无偿地提供了这一平均。
+**为什么需要：**这一步让证明可以逐步改换路线，并算清每一步的代价。定理 4.4.2 用它逐格把下降移过同行的提升，并在两个网格衔接处传递对应于多出的一维空间的矩阵块上的傅里叶变换。缺少这一步，爬升过程就缺少到达下一个对角节点所需的交换恒等式，也无法得到本阶段整洁阶数增量的上界 4j + 2。
+
+**怎么证** (*AI 测试所用的总结原文*)：利用 [Modulus.isValuationPair_resRing] 给出的赋值对性质，当一条入射 μ-边提供一个左可逆的行块时，[exists_partner_kernel] 以因子 C 逐点反演平方法则，得到一个替换和，它保留 w 上的数据，并将核变量和 Fourier 变量合并到出射矩阵中，其中 Fourier 变量提供 T-块。[graphKernel_equivariant] 和特征标关系给出出射等变性，而对恒等族施行同一变换，使 [exists_partner_kernel] 通过对 p 处的右基变换取平均，将未归一化的替换泛函与归一化的替换泛函等同起来。非零的归一化核权重和 Fourier 权重都是单位根，且归一化核在其支撑上将左可逆性传递给相对的出射块，因此 [Data.IsShortSum.bind] 由至多 B² 个出射矩阵对给出阶数 n + 2。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**用轨道平均归一化核**
+>
+> 证明的关键是把换边后的格数据写成短和，同时保证交换公式仍然精确成立。核的权重是单位根除以换基群的阶，因而可能失去短和所要求的单位根性质。**按轨道平均**来归一化核时，每条轨道只保留一个输入矩阵作为代表，并放大其权重以消去分母。等变性保证这套缩放因子经任意换基平移后都给出同一个格数据，而对这些平移取平均就恢复了原公式。
+
+#### 依赖 (5)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**命题 (1)**
+
+- [命题 4.4.2.1.A6](../../../../../../long_paper.md#a-exists_partner_kernel) (**AI 测试中提供**) `partner kernel lemma` — 存在 Mat_{Ω×B} 上的函数 d，使 d(y)δ(x,y) 非零时为单位根，𝔼_k d(yk)δ(x,y) = δ(x,y)，且对满足平方律的对有 L′(y) = cΣ_x δ(x,y)L(x)。
+
+**引理 (4)**
+
+本节用到 4 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 4.4.2.1.A3](../../../../../../long_paper.md#a-injective_gl_inv_mul_mul) · [引理 4.4.2.1.A4](../../../../../../long_paper.md#a-graph-kernel-values) · [引理 4.4.2.1.A5](../../../../../../long_paper.md#a-graphKernel_equivariant) · [引理 4.4.2.1.A7](../../../../../../long_paper.md#a-Data-IsShortSum-bind)
+
+[打开附录 A](../../../../../../long_paper.md#app-5-4-2-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,6 +87,6 @@ The key move is to choose a good partner pair and invert the square law pointwis
 
 - `Data.IsTidy.exists_square_move` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.2_climbing-grid/4.4.2.1_crossing-square/Proof.lean:388](Proof.lean#L388)
 
-**Parent:** [Theorem 4.4.2: Climbing the grid](../)
+**Parent:** [Theorem 4.4.2 · Climbing the grid](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.2_climbing-grid/4.4.2.1_crossing-square`.

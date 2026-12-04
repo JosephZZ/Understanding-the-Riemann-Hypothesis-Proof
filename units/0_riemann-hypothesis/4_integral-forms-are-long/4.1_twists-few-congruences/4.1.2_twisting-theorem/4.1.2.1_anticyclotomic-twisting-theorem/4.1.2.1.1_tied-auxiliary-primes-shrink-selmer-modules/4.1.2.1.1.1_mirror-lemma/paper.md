@@ -1,4 +1,4 @@
-<!-- Theorem 4.1.2.1.1.1 (§4.1.2.1.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../long_paper.md -->
+<!-- Theorem 4.1.2.1.1.1 (§4.1.2.1.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-1-2-3-1-1"></a>
 
@@ -196,7 +196,7 @@ Then #𝒞 ≤ (#V)^{#ι+1}.
 
 *Conclusion.* If ρ(g) = α and ρ(c(g))^{−1} = α′ are scalars, then #𝒲 ≤ #{m ∈ (O/I)^n : (α − χ(c(g))α′)m = 0}.
 
-**Lemma 4.1.2.1.1.1.A14 (Chebotarev for anticyclotomic auxiliary primes; Appendix).** Let N ≥ 0, let S_* be a finite set of finite places and R a finite set of places. Let ζ lie in the normal closure of the union of the inertia groups at the places v ∈ R with v ∉ S_* ∪ S̄_* and v ∤ ℓ, and let W_* be a neighbourhood of ζ.
+**Proposition 4.1.2.1.1.1.A14 (Chebotarev for anticyclotomic auxiliary primes; Appendix).** Let N ≥ 0, let S_* be a finite set of finite places and R a finite set of places. Let ζ lie in the normal closure of the union of the inertia groups at the places v ∈ R with v ∉ S_* ∪ S̄_* and v ∤ ℓ, and let W_* be a neighbourhood of ζ.
 
 Then there are a finite place P ∉ R ∪ R̄ of prime norm and data (A, γ_P, φ_P, h_P) such that:
 - φ_P ∈ W_* and h_P(φ_P) = 0;
@@ -346,7 +346,7 @@ Such a W₀ exists because:
   - Neither lies above ℓ.
   - Neither lies in J ∪ J̄, since the places of J and their conjugates avoid S₀.
 
-*(5.4) The new prime.* Apply [Lemma 4.1.2.1.1.1.A14](../../../../../../../../long_paper.md#a-exists_isAnticyclotomicAt) with S_* := J*, the set R, ζ := w₀ and W_* := W₀. We obtain a finite place P ∉ R ∪ R̄ of prime norm and data l = (A, γ_P, φ_P, h_P) such that:
+*(5.4) The new prime.* Apply [Proposition 4.1.2.1.1.1.A14](../../../../../../../../long_paper.md#a-exists_isAnticyclotomicAt) with S_* := J*, the set R, ζ := w₀ and W_* := W₀. We obtain a finite place P ∉ R ∪ R̄ of prime norm and data l = (A, γ_P, φ_P, h_P) such that:
 - φ_P ∈ W₀;
 - h_P(φ_P) = 0;
 - the data are anticyclotomic at P away from every T ⊆ J* ∪ {places above ℓ}.

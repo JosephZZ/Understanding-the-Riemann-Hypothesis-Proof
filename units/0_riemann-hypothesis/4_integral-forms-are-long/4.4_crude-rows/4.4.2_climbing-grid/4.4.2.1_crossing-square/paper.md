@@ -1,4 +1,4 @@
-<!-- Theorem 4.4.2.1 (§4.4.2.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../long_paper.md -->
+<!-- Theorem 4.4.2.1 (§4.4.2.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../long_paper.md -->
 
 <a id="u-U0-5-4-1-2-1"></a>
 
@@ -67,7 +67,7 @@ The *graph kernel* is δ_χ(x,y) = χ(det κ)/|GL(B)| if (x,y) = (x_κ, y_κ) fo
 
 **2. The theorem**
 
-**Theorem 4.4.2.1.** Assume the situation and hypotheses (a)–(d) of the precise statement. Then there is a grid datum Φ, tidy of order n + 2 for w ∪ {(U,R),(v,r)}, such that for every f: (edge data) × Mat_{T×G} → J with f(S,K) depending only on (S(e))_{e∈w},
+**Theorem 4.4.2.1.** Assume the situation and hypotheses (a)–(d) of the precise statement. Then there is a grid datum Φ, tidy of order n + 2 for w ∪ {(U,R),(v,r)}, such that for every f: (edge data) × Mat_{T×G} → J with f(S,K) depending on S only through (S(e))_{e∈w} for each fixed K,
 
 Λ( S ↦ Σ_{K∈Mat_{T×G}} ψ(tr(K S^T_{QU})) M_{f(S,K)}([S(p,v) ; S^p_{QU}]) ) = C · Φ( S ↦ L_{f(S, S^T_{UR})}([S(v,r) | S^r_{UR}]) ).
 

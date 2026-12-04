@@ -1,40 +1,105 @@
-# 4.3.2.1 Some jet is no more divisible than predicted: for degrees n_σ near the nominal …
+# Theorem 4.3.2.1 · Some jet is no more divisible than predicted: for degrees n_σ near the nominal …
 
-*Theorem 4.3.2.1* · `U0.5.3.2.2`
+*Why can't all normalized theta jets be divisible beyond p^{F(p)}?*
 
-**Question.** Why can't all normalized theta jets be divisible beyond p^{F(p)}?
+`U0.5.3.2.2` · Journal tier: **key idea**
 
-**Statement.** Some jet is no more divisible than predicted: for degrees n_σ near the nominal weights, a scaled Taylor coefficient of total degree n_σ in each place σ of the rank-12 theta function of an indicator datum has p-adic size at least p^{−F(p)} at every prime p, after multiplication by κ₀^{12}·∏_σ n_σ! and division by one fixed nonzero algebraic number t whose conjugates are at most exp(f·m·b/k).
+**Statement:** For degrees n_σ between the nominal weights w(σ) and w(σ) + x^{42}, there is one nonzero number t, independent of the modulus 𝔪, the prime p and the embedding ι and with all conjugates at most exp(fmb/k), such that some Taylor coefficient of total degree n_σ in each place σ of the rank-12 theta series of some indicator datum D_{𝔪,x₀}, multiplied by κ₀^{12}·∏_σ n_σ! and divided by t, has p-adic absolute value at least p^{−F(p)}.
 
-**Summary (core idea).** Expanding the Heisenberg translates in the vacuum expansion of an integral theta datum into indicator data and keeping the p-adically largest term, the jet of an indicator datum is bounded below by a jet of a product of one-variable theta functions of the CM curve along the lines of a tight frame, which factors as twelve coefficients of such products, so it suffices to split the degree into twelve pieces whose best achievable coefficients multiply to at least p^{−F(p)}. At split primes this is the sharpness of Katz's divisibility (some integral series in the formal parameter has n-th derivative of exact size p^{(ρ_p − 1/(p−1))n}); at nonsplit primes one packs the places into pairs σ, −p^iσ exchanged by Frobenius, which the three-term condition on the b-places allows, and differentiating along these pairs recovers exactly the forced divisibility.
+**Why it is needed:** This step keeps a quantity the proof divides by from becoming too small. In the parent’s estimate of the twisted denominator, character orthogonality turns the selected Taylor coefficient into a lower bound for a class average in the pairing with the integral test form. The parent combines this with a fixed lower bound on the auxiliary product to control the lift norm. Without the coefficient estimate, the argument would lose control of the local losses that add up to the prime-sum part of U.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Build Θ from the high-multiplicity frame supplied by [Theorem 4.3.2.1.4 · If (d·N₁)^6·(R+1) ≤ M, then for every ring homomorphism ι : ℂ → ℂ_p there is a …](4.3.2.1.4_exists-is-tight-frame/), with a linear form whose coefficients are p-adic units, and use four squares in ℤ_p summing to −2 and [Proposition 4.3.2.1.A4](../../../../../../long_paper.md#a-CMLattice-exists_log_theta) to factor Θ⁻¹ into five series whose coefficients are bounded by the monomial maxima, giving six-fold splits for integral parameter series. At split primes, combine the six-fold splits for n and zero obtained by applying [Theorem 4.3.2.1.1 · Sharpness of the divisibility of Taylor coefficients in the formal parameter](4.3.2.1.1_sharpness-divisibility-taylor-coefficients-formal-parameter/) along that form, while at nonsplit primes [Proposition 4.3.2.1.A19](../../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one) gives unit scale, [Theorem 4.3.2.1.2 · Frobenius packings at a nonsplit prime](4.3.2.1.2_frobenius-packings-nonsplit-prime/) budgets the loss, and [Theorem 4.3.2.1.3 · Paired derivatives of a theta product at a nonsplit prime](4.3.2.1.3_paired-derivatives-theta-product-nonsplit-prime/) supplies the paired-derivative gain, with a unit coefficient from tightness or the Katz bound handling the remainder. [Theorem 2.2.1.1.1 · Tight frames give integral theta data](../../../../2_short-forms/2.2_size-composite-lift/2.2.1_galois-conjugates-theta-jets/2.2.1.1_conjugates-translated-theta-generators/2.2.1.1.1_tight-frames-give-integral-theta-data/) realizes the twelve maximizing blocks in an integral datum whose vacuum expansion and [Theorem 4.3.2.1.A23](../../../../../../long_paper.md#a-exists_heis_vacElem_eq_sum_modDatum) transfer the bound ultrametrically to an indicator coefficient, using a fixed denominator formed from the level and depth factors and a nonzero scaled vacuum value, with conjugates controlled by admissibility and the rank-one bound from [Theorem 2.2.1.1 · Conjugates of translated theta generators](../../../../2_short-forms/2.2_size-composite-lift/2.2.1_galois-conjugates-theta-jets/2.2.1.1_conjugates-translated-theta-generators/) at the prescribed scale κ₀, multiplied across the twelve coordinates.
 
-The parent result, Theorem 5.3.2 (§5.3.2), bounds the height of the ratios Γ_j(1)/Γ_j(θ^j). It does this by controlling each rank-one factor through a Rallis-type identity, and that control needs a lower bound on ‖Ξ_p(ϑ)‖ at every prime ℓ simultaneously. In the parent, pairing Ξ_p(ϑ) with an integral test form produces a class sum of a rank-12 theta jet times algebraic parts of auxiliary pairs. Character orthogonality and a multiplicative pigeonhole then reduce everything to one question: is that jet small p-adically? Theorem 5.3.2.1 answers it with a loss of at most ℓ^{F(ℓ)} at each ℓ. Summed over ℓ, these losses are exactly the prime-sum part of the cost U.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new notion is jet non-divisibility. Take degrees n_σ between the nominal weights w(σ) and w(σ) + x^{42}. Some Taylor coefficient of total degree n_σ in each place σ of the rank-12 theta series of some indicator datum, scaled by κ₀^{12}·∏ n_σ! and divided by a fixed nonzero t, has p-adic size at least p^{−F(p)}. In other words, the jet is no more divisible than the forced divisibility predicts. The normaliser t must be chosen once, independently of 𝔪, p and ι, with all conjugates at most exp(fmb/k). It combines three pieces: a level factor g^{24f}, the depth-loss integers Λ(ν) = ((ν′+1)⋯(ν′+h))², and one vacuum value. The hard case is a prime that does not split in K. There Katz's divisibility of jets is not sharp, so a naive bound loses too much.
+> **The crux** · sub-problem: **Frobenius packing and paired derivatives** → [Theorem 4.3.2.1.2 · Frobenius packings at a nonsplit prime](4.3.2.1.2_frobenius-packings-nonsplit-prime/), [Theorem 4.3.2.1.3 · Paired derivatives of a theta product at a nonsplit prime](4.3.2.1.3_paired-derivatives-theta-product-nonsplit-prime/)
+>
+> At a nonsplit prime, the proof hinges on getting enough gain from paired degrees within the degree limit of each variable. Katz’s estimate alone can give too small a p-adic lower bound after factorial normalization, and losses on the unpaired degrees can eat into the gain. [Theorem 4.3.2.1.2](4.3.2.1.2_frobenius-packings-nonsplit-prime/) fits the pairing to the degree limits and factorial losses, and [Theorem 4.3.2.1.3](4.3.2.1.3_paired-derivatives-theta-product-nonsplit-prime/) turns that pairing into a stronger coefficient bound by differentiating along Frobenius partners.
 
-The section works with a bookkeeping device. N(β) records the largest β-coefficient of G·Θ as G ranges over integral series. A k-fold split writes β as a sum of k pieces whose N-values have product at least r. The goal is a 12-fold split of n of size p^{−F(p) − Σ v_p Λ(n_σ) + Σ v_p(n_σ!)}. Every integral series is carried by six copies of N, because Θ⁻¹ costs only five. This rests on a four-square trick: with Σ j_b² = −2, one has Θ⁻¹ = (VΘ)·∏ Θ(j_b z). At split primes, Katz-sharp series used twice give the twelve blocks. At nonsplit primes, six blocks come from paired derivatives along Frobenius partners and six cover the remainder. The delicate point is Case (B), where error terms −2fb₂ must exactly match a 4b₂ allowance. A standard theta function then turns the bound into one for a single indicator datum, through its vacuum expansion and the ultrametric inequality.
+### Depends on (17)
 
-The four subsections supply these ingredients. Proposition 5.3.2.1.1 (§5.3.2.1.1) shows that Katz's divisibility is sharp in each degree. Through Lemma 5.3.2.1d it builds the six-fold splits that settle split primes and the unpaired remainder in Case (B). Proposition 5.3.2.1.2 (§5.3.2.1.2) chooses Frobenius partners and loans at a nonsplit prime, bounding the leftover loss by F(p) + Σ v_p Λ(n_σ). Proposition 5.3.2.1.3 (§5.3.2.1.3) differentiates along those partners to produce the paired six-fold split. Proposition 5.3.2.1.4 (§5.3.2.1.4) provides the tight frame. The frame has multiplicities c_i ≥ 3|n| and contains a vector w_{i₀} whose coordinates ι(s₁·conj τ(w_{i₀})) are p-adic units, which lets Katz-sharp series be used in every direction; the standard theta function is built from this frame.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+Also given to the AI: [Theorem 2.2.1.1.1 · Tight frames give integral theta data](../../../../2_short-forms/2.2_size-composite-lift/2.2.1_galois-conjugates-theta-jets/2.2.1.1_conjugates-translated-theta-generators/2.2.1.1.1_tight-frames-give-integral-theta-data/) · [Theorem 2.2.1.1 · Conjugates of translated theta generators](../../../../2_short-forms/2.2_size-composite-lift/2.2.1_galois-conjugates-theta-jets/2.2.1.1_conjugates-translated-theta-generators/) · [Theorem 4.3.2.1.A23](../../../../../../long_paper.md#a-exists_heis_vacElem_eq_sum_modDatum)
+
+**Sub-theorems (4)**
+
+- [Theorem 4.3.2.1.1 · Sharpness of the divisibility of Taylor coefficients in the formal parameter](4.3.2.1.1_sharpness-divisibility-taylor-coefficients-formal-parameter/) — *Why is the divisibility of n!·f_n sharp in every degree?* — Theorem 4.3.2.1.1 (sharpness of Katz's divisibility): for each degree it gives an integral series f in φ̂ with |n!·f_n| ≥ p^{(ρ_p − 1/(p−1))n}.
+- [Theorem 4.3.2.1.2 · Frobenius packings at a nonsplit prime](4.3.2.1.2_frobenius-packings-nonsplit-prime/) — *How to pair places so the p-adic loss stays within L?* — Theorem 4.3.2.1.2 (Frobenius packings): at a nonsplit prime it chooses partners σ* = (−p^{i_σ})σ and loans y_σ satisfying alternative (A) or (B).
+- [Theorem 4.3.2.1.3 · Paired derivatives of a theta product at a nonsplit prime](4.3.2.1.3_paired-derivatives-theta-product-nonsplit-prime/) — *How do paired derivatives of Θ force a large six-fold split?* — Theorem 4.3.2.1.3 (paired derivatives): applied to Θ, which is carried by one copy while Θ⁻¹ is carried by five, it gives b ≤ n with a 6-fold split of size p^{(1−1/(p−1))|τ| + ρ_p|b| + Σ v_p(τ_σ!)}.
+- [Theorem 4.3.2.1.4 · If (d·N₁)^6·(R+1) ≤ M, then for every ring homomorphism ι : ℂ → ℂ_p there is a …](4.3.2.1.4_exists-is-tight-frame/) — *How to construct a tight frame with a vector cancelling s₁?* — Theorem 4.3.2.1.4 (tight frames): with M = g and R = 3|n| it gives a tight frame in E ∩ αÔ with multiplicities c_i ≥ 3|n|.
+
+**Propositions (2)**
+
+- [Proposition 4.3.2.1.A4](../../../../../../long_paper.md#a-CMLattice-exists_log_theta) (**given to the AI**) `log-theta integrality` — For prime d ≡ 7 (mod 8), θ̂ = exp(−L) with L₀ = L₁ = 0, L″ = L₂ + ξ̂ and |ι(√−d)L₂| ≤ 1. For (α, ν) ∈ 𝒩, φ̂(αX), exp(νL)·θ̂(αX) and (νL − L(αX))′ lie in B.
+- [Proposition 4.3.2.1.A19](../../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one) (**given to the AI**) `Period factor unit criterion` — If p ∤ N₁, then |ι(s₁)|_p = 1 for every ring homomorphism ι from ℂ to ℂ_p.
+
+**Lemmas (11)**
+
+11 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 4.3.2.1.A7](../../../../../../long_paper.md#a-Data-nominalWeight_add_le) · [Lemma 4.3.2.1.A13](../../../../../../long_paper.md#a-Parameters-chiK_eq_one_of_dvd) · [Lemma 4.3.2.1.A14](../../../../../../long_paper.md#a-Parameters-chiK_eq_one_of_modEq_one) · [Lemma 4.3.2.1.A15](../../../../../../long_paper.md#a-Parameters-exists_algEquiv_norm_eq) · [Lemma 4.3.2.1.A16](../../../../../../long_paper.md#a-Parameters-exists_intVacuum_ne_zero) · [Lemma 4.3.2.1.A17](../../../../../../long_paper.md#a-Parameters-latticeModule_cmCurve) · [Lemma 4.3.2.1.A18](../../../../../../long_paper.md#a-Parameters-norm_intVacuum_le) · [Proposition 4.3.2.1.A19](../../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one) (**given to the AI**) · [Lemma 4.3.2.1.A20](../../../../../../long_paper.md#a-Parameters-norm_map_psi₀) · [Lemma 4.3.2.1.A21](../../../../../../long_paper.md#a-Parameters-norm_periodFactor_mul_conj_le_one) · [Lemma 4.3.2.1.A22](../../../../../../long_paper.md#a-Parameters-omega₀_mem_cmCurve_lattice)
+
+[Open Appendix A](../../../../../../long_paper.md#app-5-3-2-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.3.2.2>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.3.2.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../long_paper.md#u-U0-5-3-2-2))
+- Lean: `Data.depth_indicator_jet` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 为何归一化 theta 射流不能都被高于 p^{F(p)} 的幂整除?
+#### 定理 4.3.2.1 · 某喷射的整除性不超过预期：对接近名义值的次数 n_σ…
 
-上级结果定理 5.3.2（§5.3.2）给出比值 Γ_j(1)/Γ_j(θ^j) 的高度上界。其做法是通过一个 Rallis 型恒等式控制每个秩一因子，而这种控制需要在每个素数 ℓ 处同时给出 ‖Ξ_p(ϑ)‖ 的下界。在上级结果中，将 Ξ_p(ϑ) 与一个整测试形式配对，得到一个类和，其各项是秩 12 theta 射流（jet）与辅助对的代数部分之积。借助特征标正交性和乘法鸽笼原理，一切归结为一个问题：该射流在 p-进意义下是否很小？定理 5.3.2.1 对此作出回答：在每个 ℓ 处至多损失 ℓ^{F(ℓ)}。将这些损失对 ℓ 求和，恰好得到代价 U 中的素数和部分。
+*为何归一化 theta 射流不能都被高于 p^{F(p)} 的幂整除?*
 
-新概念是射流的非整除性。取介于名义权 w(σ) 与 w(σ) + x^{42} 之间的次数 n_σ。对某个指示数据的秩 12 theta 级数，存在某个在每个位 σ 处总次数为 n_σ 的 Taylor 系数，乘以 κ₀^{12}·∏ n_σ! 并除以一个固定的非零数 t 之后，其 p-进大小至少为 p^{−F(p)}。换言之，该射流被 p 整除的程度不超过强制整除性所预言的程度。规范化因子 t 必须一次性选定，与 𝔪、p 和 ι 无关，且其所有共轭至多为 exp(fmb/k)。它由三部分组成：水平因子 g^{24f}、深度损失整数 Λ(ν) = ((ν′+1)⋯(ν′+h))²，以及一个真空值。困难情形是在 K 中不分裂的素数。在那里，Katz 关于射流的整除性结果并非精确的，因此朴素的估计损失过大。
+期刊分档：**关键**
 
-本节使用一种记账工具。N(β) 记录当 G 遍历整级数时 G·Θ 的 β-系数的最大值。一个 k 重分拆把 β 写成 k 个部分之和，使其 N 值之积至少为 r。目标是构造 n 的一个 12 重分拆，其大小为 p^{−F(p) − Σ v_p Λ(n_σ) + Σ v_p(n_σ!)}。每个整级数都由 N 的六个副本承载，因为 Θ⁻¹ 只需五个副本。这依赖于一个四平方技巧：取 Σ j_b² = −2，则有 Θ⁻¹ = (VΘ)·∏ Θ(j_b z)。在分裂素数处，将 Katz 精确级数使用两次即得十二个块。在不分裂素数处，六个块来自沿 Frobenius 伙伴的配对导数，另外六个块覆盖剩余部分。微妙之处在于情形 (B)，其中误差项 −2fb₂ 必须恰好与 4b₂ 的余量相匹配。随后，一个标准 theta 函数通过其真空展开和超度量不等式，把该界转化为关于单个指示数据的界。
+**陈述：**对于介于名义权 w(σ) 与 w(σ) + x^{42} 之间的次数 n_σ，存在一个非零数 t，它与模 𝔪、素数 p 和嵌入 ι 无关，且所有共轭至多为 exp(fmb/k)，使得某个指示数据 D_{𝔪,x₀} 的秩 12 theta 级数的某个在每个位 σ 处总次数为 n_σ 的 Taylor 系数，乘以 κ₀^{12}·∏_σ n_σ! 并除以 t 之后，其 p-进绝对值至少为 p^{−F(p)}。
 
-四个小节提供这些要素。命题 5.3.2.1.1（§5.3.2.1.1）证明 Katz 的整除性在每个次数上都是精确的。通过引理 5.3.2.1d，它构造出六重分拆，从而解决分裂素数的情形以及情形 (B) 中未配对的剩余部分。命题 5.3.2.1.2（§5.3.2.1.2）在不分裂素数处选取 Frobenius 伙伴和借量，并将剩余损失界定为 F(p) + Σ v_p Λ(n_σ)。命题 5.3.2.1.3（§5.3.2.1.3）沿这些伙伴求导，得到配对的六重分拆。命题 5.3.2.1.4（§5.3.2.1.4）提供紧框架。该框架的重数满足 c_i ≥ 3|n|，并包含一个向量 w_{i₀}，其坐标 ι(s₁·conj τ(w_{i₀})) 均为 p-进单位，这使得 Katz 精确级数可以在每个方向上使用；标准 theta 函数即由此框架构造。
+**为什么需要：**这一步防止证明中用作除数的量变得过小。上一级估计扭曲后的分母时，利用特征标正交性，把所选 Taylor 系数的下界转化为与整测试形式配对所得的类平均的下界。再结合辅助因子乘积的固定下界，就能控制提升的范数。缺少这个系数估计，就无法控制各素数处的损失，而这些损失相加正是 U 中的素数和部分。
+
+**怎么证** (*AI 测试所用的总结原文*)：用 [Parameters.exists_isTightFrame] 给出的高重数标架构造 Θ，其中采用一个系数均为 p-进单位的线性形式，并利用 ℤ_p 中和为 −2 的四个平方及 [CMLattice.exists_log_theta] 将 Θ⁻¹ 分解为五个级数，这些级数的系数以单项式最大值为上界，从而得到整参数级数的六重分解。在分裂素数处，将沿该线性形式应用 [CMLattice.katz_divisibility_limit] 得到的对应于 n 和零的六重分解结合起来。在不分裂素数处，[Parameters.norm_iota_periodFactor_eq_one] 给出单位尺度，[Data.exists_isFrobPacking] 为损失分配预算，[exists_hasLargeSplit_of_pairs] 给出配对导数带来的增益，并用紧标架性质所保证的单位系数或 Katz 界处理余项。[Parameters.exists_finitePart_of_isTightFrame] 在一个整数据中实现取得最大值的十二个块，借助该数据的真空展开和 [exists_heis_vacElem_eq_sum_modDatum]，以超度量方式将该界传递到一个示性函数的系数。这里使用由水平因子、深度因子和一个非零的缩放后真空值构成的固定分母，并用容许性和 [Parameters.exists_isJetConjugate_generator] 在指定尺度 κ₀ 上给出的秩一界控制共轭量，将该秩一界在十二个坐标上相乘。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 子问题：**Frobenius 配置与配对求导** → [定理 4.3.2.1.2 · 非分裂素数处的 Frobenius 填装](4.3.2.1.2_frobenius-packings-nonsplit-prime/), [定理 4.3.2.1.3 · 非分裂素数处 theta 乘积的配对导数](4.3.2.1.3_paired-derivatives-theta-product-nonsplit-prime/)
+>
+> 在非分裂素数处，证明的关键是在各变量的次数限制内，从配对部分取得足够的增益。单靠 Katz 的估计，乘上阶乘后所得的 p 进绝对值下界可能太小，而未配对部分的损失又可能抵消一部分增益。[定理 4.3.2.1.2](4.3.2.1.2_frobenius-packings-nonsplit-prime/) 使配对兼顾次数限制和阶乘带来的损失，[定理 4.3.2.1.3](4.3.2.1.3_paired-derivatives-theta-product-nonsplit-prime/) 则沿 Frobenius 配对方向求导，把配对转化为更强的系数下界。
+
+#### 依赖 (17)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+AI 测试中还提供了：[定理 2.2.1.1.1 · 紧框架给出整 theta 数据](../../../../2_short-forms/2.2_size-composite-lift/2.2.1_galois-conjugates-theta-jets/2.2.1.1_conjugates-translated-theta-generators/2.2.1.1.1_tight-frames-give-integral-theta-data/) · [定理 2.2.1.1 · 平移 theta 生成元的共轭](../../../../2_short-forms/2.2_size-composite-lift/2.2.1_galois-conjugates-theta-jets/2.2.1.1_conjugates-translated-theta-generators/) · [定理 4.3.2.1.A23](../../../../../../long_paper.md#a-exists_heis_vacElem_eq_sum_modDatum)
+
+**子定理 (4)**
+
+- [定理 4.3.2.1.1 · 形式参数中 Taylor 系数整除性的精确性](4.3.2.1.1_sharpness-divisibility-taylor-coefficients-formal-parameter/) — *为何 n!·f_n 的整除性在每个次数都无法改进？* — 定理 4.3.2.1.1（Katz 整除性的精确性）：对每个次数，它给出一个关于 φ̂ 的整级数 f，满足 |n!·f_n| ≥ p^{(ρ_p − 1/(p−1))n}。引理 4.3.2.1d 利用它构造每个指数的 6 重分拆。这就是分裂素数处的全部论证；在不分裂素数处，它覆盖情形 (B) 中未配对的剩余部分 n′。在情形 (A) 中，剩余部分则改由显式级数 ℓ_x 处理。
+- [定理 4.3.2.1.2 · 非分裂素数处的 Frobenius 填装](4.3.2.1.2_frobenius-packings-nonsplit-prime/) — *如何将各个位配对，使 p 进损失不超过 L？* — 定理 4.3.2.1.2（Frobenius 填装）：在不分裂素数处，它选取伙伴 σ* = (−p^{i_σ})σ 和满足选项 (A) 或 (B) 的借量 y_σ。这两个选项将剩余损失界定为 L = F(p) + Σ v_p Λ(n_σ)，从而完成断言 4.3.2.1e 的情形 (A) 和 (B)。
+- [定理 4.3.2.1.3 · 非分裂素数处 theta 乘积的配对导数](4.3.2.1.3_paired-derivatives-theta-product-nonsplit-prime/) — *Θ 的成对求导如何给出大的六重分拆？* — 定理 4.3.2.1.3（配对导数）：将其应用于 Θ（Θ 由一个副本承载，而 Θ⁻¹ 由五个副本承载），得到 b ≤ n 以及一个大小为 p^{(1−1/(p−1))|τ| + ρ_p|b| + Σ v_p(τ_σ!)} 的 6 重分拆。这是不分裂素数处 12 重分拆中配对的那一半。
+- [定理 4.3.2.1.4 · 若 (d·N₁)^6·(R+1) ≤ M，则对每个环同态 ι : ℂ → ℂ_p 存在…](4.3.2.1.4_exists-is-tight-frame/) — *如何构造含抵消 s₁ 向量的紧框架？* — 定理 4.3.2.1.4（紧框架）：取 M = g 和 R = 3|n|，它给出 E ∩ αÔ 中重数满足 c_i ≥ 3|n| 的紧框架。该框架包含一个向量 w_{i₀}，其坐标 ι(s₁·conj τ(w_{i₀})) 均为 p-进单位，这使得 Katz 精确级数可以在每个方向上使用（引理 4.3.2.1d）。第 5 节的标准 theta 函数也正是由该框架构造的。
+
+**命题 (2)**
+
+- [命题 4.3.2.1.A4](../../../../../../long_paper.md#a-CMLattice-exists_log_theta) (**AI 测试中提供**) `log-theta integrality` — 对素数 d ≡ 7 (mod 8)，有 θ̂ = exp(−L)，其中 L₀ = L₁ = 0、L″ = L₂ + ξ̂ 且 |ι(√−d)L₂| ≤ 1。对 (α, ν) ∈ 𝒩，φ̂(αX)、exp(νL)·θ̂(αX) 和 (νL − L(αX))′ 均属于 B。
+- [命题 4.3.2.1.A19](../../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one) (**AI 测试中提供**) `Period factor unit criterion` — 若 p ∤ N₁，则对每个从 ℂ 到 ℂ_p 的环同态 ι，都有 |ι(s₁)|_p = 1。
+
+**引理 (11)**
+
+本节用到 11 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 4.3.2.1.A7](../../../../../../long_paper.md#a-Data-nominalWeight_add_le) · [引理 4.3.2.1.A13](../../../../../../long_paper.md#a-Parameters-chiK_eq_one_of_dvd) · [引理 4.3.2.1.A14](../../../../../../long_paper.md#a-Parameters-chiK_eq_one_of_modEq_one) · [引理 4.3.2.1.A15](../../../../../../long_paper.md#a-Parameters-exists_algEquiv_norm_eq) · [引理 4.3.2.1.A16](../../../../../../long_paper.md#a-Parameters-exists_intVacuum_ne_zero) · [引理 4.3.2.1.A17](../../../../../../long_paper.md#a-Parameters-latticeModule_cmCurve) · [引理 4.3.2.1.A18](../../../../../../long_paper.md#a-Parameters-norm_intVacuum_le) · [命题 4.3.2.1.A19](../../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one) (**AI 测试中提供**) · [引理 4.3.2.1.A20](../../../../../../long_paper.md#a-Parameters-norm_map_psi₀) · [引理 4.3.2.1.A21](../../../../../../long_paper.md#a-Parameters-norm_periodFactor_mul_conj_le_one) · [引理 4.3.2.1.A22](../../../../../../long_paper.md#a-Parameters-omega₀_mem_cmCurve_lattice)
+
+[打开附录 A](../../../../../../long_paper.md#app-5-3-2-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,13 +107,13 @@ The four subsections supply these ingredients. Proposition 5.3.2.1.1 (§5.3.2.1.
 
 - `Data.depth_indicator_jet` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.1_some-jet-is-no-more-divisible/Proof.lean:375](Proof.lean#L375)
 
-**Parent:** [Theorem 4.3.2: Twisted Hecke values repay the directions](../)
+**Parent:** [Theorem 4.3.2 · Twisted Hecke values repay the directions](../)
 
 **Theorems below it:**
 
-- [Theorem 4.3.2.1.1: Sharpness of the divisibility of Taylor coefficients in the formal parameter](4.3.2.1.1_sharpness-divisibility-taylor-coefficients-formal-parameter/)
-- [Theorem 4.3.2.1.2: Frobenius packings at a nonsplit prime](4.3.2.1.2_frobenius-packings-nonsplit-prime/)
-- [Theorem 4.3.2.1.3: Paired derivatives of a theta product at a nonsplit prime](4.3.2.1.3_paired-derivatives-theta-product-nonsplit-prime/)
-- [Theorem 4.3.2.1.4: If (d·N₁)^6·(R+1) ≤ M, then for every ring homomorphism ι : ℂ → ℂ_p there is a …](4.3.2.1.4_exists-is-tight-frame/)
+- [Theorem 4.3.2.1.1 · Sharpness of the divisibility of Taylor coefficients in the formal parameter](4.3.2.1.1_sharpness-divisibility-taylor-coefficients-formal-parameter/)
+- [Theorem 4.3.2.1.2 · Frobenius packings at a nonsplit prime](4.3.2.1.2_frobenius-packings-nonsplit-prime/)
+- [Theorem 4.3.2.1.3 · Paired derivatives of a theta product at a nonsplit prime](4.3.2.1.3_paired-derivatives-theta-product-nonsplit-prime/)
+- [Theorem 4.3.2.1.4 · If (d·N₁)^6·(R+1) ≤ M, then for every ring homomorphism ι : ℂ → ℂ_p there is a …](4.3.2.1.4_exists-is-tight-frame/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.1_some-jet-is-no-more-divisible`.

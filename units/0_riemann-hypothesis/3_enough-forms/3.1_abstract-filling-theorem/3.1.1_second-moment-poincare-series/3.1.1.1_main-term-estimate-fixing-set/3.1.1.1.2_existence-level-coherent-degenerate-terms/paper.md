@@ -1,21 +1,21 @@
-<!-- Theorem 3.1.1.1.2 (§3.1.1.1.2): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../long_paper.md -->
+<!-- Theorem 3.1.1.1.2 (§3.1.1.1.2): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../long_paper.md -->
 
 <a id="u-U0-4-1-1-1-4"></a>
 
 ###### 3.1.1.1.2. Existence of a level for coherent degenerate terms
 
-This section proves the following. If a rational element γ is coherent and its term discriminant 𝗀(γ) vanishes, then γ has a level j, and j ≤ ϱ.
+This section proves the following. For a fixed filling datum S of shape 𝔰 over E as in §1, if a rational element γ of the unitary group of V is coherent and its term discriminant 𝗀(γ) vanishes, then γ has a level j, and j ≤ ϱ.
 
 The level is constructed canonically. Let j be the least index from which the frame f and its translate γf share flag vectors whose top coefficients have ratio of norm one. The work is to show that the j-th leading principal minor of Z(γ) does not vanish, and that j cannot be the trivial index ϱ + 1.
 
-Both facts rest on one rigidity statement ([Lemma 3.1.1.1.2b](#l-4-1-1-1-2b)): any linear relation f x = γ f y in which y vanishes from index j on is trivial. [Lemma 3.1.1.1.2b](#l-4-1-1-1-2b) comes from the propagation theorem ([Claim 3.1.1.1.2a](#l-4-1-1-1-2a), [Theorem 3.1.1.1.2.1](3.1.1.1.2.1_propagation-shared-flag-vectors-along-coherent/paper.md)). That theorem is where coherence of the finite unipotent character enters, through Eichler transformations lying in 𝖴 ∩ γ𝖴γ^{-1}. The positive-definiteness of X₀ ([Lemma 3.1.1.1.2.A3](../../../../../../../long_paper.md#a-Filling-norm_sq_middle_part_eq)) then converts a degeneracy of Z(γ) into exactly such a relation. The depth of the section lies in [Claim 3.1.1.1.2a](#l-4-1-1-1-2a); what follows is the bookkeeping that makes the minimal index work.
+Both facts rest on one rigidity statement ([Lemma 3.1.1.1.2b](#l-4-1-1-1-2b)): any linear relation f x = γ f y in which y vanishes from index j on is trivial. [Lemma 3.1.1.1.2b](#l-4-1-1-1-2b) comes from the propagation theorem ([Claim 3.1.1.1.2a](#l-4-1-1-1-2a), [Theorem 3.1.1.1.2.1](3.1.1.1.2.1_propagation-shared-flag-vectors-along-coherent/paper.md)). That theorem is where coherence of the finite unipotent character from S enters, through Eichler transformations lying in 𝖴 ∩ γ𝖴γ^{-1}. The positive-definiteness of the identity form on X₀ ([Lemma 3.1.1.1.2.A3](../../../../../../../long_paper.md#a-Filling-norm_sq_middle_part_eq)) then converts a degeneracy of Z(γ) into exactly such a relation. The depth of the section lies in [Claim 3.1.1.1.2a](#l-4-1-1-1-2a); what follows is the bookkeeping that makes the minimal index work.
 
 **1. Setting and notation**
 
 We work in the fixed setting of this chapter.
 - E is a CM field with complex conjugation x ↦ x̄; for x ∈ E write |x|² = x x̄ ∈ E. For each infinite place v let Φ_v : E → ℂ be the corresponding embedding. Since E is CM, Φ_v(x̄) is the complex conjugate of Φ_v(x).
-- N is a prime.
-- V is a hermitian space over E with form h, conjugate-linear in the first and linear in the second variable. V = ⊕_{i=1}^{ϱ} ⟨e_i, e_i^\*⟩ ⊕ ⟨z⟩ ⊕ X₀, where the ⟨e_i, e_i^\*⟩ are hyperbolic planes, h(z, z) = −N, and X₀ is positive definite with its prescribed diagonal Gram matrix.
+- Fix a filling datum S of shape 𝔰 over E, and take the prime N from S.
+- V is a hermitian space over E with form h, conjugate-linear in the first and linear in the second variable. The orthogonal decomposition is V = ⊕_{i=1}^{ϱ} ⟨e_i, e_i^\*⟩ ⊕ ⟨z⟩ ⊕ X₀, where the ⟨e_i, e_i^\*⟩ are hyperbolic planes, h(z, z) = −N, and X₀ is positive definite with the identity Gram matrix in its chosen E-basis.
 - The frame is f = (f_0, …, f_ϱ) = (e_1, …, e_ϱ, z), indexed from 0, so that f_ϱ = z. For x ∈ E^{ϱ+1} write f x = Σ_b x_b f_b. The only nonzero product among frame vectors is h(f_ϱ, f_ϱ) = −N. Hence
   h(f x, f y) = −N x̄_ϱ y_ϱ.   (1.1)
 - For a rational element γ of the unitary group, Z = Z(γ) = (h(f_a, γ f_b))_{a,b}. By linearity in the second variable, (Z y)_a = h(f_a, γ f y). By conjugate-linearity in the first variable,
@@ -28,9 +28,9 @@ We work in the fixed setting of this chapter.
   (ii) D_j ≠ 0;
   (iii) 𝗀(γ) ≠ 0 exactly when j = ϱ + 1.
   The definition does not impose j ≤ ϱ as a separate condition. That bound is carried by clause (iii): when 𝗀(γ) = 0, clause (iii) says exactly that j ≤ ϱ.
-- **Coherence.** γ is coherent if the finite unipotent character χ takes equal values at u and u′ whenever u, u′ are rational points of 𝖴 with uγ = γu′.
+- **Coherence.** γ is coherent if the finite unipotent character χ from S takes equal values at u and u′ whenever u, u′ are rational points of 𝖴 with uγ = γu′.
 
-**Theorem 3.1.1.1.2.** Let γ be rational and coherent with 𝗀(γ) = 0. Then γ has a level j, and j ≤ ϱ.
+**Theorem 3.1.1.1.2.** Let γ be a rational element of the unitary group of V for the fixed filling datum S in §1, and suppose γ is coherent with 𝗀(γ) = 0. Then γ has a level j, and j ≤ ϱ.
 
 We use the propagation theorem in the following form.
 <a id="l-4-1-1-1-2a"></a>

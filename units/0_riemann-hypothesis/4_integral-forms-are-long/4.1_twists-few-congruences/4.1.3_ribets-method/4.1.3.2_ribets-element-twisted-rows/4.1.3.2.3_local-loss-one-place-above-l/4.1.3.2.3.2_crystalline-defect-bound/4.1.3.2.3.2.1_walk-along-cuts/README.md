@@ -1,44 +1,97 @@
-# 4.1.3.2.3.2.1 The walk along cuts
+# Theorem 4.1.3.2.3.2.1 · The walk along cuts
 
-*Theorem 4.1.3.2.3.2.1* · `U0.5.1.3.2.2.2.2.1`
+*How do deep points at cuts yield a scaled cup bound?*
 
-**Question.** How do deep points at cuts yield a scaled cup bound?
+`U0.5.1.3.2.2.2.2.1` · Journal tier: **key idea**
 
-**Statement.** The walk along cuts: if at every cut letter of a Kummer chart the two paired sides have deep points over ℓ^{e}c and ℓ^{e'}c' and the extension side has a point over ℓ^κ, then the cup product of c with ℓ^{E}c' is a coboundary for every E ≥ e+e'+κ.
+**Statement:** Deep points chosen at the cut letters of a Kummer chart, together with third-side points over ℓ^κ, can be transported by Frobenius along each orbit of letters and summed into elements X, W, X′ that satisfy the four safety conditions (S0)–(S3), so the cup product of c with ℓ^E c′ is a continuous coboundary for every E ≥ e + e′ + κ.
 
-**Summary (core idea).** Transport each side's deep point at a cut forward by powers of Frobenius to every letter up to the next cut, and sum over all letters. This gives global Breuil–Kisin lifts X, X_Q of ℓ^{e}c and X' of ℓ^{e'}c' with φX = (the same sum taken with no cuts). By the safety criterion the cup product with exponent e+e'+κ is then a coboundary as soon as finitely many pairings of their Frobenius and Galois defects are safe, and these vanish away from the cuts. At each cut, the safe move, applied with a Frobenius-transported extension-side point, turns the inequalities in the definition of a deep point into safety; the leading flag decides which side's leading inequality (and standard exponents) is spent at that cut.
+**Why it is needed:** This step turns checks at selected places into a bound for the whole calculation. The parent uses the scaled cup-product estimate from the Frobenius walk in the cut-window theorem to obtain a power of ℓ that is independent of rank. Without this estimate, choosing the cuts would leave the parent without the uniform power it needs to obtain a crystalline length bound proportional to rank.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Sum Frobenius transports of both sides’ chosen points from the nearest cut at or before each letter, with ordinary exponent bound 0 and Galois depth bound 1 at newly introduced steps by [Proposition 4.1.3.2.3.2.3.A5](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver), so the Frobenius-shifted lifts come from the strictly previous cut, and switch the auxiliary first lift to that previous cut only at cuts where the partner leads. Letter orthogonality makes the tests in [Theorem 4.1.3.2.3.2.1.1 · Safety criterion: if elements x, w over ℓ^{e₁}c and x' over ℓ^{e₂}c' of the …](4.1.3.2.3.2.1.1_safety-criterion/) letterwise, and the summand differences make three tests vanish away from cuts. [Proposition 4.1.3.2.3.2.1.A3](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-smul_sub_mem_kerWithExponents) puts a Galois defect divided by zτ in the kernel with its depth bound intact, and [Theorem 4.1.3.2.3.2.1.2 · The safe move](4.1.3.2.3.2.1.2_safe-move/) uses transported third-side exponents with the transported depth inequality and Galois-stable partner exponents for (S0) at every letter. For (S1) at ¬Q and (S2) at Q, transport the third-side point from the leading side’s D2 witness cut and apply D2 against the pointwise minimum of fresh and transported partner profiles. For (S2) at ¬Q and (S3) at Q, transport D1’s min(−v, partner exponent) bound from the previous cut and use the leading side’s standard lower bound (0 for a < l(i), −v thereafter) for the fresh lift. This yields the coboundary for E ≥ e+e′+κ.
 
-The parent result, Theorem 5.1.3.2.3.2 (§5.1.3.2.3.2), bounds the crystalline defect by first proving a rank-free statement: some power ℓ^E with E ≲ 10⁴·K·m kills every crystalline cup product. Every case of that proof reaches its exponent the same way. The cut-window bound and the few-low-jumps theorem both produce deep points at suitable cuts and then hand them to this section. Theorem 5.1.3.2.3.2.1 is the common engine. From deep points at the cut letters of a Kummer chart, together with third-side points over ℓ^κ, it shows that the cup product of c with ℓ^E c′ is a continuous coboundary for every E ≥ e + e′ + κ.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is the walk, a global lift built letter by letter. At each letter i one takes the deep point chosen at the nearest cut at or before i and pushes it forward by φ^{d(i)}, where d(i) is the distance back to that cut. Summing over all letters gives X for the side S and X′ for the side S′. A second walk W agrees with X except at cuts where S′ is leading; there it uses the point carried from the previous cut. A flag Q records which side leads at each cut.
+> **The crux** · technique: **The Frobenius walk with a choice at each cut**
+>
+> The proof hinges on keeping the safety inequalities valid where a fresh point meets one carried from the previous cut. Their difference inherits the weaker exponent bound, so a low fresh exponent could make the required sum nonpositive. The Frobenius walk makes shifted lifts start from the strictly previous cut, so three pairings vanish between cuts. Choosing the auxiliary lift according to which side leads cancels another pairing at each cut and lets the leading side’s exponent bound work with the previous cut’s depth inequality to control the mixed pairs.
 
-The safety criterion asks for global lifts x, w of ℓ^e c and x′ of ℓ^{e′} c′ that make four pairs (S0)–(S3) κ-safe for all g, h ∈ Γ′. The hypotheses supply only local data, namely deep points at individual cut letters. The walk assembles this local data into the required global lifts. It reduces each condition to a letter-wise inequality, which then follows from the depth inequalities (D1) and (D2) and from the standard exponents s_l of the leading side.
+### Depends on (9)
 
-The key observation is that φ applied to a walk is again a walk, now started from the strictly previous cut. So, by orthogonality of the letter eigenspaces, each safety pair splits into letter pieces. Away from cuts, (S1)–(S3) vanish trivially. At a cut, Q decides whether W takes the fresh point or the carried one, so only the leading side's (D2) is needed there. The term min(−v, ·) in (D1) pays for the mixed pairs, together with the lower bound o′_i ≥ s_l when S′ leads, or o_i ≥ s_l when S leads. The subtle part is bookkeeping three distance functions. The key identity d_⊥(i) = d_⊤(σ^{−1}i) + 1 is what makes φX a walk. In the mixed cases the argument also splits, non-obviously, into a < l and a ≥ l.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
-Two subsections supply the tools. Proposition 5.1.3.2.3.2.1.1 (§5.1.3.2.3.2.1.1), the safety criterion, is the final step. Once X and W lift ℓ^e c, X′ lifts ℓ^{e′} c′, and (S0)–(S3) are κ-safe, the cup-product cochain is a continuous coboundary for every exponent at least e + e′ + κ. Proposition 5.1.3.2.3.2.1.2 (§5.1.3.2.3.2.1.2), the safe move, checks the letter pieces. It turns an exponent inequality o + o′ + (Frobenius transport of o₂) > 0 for kernel elements of two paired sides into κ-safety of (δw, y) and (w, δy), with δ = zτ. It is applied directly in some steps and through Lemma 5.1.3.2.3.2.1a in others. The resulting scaled cup bound then feeds the exponent bounds by cuts in the next section.
+**Sub-theorems (2)**
+
+- [Theorem 4.1.3.2.3.2.1.1 · Safety criterion: if elements x, w over ℓ^{e₁}c and x' over ℓ^{e₂}c' of the …](4.1.3.2.3.2.1.1_safety-criterion/) — *Why do safe pairings make the scaled cup product vanish?* — Safety criterion (Theorem 4.1.3.2.3.2.1.1): once X, W lift ℓ^e c, X′ lifts ℓ^{e′} c′, and the pairs (S0)–(S3) are κ-safe, it yields the scaled cup bound with exponent E ≥ e + e′ + κ;
+- [Theorem 4.1.3.2.3.2.1.2 · The safe move](4.1.3.2.3.2.1.2_safe-move/) — *How does an exponent inequality make kernel pairs κ-safe?* — Safe move (Theorem 4.1.3.2.3.2.1.2): turns an exponent inequality o + o′ + τ_l^0(o₂) > 0 for kernel elements into κ-safety of (δw, y) and (w, δy).
+
+**Propositions (2)**
+
+- [Proposition 4.1.3.2.3.2.3.A5](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver) (**given to the AI**) `Frobenius transport of points` — For a side S, c ∈ C_S and e, l ≥ 0, w ∈ 𝒫^S_{σ⁻ˡi}(ℓᵉ c; o, o′) implies φˡw ∈ 𝒫^S_i(ℓᵉ c; φ_l^[0]o, φ_l^[1]o′).
+- [Proposition 4.1.3.2.3.2.1.A3](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-smul_sub_mem_kerWithExponents) (**given to the AI**) `Galois defect normalization` — For x ∈ 𝒫^S_i(ℓ^e c; o₁, o) and g ∈ Γ′, δ⁻¹(gx − x) ∈ Kᵢ(o), where δ = zτ_ε.
+
+**Lemmas (5)**
+
+5 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 4.1.3.2.3.2.1.A2](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-isSafe_sum) · [Proposition 4.1.3.2.3.2.1.A3](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-smul_sub_mem_kerWithExponents) (**given to the AI**) · [Lemma 4.1.3.2.3.2.1.A4](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-sub_mem_kerWithExponents_of_pointsOver) · [Lemma 4.1.3.2.3.2.3.1.1.A6](../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-smul_sub_mem_withExponents) · [Proposition 4.1.3.2.3.2.3.A5](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver) (**given to the AI**)
+
+[Open Appendix A](../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.1.3.2.2.2.2.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.1.3.2.3.2.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../../../long_paper.md#u-U0-5-1-3-2-2-2-2-1))
+- Lean: `Lift.KummerChart.PairingSide.SidePairing.scaledCupBounds_of_points_at_cuts` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 割处的深点如何给出缩放杯积界？
+#### 定理 4.1.3.2.3.2.1 · 沿割的游走
 
-上层结果定理 5.1.3.2.3.2（§5.1.3.2.3.2）对晶体亏量给出界，其做法是先证明一个与秩无关的命题：存在某个幂 ℓ^E（其中 E ≲ 10⁴·K·m）零化所有晶体杯积。该证明的每一种情形都以同样的方式得到这个指数。切口窗口界与少低跳跃定理都在合适的切口处产生深点，然后将它们交给本节处理。定理 5.1.3.2.3.2.1 正是这一共同的引擎：由 Kummer 坐标卡切口字母处的深点，连同 ℓ^κ 之上的第三侧点，它证明对每个 E ≥ e + e′ + κ，c 与 ℓ^E c′ 的杯积都是连续上边缘。
+*割处的深点如何给出缩放杯积界？*
 
-新引入的对象是游走，即逐个字母构造的整体提升。在每个字母 i 处，取在 i 处或 i 之前最近的切口处所选的深点，并用 φ^{d(i)} 将其向前推送，其中 d(i) 是回到该切口的距离。对所有字母求和，对侧 S 得到 X，对侧 S′ 得到 X′。第二个游走 W 与 X 一致，只是在 S′ 为主导侧的切口处例外；在那里它使用从前一个切口携带过来的点。标记 Q 记录每个切口处哪一侧为主导侧。
+期刊分档：**关键**
 
-安全性判据要求找到 ℓ^e c 的整体提升 x、w 以及 ℓ^{e′} c′ 的整体提升 x′，使得四对 (S0)–(S3) 对所有 g, h ∈ Γ′ 都是 κ-安全的。而假设只提供局部数据，即各个切口字母处的深点。游走将这些局部数据组装成所需的整体提升。它将每个条件化归为逐字母的不等式，而后者由深度不等式 (D1) 和 (D2) 以及主导侧的标准指数 s_l 推出。
+**陈述：**在 Kummer 坐标卡的切口字母处选取的深点，连同 ℓ^κ 之上的第三侧点，可以沿每条字母轨道用 Frobenius 传输并求和，得到满足四个安全性条件 (S0)–(S3) 的元素 X、W、X′，从而对每个 E ≥ e + e′ + κ，c 与 ℓ^E c′ 的杯积都是连续上边缘。
 
-关键观察是：φ 作用于一个游走仍得到一个游走，只是现在从严格在前的切口出发。因此，由字母特征空间的正交性，每一对安全性条件都分解为各字母分量。在切口之外，(S1)–(S3) 平凡地为零。在切口处，Q 决定 W 取新点还是携带来的点，因此那里只需要主导侧的 (D2)。(D1) 中的 min(−v, ·) 项，连同下界 o′_i ≥ s_l（当 S′ 为主导侧时）或 o_i ≥ s_l（当 S 为主导侧时），用来处理混合对。微妙之处在于对三个距离函数的细致追踪。关键恒等式 d_⊥(i) = d_⊤(σ^{−1}i) + 1 正是使 φX 成为游走的原因。在混合情形中，论证还要以并不显然的方式分为 a < l 与 a ≥ l 两种情况。
+**为什么需要：**这一步把在选定位置做的检查汇成一个整体上界。上层证明在切窗口定理中用到沿 Frobenius 轨道传递深点所得的乘幂后的杯积估计，由此得到一个与秩无关的 ℓ 的幂。缺少这一估计，仅凭切点的选取就无法得到上层证明所需的统一幂次，也就无法据此导出与秩成正比的晶体长度上界。
 
-两个小节提供所需工具。命题 5.1.3.2.3.2.1.1（§5.1.3.2.3.2.1.1）即安全性判据，是最后一步：一旦 X 和 W 提升 ℓ^e c，X′ 提升 ℓ^{e′} c′，且 (S0)–(S3) 是 κ-安全的，则对每个不小于 e + e′ + κ 的指数，杯积上链都是连续上边缘。命题 5.1.3.2.3.2.1.2（§5.1.3.2.3.2.1.2）即安全移动，用于验证各字母分量：它把关于两个配对侧的核元素的指数不等式 o + o′ +（o₂ 的 Frobenius 传输）> 0 转化为 (δw, y) 与 (w, δy) 的 κ-安全性，其中 δ = zτ。它在某些步骤中被直接应用，在另一些步骤中则通过引理 5.1.3.2.3.2.1a 应用。由此得到的缩放杯积界随后用于下一节中借助切口给出的指数界。
+**怎么证** (*AI 测试所用的总结原文*)：对每个字母，将两侧选定的点从不晚于该字母的最近切分点经 Frobenius 输运后求和。[Lift.KummerChart.PairingSide.phi_pow_smul_mem_pointsOver] 在新引入的步上给出普通指数界 0 和 Galois 深度界 1，因此经 Frobenius 移位的提升来自严格在前的切分点。仅在对侧主导的切分点，才将第一个辅助提升改为来自该在前切分点的提升。字母间的正交性使 [Lift.Pairing.ScaledCupBounds.of_isSafe] 中的检验可逐字母进行，而求和项之差使三项检验在切分点之外为零。[Lift.KummerChart.PairingSide.smul_sub_mem_kerWithExponents] 将 Galois 缺陷除以 zτ 所得的商置于核中，并保持其深度界。[Lift.KummerChart.PairingSide.SidePairing.isSafe_of_exponents] 利用输运后的第三侧指数、输运后的深度不等式以及在 Galois 作用下稳定的对侧指数，在每个字母处验证 (S0)。对于 ¬Q 处的 (S1) 和 Q 处的 (S2)，从主导侧的 D2 见证切分点输运第三侧的点，并对当前与输运后的对侧分布的逐点最小值应用 D2。对于 ¬Q 处的 (S2) 和 Q 处的 (S3)，从前一个切分点输运 D1 的 min(−v, partner exponent) 界，并对当前提升使用主导侧的标准下界（a < l(i) 时为 0，此后为 −v）。由此得到 E ≥ e+e′+κ 时的上边界。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**在切点作选择的 Frobenius 行走**
+>
+> 证明的关键在于，当切点上新选的点与从前一切点传来的点相遇时，安全性不等式仍须成立。两点之差只能沿用较弱的指数下界，因此新点的指数若太低，所需的和就可能不再为正。Frobenius 行走使移位后的提升都从当前位置之前最近的切点出发，从而让切点之间的三项配对消失。在每个切点，按哪一侧主导来选择辅助提升，又能消去一项配对，并将主导侧的指数下界与前一切点的深度不等式合用，控制余下的混合配对。
+
+#### 依赖 (9)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**子定理 (2)**
+
+- [定理 4.1.3.2.3.2.1.1 · 安全判据：若…中位于 ℓ^{e₁}c 上的元素 x, w 与位于 ℓ^{e₂}c' 上的 x'…](4.1.3.2.3.2.1.1_safety-criterion/) — *为何安全配对迫使缩放杯积消失？* — 安全性判据（定理 4.1.3.2.3.2.1.1）：一旦 X、W 提升 ℓ^e c，X′ 提升 ℓ^{e′} c′，且各对 (S0)–(S3) 是 κ-安全的，它就给出指数 E ≥ e + e′ + κ 的缩放杯积界；这是证明的最后一步。
+- [定理 4.1.3.2.3.2.1.2 · 安全步](4.1.3.2.3.2.1.2_safe-move/) — *指数不等式如何使核元素对 κ-安全？* — 安全移动（定理 4.1.3.2.3.2.1.2）：把关于核元素的指数不等式 o + o′ + τ_l^0(o₂) > 0 转化为 (δw, y) 与 (w, δy) 的 κ-安全性。它在步骤 7a 和 7d 中被直接使用，在步骤 5、7b 和 7c 中则通过引理 4.1.3.2.3.2.1a 使用。
+
+**命题 (2)**
+
+- [命题 4.1.3.2.3.2.3.A5](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver) (**AI 测试中提供**) `Frobenius transport of points` — 对一侧 S、c ∈ C_S 且 e, l ≥ 0，若 w ∈ 𝒫^S_{σ⁻ˡi}(ℓᵉ c; o, o′)，则 φˡw ∈ 𝒫^S_i(ℓᵉ c; φ_l^[0]o, φ_l^[1]o′)。
+- [命题 4.1.3.2.3.2.1.A3](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-smul_sub_mem_kerWithExponents) (**AI 测试中提供**) `Galois defect normalization` — 对 x ∈ 𝒫^S_i(ℓ^e c; o₁, o) 和 g ∈ Γ′，有 δ⁻¹(gx − x) ∈ Kᵢ(o)，其中 δ = zτ_ε。
+
+**引理 (5)**
+
+本节用到 5 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 4.1.3.2.3.2.1.A2](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-isSafe_sum) · [命题 4.1.3.2.3.2.1.A3](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-smul_sub_mem_kerWithExponents) (**AI 测试中提供**) · [引理 4.1.3.2.3.2.1.A4](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-sub_mem_kerWithExponents_of_pointsOver) · [引理 4.1.3.2.3.2.3.1.1.A6](../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-smul_sub_mem_withExponents) · [命题 4.1.3.2.3.2.3.A5](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver) (**AI 测试中提供**)
+
+[打开附录 A](../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -48,11 +101,11 @@ Two subsections supply the tools. Proposition 5.1.3.2.3.2.1.1 (§5.1.3.2.3.2.1.1
 
 Other declarations of the own layer: 1 (see [index.tsv](../../../../../../../../../index.tsv)).
 
-**Parent:** [Theorem 4.1.3.2.3.2: The crystalline defect bound](../)
+**Parent:** [Theorem 4.1.3.2.3.2 · The crystalline defect bound](../)
 
 **Theorems below it:**
 
-- [Theorem 4.1.3.2.3.2.1.1: Safety criterion: if elements x, w over ℓ^{e₁}c and x' over ℓ^{e₂}c' of the …](4.1.3.2.3.2.1.1_safety-criterion/)
-- [Theorem 4.1.3.2.3.2.1.2: The safe move](4.1.3.2.3.2.1.2_safe-move/)
+- [Theorem 4.1.3.2.3.2.1.1 · Safety criterion: if elements x, w over ℓ^{e₁}c and x' over ℓ^{e₂}c' of the …](4.1.3.2.3.2.1.1_safety-criterion/)
+- [Theorem 4.1.3.2.3.2.1.2 · The safe move](4.1.3.2.3.2.1.2_safe-move/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.3_local-loss-one-place-above-l/4.1.3.2.3.2_crystalline-defect-bound/4.1.3.2.3.2.1_walk-along-cuts`.

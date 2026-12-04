@@ -1,10 +1,10 @@
-<!-- Theorem 4.2.2 (§4.2.2): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../long_paper.md -->
+<!-- Theorem 4.2.2 (§4.2.2): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../long_paper.md -->
 
 <a id="u-U0-5-2-2"></a>
 
 #### 4.2.2. Uniqueness of the primitive label in a Hecke eigen-part
 
-This section proves that, at a chosen place x, one Hecke eigen-part of the forms on V contains at most one primitive label. The hypothesis is that these forms embed injectively into automorphic forms on a definite unitary group of larger rank n. The embedding must be spherical with common Hecke values at the split places off the level, and its image must have a tame parahoric type at x.
+This section proves that, at a chosen place x, one Hecke eigen-part of the forms on V with the data's prescribed archimedean type and principal level at the chosen places contains at most one primitive label. The hypothesis is that the space of such principal-level forms embeds injectively into automorphic forms on the definite unitary group of the identity hermitian form of rank n ≥ 1 over the data's CM field E. The target level is obtained by pulling back a subgroup under residue-field reduction of the standard maximal compact at finitely many distinct, pairwise nonconjugate split places, with an optional level character pulled back from that subgroup. The embedding must be spherical with common Hecke values at the split places off the level, and its image must have a tame parahoric type at x.
 
 The idea is to read the label off a Galois representation.
 - A primitive label c that occurs at x turns, after twisting its roots by the name of ψ, into a product label of the image form. This is Frobenius reciprocity for parabolic induction, [Theorem 4.1.A13](../../../../../long_paper.md#a-HasParahoricType-hasProductLabel).
@@ -21,7 +21,7 @@ We fix an algebraic closure k̄_x and the faithful character T of k̄_x^× used 
 
 We put Q = q^{r!}. Since r | r!, the field 𝔽_Q ⊂ k̄_x contains 𝔽_{q^r}, hence all roots of all labels of degree r. For a label c we write N(c) for the product of its roots. The *occurring labels* at x for p are the primitive labels c of degree r for which e_c y ≠ 0 for some y in the p-part of V.
 
-**Theorem 4.2.2.** Assume the hypotheses (i) and (ii) of the precise statement, with m auxiliary characters χ_1, …, χ_m and block sizes t_l = |b^{-1}(l)| for 1 ≤ l ≤ m. Then the set of occurring labels at x for p has at most one element.
+**Theorem 4.2.2.** In the setting of the precise statement, assume hypotheses (i) and (ii), with m auxiliary characters χ_1, …, χ_m and block sizes t_l = |b^{-1}(l)| for 1 ≤ l ≤ m. Then the set of occurring labels at x for p has at most one element.
 
 *Proof.* Let c and c′ be occurring labels. We show c = c′.
 
@@ -40,8 +40,8 @@ The place x lies over a level prime g, and g ≥ b^{10} > 2 by the admissibility
 Since ψ^{M_ω} = 1, [Theorem 4.1.1.A18](../../../../../long_paper.md#a-charName_pow_eq_one) gives a_ψ^{M_ω} = 1. By [Lemma 4.2.3.A1](../../../../../long_paper.md#a-Data-dvd_card_resField_sub_one), M_ω² | q − 1. [Lemma 4.1.1.A16](../../../../../long_paper.md#a-IsPrimitiveLabel-scaleRoots) then shows that c_ψ is again a primitive label of degree r. In particular c_ψ is irreducible over k_x of degree r. We have r ≥ x⁵ > 1 by the admissibility conditions, so c_ψ has no root in k_x, and c_ψ(a_{χ_l}) ≠ 0 for every l.
 
 Now apply [Theorem 4.1.A13](../../../../../long_paper.md#a-HasParahoricType-hasProductLabel) to the following data:
-- the representation of GL_r(k_x) on the forms of principal level on V;
-- the injective map L, composed with the inclusion of level forms into forms on the definite unitary group;
+- the representation of GL_r(k_x) on the forms of principal level on V with the prescribed archimedean type;
+- the injective map L, composed with the inclusion of level forms into forms on the definite unitary group of the identity hermitian form over E;
 - the vector y, which satisfies e_c y ≠ 0;
 - the tame parahoric type (ψ; χ_1, …, χ_m) of L(y) at x with block-0 action g ↦ L(g·y), from hypothesis (ii);
 - the pairwise distinct characters χ_l.

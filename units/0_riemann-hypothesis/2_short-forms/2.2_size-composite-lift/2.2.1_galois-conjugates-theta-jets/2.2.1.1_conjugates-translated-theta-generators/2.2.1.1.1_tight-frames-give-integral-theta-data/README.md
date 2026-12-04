@@ -1,40 +1,73 @@
-# 2.2.1.1.1 Tight frames give integral theta data
+# Theorem 2.2.1.1.1 · Tight frames give integral theta data
 
-*Theorem 2.2.1.1.1* · `U0.3.2.1.1.1.1`
+*How to build an integral theta datum from a tight frame?*
 
-**Question.** How to build an integral theta datum from a tight frame?
+`U0.3.2.1.1.1.1` · Journal tier: **key idea**
 
-**Statement.** Tight frames and an integral standard theta function: for a tight frame of E and a CM lattice of the right area, there is a datum F of the finite part whose global translates have theta values and Taylor series equal to products, over frame vectors and coordinates, of translated monomial CM theta sections; F is p-adically integral at finite points and admits a vacuum expansion.
+**Statement:** From a tight frame (w_i, m_i) of E and a CM lattice C whose area is normalized to A = |ϖ|²M√d/(2N), the product of CM theta monomials pulled back along the linear forms L_{i,k}(z) = (b/s)Σ_τ conj τ(w_i) z_{τ,k} is the theta function of a datum F of the finite part. The global translates of F factor as products of translated CM monomials, F is p-adically integral at every finite adelic point, and F admits a vacuum expansion.
 
-**Summary (core idea).** Pull the monomial CM theta sections back along the linear forms z ↦ b·Σ_τ conj τ(w_i)·z_{τ,k}: the tight-frame identity and the area normalization make the pulled-back hermitian forms add up exactly to the standard form, and since hermitian products of integral vectors lie in 𝒪_K and Λ is an 𝒪_K-module, the product S is a classical theta function with the canonical multiplier for the lattice of δ̄-multiples of integral vectors, hence (by the dictionary between the finite part of the Fock model and classical theta functions) the theta function of a datum F of the finite part carrying a vacuum expansion. Translating by a global vector γ moves every factor to a torsion point of Λ, which gives the product formulas for theta values and Taylor series, and integrality at finite points follows by density of global vectors together with Tate's bound for torsion translates of integral theta sections.
+**Why it is needed:** This step breaks a calculation with many variables into smaller calculations with one variable each. The parent uses the construction on the original CM curve and its conjugate to obtain F and F′, then relies on the product formulas to apply Shimura’s reciprocity law one Taylor factor at a time. The vacuum expansion lets the parent transfer p-adic integrality from the translates of F to a nonzero multiple of the vacuum and bound its conjugates using the same one-variable factors.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Multiply the CM monomials pulled back along the frame forms, using tightness and area normalization to make the weighted sum of the pulled-back Hermitian forms standard so [Theorem 2.2.1.1.1.A10](../../../../../../../long_paper.md#a-thetaShift_prod) factors twisted shifts, and use trace integrality [Lemma 2.2.1.1.1.A7](../../../../../../../long_paper.md#a-Parameters-herm_mem_quadInt) and the lattice’s module structure to put the frame images of −r(δ̄γ) in the period lattice when α⁻¹γ is integral, giving normalized invariance for ω̄ by [Theorem 2.2.1.1.A5](../../../../../../../long_paper.md#a-CMLattice-monomialSection_mem) and [Theorem 2.2.1.1.1.A2](../../../../../../../long_paper.md#a-CMLattice-multiplier_eq_canonicalMultiplier). The Fock dictionary [Theorem 2.2.1.1.1.A12](../../../../../../../long_paper.md#a-Space-exists_entireTheta_eq) gives the datum and vacuum expansion, while [Theorem 2.2.1.1.1.A13](../../../../../../../long_paper.md#a-entireTheta_translate_finiteImage) turns global translates into twisted shifts and [Lemma 2.2.1.1.1.A16](../../../../../../../long_paper.md#a-Space-jetSeries_eq_prod) gives their theta values and scaled Taylor series. Finite approximation [Theorem 2.2.1.1.A22](../../../../../../../long_paper.md#a-exists_finiteImage_approx) reduces evaluations to global theta values via [Theorem 2.1.2.A7](../../../../../../../long_paper.md#a-Space-θ_ϱ), and clearing denominators makes the factor shifts torsion modulo the period lattice, so [Theorem 2.2.1.1.1.A3](../../../../../../../long_paper.md#a-CMLattice-norm_monomialSection_le) and [Theorem 2.2.1.1.1.A4](../../../../../../../long_paper.md#a-CMLattice-norm_translate_le_naiveHeight_pow) give p-adic integrality of each translated factor at zero.
 
-Theorem 3.2.1.1 (§3.2.1.1) needs a generator F of the finite part whose translates have Taylor series that behave correctly under every automorphism σ of ℂ fixing K, together with arithmetic control strong enough to bound a multiple of the vacuum. Theorem 3.2.1.1.1 (§3.2.1.1.1) is the tight-frame theorem that supplies this. The parent applies it twice: once to the lattice Λ with δ = N, giving F, and once to the conjugate lattice σΛ with δ = N·e_σ, giving the matching datum F′.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is the datum F attached to a tight frame (w_i, m_i) of E. Each CM monomial S_{i,k} = θ^{e₁}σ^{2e₂}(φθ³)^{e₃} of degree m_i, built from a CM lattice C, is pulled back along the linear form L_{i,k}(z) = (b/s)·Σ_τ conj τ(w_i)·z_{τ,k}. The product over all (i,k) is an entire function S on ℂ^{Φ×𝒦}, and S turns out to be the theta function Θ_F of a datum F of the finite part. Questions about the Weil representation of V thus become questions about finitely many classical one-variable CM theta functions.
+> **The crux** · technique: **Matching Hermitian forms by a tight frame**
+>
+> The proof hinges on making the weighted sum of the pulled-back Hermitian forms equal the standard form exactly. Even an overall scale error would change the twisted translation law, putting the product outside the hypotheses of the theta correspondence that constructs F. Matching the forms by a tight frame cancels the cross terms between distinct embeddings, and the prescribed lattice area sets each diagonal coefficient to one. The CM multipliers then combine into the canonical multiplier, and global translates can be computed factor by factor.
 
-The proof needs a concrete datum whose arithmetic can be read off from classical theta functions. With F in hand, the theta value and scaled Taylor series of every global translate ϱ(α⁻¹γ)F are products of values and Taylor series of twisted translates G_{i,k} = U^{m_i}_{y_{i,k}} S_{i,k}. This factorization lets the parent apply Shimura's law factor by factor. Moreover, F is p-adically integral at every finite adelic point, and F admits a vacuum expansion, which carries integrality and conjugate bounds over to the vacuum.
+### Depends on (3)
 
-The tight-frame identity Σ_i m_i σ(w_i) conj τ(w_i) = M·[σ = τ] makes the weighted pulled-back hermitian forms of C add up exactly to the standard form ⟨·,·⟩ of V. For this, the area of C must be normalized to A = |ϖ|²M√d/(2N), and that is the only choice that works: any other area yields a non-standard multiple, and the Fock–classical theta dictionary no longer applies. Lattice invariance follows because the relevant parameters land in Λ and the CM multiplier χ(λ) = exp(πi E_H(ω̄λ,λ)) matches the canonical one. Integrality comes from torsion: n·y_{i,k} ∈ Λ with n = NM′. Tate's bound, used in the degenerate case a = 0, then gives |ι G_{i,k}(0)|_p ≤ 1. The reader should keep three translation parameters separate: −r(γ) for the global translate, −r(δ̄γ) for lattice invariance, and the torsion point y_{i,k}.
+**Lemmas (3)**
+
+3 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 2.2.1.1.1.A7](../../../../../../../long_paper.md#a-Parameters-herm_mem_quadInt) · [Lemma 2.2.1.1.1.A15](../../../../../../../long_paper.md#a-Space-taylor_line_eq_subst_jetSeries) · [Lemma 2.2.1.1.1.A16](../../../../../../../long_paper.md#a-Space-jetSeries_eq_prod)
+
+[Open Appendix A](../../../../../../../long_paper.md#app-3-2-1-1-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.3.2.1.1.1.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-2.2.1.1.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../long_paper.md#u-U0-3-2-1-1-1-1))
+- Lean: `Parameters.exists_finitePart_of_isTightFrame` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 如何由紧框架构造整的 theta 数据？
+#### 定理 2.2.1.1.1 · 紧框架给出整 theta 数据
 
-定理 3.2.1.1（§3.2.1.1）需要有限部分的一个生成元 F，使得其各平移的 Taylor 级数在 ℂ 的每个固定 K 的自同构 σ 下都有正确的变换行为，同时还要有足够强的算术控制，以便界定真空向量的某个倍数。定理 3.2.1.1.1（§3.2.1.1.1）就是提供这一点的紧框架定理。上级结果两次应用该定理：一次用于格 Λ，取 δ = N，得到 F；另一次用于共轭格 σΛ，取 δ = N·e_σ，得到与之匹配的数据 F′。
+*如何由紧框架构造整的 theta 数据？*
 
-新引入的对象是附着于 E 的紧框架 (w_i, m_i) 的数据 F。每个由 CM 格 C 构造的、次数为 m_i 的 CM 单项式 S_{i,k} = θ^{e₁}σ^{2e₂}(φθ³)^{e₃}，沿线性型 L_{i,k}(z) = (b/s)·Σ_τ conj τ(w_i)·z_{τ,k} 拉回。对所有 (i,k) 取乘积，得到 ℂ^{Φ×𝒦} 上的一个整函数 S，而 S 恰好是有限部分的某个数据 F 的 theta 函数 Θ_F。由此，关于 V 的 Weil 表示的问题便化为关于有限多个经典单变量 CM theta 函数的问题。
+期刊分档：**关键**
 
-证明需要一个具体的数据，其算术性质可以从经典 theta 函数中直接读出。有了 F，每个整体平移 ϱ(α⁻¹γ)F 的 theta 值和缩放 Taylor 级数，都是扭平移 G_{i,k} = U^{m_i}_{y_{i,k}} S_{i,k} 的值与 Taylor 级数的乘积。这一分解使上级结果能够逐个因子地应用 Shimura 互反律。此外，F 在每个有限 adèle 点处都是 p 进整的，并且 F 允许真空展开，从而把整性和共轭界传递到真空向量上。
+**陈述：**由 E 的一个紧框架 (w_i, m_i) 和一个面积正规化为 A = |ϖ|²M√d/(2N) 的 CM 格 C 出发，将 CM theta 单项式沿线性型 L_{i,k}(z) = (b/s)Σ_τ conj τ(w_i) z_{τ,k} 拉回后的乘积，是有限部分的某个数据 F 的 theta 函数。F 的整体平移分解为平移后的 CM 单项式的乘积，F 在每个有限 adèle 点处都是 p 进整的，并且 F 允许真空展开。
 
-紧框架恒等式 Σ_i m_i σ(w_i) conj τ(w_i) = M·[σ = τ] 使得 C 的加权拉回 Hermite 型之和恰好等于 V 的标准型 ⟨·,·⟩。为此，C 的面积必须正规化为 A = |ϖ|²M√d/(2N)，而这是唯一可行的选择：任何其他面积都会给出标准型的一个非标准倍数，此时 Fock 模型与经典 theta 函数之间的对应便不再适用。格不变性成立，是因为相关参数落在 Λ 中，且 CM 乘子 χ(λ) = exp(πi E_H(ω̄λ,λ)) 与典范乘子一致。整性来自挠性：n·y_{i,k} ∈ Λ，其中 n = NM′。随后在退化情形 a = 0 中使用 Tate 界，即得 |ι G_{i,k}(0)|_p ≤ 1。读者应将三个平移参数区分清楚：用于整体平移的 −r(γ)，用于格不变性的 −r(δ̄γ)，以及挠点 y_{i,k}。
+**为什么需要：**这一步把一个涉及许多变量的计算拆成若干单变量计算。父节点分别对原 CM 曲线及其共轭曲线应用这一构造，得到 F 和 F′，再借助乘积公式对泰勒级数的各个因子逐一应用 Shimura 互反律。借助真空展开式，父节点把 F 的平移项的 p 进整性传给真空的一个非零倍数，并用同一批一元因子控制这个倍数的共轭值。
+
+**怎么证** (*AI 测试所用的总结原文*)：将沿标架形式拉回的 CM 单项式相乘，利用紧性和面积归一化使拉回的 Hermitian 形式的加权和成为标准形式，从而由 [thetaShift_prod] 分解扭曲平移，并利用迹的整性 [Parameters.herm_mem_quadInt] 和格的模结构，在 α⁻¹γ 为整元素时使 −r(δ̄γ) 的标架像落在周期格中，从而由 [CMLattice.monomialSection_mem] 和 [CMLattice.multiplier_eq_canonicalMultiplier] 得到 ω̄ 的归一化不变性。Fock 对应 [Space.exists_entireTheta_eq] 给出数据和真空展开，[entireTheta_translate_finiteImage] 将全局平移化为扭曲平移，而 [Space.jetSeries_eq_prod] 给出其 theta 值和缩放后的 Taylor 级数。有限逼近 [exists_finiteImage_approx] 通过 [Space.θ_ϱ] 将求值化归为全局 theta 值，而清除分母使各因子的平移模周期格成为挠元，从而由 [CMLattice.norm_monomialSection_le] 和 [CMLattice.norm_translate_le_naiveHeight_pow] 得到每个平移后因子在零点取值的 p-进整性。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**用紧标架匹配厄米型**
+>
+> 证明的关键是让拉回的厄米型的加权和与标准厄米型完全一致。哪怕只差一个整体倍数，扭曲平移的变换律也会改变，使乘积无法满足构造 F 所用的 theta 对应的条件。用紧标架匹配厄米型，可以消去不同嵌入之间的交叉项，而规定的格面积恰好使每个对角系数都等于一。这样，各个 CM 因子的乘子相乘就得到典范乘子，全局平移也可以逐因子计算。
+
+#### 依赖 (3)
+
+**引理 (3)**
+
+本节用到 3 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 2.2.1.1.1.A7](../../../../../../../long_paper.md#a-Parameters-herm_mem_quadInt) · [引理 2.2.1.1.1.A15](../../../../../../../long_paper.md#a-Space-taylor_line_eq_subst_jetSeries) · [引理 2.2.1.1.1.A16](../../../../../../../long_paper.md#a-Space-jetSeries_eq_prod)
+
+[打开附录 A](../../../../../../../long_paper.md#app-3-2-1-1-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,6 +75,6 @@ The tight-frame identity Σ_i m_i σ(w_i) conj τ(w_i) = M·[σ = τ] makes the 
 
 - `Parameters.exists_finitePart_of_isTightFrame` — [units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift/2.2.1_galois-conjugates-theta-jets/2.2.1.1_conjugates-translated-theta-generators/2.2.1.1.1_tight-frames-give-integral-theta-data/Proof.lean:172](Proof.lean#L172)
 
-**Parent:** [Theorem 2.2.1.1: Conjugates of translated theta generators](../)
+**Parent:** [Theorem 2.2.1.1 · Conjugates of translated theta generators](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/2_short-forms/2.2_size-composite-lift/2.2.1_galois-conjugates-theta-jets/2.2.1.1_conjugates-translated-theta-generators/2.2.1.1.1_tight-frames-give-integral-theta-data`.

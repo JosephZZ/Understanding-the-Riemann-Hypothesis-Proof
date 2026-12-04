@@ -1,44 +1,103 @@
-# 4.2.1 The triangle of lifts and descents
+# Theorem 4.2.1 · The triangle of lifts and descents
 
-*Theorem 4.2.1* · `U0.5.2.1`
+*How to build descents that commute with lifts up to scalars?*
 
-**Question.** How to build descents that commute with lifts up to scalars?
+`U0.5.2.1` · Journal tier: **technical**
 
-**Statement.** The theta lifts along the rows of the grid of definite hermitian spaces, together with suitably chosen transposed lifts (descents) and weighted by the orders w_n, form a triangle of size m. Across each square, a lift and a transposed lift commute up to a scalar costing one square, and the first arrow of each row is adjoint to the first transposed arrow and injective on the base forms.
+**Statement:** Along each of the two grids of definite hermitian spaces, the paper constructs theta descents from row i to row i+1 so that the first-row theta lifts, these descents and the weights w_n = #GL_{ρ_n}(O_E/𝔪) satisfy a square law up to a scalar (costing one square in the first grid, with an adjoint law costing nothing), and so that the first lift of each row is adjoint to the first descent and injective on base forms.
 
-**Summary (core idea).** In each square of the grid, going up then down and going down then up give theta integrals of complementary rank. The one-square identity, an exchange of such integrals of Siegel–Weil type, shows that they agree after summing over matched data modulo the modulus, up to a constant whose squared absolute value is a fixed number times the partial Hecke L-values at the critical points 1, …, e, where 2e is the rank difference. A finite Fourier transform on matrices over the residue ring then turns this into the square law for descents defined recursively by the next datum, and on regular families these L-values make the scalar cost exactly one square. The first-arrow law is the Rallis inner product formula for the first lift of each row, together with the adjointness of the first descent. The adjoint law comes from reversing the theta kernel, which turns pairings against transposed descents into pairings against descents along the opposite-side edges (at the near column by reversing the descent kernel and pairing along R; at the far column n+1 by taking Q = flip(P̄) for the polynomial P of R(i, n+1), which gives back P = flip(Q̄) because the signed conjugate transpose is an involution, pairing along F(i, n+1) with Q and then reversing the Q-lift kernel, so that only the nonzero constant c₁′ is divided by); these commute with the lifts by the one-square identity for a second square of equal ranks (e = 0, no L-values), and all its constants are powers of the norm of the modulus, so it costs nothing.
+**Why it is needed:** This step lets the proof take a long chain apart one link at a time. In the determinant calculation, the parent needs to move a descent across each square to peel off the first-lift Gram factors row by row, at a total cost of at most m² squares. It also needs the first-arrow law to establish injectivity of the chain and hence rule out a zero determinant.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Archimedean correspondence supplies horizontal edges, and block reversal gives transposed and reverse parameter correspondences [Proposition 4.2.1.A14](../../../../../long_paper.md#a-Data-paramsCorrespond_first_arrow), while the opposite-space adjoint datum [Proposition 4.2.1.A21](../../../../../long_paper.md#a-IsEdgeFamily-exists_adjoint_first_arrow) seeds the next-datum recursion and doubling with level equivariance [Proposition 4.2.1.A10](../../../../../long_paper.md#a-Data-hasSum_inner_triLift) makes the first-arrow composite injective into the next row’s base. With tameness from [Proposition 4.2.1.A8](../../../../../long_paper.md#a-Data-exists_isTameFor_costsSquares_one), [Theorem 4.2.1.1 · One square](4.2.1.1_one-square/) relates partner sums of point-data composites and [Proposition 4.2.1.A26](../../../../../long_paper.md#a-SquareLaw-sum_eq_nextDatum) produces the GL-order weights, while in the first grid the denominator’s squared norm is proportional to the cost criterion’s partial L-value product for the tame character itself, omitting Euler factors at modulus primes and their conjugates and including the same modulus norm power, so the conjugate reciprocal of the square scalar costs one square when nonzero. For the first-grid adjoint law, combine the horizontal adjoint, Fourier kernel reversal on the transposed edges [Theorem 4.2.1.A30](../../../../../long_paper.md#a-exists_conj_modKernel_eq_swap), and twist-uniform polynomial pairing [Theorem 4.2.1.A23](../../../../../long_paper.md#a-IsEdgeFamily-petersson_descent_eq) with [Proposition 4.2.1.A27](../../../../../long_paper.md#a-SquareLaw-sum_fourier_eq_nextDatum) in a second [Theorem 4.2.1.1 · One square](4.2.1.1_one-square/) with equal middle ranks, pairing in opposite directions and using the signed conjugate transpose of the later reverse-edge polynomial as the test to keep both pairing scalars in the numerator, with zero cost following from the modulus norm powers in the squared scalar norms.
 
-Theorem 5.2 (§5.2) shows that the determinant of the chain of m theta lifts on the target forms is non-zero. It computes this determinant as |c(ϑ)|^D times the product of the single-lift determinants. To get there, the Gram form of the whole chain must be reduced to the product of the m first-row Gram forms, and the chain must be shown to be injective. Theorem 5.2.1 (§5.2.1) supplies both tools. Its square law lets transposed lifts be moved across the m² squares of a triangle at a total cost of at most m² squares. Its first-arrow law gives the injectivity from which non-vanishing follows.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is a triangular array of definite unitary groups, built along each of two grids of definite hermitian spaces. Rows are indexed by an offset i and columns by n, with i + n < m. Horizontal theta lifts a_{i,n} : F(i,n) → F(i,n+1) connect neighbours in a row. Diagonal theta descents d_{i,n} : F(i,n+1) → F(i+1,n) connect neighbouring rows. The descents are theta lifts taken in the transposed direction, along edges whose archimedean discrete-series parameters correspond. The triangle measures how far lifting and descending commute. In each square, a∘d and d∘a differ only by the scalar conj(β)^{−1}·w_{n+2}/w_n, where w_n = #GL_{ρ_n}(O_E/𝔪). The size of β is controlled by partial Hecke L-values through |c_ϑ|² = C·Λ_𝔪(ν_ϑ, t).
+> **The crux** · sub-problem: **Comparing the two paths around one square** → [Theorem 4.2.1.1 · One square](4.2.1.1_one-square/)
+>
+> The proof hinges on making the comparison of the two paths through one square carry over to the next while controlling the scalar’s cost. If the scalar varied with the matrix data, it would stay inside the sums, blocking a comparison of the two composite maps by a single factor. The recursion matches the descent data across neighboring squares, and [Theorem 4.2.1.1](4.2.1.1_one-square/) lets the scalar be pulled out in both summations, with equal middle ranks removing the L-value contribution in the adjoint law.
 
-Comparing the two orders of lifting and descending is only available for point data, meaning indicators of single matrices, and only one square at a time. To chain squares together, the descent datum on the far side of one square must equal the datum on the near side of the next. Every constant must also be tracked so that each square costs at most one square.
+### Depends on (27)
 
-The first descent of each row is defined as the Petersson adjoint of the first lift, realised through the opposite hermitian space. Each later descent takes the datum e_{i,n+1} = (e_{i,n})⁺, given by the next-datum recursion p ↦ p⁺. This recursion is p⁺([[u,s],[0,1]]) = p(−u)/#Mat_{N×B}, and it is zero elsewhere. With this choice, the point-data identity is summed against the descent data through a block partner pair. GL-equivariance collapses these sums and produces exactly the group orders w_n, giving the weighted square law. A second square, whose middle ranks are equal, involves no L-values and yields the adjoint law. It is summed in Fourier form, and theta-kernel reversal plus a flip-scalar translation turn its reverse edges back into descents. The subtle point is this bookkeeping. Each conversion constant must be checked to have the form C·#(O_E/𝔪)^k, so that it costs nothing.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
-Everything rests on one subsection, Theorem 5.2.1.1 (§5.2.1.1). For a single square of theta edges with point data, it proves the square law with constant κ/c_i, where κ is common to the whole family. This section applies it twice. With e = t − ε, it gives the point-data law behind the weighted square law. With e = 0 along reverse edges, it gives the commutation with |c_T|² = C_T that drives the adjoint law. We now turn to that one square.
+**Sub-theorems (1)**
+
+- [Theorem 4.2.1.1 · One square](4.2.1.1_one-square/) — *Why is the archimedean factor relating a square's two routes family-independent?* — Applied to the square X^i_{n+1}, X^i_{n+2}, X^{i+1}_n, X^{i+1}_{n+1} with e = t − ε, it gives the point-data square law with constant κ/c_ϑ and |c_ϑ|² = C·Λ_{𝔪(ϑ)}(ν_ϑ, t − ε);
+
+**Propositions (6)**
+
+- [Proposition 4.2.1.A8](../../../../../long_paper.md#a-Data-exists_isTameFor_costsSquares_one) (**given to the AI**) `Tameness and square cost` — For the given pair and each twist ϑ, (νϑⁿ)⁻¹ is tame for 𝔪 = M^eQ(ϑ), and any c with |c(ϑ)|² = C·Λ(𝔪; (νϑⁿ)⁻¹; z) for twist-independent C costs one square.
+- [Proposition 4.2.1.A10](../../../../../long_paper.md#a-Data-hasSum_inner_triLift) (**given to the AI**) `Sharp First-Lift Nonvanishing` — For i < m and y ∈ B, any v representing ⟨ay, ax⟩ lies in B, with v = 0 forcing y = 0. A twist-independent Cᵢ makes the coset series sum to w₀(ϑ)·⟨ax, ay⟩.
+- [Proposition 4.2.1.A14](../../../../../long_paper.md#a-Data-paramsCorrespond_first_arrow) (**given to the AI**) `Transposed Edge Correspondence` — For i + j < m, the negated grid parameters with weights δ correspond by local theta lifting of discrete series in both directions between (0,j) and (0,j+1).
+- [Proposition 4.2.1.A21](../../../../../long_paper.md#a-IsEdgeFamily-exists_adjoint_first_arrow) (**given to the AI**) `First Descent Adjointness` — For the paired edge families, each datum Ψ modulo 𝔪 admits a datum Ψ′ with ⟨x, Lift_Ψ y⟩ = ⟨Desc_{Ψ′} x, νy⟩ for all source forms y and target forms x.
+- [Proposition 4.2.1.A26](../../../../../long_paper.md#a-SquareLaw-sum_eq_nextDatum) (**given to the AI**) `next-datum summation` — If L, L′ are χ-equivariant under GL_Q, GL_P and matched (up to c) by all partner pairs, then #GL_P(R)·Σ_y p(y)L′(y; ι_P) = c·#GL_Q(R)·Σ_x p⁺(x)L(ι_N | x).
+- [Proposition 4.2.1.A27](../../../../../long_paper.md#a-SquareLaw-sum_fourier_eq_nextDatum) (**given to the AI**) `Fourier next-datum summation` — In the Fourier setting (P = Q = N ⊔ T), Σ_y 𝓕(p̄)(y)L′(y; ι_P) = γ·c·Σ_x 𝓕(conj p⁺)(x)L(ι_N | x) for some γ with |γ|²·#R^{t(t+2n)} = 1.
+
+**Lemmas (20)**
+
+20 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 4.1.3.2.3.A1](../../../../../long_paper.md#a-Data-t_odd) · [Lemma 4.2.A1](../../../../../long_paper.md#a-Data-CostsSquares-mul) · [Lemma 4.2.1.A4](../../../../../long_paper.md#a-Data-CostsSquares-one) · [Lemma 4.2.1.A5](../../../../../long_paper.md#a-Data-card_gridIndex) · [Lemma 4.2.1.A6](../../../../../long_paper.md#a-Data-card_neg_gridSigns_eq_sum) · [Lemma 4.2.1.A7](../../../../../long_paper.md#a-Data-chi_hasWeight) · [Proposition 4.2.1.A8](../../../../../long_paper.md#a-Data-exists_isTameFor_costsSquares_one) (**given to the AI**) · [Lemma 4.2.1.A9](../../../../../long_paper.md#a-Data-gridChar_hasWeight) · [Proposition 4.2.1.A10](../../../../../long_paper.md#a-Data-hasSum_inner_triLift) (**given to the AI**) · [Lemma 4.2.1.A11](../../../../../long_paper.md#a-Data-isPrimitiveMulChar_of_isTameFor) · [Lemma 4.2.1.A12](../../../../../long_paper.md#a-Data-k_add_t_add_one_le_h₂) · [Lemma 4.2.1.A13](../../../../../long_paper.md#a-Data-omega_eq_one_of_not_isChosen) · [Proposition 4.2.1.A14](../../../../../long_paper.md#a-Data-paramsCorrespond_first_arrow) (**given to the AI**) · [Lemma 4.2.1.A15](../../../../../long_paper.md#a-Data-paramsCorrespond_grid) · [Lemma 4.2.1.A16](../../../../../long_paper.md#a-Data-r_add_six_le_t) · [Proposition 4.2.1.A21](../../../../../long_paper.md#a-IsEdgeFamily-exists_adjoint_first_arrow) (**given to the AI**) · [Proposition 4.2.1.A26](../../../../../long_paper.md#a-SquareLaw-sum_eq_nextDatum) (**given to the AI**) · [Proposition 4.2.1.A27](../../../../../long_paper.md#a-SquareLaw-sum_fourier_eq_nextDatum) (**given to the AI**) · [Lemma 4.2.A2](../../../../../long_paper.md#a-Data-CostsSquares-of_norm_sq_eq_mul_card_zpow) · [Lemma 4.2.A12](../../../../../long_paper.md#a-Data-omega_zpow_ne_one)
+
+[Open Appendix A](../../../../../long_paper.md#app-5-2-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.2.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.2.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../long_paper.md#u-U0-5-2-1))
+- Lean: `Data.exists_isTriangle` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 如何构造在相差标量意义下与提升交换的下降？
+#### 定理 4.2.1 · 提升与下降的三角形
 
-定理 5.2（§5.2）证明了目标形式上由 m 个 theta 提升构成的链的行列式非零。它将该行列式计算为 |c(ϑ)|^D 乘以各单个提升行列式之积。为此，必须把整条链的 Gram 型约化为 m 个第一行 Gram 型之积，并且必须证明这条链是单射。定理 5.2.1（§5.2.1）同时提供了这两个工具：其方格律允许将转置提升移过一个三角形中的 m² 个方格，总代价至多为 m² 个方格；其首箭头律给出单射性，由此即得非零性。
+*如何构造在相差标量意义下与提升交换的下降？*
 
-新对象是一个由定号酉群构成的三角阵列，分别沿两个定号 Hermite 空间网格之一构造。行以偏移量 i 为指标，列以 n 为指标，且 i + n < m。水平方向的 theta 提升 a_{i,n} : F(i,n) → F(i,n+1) 连接同一行中的相邻位置；对角方向的 theta 下降 d_{i,n} : F(i,n+1) → F(i+1,n) 连接相邻两行。这些下降是沿转置方向取的 theta 提升，所沿的边上阿基米德离散序列参数彼此对应。该三角形度量提升与下降在多大程度上可交换：在每个方格中，a∘d 与 d∘a 仅相差标量 conj(β)^{−1}·w_{n+2}/w_n，其中 w_n = #GL_{ρ_n}(O_E/𝔪)。β 的大小通过 |c_ϑ|² = C·Λ_𝔪(ν_ϑ, t) 由部分 Hecke L 值控制。
+期刊分档：**技术性**
 
-比较提升与下降的两种先后次序，只对点数据（即单个矩阵的示性函数）可行，并且每次只能处理一个方格。要把方格串联起来，一个方格远侧的下降数据必须等于下一个方格近侧的数据。此外还必须追踪每一个常数，使每个方格的代价至多为一个方格。
+**陈述：**沿两个定号 Hermite 空间网格中的每一个，本文构造了从第 i 行到第 i+1 行的 theta 下降，使得第一行的 theta 提升、这些下降以及权重 w_n = #GL_{ρ_n}(O_E/𝔪) 在相差一个标量的意义下满足方格律（在第一个网格中代价为一个方格，另有代价为零的伴随律），并使每一行的第一个提升与第一个下降互为伴随，且在基形式上是单射。
 
-每一行的第一个下降被定义为第一个提升的 Petersson 伴随，通过相反的 Hermite 空间实现。之后的每个下降取数据 e_{i,n+1} = (e_{i,n})⁺，由下一数据递推 p ↦ p⁺ 给出。该递推为 p⁺([[u,s],[0,1]]) = p(−u)/#Mat_{N×B}，在其他位置为零。在这一选取下，通过一对分块配对，将点数据恒等式对下降数据求和；GL 等变性使这些和坍缩，恰好产生群的阶 w_n，从而给出加权方格律。另一个中间秩相等的方格不涉及 L 值，给出伴随律：它以 Fourier 形式求和，并借助 theta 核反转以及翻转标量平移，把其反向边重新转化为下降。微妙之处正在于这种记账：必须逐一验证每个转换常数具有 C·#(O_E/𝔪)^k 的形式，从而不产生代价。
+**为什么需要：**这一步让整个证明可以把一条长链逐段拆开。上一级在计算行列式时，需要把下降映射移过各个方格，逐行分离首个提升的 Gram 因子，总代价至多为 m² 个平方。上一级还需要用首箭头关系证明提升链的单射性，从而保证行列式非零。
 
-一切都依赖于一个小节，即定理 5.2.1.1（§5.2.1.1）。对于带点数据的单个 theta 边方格，它证明了常数为 κ/c_i 的方格律，其中 κ 对整个族是公共的。本节两次应用该结果：取 e = t − ε，它给出加权方格律背后的点数据律；沿反向边取 e = 0，它给出带 |c_T|² = C_T 的交换关系，由此推出伴随律。下面我们转向这一个方格。
+**怎么证** (*AI 测试所用的总结原文*)：阿基米德对应给出水平边，分块反转给出转置边和反向边的参数对应 [Data.paramsCorrespond_first_arrow]，而相反空间中的伴随数据 [IsEdgeFamily.exists_adjoint_first_arrow] 为下一数据的递归提供起点，保持层级等变性的倍增 [Data.hasSum_inner_triLift] 使首箭头的复合映射单射到下一行的基部。借助 [Data.exists_isTameFor_costsSquares_one] 给出的驯性，[one_square] 将点数据复合映射的两组对应求和联系起来，[SquareLaw.sum_eq_nextDatum] 给出 GL 阶数权重。在第一个网格中，分母的范数平方与代价判据中驯特征本身的部分 L 值乘积成正比，该乘积省去模数的素因子及其共轭处的 Euler 因子，并包含模数范数的同一次幂，因此平方标量非零时，其共轭倒数的代价为一个平方。对于第一个网格的伴随律，在中间秩相等的第二次 [one_square] 应用中，将水平伴随、转置边上的 Fourier 核反转 [exists_conj_modKernel_eq_swap] 和对各扭曲统一适用的多项式配对 [IsEdgeFamily.petersson_descent_eq] 与 [SquareLaw.sum_fourier_eq_nextDatum] 结合起来，沿相反方向进行配对，并以较后的反向边多项式的带符号共轭转置作为测试多项式，使两个配对标量均留在分子中。标量范数平方中的模数范数幂使代价为零。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 子问题：**比较同一方格的两条路径** → [定理 4.2.1.1 · 单个方格](4.2.1.1_one-square/)
+>
+> 证明的关口在于让一个方块中两条路径的比较能接到下一个方块，同时控制比例因子的代价。若比例因子随矩阵数据而变，它就会留在求和号内，无法通过提取一个共同因子来比较两个复合映射。递推使相邻方块的下降数据衔接起来，而[定理 4.2.1.1](4.2.1.1_one-square/) 使比例因子在两种求和中都能提出，其中伴随律的计算利用两个中间秩相等，消去了 L 值的贡献。
+
+#### 依赖 (27)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**子定理 (1)**
+
+- [定理 4.2.1.1 · 单个方格](4.2.1.1_one-square/) — *为何方格两路径间的阿基米德因子与族无关？* — 应用于方格 X^i_{n+1}、X^i_{n+2}、X^{i+1}_n、X^{i+1}_{n+1} 且取 e = t − ε 时，它给出常数为 κ/c_ϑ、且 |c_ϑ|² = C·Λ_{𝔪(ϑ)}(ν_ϑ, t − ε) 的点数据方格律；再沿反向边应用于一个中间秩相等的方格（e = 0）时，它给出带 |c_T|² = C_T 的交换关系，由此推出伴随律。
+
+**命题 (6)**
+
+- [命题 4.2.1.A8](../../../../../long_paper.md#a-Data-exists_isTameFor_costsSquares_one) (**AI 测试中提供**) `Tameness and square cost` — 对给定的对和每个扭曲 ϑ，(νϑⁿ)⁻¹ 对 𝔪 = M^eQ(ϑ) 是驯的；若 |c(ϑ)|² = C·Λ(𝔪; (νϑⁿ)⁻¹; z) 且 C 与扭曲无关，则 c 的平方代价为一。
+- [命题 4.2.1.A10](../../../../../long_paper.md#a-Data-hasSum_inner_triLift) (**AI 测试中提供**) `Sharp First-Lift Nonvanishing` — 对 i < m 和 y ∈ B，表示 ⟨ay, ax⟩ 的任意 v 都属于 B，且 v = 0 蕴含 y = 0。存在与扭曲无关的 Cᵢ，使陪集级数收敛到 w₀(ϑ)·⟨ax, ay⟩。
+- [命题 4.2.1.A14](../../../../../long_paper.md#a-Data-paramsCorrespond_first_arrow) (**AI 测试中提供**) `Transposed Edge Correspondence` — 对 i + j < m，带权 δ 的取负网格参数在 (0,j) 和 (0,j+1) 之间的两个方向上均满足离散级数的局部西塔对应。
+- [命题 4.2.1.A21](../../../../../long_paper.md#a-IsEdgeFamily-exists_adjoint_first_arrow) (**AI 测试中提供**) `First Descent Adjointness` — 对成对的边族，每个模 𝔪 的数据 Ψ 都有相应的数据 Ψ′，使所有源端形式 y 和目标端形式 x 满足 ⟨x, Lift_Ψ y⟩ = ⟨Desc_{Ψ′} x, νy⟩。
+- [命题 4.2.1.A26](../../../../../long_paper.md#a-SquareLaw-sum_eq_nextDatum) (**AI 测试中提供**) `next-datum summation` — 若 L、L′ 分别在 GL_Q、GL_P 下 χ-等变且对所有伙伴对（相差因子 c）匹配，则 #GL_P(R)·Σ_y p(y)L′(y; ι_P) = c·#GL_Q(R)·Σ_x p⁺(x)L(ι_N | x)。
+- [命题 4.2.1.A27](../../../../../long_paper.md#a-SquareLaw-sum_fourier_eq_nextDatum) (**AI 测试中提供**) `Fourier next-datum summation` — 在傅里叶情形（P = Q = N ⊔ T）下，Σ_y 𝓕(p̄)(y)L′(y; ι_P) = γ·c·Σ_x 𝓕(conj p⁺)(x)L(ι_N | x)，其中某 γ 满足 |γ|²·#R^{t(t+2n)} = 1。
+
+**引理 (20)**
+
+本节用到 20 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 4.1.3.2.3.A1](../../../../../long_paper.md#a-Data-t_odd) · [引理 4.2.A1](../../../../../long_paper.md#a-Data-CostsSquares-mul) · [引理 4.2.1.A4](../../../../../long_paper.md#a-Data-CostsSquares-one) · [引理 4.2.1.A5](../../../../../long_paper.md#a-Data-card_gridIndex) · [引理 4.2.1.A6](../../../../../long_paper.md#a-Data-card_neg_gridSigns_eq_sum) · [引理 4.2.1.A7](../../../../../long_paper.md#a-Data-chi_hasWeight) · [命题 4.2.1.A8](../../../../../long_paper.md#a-Data-exists_isTameFor_costsSquares_one) (**AI 测试中提供**) · [引理 4.2.1.A9](../../../../../long_paper.md#a-Data-gridChar_hasWeight) · [命题 4.2.1.A10](../../../../../long_paper.md#a-Data-hasSum_inner_triLift) (**AI 测试中提供**) · [引理 4.2.1.A11](../../../../../long_paper.md#a-Data-isPrimitiveMulChar_of_isTameFor) · [引理 4.2.1.A12](../../../../../long_paper.md#a-Data-k_add_t_add_one_le_h₂) · [引理 4.2.1.A13](../../../../../long_paper.md#a-Data-omega_eq_one_of_not_isChosen) · [命题 4.2.1.A14](../../../../../long_paper.md#a-Data-paramsCorrespond_first_arrow) (**AI 测试中提供**) · [引理 4.2.1.A15](../../../../../long_paper.md#a-Data-paramsCorrespond_grid) · [引理 4.2.1.A16](../../../../../long_paper.md#a-Data-r_add_six_le_t) · [命题 4.2.1.A21](../../../../../long_paper.md#a-IsEdgeFamily-exists_adjoint_first_arrow) (**AI 测试中提供**) · [命题 4.2.1.A26](../../../../../long_paper.md#a-SquareLaw-sum_eq_nextDatum) (**AI 测试中提供**) · [命题 4.2.1.A27](../../../../../long_paper.md#a-SquareLaw-sum_fourier_eq_nextDatum) (**AI 测试中提供**) · [引理 4.2.A2](../../../../../long_paper.md#a-Data-CostsSquares-of_norm_sq_eq_mul_card_zpow) · [引理 4.2.A12](../../../../../long_paper.md#a-Data-omega_zpow_ne_one)
+
+[打开附录 A](../../../../../long_paper.md#app-5-2-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -46,10 +105,10 @@ Everything rests on one subsection, Theorem 5.2.1.1 (§5.2.1.1). For a single sq
 
 - `Data.exists_isTriangle` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/Proof.lean:465](Proof.lean#L465)
 
-**Parent:** [Theorem 4.2: The determinant of the chain of lifts on the target forms is non-zero and …](../)
+**Parent:** [Theorem 4.2 · Factorization of the chain](../)
 
 **Theorems below it:**
 
-- [Theorem 4.2.1.1: One square](4.2.1.1_one-square/)
+- [Theorem 4.2.1.1 · One square](4.2.1.1_one-square/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents`.

@@ -1,4 +1,4 @@
-<!-- Theorem 4.4.1.1 (§4.4.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../long_paper.md -->
+<!-- Theorem 4.4.1.1 (§4.4.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../long_paper.md -->
 
 <a id="u-U0-5-4-1-1-1"></a>
 
@@ -126,7 +126,7 @@ and write X = log x, Y = log b.
 Preliminary bounds.
 - The constant C of the scale inequalities is a sum of non-negative terms that include N₀ and 2d, so N₀ ≤ C and d ≤ C. The scale inequalities give 10¹²C ≤ log Y ≤ X/100. Hence C ≤ X/10 and log Y ≤ X/100, and since 1 + t ≤ e^t, also N₀, d ≤ e^{X/10}.
 - The tower degree satisfies T ≤ exp(11X + (log Y)/5). Hence N₁d = N₀Td ≤ exp(11X + (log Y)/5 + X/5) ≤ x¹², and f = φ(N₀)T ≤ exp(11X + (log Y)/5 + C) ≤ x¹².
-- rd_E ≤ x¹² ([Lemma 4.4.1.1.A4](../../../../../../long_paper.md#a-Data-hasLogBound_rootDisc)).
+- rd_E ≤ x¹² ([Proposition 4.4.1.1.A4](../../../../../../long_paper.md#a-Data-hasLogBound_rootDisc)).
 - x⁵ ≤ r ≤ 3x⁵, and in particular r ≥ 100.
 - X ≥ 100 log Y ≥ 10¹⁴C ≥ 76 and Y ≥ 10¹²X. Hence x ≤ b and x⁴⁰ ≤ b.
 - log b = e^{log Y} ≤ e^{X/100} = x^{0.01}.

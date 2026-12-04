@@ -1,10 +1,10 @@
-<!-- Theorem 3.1.1.1.3.1.2.1 (§3.1.1.1.3.1.2.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../../../long_paper.md -->
+<!-- Theorem 3.1.1.1.3.1.2.1 (§3.1.1.1.3.1.2.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../../../long_paper.md -->
 
 <a id="u-U0-4-1-1-1-5-1-3-1"></a>
 
 ###### 3.1.1.1.3.1.2.1. The frame-volume kernel
 
-This section proves a domination statement for a point y of the real unitary group whose Bessel size is at most θ. Consider the ratios (Δ(y)/Δ(γ⁻¹y))^{k+n}, where γ runs over the elements that have prescribed frame Gram matrix, are in normal form from index j, and have X₀-part on the first j frame vectors equal to V + A R ι_σ* ζ, an affine function of a k×σ matrix A. All of these ratios are dominated by one function K(A) whose mass is explicitly bounded.
+This section proves a domination statement for a point y of the real unitary group whose Bessel size is at most θ. Consider the ratios (Δ(y)/Δ(γ⁻¹y))^{k+n}, where γ runs over the elements that have prescribed frame Gram matrix, are in normal form from index j, and have X₀-part on the first j frame vectors equal to V + A R ι_σ* ζ, an affine function of a k×σ matrix A with k ≥ 1. All of these ratios are dominated by one function K(A) whose mass is explicitly bounded.
 
 The argument runs as follows.
 - Translate y by an element ω of the unipotent Bessel group so that ‖ωy‖ ≤ θ.
@@ -19,7 +19,7 @@ The depth lies in the hypothesis of Ostrowski–Taussky, Θ + Θ* ⪰ 1 + W\*W. 
 
 **Coordinates.** Vectors are coordinate columns in the standard basis of the whole space: e_1, …, e_ϱ, then e′_1, …, e′_ϱ, then an orthonormal basis (x_s)_{s∈κ} of the definite part with |κ| = k, then z. Here e′_a is the isotropic partner of e_a; it is often written e_a*, and we use a prime to avoid a clash with the adjoint. For a matrix M, M* is its conjugate transpose. X₀ is the matrix with columns x_s, and z also denotes the column of the basis vector z.
 
-In the setting where this section is applied, the definite part comes with a distinguished basis vector, so k ≥ 1. The argument below does not use this.
+The definite part comes with a distinguished basis vector, so k ≥ 1. The argument below does not use this.
 
 **The form.** By [Theorem 3.1.1.1.3.1.2.1.A1](../../../../../../../../../../long_paper.md#a-J₁_eq),
 J = Σ_a (e_a e′_a* + e′_a e_a*) + X₀X₀* − zz*,  with J* = J and J² = 1.
@@ -54,7 +54,7 @@ Both facts are recorded in [Theorem 3.1.1.1.3.1.1.1.A13](../../../../../../../..
 - (0.3) J(1 − J) = J − 1 = −(1 − J), so (1 − J)J(1 − J) = −(1 − J)².
 - (0.4) Sylvester's identity: det(1 + PQ) = det(1 + QP) whenever PQ and QP are both defined (standard).
 
-**Theorem 3.1.1.1.3.1.2.1.** Let y ∈ G₁ have Bessel size at most θ. Let σ be a finite set, e: σ → {0, …, j−1} an injection with j ≤ n, R an invertible complex σ×σ matrix, Z a complex n×n matrix whose leading j×j block ζ is invertible, and V a complex k×j matrix. Then there is a measurable K: M_{k×σ}(ℂ) → [0, ∞) such that:
+**Theorem 3.1.1.1.3.1.2.1.** Assume k ≥ 1 and let y ∈ G₁ have Bessel size at most θ. Let σ be a finite set, e: σ → {0, …, j−1} an injection with j ≤ n, R an invertible complex σ×σ matrix, Z a complex n×n matrix whose leading j×j block ζ is invertible, and V a complex k×j matrix. Then there is a measurable K: M_{k×σ}(ℂ) → [0, ∞) such that:
 - (i) ∫K(A) dA ≤ ((2θ²)^j/|det ζ|)^{k+n}·(π^{|σ|}/(|σ|!·(θ^{|σ|}|det R|)²))^k;
 - (ii) for every γ ∈ G₁ and every A ∈ M_{k×σ}(ℂ) with Z(γ) = Z, γ in normal form from index j, and X₀\*γI = V + A R ι_σ* ζ, we have (Δ(y)/Δ(γ⁻¹y))^{k+n} ≤ K(A).
 
@@ -197,7 +197,7 @@ This is (ii). Together with §2, the theorem is proved. ∎
 
 **Remarks**
 
-1. **Degenerate cases.** The cases j = 0 and σ = ∅ are covered with the usual conventions for empty matrices (an empty determinant is 1). For j = 0 every index is handled by the second case of §3.2, where I\*JF = 0 holds trivially. The case k = 0 does not arise where the theorem is applied (see §0), but the proof covers it as well.
+1. **Degenerate cases.** The cases j = 0 and σ = ∅ are covered with the usual conventions for empty matrices (an empty determinant is 1). For j = 0 every index is handled by the second case of §3.2, where I\*JF = 0 holds trivially. The theorem assumes k ≥ 1 (see §0). The proof also covers k = 0.
 
 2. **Where the size of y enters.** The size of y enters only through the contraction Q, i.e. through ‖ωy‖ ≤ θ for one ω in the unipotent group. The factors θ^{2j} in |det Θ| and θ^{2|σ|} in |det S|² both come from the normalisation T = θ·N_{[j][j]}.
 

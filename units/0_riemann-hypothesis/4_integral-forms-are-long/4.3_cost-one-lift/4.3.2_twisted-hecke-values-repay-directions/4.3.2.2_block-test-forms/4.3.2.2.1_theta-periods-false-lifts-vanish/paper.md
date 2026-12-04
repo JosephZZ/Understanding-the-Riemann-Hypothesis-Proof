@@ -1,10 +1,10 @@
-<!-- Theorem 4.3.2.2.1 (§4.3.2.2.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../long_paper.md -->
+<!-- Theorem 4.3.2.2.1 (§4.3.2.2.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-3-2-3-1"></a>
 
 ###### 4.3.2.2.1. Theta periods of false lifts vanish: if a form Ξ on the definite space of rank …
 
-**Theorem 4.3.2.2.1.** Let E be a CM field, and let (M, Q, W, ι, ψ) be an auxiliary pair. Here M (the chosen places) and Q (the twist places) are disjoint finite sets of split finite places of E with residue fields k_w, and 𝒫 = M ∪ Q. W is a hermitian space of rank r with numbered orthogonal basis b_1,…,b_r of signs s_i. ι : {1,…,r} ↪ {1,…,n} is an injection with r < n. ψ = (ψ_w) are the tame characters, trivial off 𝒫. Put a = υ^{r₋}, where υ is the splitting character and r₋ is the number of negative signs of W. Let Ξ be an algebraic modular form on G_n = U(I_n) of weight (κ_O, d_O), level K_O and character χ_O, where K_O = {k ∈ K₀ : red_w(k) fixes the columns indexed by ι for w ∈ M, and preserves the span of the coordinate vectors outside ι for w ∈ Q} and χ_O(k) = ∏_{w∈Q} ψ_w(det red_w(k)_{ι,ι})⁻¹. Assume the hypotheses (H) of [Theorem 4.3.2.2.1.1](4.3.2.2.1.1_tower-descents-false-lifts/paper.md) for an integer N: the parameter of W fits the pair; ψ_w ≠ 1 for w ∈ Q; 2r + 2N + 3 < n; the theta lift of Ξ to U(W) vanishes; the reflection sums at the places of M kill Ξ; and the Hecke polynomial at a split place, evaluated at the test value, kills Ξ.
+**Theorem 4.3.2.2.1.** Let E be a CM field with a chosen CM type and Weil data, and let (M, Q, W, ι, ψ) be an auxiliary pair. Here M (the chosen places) and Q (the twist places) are disjoint finite sets of split finite places of E with residue fields k_w, and 𝒫 = M ∪ Q. W is a hermitian space of positive rank r with numbered orthogonal basis b_1,…,b_r of signs s_i. ι : {1,…,r} ↪ {1,…,n} is an injection with r < n. ψ = (ψ_w) are the tame characters, trivial off 𝒫. Put a = υ^{r₋}, where υ is the splitting character and r₋ is the number of negative signs of W. Let Ξ be an algebraic modular form on G_n = U(I_n) of weight (κ_O, d_O), level K_O and character χ_O, where K_O = {k ∈ K₀ : red_w(k) fixes the columns indexed by ι for w ∈ M, and preserves the span of the coordinate vectors outside ι for w ∈ Q} and χ_O(k) = ∏_{w∈Q} ψ_w(det red_w(k)_{ι,ι})⁻¹. Assume the hypotheses (H) of [Theorem 4.3.2.2.1.1](4.3.2.2.1.1_tower-descents-false-lifts/paper.md) for an integer N: the parameter of W fits the pair (with basis vectors of each sign numbered by decreasing signed parameter at each infinite place); ψ_w ≠ 1 for w ∈ Q; 2r + 2N + 3 < n; the theta lift of Ξ to U(W) vanishes; the reflection sums at the places of M kill Ξ; and the Hecke polynomial at a split place outside 𝒫 ∪ 𝒫̄, evaluated at the test value, kills Ξ.
 
 Fix the following data.
 (1) A decomposition {1,…,n} = 𝒩 ⊔ ℒ with |𝒩| = N and |ℒ| = l, and the block embedding D : G_N × G_l → G_n.
@@ -20,7 +20,7 @@ Fix the following data.
 Put f(h) = ⟨P_{D(h₁,h)x}(C(kv(g,h))), Ξ⟩. Then
   Σ_{c ∈ Γ_l\G_l(𝔸_f)/K} f(h_c) / #(Γ_l ∩ h_c K h_c⁻¹) = 0.
 
-**What this section proves.** Let Ξ be an algebraic modular form on the definite unitary group G_n = U(I_n). Ξ has the level and character attached to an auxiliary pair (M, Q, W, ι, ψ), and it is a *false lift*: it satisfies the hypotheses (H) of [Theorem 4.3.2.2.1.1](4.3.2.2.1.1_tower-descents-false-lifts/paper.md) (see the following section). We show that certain weighted class sums over a complementary block G_l = U(I_l) ⊂ G_n vanish. The summand at h is the pairing of Ξ with a *point form*: the delta form at D(h₁,h)xA whose value is C applied to the vector kv(g,h) of conjugated theta kernels of the pair (W, I_l). This vanishing is what makes the test forms of the parent section orthogonal to the false lifts.
+**What this section proves.** Let Ξ be an algebraic modular form on the definite unitary group G_n = U(I_n). Ξ has the weight (κ_O, d_O), level and character attached to an auxiliary pair (M, Q, W, ι, ψ), and it is a *false lift*: it satisfies the hypotheses (H) of [Theorem 4.3.2.2.1.1](4.3.2.2.1.1_tower-descents-false-lifts/paper.md) (see the following section), with the Hecke hypothesis at a split place outside M, Q and their conjugates. We show that certain weighted class sums over a complementary block G_l = U(I_l) ⊂ G_n vanish. The summand at h is the pairing of Ξ with a *point form*: the delta form at D(h₁,h)xA whose value is C applied to the vector kv(g,h) of conjugated theta kernels of the pair (W, I_l). This vanishing is what makes the test forms of the parent section orthogonal to the false lifts.
 
 **Idea.** The proof does not compute the class sum. Instead it shows that the class sum is, up to an explicit nonzero factor, a *period* over [G_l] of an automorphic function F on G_n(𝔸). F is a sum of products of a theta kernel of the pair (W, I_n) with a conjugate matrix coefficient of Ξ. The theta datum is a box product v ⊠ d_j, split along I_n = I_N ⊕ I_l. Here d_j are the data defining kv, and v is an auxiliary datum on Hom(W, I_N), chosen depending on (g,h₁) so that its theta value at (g,(1,h₁)) is nonzero. All theta descents of F to U(ℍ^N) vanish: multiplying the two theta kernels turns such a descent into a theta descent of a matrix coefficient of Ξ to U(ℍ^N ⊕ W), and [Theorem 4.3.2.2.1.1](4.3.2.2.1.1_tower-descents-false-lifts/paper.md) says these vanish. A known principle then applies: periods over the stabiliser U(I_l) are Fourier-type coefficients of the descents to U(ℍ^N), so they vanish when all descents vanish (Rallis; Walls). The depth is in [Theorem 4.3.2.2.1.1](4.3.2.2.1.1_tower-descents-false-lifts/paper.md) and in this period principle. The work in this section is to recognise the class sum as such a period. This needs a careful computation at the real places, where the compact group acts on the polynomial data, together with the equivariance of C and the invariance of the Gram form. At the finite places, the point form must be right-invariant under K. That uses the specific choice of the element A.
 
@@ -28,11 +28,11 @@ Put f(h) = ⟨P_{D(h₁,h)x}(C(kv(g,h))), Ξ⟩. Then
 
 **Setting and notation**
 
-E is a CM field. For a hermitian space S over E, U(S) denotes its unitary group. G_m = U(I_m) is the definite group of the sum of m norms, Γ_m = G_m(rational points), and K₀ = K₀(G_m) ⊂ G_m(𝔸_f) is the standard maximal compact subgroup. For a split finite place w with residue field k_w, red_w : K₀ → GL_m(k_w) is reduction. An element of G_m(𝔸_f) is *supported* on a set S of places if its components outside S are trivial.
+E is a CM field with a chosen CM type and Weil data. For a hermitian space S over E, U(S) denotes its unitary group. G_m = U(I_m) is the definite group of the sum of m norms, Γ_m = G_m(rational points), and K₀ = K₀(G_m) ⊂ G_m(𝔸_f) is the standard maximal compact subgroup. For a split finite place w with residue field k_w, red_w : K₀ → GL_m(k_w) is reduction. An element of G_m(𝔸_f) is *supported* on a set S of places if its components outside S are trivial.
 
 The auxiliary pair consists of the following:
 - disjoint finite sets M (chosen places) and Q (twist places) of split places, with 𝒫 = M ∪ Q;
-- a hermitian space W of rank r with numbered orthogonal basis b_1,…,b_r of signs s_i;
+- a hermitian space W of positive rank r with numbered orthogonal basis b_1,…,b_r of signs s_i;
 - an injection ι : {1,…,r} ↪ {1,…,n} with r < n;
 - tame characters ψ_w of k_w^×, trivial for w ∉ 𝒫.
 
@@ -43,9 +43,9 @@ Put a = υ^{r₋}, where υ is the splitting character of U(1) and r₋ is the n
 For hermitian spaces S, T and characters α (for U(T)) and β (for U(S)), let ω_{α,β} be the Weil representation of U(S)(𝔸) × U(T)(𝔸) on Schwartz data on Hom(S,T)(𝔸). Its theta kernel is θ_{α,β}(φ)(s,t) = θ(ω_{α,β}(s,t)φ). Here θ is the theta distribution, and vac is the vacuum datum; at the real places vac is the Gaussian ([Theorem 2.1.1.1.1.A18](../../../../../../../long_paper.md#a-isVacuum_realVac)). A datum is *the vacuum at a set S of places* if its components there are vac. ϱ(y) is translation by an adelic vector y, and y is *real* if its finite components vanish.
 
 The data (1)–(9) of the statement are fixed. In particular:
-- the decomposition is {1,…,n} = 𝒩 ⊔ ℒ with block embedding D;
+- the decomposition is {1,…,n} = 𝒩 ⊔ ℒ with block embedding D, and the first-block point is h₁ ∈ G_N(𝔸_f);
 - κ is an arbitrary weight for G_l, and C : V_κ → V_{κ_O} is a conjugate-linear map with ρ(D(1,y))C(ζ) = C(ρ_{κ,0}(y)ζ);
-- A ∈ K₀ is supported at 𝒫, with red_w(A)ι = Y_w for w ∈ M and red_w(A)ᵀe′ = ι for w ∈ Q ([Lemma 4.3.2.2.1.A19](../../../../../../../long_paper.md#a-exists_reduceAt_mul_incl_eq)), where e′ maps into 𝒩;
+- A ∈ K₀ is supported at 𝒫, with red_w(A)ι = Y_w for w ∈ M and red_w(A)ᵀe′ = ι for w ∈ Q ([Lemma 4.3.2.2.1.A19](../../../../../../../long_paper.md#a-exists_reduceAt_mul_incl_eq)), where e′ : {1,…,r} → 𝒩 is an injection and each Y_w is an n×r matrix over k_w of rank r;
 - d_i = v_{P_i} ⊗ Ψ ⊗ vac is the datum on Hom(W, I_l) whose real component is the Fock vector of the basis polynomial P_i in the negative letters, whose component at the places of 𝔪 is Ψ, and which is vac elsewhere;
 - Θ_i(g,h) = θ_{a,b}(d_i)(g,(1,h)), and kv(g,h) = conj Θ(g,h).
 
@@ -159,7 +159,7 @@ Let k ∈ K and h ∈ G_l(𝔸_f). We show f(hk) = f(h) by treating the two ingr
 
   k′ := A⁻¹·(x⁻¹D(1,k)x)·A.
 
-By hypothesis (9), x⁻¹D(1,k)x ∈ K₀, so k′ ∈ K₀. We apply [Lemma 4.3.2.2.1.A2](../../../../../../../long_paper.md#a-AuxPair-smul_chosenGLRep_eq) to the right regular representation, the vector Ξ, and s_w = 1 for all w ∈ 𝒫. Two conditions must be checked.
+By hypothesis (9), x⁻¹D(1,k)x ∈ K₀, so k′ ∈ K₀. We apply [Proposition 4.3.2.2.1.A2](../../../../../../../long_paper.md#a-AuxPair-smul_chosenGLRep_eq) to the right regular representation, the vector Ξ, and s_w = 1 for all w ∈ 𝒫. Two conditions must be checked.
 - *At w ∈ M:* red_w(k′)ι = red_w(A)⁻¹ red_w(x⁻¹D(1,k)x) Y_w = red_w(A)⁻¹ Y_w = ι.
 - *At w ∈ Q:* x is supported on M, so it is trivial at the twist places ([Lemma 4.3.2.2.1.A16](../../../../../../../long_paper.md#a-atPlace_twistPlace_eq_one)). Hence red_w(x⁻¹D(1,k)x) = red_w(D(1,k)) is block diagonal, with the identity on the 𝒩-block. Since red_w(A)ᵀe′ = ι, we have red_w(A)^{−ᵀ}ι = e′. The columns of e′ lie in the 𝒩-block, so red_w(D(1,k))ᵀe′ = e′. Therefore red_w(k′)ᵀι = red_w(A)ᵀ red_w(D(1,k))ᵀ e′ = red_w(A)ᵀe′ = ι.
 <a id="l-5-3-2-2-1b"></a>

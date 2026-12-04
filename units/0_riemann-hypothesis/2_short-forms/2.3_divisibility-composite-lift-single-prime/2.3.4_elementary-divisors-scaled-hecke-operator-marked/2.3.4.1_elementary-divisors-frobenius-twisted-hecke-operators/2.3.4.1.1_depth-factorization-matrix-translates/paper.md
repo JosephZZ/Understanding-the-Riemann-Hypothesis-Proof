@@ -1,10 +1,10 @@
-<!-- Theorem 2.3.4.1.1 (§2.3.4.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../long_paper.md -->
+<!-- Theorem 2.3.4.1.1 (§2.3.4.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../long_paper.md -->
 
 <a id="u-U0-3-3-3-1-1"></a>
 
 ###### 2.3.4.1.1. Depth factorization of the matrix of translates
 
-**Theorem 2.3.4.1.1.** Let N ≥ 1 and k, n ≥ 0. Let W be a commutative local ring and O a valuation domain of characteristic 0, with maximal ideal 𝔪 and residue field κ. Let T be twisting data over W with values in O: a prime p, P = p^{o₀} ≥ 5, q = P^N, ring maps ι_s : W → O for letters s ∈ ℤ/N with alternating parity, w ∈ O with w² = p, ι_{s+1}(y) ≡ ι_s(y)^P mod pO, and |W/𝔪_W| = P^N. Let T̄ be its reduction to κ. Let B be the set of monomial families β = (β_s)_{s∈ℤ/N}, each β_s an exponent vector of degree n in k variables. Forms are vectors in O^B. Let ρ(g) = ⊗_s Sym^n(g_s) for g ∈ GL_k(W), where g_s is the letter matrix of g at s.
+**Theorem 2.3.4.1.1.** Let N ≥ 1 and k, n ≥ 0. Let W be a commutative local ring and O a valuation domain of characteristic 0, with maximal ideal 𝔪 and residue field κ. Let T be twisting data over W with values in O: a prime p, P = p^{o₀} ≥ 5, q = P^N, ring maps ι_s : W → O for letters s ∈ ℤ/N with alternating parity marks (even and odd refer to these marks), w ∈ O with w² = p, ι_{s+1}(y) ≡ ι_s(y)^P mod pO, and |W/𝔪_W| = P^N. Let T̄ be its reduction to κ. Let B be the set of monomial families β = (β_s)_{s∈ℤ/N}, each β_s an exponent vector of degree n in k variables. Forms are vectors in O^B. Let ρ(g) = ⊗_s Sym^n(g_s) for g ∈ GL_k(W), where g_s is the letter matrix of g at s.
 
 Fix indices a < r in {0,…,k−1}. A variable x_{b,s} is deep if either s is even and b ≥ r, or s is odd and b < r. The depth of β is its total degree in the deep variables, and D = diag(w^{depth β})_β.
 
@@ -20,7 +20,7 @@ Then there are matrices Q of size (E×B) × (X×B), d of size (X×B) × (X×B) a
 (iii) R·Q = 1;
 (iv) for every j ∈ O^{X×B}, every e ∈ E and every real h ≥ 2c, the form (Qj)(e,·) lies in 𝓔_h^c.
 
-**What this section proves.** We have finitely many forms φ(y), y ∈ X, and a family of group elements g_e, e ∈ E, whose inverses meet every left coset of the two-block parahoric subgroup 𝒫. From these we build the matrix J that sends φ to the family of depth-weighted translates w^{depth}·ρ(g_e)·φ(π(e)). We factor J = Q·d with Q left-invertible, and prove two things.
+**What this section proves.** Fix indices a < r < k. We have finitely many forms φ(y), y ∈ X, and a family of group elements g_e, e ∈ E, whose inverses meet every left coset of the two-block parahoric subgroup 𝒫. From these we build the matrix J that sends φ to the family of depth-weighted translates w^{depth}·ρ(g_e)·φ(π(e)). We factor J = Q·d with Q left-invertible, and prove two things.
 
 - The determinant of the square factor d divides w raised to the total dimension of the residual deep forms V̄_τ, τ < x.
 - The values of the left-invertible factor Q satisfy the excess condition modulo w^c at every level h ≥ 2c.
@@ -34,7 +34,7 @@ Then there are matrices Q of size (E×B) × (X×B), d of size (X×B) × (X×B) a
 
 **Rings and twisting data.** Fix N ≥ 1 and k, n ≥ 0. Let W be a commutative local ring with maximal ideal 𝔪_W. Let O be a valuation domain of characteristic 0 with maximal ideal 𝔪 and residue field κ. Let T be twisting data over W with values in O. It consists of:
 - a prime p and P = p^{o₀} ≥ 5, and we put q = P^N;
-- ring maps ι_s : W → O for the letters s ∈ ℤ/N, with s + 1 even if and only if s is odd;
+- ring maps ι_s : W → O for the letters s ∈ ℤ/N, and parity marks on the letters, with s + 1 marked even if and only if s is marked odd (even and odd below refer to these marks);
 - an element w ∈ O with w² = p;
 - the congruences ι_{s+1}(y) ≡ ι_s(y)^P mod pO;
 - the condition |W/𝔪_W| = P^N.
@@ -43,7 +43,7 @@ By [Lemma 2.3.4.1.A2](../../../../../../../long_paper.md#a-TwistingData-w_ne_zer
 
 **Variables, forms and the representation ρ.** The variables are x_{b,s} with 0 ≤ b < k and s ∈ ℤ/N. Let B be the set of monomial families β = (β_s)_s, each β_s an exponent vector of degree n in k variables; put x^β = ∏_{b,s} x_{b,s}^{β_s(b)}. Distinct families give distinct monomials. A form is a vector F ∈ O^B, and its polynomial is Σ_β F(β)x^β.
 
-For g ∈ GL_k(W) the letter matrix g_s is ι_s(g) for s even and ι_s((g⁻¹)ᵀ) for s odd. We put ρ(g) = ⊗_s Sym^n(g_s). Both g ↦ g_s and g ↦ ρ(g) are group homomorphisms, Sym^n is multiplicative, and the tensor product of matrices is multiplicative ([Theorem 2.3.4.1.1.A4](../../../../../../../long_paper.md#a-kroneckerPi_mul)).
+For g ∈ GL_k(W) the letter matrix g_s is ι_s(g) when T marks s as even and ι_s((g⁻¹)ᵀ) when T marks s as odd. We put ρ(g) = ⊗_s Sym^n(g_s). Both g ↦ g_s and g ↦ ρ(g) are group homomorphisms, Sym^n is multiplicative, and the tensor product of matrices is multiplicative ([Theorem 2.3.4.1.1.A4](../../../../../../../long_paper.md#a-kroneckerPi_mul)).
 
 **Depth.** A variable x_{b,s} is deep if either s is even and b ≥ r, or s is odd and b < r. Let δ(b,s) ∈ {0,1} be its indicator. The depth of β is Σ_{b,s} δ(b,s)β_s(b). Put Δ_s = diag(w^{δ(b,s)})_b and D = diag(w^{depth β})_β. By [Lemma 2.3.4.A14](../../../../../../../long_paper.md#a-TwistingData-diagonal_pow_depth), D = ⊗_s Sym^n(Δ_s).
 
@@ -51,7 +51,7 @@ For g ∈ GL_k(W) the letter matrix g_s is ι_s(g) for s even and ι_s((g⁻¹)�
 
 **Residual deep forms.** For τ ∈ ℕ, V̄_τ ⊆ κ^B is the space of F with (ρ̄(g)F)_β = 0 for all g ∈ GL_k(W) and all β of depth < τ. Here ρ̄ is ρ for T̄, which is ρ followed by reduction modulo 𝔪.
 
-**Excess.** For the pair (a, r) and a letter s let:
+**Excess.** For the pair (a, r) with a < r < k and a letter s let:
 - u_s = x_{r,s} and ū_s = x_{a,s} if s is even;
 - u_s = x_{a,s} and ū_s = x_{r,s} if s is odd.
 
@@ -60,7 +60,7 @@ and e_i is 0 on all other variables. Here (m mod N) denotes the representative i
 
 **Excess condition.** For c ∈ ℕ and real h, 𝓔_h^c is the set of forms F with (ρ(λ)F)_β ∈ w^cO for every λ ∈ L and every β whose excess e_i(β) exceeds h at some letter i.
 <a id="l-3-3-4-1-1a"></a>
-**Claim 2.3.4.1.1a.** Assume a < r, c, x ∈ ℕ and depth β ≤ x for all β. Let E, X be finite, π : E → X and g : E → GL_k(W), and assume e ↦ (π(e), g_e⁻¹𝒫) maps E onto X × GL_k(W)/𝒫. Let J be the (E×B) × (X×B) matrix
+**Claim 2.3.4.1.1a.** Assume a < r < k, c, x ∈ ℕ and depth β ≤ x for all β. Let E, X be finite, π : E → X and g : E → GL_k(W), and assume e ↦ (π(e), g_e⁻¹𝒫) maps E onto X × GL_k(W)/𝒫. Let J be the (E×B) × (X×B) matrix
 J_{(e,α),(y,β)} = [π(e) = y]·(D ρ(g_e))_{αβ}.
 Then there are matrices Q (rows E×B, columns X×B), d (square on X×B) and R (rows X×B, columns E×B) over O such that:
 (i) J = Qd;
@@ -82,8 +82,8 @@ z | w^{depth β}·(ρ(γ)φ(y))_β.
 *Choosing e.* By surjectivity there is e ∈ E with π(e) = y and g_e⁻¹𝒫 = γ⁻¹𝒫. The second condition means g_eγ⁻¹ ∈ 𝒫. Since 𝒫 is a group, h := γg_e⁻¹ = (g_eγ⁻¹)⁻¹ ∈ 𝒫.
 
 *A matrix A_s with Δ_s h_s = A_s Δ_s.* For each letter s and indices b, b′ we claim that w^{δ(b′,s)} divides w^{δ(b,s)}(h_s)_{bb′}. This is clear unless δ(b,s) = 0 and δ(b′,s) = 1, so assume that.
-- If s is even, then b < r ≤ b′.
-- If s is odd, then b′ < r ≤ b.
+- If T marks s as even, then b < r ≤ b′.
+- If T marks s as odd, then b′ < r ≤ b.
 
 In either case [Lemma 2.3.4.1.3.1.A4](../../../../../../../long_paper.md#a-TwistingData-p_dvd_letterMatrix_of_mem_parahoric), applied to h ∈ 𝒫 and the two-block labelling, gives (h_s)_{bb′} ∈ pO = w²O. So we may choose (A_s)_{bb′} ∈ O with w^{δ(b,s)}(h_s)_{bb′} = (A_s)_{bb′}w^{δ(b′,s)}, that is, Δ_s h_s = A_s Δ_s.
 
@@ -149,7 +149,7 @@ In particular every entry of Jψ is divisible by w^x, and [Lemma 2.3.4.1.1b](#l-
 
 (★★) w^x | w^{depth γ}(ρ(g)ψ(y))_γ  for all y, g and γ.
 
-*6b. Reduction to a divisibility for the form F.* For each s the letter matrix λ_s is block diagonal for the partition {b < r} ∪ {b ≥ r}. For s odd this holds because the inverse transpose of a block-diagonal matrix is block diagonal. On each block Δ_s is scalar: for s even it is 1 on {b < r} and w on {b ≥ r}, and for s odd it is w on {b < r} and 1 on {b ≥ r}. So λ_s Δ_s = Δ_s λ_s. Taking Sym^n and tensor products ([Lemma 2.3.4.A14](../../../../../../../long_paper.md#a-TwistingData-diagonal_pow_depth) and [Theorem 2.3.4.1.1.A4](../../../../../../../long_paper.md#a-kroneckerPi_mul)) gives ρ(λ)D = Dρ(λ).
+*6b. Reduction to a divisibility for the form F.* For each s the letter matrix λ_s is block diagonal for the partition {b < r} ∪ {b ≥ r}. When T marks s as odd, this holds because the inverse transpose of a block-diagonal matrix is block diagonal. On each block Δ_s is scalar: for s marked even it is 1 on {b < r} and w on {b ≥ r}, and for s marked odd it is w on {b < r} and 1 on {b ≥ r}. So λ_s Δ_s = Δ_s λ_s. Taking Sym^n and tensor products ([Lemma 2.3.4.A14](../../../../../../../long_paper.md#a-TwistingData-diagonal_pow_depth) and [Theorem 2.3.4.1.1.A4](../../../../../../../long_paper.md#a-kroneckerPi_mul)) gives ρ(λ)D = Dρ(λ).
 
 Put F = ψ(π(e)) ∈ O^B. By 6a and (J1),
 w^x(ρ(λ)(Qj)(e))_β = (ρ(λ)(Jψ)(e,·))_β = (ρ(λ)Dρ(g_e)F)_β = w^{depth β}(ρ(λg_e)F)_β.

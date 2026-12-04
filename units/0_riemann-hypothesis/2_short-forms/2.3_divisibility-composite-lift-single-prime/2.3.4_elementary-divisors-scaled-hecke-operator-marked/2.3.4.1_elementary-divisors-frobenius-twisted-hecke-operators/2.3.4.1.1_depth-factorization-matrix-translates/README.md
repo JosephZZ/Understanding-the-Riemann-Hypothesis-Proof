@@ -1,40 +1,81 @@
-# 2.3.4.1.1 Depth factorization of the matrix of translates
+# Theorem 2.3.4.1.1 · Depth factorization of the matrix of translates
 
-*Theorem 2.3.4.1.1* · `U0.3.3.3.1.1`
+*How does the matrix of translates factor, isolating its w-adic loss?*
 
-**Question.** How does the matrix of translates factor, isolating its w-adic loss?
+`U0.3.3.3.1.1` · Journal tier: **key idea**
 
-**Statement.** Depth factorization: the matrix of depth-weighted translates φ ↦ (w^{depth}ρ(g_e)φ(s(e)))_e factors as a left-invertible matrix, whose columns satisfy the excess condition modulo w^c, times a square matrix whose determinant divides w raised to the total dimension of the deep forms modulo the maximal ideal.
+**Statement:** The matrix J sending a family of forms φ to its depth-weighted translates w^{depth}·ρ(g_e)·φ(π(e)) factors as J = Q·d. Here Q is left-invertible with values satisfying the excess condition modulo w^c at every level h ≥ 2c, and det d divides w^{Σ_{τ<x} |X|·dim V̄_τ}.
 
-**Summary (core idea).** A Hermite and a Smith reduction write J = Q·K·diag(t)·P with Q left-invertible, and since 𝒫 is exactly the group whose depth-conjugates ρ(h) stay integral, divisibility of the values of J by t_i spreads to all depth-weighted GL_k-translates of the corresponding column of P⁻¹, so each t_i divides w^x and the columns not divisible by w^τ reduce to independent deep forms of depth τ, bounding det d. For the excess condition, a vector killed by J modulo w^x has all depth-weighted translates divisible by w^x, and choosing a term least for w-adic order plus a mixed depth–excess weight among all translates, the root lemma shows that this least weight is at least x, which forces the coefficients at families of excess above 2c to be divisible by an extra w^c.
+**Why it is needed:** This step shows how to measure the loss in two parts of the calculation. The parent factors both depth-weighted translation matrices before applying the pairing lemma to the middle matrix. It needs the slice conditions on the left-invertible factors to apply that lemma and the count of deep residue forms to bound the two determinant contributions to the index.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): A Hermite and a Smith reduction write J = Q·K·diag(t)·P with Q left-invertible, and since 𝒫 is exactly the group whose depth-conjugates ρ(h) stay integral, divisibility of the values of J by t_i spreads to all depth-weighted GL_k-translates of the corresponding column of P⁻¹, so each t_i divides w^x and the columns not divisible by w^τ reduce to independent deep forms of depth τ, bounding det d. For the excess condition, a vector killed by J modulo w^x has all depth-weighted translates divisible by w^x, and choosing a term least for w-adic order plus a mixed depth–excess weight among all translates, the root lemma shows that this least weight is at least x, which forces the coefficients at families of excess above 2c to be divisible by an extra w^c.
 
-Theorem 3.3.4.1 (§3.3.4.1) bounds the elementary divisors of a Frobenius-twisted Hecke operator. It does this by rewriting that operator, after a diagonal change of variables, as 𝒯₂ᵀ(𝒰⊗diag b)𝒯₁, where 𝒯₁ and 𝒯₂ are two depth-weighted translation matrices. Before the parent can estimate an index, it must know how much w-adic degeneracy these two matrices carry. This section supplies that information. It is applied twice: once with the transposed elements gₑᵀ and once with the coset representatives γ⁻¹.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is the matrix J of depth-weighted translates. It sends a family of forms φ to all translates ρ(gₑ)φ(π(e)), and it scales each monomial coefficient by w raised to the number of deep variables in that monomial, via D = diag(w^{depth β}). The elements gₑ are chosen so that their inverses meet every coset of a two-block parahoric subgroup 𝒫. The section factors J as Q·d. Here Q is left-invertible, so RQ = 1, and it loses nothing. The square factor d carries all the w-adic loss. That loss is measured by residual deep forms V̄τ: forms over the residue field all of whose translates vanish on monomials of depth below τ.
+> **The crux** · technique: **Minimization with truncated divisibility orders**
+>
+> The proof hinges on getting extra powers of w for coefficients with large excess from the depth-weighted divisibility. The depth factor can account for all the known powers of w, so inspecting coefficients individually gives no such gain. Minimization with truncated divisibility orders adds depth minus half the excess to the capped order shared across translates. If the minimum fell short, its order would be below the cap, and the Root Lemma would force nonpositive excess, making the original depth bound sufficient.
 
-The section proves two facts. First, det d divides w raised to the total dimension of the V̄τ with τ < x, taken over X. In the parent, this gives the deep-form contribution to the index exponent. Second, the values of Q satisfy the excess condition modulo w^c at every level h ≥ 2c. This means that, after any Levi translate, coefficients of monomials whose excess exceeds h become divisible by w^c. This is exactly what the parent's pairing lemma needs when it compares the middle matrix Q₂ᵀ(𝒰⊗diag b)Q₁ with p^{(k+k²)o₀N²}·1.
+### Depends on (6)
 
-Hermite and Smith normal forms over valuation domains give J = QK·diag(t)·P. The engine of the proof is a translation lemma: conjugating a parahoric element past D costs no powers of w. Divisibility of Jφ therefore spreads to the depth-weighted translate w^{depth β}(ρ(γ)φ(y))_β for every γ ∈ GLₖ(W), since each such γ lies in some coset gₑ⁻¹𝒫. Applied to the columns of P⁻¹, the lemma shows that each elementary divisor not dividing w^τ yields a residual deep form, and this bounds det d. For the excess condition, write w^x·Qj = Jψ and choose a monomial minimizing a truncated w-order plus the weight depth − excess/2. The delicate point is the truncation at x − ω, which guarantees that a minimizer exists. Either the truncation is active, or the Root Lemma, Proposition 3.3.4.1.3.1.1, forces non-positive excess. Its filtration hypothesis must be checked on all exponent vectors, not only on monomial families, and one must check that ω(u_s) − ω(ū_s) ∈ [2/5, 8/5], which uses the bound e_i ∈ [−1/5, 1] coming from P ≥ 5. In both cases the total weight is at least x, and w^c-divisibility follows.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+Also given to the AI: [Theorem 2.3.4.1.3.1.1 · The root lemma](../2.3.4.1.3_dimension-excess-free-forms-modulo-p/2.3.4.1.3.1_dimension-bound-via-cone-volume/2.3.4.1.3.1.1_root-lemma/)
+
+**Lemmas (6)**
+
+6 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 2.3.4.1.1.A5](../../../../../../../long_paper.md#a-TwistingData-card_le_finrank_translatesIn) · [Lemma 2.3.4.1.A2](../../../../../../../long_paper.md#a-TwistingData-w_ne_zero) · [Lemma 2.3.4.1.3.1.A2](../../../../../../../long_paper.md#a-TwistingData-excessWeight_mem_Icc) · [Lemma 2.3.4.1.3.1.A4](../../../../../../../long_paper.md#a-TwistingData-p_dvd_letterMatrix_of_mem_parahoric) · [Lemma 2.3.4.1.3.1.A5](../../../../../../../long_paper.md#a-TwistingData-polyAction_polyOfCoeffs) · [Lemma 2.3.4.A14](../../../../../../../long_paper.md#a-TwistingData-diagonal_pow_depth)
+
+[Open Appendix A](../../../../../../../long_paper.md#app-3-3-4-1-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.3.3.3.1.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-2.3.4.1.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../long_paper.md#u-U0-3-3-3-1-1))
+- Lean: `TwistingData.exists_depth_factorization` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 平移矩阵如何分解以隔离 w-进损失？
+#### 定理 2.3.4.1.1 · 平移矩阵的深度分解
 
-定理 3.3.4.1（§3.3.4.1）给出了 Frobenius 扭曲 Hecke 算子的初等因子的界。其做法是：经过一次对角变量替换后，将该算子改写为 𝒯₂ᵀ(𝒰⊗diag b)𝒯₁，其中 𝒯₁ 与 𝒯₂ 是两个深度加权平移矩阵。上层定理在估计指标之前，必须知道这两个矩阵带有多少 w-进退化。本节提供的正是这一信息。它被应用两次：一次取转置元素 gₑᵀ，一次取陪集代表元 γ⁻¹。
+*平移矩阵如何分解以隔离 w-进损失？*
 
-新对象是深度加权平移矩阵 J。它把一族形式 φ 映到所有平移 ρ(gₑ)φ(π(e))，并通过 D = diag(w^{depth β}) 将每个单项式系数乘以 w 的幂次，其指数等于该单项式中深变量的个数。元素 gₑ 的选取使得它们的逆与双块仿抛物子群 𝒫 的每个陪集都相交。本节将 J 分解为 Q·d。其中 Q 左可逆，即 RQ = 1，因而不造成任何损失。方阵因子 d 承担了全部 w-进损失。这一损失由剩余深形式 V̄τ 来度量：V̄τ 由剩余域上的这样一些形式组成，它们的所有平移在深度小于 τ 的单项式上均为零。
+期刊分档：**关键**
 
-本节证明两个事实。第一，det d 整除 w 的幂次，其指数为所有 τ < x 的 V̄τ 在 X 上的总维数。在上层定理中，这给出深形式对指标指数的贡献。第二，Q 的取值在每个层级 h ≥ 2c 上满足模 w^c 的超额条件。这意味着，经过任意 Levi 平移后，超额大于 h 的单项式的系数都被 w^c 整除。这恰好是上层定理中的配对引理在将中间矩阵 Q₂ᵀ(𝒰⊗diag b)Q₁ 与 p^{(k+k²)o₀N²}·1 比较时所需要的。
+**陈述：**将一族形式 φ 映到其深度加权平移 w^{depth}·ρ(g_e)·φ(π(e)) 的矩阵 J 分解为 J = Q·d。其中 Q 左可逆，其取值在每个层级 h ≥ 2c 上满足模 w^c 的超额条件，且 det d 整除 w^{Σ_{τ<x} |X|·dim V̄_τ}。
 
-赋值整环上的 Hermite 标准形与 Smith 标准形给出 J = QK·diag(t)·P。证明的核心是一个平移引理：将仿抛物元素与 D 交换位置时不损失任何 w 的幂次。因此，Jφ 的整除性传递到对每个 γ ∈ GLₖ(W) 的深度加权平移 w^{depth β}(ρ(γ)φ(y))_β 上，因为每个这样的 γ 都落在某个陪集 gₑ⁻¹𝒫 中。将该引理应用于 P⁻¹ 的各列，可知每个不整除 w^τ 的初等因子都产生一个剩余深形式，由此得到 det d 的界。对于超额条件，记 w^x·Qj = Jψ，并选取一个单项式，使截断 w-阶加上权重 depth − excess/2 取到最小。精妙之处在于在 x − ω 处的截断，它保证了极小元的存在。要么截断起作用，要么根引理（命题 3.3.4.1.3.1.1）迫使超额非正。须在所有指数向量上（而不仅是在单项式族上）验证根引理的滤过假设，并且须验证 ω(u_s) − ω(ū_s) ∈ [2/5, 8/5]，这用到由 P ≥ 5 得到的界 e_i ∈ [−1/5, 1]。在两种情形下，总权重都至少为 x，从而得到 w^c-整除性。
+**为什么需要：**这一步让证明能够估算计算中两处的损失。父节点先分解两个带深度权重的平移矩阵，再对中间矩阵应用配对引理。要应用该引理，左可逆因子的切片必须满足相应条件，而要估计两个行列式对指数的贡献，则需要用到深层剩余形式的计数。
+
+**怎么证** (*AI 测试所用的总结原文*)：一次 Hermite 约化与一次 Smith 约化将 J 写成 J = Q·K·diag(t)·P，其中 Q 左可逆；由于 𝒫 恰为其深度共轭 ρ(h) 保持整性的群，J 的值被 t_i 整除这一性质扩散到 P⁻¹ 相应列的所有深度加权 GL_k-平移，因此每个 t_i 整除 w^x，且不被 w^τ 整除的列约化为深度 τ 的独立深形式，从而界定 det d。对于超出条件，一个模 w^x 被 J 零化的向量，其所有深度加权平移都被 w^x 整除；在所有平移中选取关于 w-进阶加上深度–超出混合权为最小的项，根引理表明这一最小权至少为 x，这迫使超出量大于 2c 的族处的系数被额外的 w^c 整除。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**截断整除阶后取最小值**
+>
+> 证明的关键是从按深度加权后的整除性中，推出超额较大的项的系数还能被更高次的 w 整除。已知的 w 的幂次可能全由深度因子提供，逐个考察系数便得不到额外的整除性。截断整除阶的极小化方法先将各个平移下的共同整除阶截断，再加上深度减去超额的一半，取所得分数的最小值。若最小值低于所需下界，达到最小值的项的整除阶就尚未触及截断上限，根引理便迫使该项的超额非正，此时原有的深度整除界已足以达到所需下界。
+
+#### 依赖 (6)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+AI 测试中还提供了：[定理 2.3.4.1.3.1.1 · 根引理](../2.3.4.1.3_dimension-excess-free-forms-modulo-p/2.3.4.1.3.1_dimension-bound-via-cone-volume/2.3.4.1.3.1.1_root-lemma/)
+
+**引理 (6)**
+
+本节用到 6 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 2.3.4.1.1.A5](../../../../../../../long_paper.md#a-TwistingData-card_le_finrank_translatesIn) · [引理 2.3.4.1.A2](../../../../../../../long_paper.md#a-TwistingData-w_ne_zero) · [引理 2.3.4.1.3.1.A2](../../../../../../../long_paper.md#a-TwistingData-excessWeight_mem_Icc) · [引理 2.3.4.1.3.1.A4](../../../../../../../long_paper.md#a-TwistingData-p_dvd_letterMatrix_of_mem_parahoric) · [引理 2.3.4.1.3.1.A5](../../../../../../../long_paper.md#a-TwistingData-polyAction_polyOfCoeffs) · [引理 2.3.4.A14](../../../../../../../long_paper.md#a-TwistingData-diagonal_pow_depth)
+
+[打开附录 A](../../../../../../../long_paper.md#app-3-3-4-1-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,6 +83,6 @@ Hermite and Smith normal forms over valuation domains give J = QK·diag(t)·P. T
 
 - `TwistingData.exists_depth_factorization` — [units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked/2.3.4.1_elementary-divisors-frobenius-twisted-hecke-operators/2.3.4.1.1_depth-factorization-matrix-translates/Proof.lean:43](Proof.lean#L43)
 
-**Parent:** [Theorem 2.3.4.1: Elementary divisors of Frobenius-twisted Hecke operators](../)
+**Parent:** [Theorem 2.3.4.1 · Elementary divisors of Frobenius-twisted Hecke operators](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked/2.3.4.1_elementary-divisors-frobenius-twisted-hecke-operators/2.3.4.1.1_depth-factorization-matrix-translates`.

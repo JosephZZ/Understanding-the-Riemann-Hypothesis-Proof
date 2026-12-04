@@ -1,4 +1,4 @@
-<!-- Theorem 4.1.2.1.1 (§4.1.2.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../long_paper.md -->
+<!-- Theorem 4.1.2.1.1 (§4.1.2.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-1-2-3-1"></a>
 
@@ -127,7 +127,7 @@ Lemma 4.1.2.1.1d.6, applied with P = w, A = A′_w and the place v, gives b ∈ 
 
 **Step 2 (units).** Let a be a unit; take J₀ = 1 and fix N.
 
-Apply [Lemma 4.1.2.1.1.1.A14](../../../../../../../long_paper.md#a-exists_isAnticyclotomicAt) with this N, the empty set in place of S, R = S₀, the element z and the neighbourhood W. Its hypothesis holds because z lies in the inertia group of a place above some v ∈ S₀ with v ∤ ℓ, and such a v trivially avoids the empty set and its conjugate. We obtain a place P₀ ∉ S₀ ∪ S̄₀ of prime norm and a datum (A, γ, φ, h) with φ ∈ W that is anticyclotomic at P₀ away from the places above ℓ.
+Apply [Proposition 4.1.2.1.1.1.A14](../../../../../../../long_paper.md#a-exists_isAnticyclotomicAt) with this N, the empty set in place of S, R = S₀, the element z and the neighbourhood W. Its hypothesis holds because z lies in the inertia group of a place above some v ∈ S₀ with v ∤ ℓ, and such a v trivially avoids the empty set and its conjugate. We obtain a place P₀ ∉ S₀ ∪ S̄₀ of prime norm and a datum (A, γ, φ, h) with φ ∈ W that is anticyclotomic at P₀ away from the places above ℓ.
 
 Put J = {P₀} and x(P₀) = (A, γ, φ, h; 0). We check that this is a pencil:
 - J is auxiliary for S₀: P₀ has prime norm; P₀ ∉ S₀ and P̄₀ ∉ S₀ because P₀ ∉ S₀ ∪ S̄₀; and P̄₀ ∉ J by [Lemma 4.1.3.1.A9](../../../../../../../long_paper.md#a-isSplit_of_q_prime).

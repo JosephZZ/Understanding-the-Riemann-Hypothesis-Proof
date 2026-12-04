@@ -1,4 +1,4 @@
-<!-- Theorem 4.3 (§4.3): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../long_paper.md -->
+<!-- Theorem 4.3 (§4.3): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../long_paper.md -->
 
 <a id="u-U0-5-3"></a>
 
@@ -106,14 +106,14 @@ Dividing (3.1) at ϑ = 1 by (3.1) at ϑ and using [Theorem 4.3.1](4.3.1_comparis
   2DrB₀ + DrB₀ = 3DrB₀,
 using the auxiliary number H = g(1). This number is non-zero by Step 3, and H·y_ι = g(θ_ι^j).
 
-*Archimedean places.* Apply [Lemma 4.3.A3](../../../../long_paper.md#a-Data-norm_det_compressedGramOp_arch_le) with ϑ = 1, Ξ = Ξ_1 and β = 2rB₀. Its hypotheses hold:
+*Archimedean places.* Apply [Proposition 4.3.A3](../../../../long_paper.md#a-Data-norm_det_compressedGramOp_arch_le) with ϑ = 1, Ξ = Ξ_1 and β = 2rB₀. Its hypotheses hold:
 - Ξ_1^\* is injective on L_1 (Step 3);
 - Ξ_1Ξ_1^\* L_1 consists of forms tested against L_1^⊥ (Step 1(b));
 - the size bound is [Theorem 4.3.1](4.3.1_comparison-forms/paper.md)(v).
 
 Hence |σ(g(1))| ≤ exp(D·2rB₀) for every σ ∈ Aut(ℂ).
 
-*ℓ-adic places.* Let ι lie over ℓ and ϑ = θ_ι^j. Apply [Lemma 4.3.A4](../../../../long_paper.md#a-Data-norm_det_compressedGramOp_padic_le) with this ϑ, Ξ = Ξ_ϑ and β = β_ℓ. Its hypotheses hold:
+*ℓ-adic places.* Let ι lie over ℓ and ϑ = θ_ι^j. Apply [Proposition 4.3.A4](../../../../long_paper.md#a-Data-norm_det_compressedGramOp_padic_le) with this ϑ, Ξ = Ξ_ϑ and β = β_ℓ. Its hypotheses hold:
 - injectivity and testedness, as above (Steps 3 and 1(b));
 - integrality, which is [Theorem 4.3.1](4.3.1_comparison-forms/paper.md)(iv); it applies because ℓ is prime to the norm of the modulus of ϑ, by (a);
 - the denominator bound, which is (b).

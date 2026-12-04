@@ -1,40 +1,93 @@
-# 4.2.1.1.1.2 Removing hyperbolic planes from a standard exchange
+# Theorem 4.2.1.1.1.2 · Removing hyperbolic planes from a standard exchange
 
-*Theorem 4.2.1.1.1.2* · `U0.5.2.1.1.1.1.2`
+*How does a standard exchange survive removing hyperbolic planes?*
 
-**Question.** How does a standard exchange survive removing hyperbolic planes?
+`U0.5.2.1.1.1.1.2` · Journal tier: **technical**
 
-**Statement.** Removing hyperbolic planes: if the big space has p ≥ 1 extra hyperbolic planes and the large side has p extra signs of each kind, a standard exchange for the bigger triple gives, by taking constant terms along the planes, a standard exchange for the smaller triple. The small side and the factor stay the same, and the small-side datum is replaced by its zero term.
+**Statement:** Taking constant terms along p hyperbolic planes turns a standard exchange for (W′ = ℍ^p ⊕ W, V′, U) into one for (W, V, U): the small side U and the factor ℓ are unchanged, the large-side datum becomes its cone integral, the small-side datum becomes its zero term, and every determinant vector for (W, V) lifts to one for (W′, V′).
 
-**Summary (core idea).** Take the constant term of both sides of the exchange for the bigger triple along an isotropic line of the big space: on the large side the tower property of theta lifts (Rallis) gives γ times the theta integral for the smaller pair at a cone integral f(x), with |γ|²·Π(e) = C·Π(e+1), and on the small side only the zero rational vector survives (the standard column datum lives on full-rank matrices), leaving the vacuum factor times the small-side theta integral of the zero term of y. Dividing by γ gives the exchange with one plane fewer, with the drop Π(e+1) → Π(e) absorbed exactly into |γ|²; planes are removed one at a time by induction, and the cone integral carries determinant vectors onto determinant vectors.
+**Why it is needed:** This step brings the comparison to where the proof needs it. In Step 3, the parent removes b + p hyperbolic planes along the reversed splittings to carry the exchange down to W with the same factor, taking successive zero terms to obtain the flipped real datum y^φ on the U⁻ side. Without this descent, the parent would have no exchange on W for standard column data to extend to locally constant column data with partners.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): For one plane, [Proposition 4.2.1.1.1.2.A12](../../../../../../../../long_paper.md#a-thetaLarge_move) permits replacing the large side by a reindexed hyperbolic sum up to a unit phase, and with the common test ζI′, [Proposition 4.2.1.1.1.1.2.A1](../../../../../../../../long_paper.md#a-exists_constant_term_thetaLarge) gives the character-independent cone map and the normalization that absorbs the L-value shift, preserving ℓ. On the small side, [Theorem 4.2.1.1.1.1.1.A14](../../../../../../../../long_paper.md#a-ReadsAt-isTargetBounded) permits unfolding over rational vectors by [Theorem 4.2.1.1.1.2.A9](../../../../../../../../long_paper.md#a-integral_thetaIntegral_lineRadical), [Theorem 4.2.1.1.1.1.1.A4](../../../../../../../../long_paper.md#a-Space-Splitting-sourceTerm_levi) transports source slices, and the conjugate-place transpose identity lets [Theorem 4.2.1.1.1.1.1.A5](../../../../../../../../long_paper.md#a-ReadsAt-sourceTerm_localDatum) recover the lower column datum, giving the lower integral at y₀ times the vacuum factor from the zero vector, while [Theorem 4.2.1.1.1.2.A6](../../../../../../../../long_paper.md#a-constTermAt_smul_k) supplies a second zero slice whose translation invariance, transported by Weil covariance, combines with full-rank column support to give vanishing of nonzero isotropic terms by [Theorem 4.2.1.1.1.2.A10](../../../../../../../../long_paper.md#a-name_eq_zero_of_invariant). Factor the adapted splitting and use strong induction to compose the cone maps, zero slices, and determinant-vector lifts supplied by [Proposition 4.2.1.1.1.2.A11](../../../../../../../../long_paper.md#a-surjOn_cone_integral_detVectors) under the rank and weight hypotheses.
 
-The parent result, Theorem 5.2.1.1.1 (§5.2.1.1.1), obtains its exchange identity by building a standard exchange at the top of a tower, where the ranks are large and the small side is the opposite space U⁻, and then carrying it down to the ranks in its statement. This section is the carrying-down step. The parent applies it to remove b + p hyperbolic planes at once from the big space and the large side. The L-value product shifts one step per plane while the equal-rank factor stays unchanged, and the small-side datum ends up as its iterated zero term, which is the flip y^φ.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is a descent map f, a removal of planes on standard exchanges. A standard exchange for (Y, L, U) is a pair of rapidly decreasing data such that, for every split tame character, the large-side theta integral over [U(L)] on the standard row datum equals c times the small-side theta integral over [U(U)] on the standard column datum, with D|c|² = Π(rk L − rk Y/2)·ℓ(𝔠). For one plane, f is the cone integral: an integral of the datum's real line term over K_∞ × (ℂ^×)^Σ, weighted by a character in a and by |a|^z. For several planes, f is the composite of these one-plane maps. On the small side the datum is simply replaced by its zero term y₀, its slice at plane coordinate 0 in the mixed model. Proposition 5.2.1.1.1.2 states that this turns a standard exchange for (ℍ^p ⊕ W, V′, U) into one for (W, V, U) with the same U and the same ℓ. It adds that every determinant vector for (W, V) lifts to one for (W′, V′).
+> **The crux** · technique: **Frame matching and full-rank vanishing**
+>
+> Removing one plane hinges on eliminating every contribution from a nonzero isotropic vector on the small side. With translation invariance in hand, it suffices to show that the pairing is nonzero throughout the support of the sliced datum. Matching the frame at the conjugate places turns the projection into the ordinary transpose of the embedding, so the slice formula reveals full-rank support. Full rank supplies the nonzero pairing required by the Harris–Kudla–Sweet vanishing criterion.
 
-Two things threaten the descent. The L-value index drops from e + 1 to e. In addition, the constant term of the small-side theta integral unfolds into a sum over all rational vectors ξ of U, and it is not clear that this sum collapses to a single theta integral.
+### Depends on (8)
 
-The proof takes constant terms one plane at a time, by strong induction on p. On the large side, Rallis's tower property, in the form of Theorem 5.2.1.1.1.1.2.A1, gives γ times the lower theta integral of the cone integral. The relation |γ|²Π(e) = CΠ(e+1) cancels the index shift exactly, so ℓ survives unchanged. On the small side, the standard column datum is supported on full-rank matrices. This feeds the Harris–Kudla–Sweet invariance criterion, which kills every isotropic ξ ≠ 0 and leaves κ times the theta integral of y₀. The subtle step is matching the integral frame of the splitting with the column datum. Because that datum lives at the conjugate places, the coordinate projection becomes a plain transpose, I′wᵀ = (wI)ᵀ, and only then does the slice formula apply. Note also that f is not claimed to preserve determinant vectors. The section provides only a determinant-vector preimage.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+Also given to the AI: [Theorem 4.2.1.1.1.1.1.A5](../../../../../../../../long_paper.md#a-ReadsAt-sourceTerm_localDatum) · [Theorem 4.2.1.1.1.1.1.A4](../../../../../../../../long_paper.md#a-Space-Splitting-sourceTerm_levi) · [Theorem 4.2.1.1.1.2.A6](../../../../../../../../long_paper.md#a-constTermAt_smul_k) · [Theorem 4.2.1.1.1.2.A10](../../../../../../../../long_paper.md#a-name_eq_zero_of_invariant)
+
+**Propositions (3)**
+
+- [Proposition 4.2.1.1.1.1.2.A1](../../../../../../../../long_paper.md#a-exists_constant_term_thetaLarge) (**given to the AI**) `Constant term tower property` — Tower property. The larger theta lift’s plane constant term at m(1,g) equals γ·Θ^L_{W,V}(𝒞(v′), R_σ(ζ))(g), with γ ≠ 0 and |γ|²Π(e) = CΠ(e+1).
+- [Proposition 4.2.1.1.1.2.A11](../../../../../../../../long_paper.md#a-surjOn_cone_integral_detVectors) (**given to the AI**) `Determinant vector lifting` — Under the rank and splitting hypotheses, every determinant vector of type (k, j) for (W, V) is the cone integral of one of the same type for (W′, V′).
+- [Proposition 4.2.1.1.1.2.A12](../../../../../../../../long_paper.md#a-thetaLarge_move) (**given to the AI**) `large-side move` — Under the frame-change hypotheses, each split tame character 𝔠 admits u with |u| = 1 such that I_{W,V}(v, Φ)(g) = u·I_{W₁,V₁}(v, Φ)(kg) for all v, Φ, g.
+
+**Lemmas (5)**
+
+5 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Proposition 4.2.1.1.1.1.2.A1](../../../../../../../../long_paper.md#a-exists_constant_term_thetaLarge) (**given to the AI**) · [Lemma 4.2.1.1.1.2.A8](../../../../../../../../long_paper.md#a-exists_isBaseAdapted) · [Proposition 4.2.1.1.1.2.A11](../../../../../../../../long_paper.md#a-surjOn_cone_integral_detVectors) (**given to the AI**) · [Proposition 4.2.1.1.1.2.A12](../../../../../../../../long_paper.md#a-thetaLarge_move) (**given to the AI**) · [Lemma 4.2.1.1.1.A6](../../../../../../../../long_paper.md#a-slice_zero_comp)
+
+[Open Appendix A](../../../../../../../../long_paper.md#app-5-2-1-1-1-2)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.2.1.1.1.1.2>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.2.1.1.1.2)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../../long_paper.md#u-U0-5-2-1-1-1-1-2))
+- Lean: `exists_stdExchange_removing_planes` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 去掉双曲平面后，标准交换如何保持？
+#### 定理 4.2.1.1.1.2 · 从标准交换中移去双曲平面
 
-上级结果定理 5.2.1.1.1（§5.2.1.1.1）获得其交换恒等式的方式是：先在塔的顶端构造一个标准交换（此处秩很大，小侧为相反空间 U⁻），再将其下推到定理陈述中的秩。本节就是这一下推步骤。上级结果用它从大空间和大侧一次性去掉 b + p 个双曲平面。每去掉一个平面，L 值乘积就移动一步，而等秩因子保持不变；小侧数据最终成为其迭代零项，即翻转 y^φ。
+*去掉双曲平面后，标准交换如何保持？*
 
-新对象是下降映射 f，即标准交换上的一种去平面操作。(Y, L, U) 的标准交换是一对速降数据，使得对每个分裂驯顺特征，标准行数据上沿 [U(L)] 的大侧 theta 积分等于 c 乘以标准列数据上沿 [U(U)] 的小侧 theta 积分，且 D|c|² = Π(rk L − rk Y/2)·ℓ(𝔠)。对单个平面，f 是锥积分：将数据的实直线项在 K_∞ × (ℂ^×)^Σ 上积分，权重为关于 a 的一个特征与 |a|^z。对多个平面，f 是这些单平面映射的复合。在小侧，数据直接替换为其零项 y₀，即它在混合模型中平面坐标为 0 处的切片。命题 5.2.1.1.1.2 断言，这一操作把 (ℍ^p ⊕ W, V′, U) 的标准交换变为 (W, V, U) 的标准交换，U 与 ℓ 均不变。该命题还指出，(W, V) 的每个行列式向量都可提升为 (W′, V′) 的行列式向量。
+期刊分档：**技术性**
 
-下降过程面临两个威胁。L 值的指标从 e + 1 降为 e。此外，小侧 theta 积分的常数项展开为对 U 的全部有理向量 ξ 的求和，而这一求和是否坍缩为单个 theta 积分并不明显。
+**陈述：**沿 p 个双曲平面取常数项，把 (W′ = ℍ^p ⊕ W, V′, U) 的标准交换变为 (W, V, U) 的标准交换：小侧 U 与因子 ℓ 不变，大侧数据变为其锥积分，小侧数据变为其零项，并且 (W, V) 的每个行列式向量都可提升为 (W′, V′) 的行列式向量。
 
-证明逐个平面地取常数项，对 p 作强归纳。在大侧，Rallis 塔性质（以定理 5.2.1.1.1.1.2.A1 的形式）给出 γ 乘以锥积分的较低层 theta 积分。关系式 |γ|²Π(e) = CΠ(e+1) 恰好抵消指标的移动，因此 ℓ 保持不变。在小侧，标准列数据支撑在满秩矩阵上。这一点满足 Harris–Kudla–Sweet 不变性判别法的条件，从而消去每个迷向的 ξ ≠ 0，只剩下 κ 乘以 y₀ 的 theta 积分。微妙之处在于使分裂的整标架与列数据相匹配。由于该数据位于共轭位处，坐标投影变为普通转置 I′wᵀ = (wI)ᵀ，此后切片公式方可适用。还需注意，本节并不声称 f 保持行列式向量，而只给出行列式向量原像。
+**为什么需要：**这一步把已有的比较带到证明需要用它的地方。上一级在第 3 步沿反向分解移去 b + p 个双曲平面，把交换降到 W 并保留原来的交换因子，同时逐次取零项，在 U⁻ 一侧得到翻转后的实处数据 y^φ。没有这一步，上一级就无法从 W 上的标准列数据出发，把交换恒等式推广到具有配对数据的局部常值列数据。
+
+**怎么证** (*AI 测试所用的总结原文*)：对于一个平面，[thetaLarge_move] 允许用重新编索引的双曲和替换大侧，两者相差一个单位相位因子，而在采用共同的检验函数 ζI′ 时，[exists_constant_term_thetaLarge] 给出与特征标无关的锥映射以及吸收 L 值偏移的归一化，并保持 ℓ 不变。在小侧，[ReadsAt.isTargetBounded] 允许借助 [integral_thetaIntegral_lineRadical] 将积分展开为对有理向量的求和，[Space.Splitting.sourceTerm_levi] 转移源切片，而共轭素位处的转置恒等式使 [ReadsAt.sourceTerm_localDatum] 能够恢复下层列数据，从而得到 y₀ 处的下层积分乘以零向量给出的真空因子，同时 [constTermAt_smul_k] 给出第二个零切片，其平移不变性经由 Weil 协变性转移后，与满秩列支撑相结合，由 [name_eq_zero_of_invariant] 得出非零各向同性项消失。将适配分裂分解，并在秩与权重的假设下用强归纳法复合锥映射、零切片以及 [surjOn_cone_integral_detVectors] 给出的行列式向量提升。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**标架匹配与满秩消失**
+>
+> 去掉一个双曲平面的难点，在于消去小侧常数项中每个非零迷向向量的贡献。有了平移不变性，只要证明配对在切片数据的整个支集上处处非零，就能推出这些项消失。在共轭位处匹配标架后，坐标投影可写成嵌入的普通转置，于是切片公式给出支集上的满秩性。满秩保证了 Harris–Kudla–Sweet 消失判据所需的非零配对。
+
+#### 依赖 (8)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+AI 测试中还提供了：[定理 4.2.1.1.1.1.1.A5](../../../../../../../../long_paper.md#a-ReadsAt-sourceTerm_localDatum) · [定理 4.2.1.1.1.1.1.A4](../../../../../../../../long_paper.md#a-Space-Splitting-sourceTerm_levi) · [定理 4.2.1.1.1.2.A6](../../../../../../../../long_paper.md#a-constTermAt_smul_k) · [定理 4.2.1.1.1.2.A10](../../../../../../../../long_paper.md#a-name_eq_zero_of_invariant)
+
+**命题 (3)**
+
+- [命题 4.2.1.1.1.1.2.A1](../../../../../../../../long_paper.md#a-exists_constant_term_thetaLarge) (**AI 测试中提供**) `Constant term tower property` — 塔性质。较大西塔提升沿该平面在 m(1,g) 处的常数项等于 γ·Θ^L_{W,V}(𝒞(v′), R_σ(ζ))(g)，其中 γ ≠ 0 且 |γ|²Π(e) = CΠ(e+1)。
+- [命题 4.2.1.1.1.2.A11](../../../../../../../../long_paper.md#a-surjOn_cone_integral_detVectors) (**AI 测试中提供**) `Determinant vector lifting` — 在秩与分裂假设下，(W, V) 的每个 (k, j) 型行列式向量都是 (W′, V′) 的某个同型行列式向量的锥积分。
+- [命题 4.2.1.1.1.2.A12](../../../../../../../../long_paper.md#a-thetaLarge_move) (**AI 测试中提供**) `large-side move` — 在标架变换假设下，对每个分裂驯特征 𝔠，存在满足 |u| = 1 的 u，使所有 v, Φ, g 均满足 I_{W,V}(v, Φ)(g) = u·I_{W₁,V₁}(v, Φ)(kg)。
+
+**引理 (5)**
+
+本节用到 5 个常规结果，在详细证明的附录 A 中证明。
+
+[命题 4.2.1.1.1.1.2.A1](../../../../../../../../long_paper.md#a-exists_constant_term_thetaLarge) (**AI 测试中提供**) · [引理 4.2.1.1.1.2.A8](../../../../../../../../long_paper.md#a-exists_isBaseAdapted) · [命题 4.2.1.1.1.2.A11](../../../../../../../../long_paper.md#a-surjOn_cone_integral_detVectors) (**AI 测试中提供**) · [命题 4.2.1.1.1.2.A12](../../../../../../../../long_paper.md#a-thetaLarge_move) (**AI 测试中提供**) · [引理 4.2.1.1.1.A6](../../../../../../../../long_paper.md#a-slice_zero_comp)
+
+[打开附录 A](../../../../../../../../long_paper.md#app-5-2-1-1-1-2)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,6 +95,6 @@ The proof takes constant terms one plane at a time, by strong induction on p. On
 
 - `exists_stdExchange_removing_planes` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.2_removing-hyperbolic-planes-from-standard-exchange/Proof.lean:222](Proof.lean#L222)
 
-**Parent:** [Theorem 4.2.1.1.1: Exchange for partner data with an implicit constant](../)
+**Parent:** [Theorem 4.2.1.1.1 · Exchange for partner data with an implicit constant](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.2_removing-hyperbolic-planes-from-standard-exchange`.

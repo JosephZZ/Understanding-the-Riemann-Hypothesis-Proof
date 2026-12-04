@@ -1,4 +1,4 @@
-<!-- Theorem 2.3.3 (§2.3.3): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../long_paper.md -->
+<!-- Theorem 2.3.3 (§2.3.3): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../long_paper.md -->
 
 <a id="u-U0-3-3-2-2"></a>
 
@@ -8,7 +8,7 @@
 
 Then there are complex numbers c_0, c_1, c_2, … with the following properties.
 (i) If j < m, then every c_i lies in O_ι.
-(ii) Let x be any tuple of translations in the support of Ψ. Let f_e = f_e(x) be the e-th translated datum, and let C = C_{j+1}: forms on X_0 → forms on X_{j+1} be the composite of the first j+1 theta lifts of the chain twisted by ϑ, with data f_0, …, f_j. Then:
+(ii) Let x be any tuple of translations in the support of Ψ. Let f_e = f_e(x) be the e-th translated datum, and let C = C_{j+1}: forms on X_0 → forms on X_{j+1} be the composite of the first j+1 theta lifts of the chain, with data f_0, …, f_j, where the lift from X_e to X_{e+1} uses the theta kernel for the character μ⁰_{e+1} ϑ^{e+1}. Then:
   (a) ω_j(1, b) f_j = f_j for every b in the maximal compact subgroup K_l of U(X_{j+1}) at l, where ω_j is the Weil representation of the j-th lift;
   (b) for every form φ on X_0 fixed by K_l,
       ∑_{i=0}^{𝔯} c_i · T_{l,i}(Cφ) = p^{δ_p} · C(T_{l,𝔯} φ).
@@ -18,7 +18,7 @@ Here T_{l,i} is the Hecke operator of the double coset of diag(ϖ_l·1_i, 1) in 
 - admissible data, a twist ϑ with conductor set Q and modulus n_ϑ = ∏_{v∈Q} N(v), and a good chain datum Ψ for ϑ;
 - a prime p ∤ n_ϑ, a marked set Λ at p, a prime l ∈ Λ, and an index j ≥ 0.
 
-We show that the Hecke operator T_{l,𝔯} on the initial space X_0 can be moved through the first j+1 theta lifts of the chain:
+We show that the Hecke operator T_{l,𝔯} on the initial space X_0 can be moved through the first j+1 theta lifts of the chain, where the lift from X_e to X_{e+1} uses the theta kernel for the character μ⁰_{e+1} ϑ^{e+1}:
 
   ∑_{i≤𝔯} c_i T_{l,i} C = p^{δ_p} C T_{l,𝔯}  on l-spherical forms.
 
@@ -166,7 +166,7 @@ where a is the base change of the rank twist of ν_{e+1} attached to X_{e+1}. (T
 
 **4. One step of the chain**
 
-**Lifts and Hecke polynomials.** For e ≥ 0 let L_e be the theta lift from forms on X_e to forms on X_{e+1}, with kernel twisted by ϑ and datum f_e = f_e(x). Its two characters are the rank twists of ν_{e+1} to X_e and to X_{e+1}. Set C_0 = id and C_{e+1} = L_e ∘ C_e, so C = C_{j+1}.
+**Lifts and Hecke polynomials.** For e ≥ 0 let L_e be the theta lift from forms on X_e to forms on X_{e+1}, with the theta kernel for ν_{e+1} = μ⁰_{e+1} ϑ^{e+1} and datum f_e = f_e(x). Its two characters are the rank twists of ν_{e+1} to X_e and to X_{e+1}. Set C_0 = id and C_{e+1} = L_e ∘ C_e, so C = C_{j+1}.
 
 For a space of rank n, the Hecke polynomial at the split place l is
 

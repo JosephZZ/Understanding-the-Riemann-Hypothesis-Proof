@@ -1,44 +1,85 @@
-# 2.3.4.1.3.1 Dimension bound via a cone volume: over a field of characteristic p, the …
+# Theorem 2.3.4.1.3.1 · Dimension bound via a cone volume: over a field of characteristic p, the …
 
-*Theorem 2.3.4.1.3.1* · `U0.3.3.3.1.3.1`
+*How is the dimension of E bounded by a cone volume?*
 
-**Question.** How is the dimension of E bounded by a cone volume?
+`U0.3.3.3.1.3.1` · Journal tier: **key idea**
 
-**Statement.** Dimension bound via a cone volume: over a field of characteristic p, the dimension of the excess-free forms is at most the number of cosets of the lower Iwahori subgroup in the block-diagonal Levi subgroup times the volume of the excess cone of level h + N(k+1) intersected with the slab of degrees in [n+k, n+k+1].
+**Statement:** Over a field of characteristic p, the space E of excess-free forms for the consecutive pair (a, a+1) has dim E ≤ [L : I∩L]·vol(C∩Σ), proved by a Stepanov-type auxiliary polynomial in which the Frobenius substitution x ↦ x^m replaces multiplicity.
 
-**Summary (core idea).** This is Stepanov's method with Frobenius: for m a large power of q, embed m^{kN} copies of the excess-free forms into polynomials ∑_u x^{γ(u)} F_u(x^m), which Levi translates respect because x ↦ x^m commutes with the action modulo p, and observe that a term of least weight among all translates has exponent in m·(C ∩ Σ) — at the pair (a, a+1) because the F_u are excess-free, and at every other pair of consecutive indices by the root lemma. Reading these coefficients at Levi coset representatives of the Iwahori subgroup is therefore injective, and counting points of C ∩ Σ on the lattice of mesh 1/m gives the volume as m → ∞.
+**Why it is needed:** This step lets the proof limit the number of exceptions by measuring a region. The parent uses the Levi coset count and the volume of the positive-level excess cone inside a slab as the starting point for its translation to the level-zero cone. Without this link between dimension and volume, the slab density calculation could give no bound on the space of excess-free forms.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): For powers m of q, pack m^{kN} excess-free forms into a Stepanov polynomial using Frobenius dilation, which commutes with Levi translation, and degree-adjusted monomial shifts covering every residue class modulo m. Iwahori triangularity makes a least-weight term among the right coset representative translates least across the Levi orbit. For each within-block adjacent pair, apply [Theorem 2.3.4.1.3.1.1 · The root lemma](2.3.4.1.3.1.1_root-lemma/) with weights b on even letters and −b on odd letters and l = 0. Since w² = p = 0 forces w = 0 in K, the divisibility hypotheses reduce to lower-weight vanishing throughout the orbit and nonvanishing at the selected term. Shift degrees give slab membership after scaling, and excess-freeness and the bound of shift excess by total shift degree give the block-boundary bound h + N(k+1), so, given the within-block inequalities, reading coefficients in the scaled cone–slab intersection across the representatives is injective and the lattice count divided by m^{kN} tends to the volume.
 
-We are inside the proof of Theorem 3.3.4.1.3 (§3.3.4.1.3). That theorem bounds [GL_k(W):𝒫]·dim E ≤ (1+κ)μ^N for the space E of excess-free forms over a field of characteristic p. Its first step needs a volume to compute, and this section supplies it. Theorem 3.3.4.1.3.1 (§3.3.4.1.3.1) proves dim E ≤ [L : I∩L]·vol(C∩Σ). Here L is the Levi subgroup and I the Iwahori subgroup. C is an excess cone and Σ is the slab of exponents whose per-letter degrees lie in [n+k, n+k+1]. The parent then translates C to the level-0 cone, whose share of every slab is known, and lets a flag count cancel the index.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-A form lies in E when all its Levi translates vanish at exponents whose excess at the pair (a, a+1) exceeds h. This condition constrains only one pair of indices. The cone C, however, imposes Frobenius inequalities at every consecutive pair. Its excess is at most h+N(k+1) at (a, a+1) and at most 0 at every other pair. The difficulty is to bound a space defined by one condition by the volume of a region cut out by many.
+> **The crux** · sub-problem: **The root lemma** → [Theorem 2.3.4.1.3.1.1 · The root lemma](2.3.4.1.3.1.1_root-lemma/)
+>
+> The proof hinges on finding a nonzero coefficient whose rescaled exponent satisfies the cone conditions within each block. Excess-freeness controls only the pair across the block boundary, leaving open the possibility that a nonzero input has all its recorded coefficients zero. Iwahori triangularity preserves the minimum weight found among the coset representative translates throughout the Levi orbit, so [Theorem 2.3.4.1.3.1.1](2.3.4.1.3.1.1_root-lemma/) can certify that the chosen coefficient is among those recorded.
 
-The tool is a Stepanov-type auxiliary polynomial in which the Frobenius substitution x ↦ x^m, with m = q^t, replaces multiplicity. One takes m^{kN} excess-free forms F_u, indexed by functions u from the kN variables to {0,…,m−1}. One then forms Ψ(F) = ∑_u x^{γ(u)} F_u(x^m). The padding exponents γ(u) are congruent to u modulo m and have per-letter degree in [mk, mk+m). The reading map records the coefficients of the translates r·Ψ(F), for r running over coset representatives of I∩L in L. It reads them at the points mλ with λ in (C∩Σ)∩m⁻¹ℤ^{kN}. This turns the dimension bound into a lattice-point count.
+### Depends on (7)
 
-The substitution x ↦ x^m commutes with the GL_k(W)-action (Lemma 3.3.4.1.3.1b), because m is a power of q. Translates of Ψ(F) therefore split along the padding. Take a term of least weight among all translates, with exponent α. Its degrees put α/m in Σ. Excess-freeness, together with the padding's excess bound N(k+1), controls the pair (a, a+1); that loss comes only from the padding. The root lemma gives excess ≤ 0 at every other pair. So the reading map is injective, and m^{kN}·dim E ≤ [L:I∩L]·#(C∩Σ∩m⁻¹ℤ^{kN}). Letting m → ∞ yields the volume. The subtle point is that the root lemma's hypothesis must hold for every g ∈ L, not only for the representatives. This follows from factoring g⁻¹r = ηr′ with η ∈ I∩L, from minimality, and from the fact that Iwahori elements do not lower weight, since off-triangular entries lie in pK = 0.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
-The one subsection, Proposition 3.3.4.1.3.1.1 (§3.3.4.1.3.1.1), is the root lemma. Suppose an exponent has least weight among the terms of every Levi translate and its coefficient survives. Then, provided the weight gaps c(u_s) − c(ū_s) lie in [2/5, 8/5], it satisfies the Frobenius inequality E·q ≤ M (excess ≤ 0) for each letter and each pair of distinct indices within a Levi block. Since w = 0 here, its divisibility hypotheses collapse to plain non-vanishing. Applied with l = 0 at each pair (b, b+1) with b ≠ a, it furnishes exactly the cone conditions of C away from (a, a+1). We turn to it now.
+**Sub-theorems (1)**
+
+- [Theorem 2.3.4.1.3.1.1 · The root lemma](2.3.4.1.3.1.1_root-lemma/) — *Why does a least-weight exponent satisfy the Frobenius inequality?* — The root lemma (Theorem 2.3.4.1.3.1.1) is applied with weight ω, l = 0 and the two-block labelling at a′, at every consecutive pair (b, b+1) with b ≠ a.
+
+**Lemmas (6)**
+
+6 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 2.3.4.1.3.1.A2](../../../../../../../../long_paper.md#a-TwistingData-excessWeight_mem_Icc) · [Lemma 2.3.4.1.3.1.A3](../../../../../../../../long_paper.md#a-TwistingData-frobenius_pow_congr) · [Lemma 2.3.4.1.3.1.A4](../../../../../../../../long_paper.md#a-TwistingData-p_dvd_letterMatrix_of_mem_parahoric) · [Lemma 2.3.4.1.3.1.A5](../../../../../../../../long_paper.md#a-TwistingData-polyAction_polyOfCoeffs) · [Lemma 2.3.4.1.3.1.A6](../../../../../../../../long_paper.md#a-aeval_sub_mem_of_gaussFiltration) · [Lemma 2.3.4.1.3.1.A7](../../../../../../../../long_paper.md#a-isBounded_inter_slab)
+
+[Open Appendix A](../../../../../../../../long_paper.md#app-3-3-4-1-3-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.3.3.3.1.3.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-2.3.4.1.3.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../../long_paper.md#u-U0-3-3-3-1-3-1))
+- Lean: `TwistingData.finrank_excessCond_le_volume` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 如何用锥体积界定 E 的维数？
+#### 定理 2.3.4.1.3.1 · 经由锥体积的维数界：在特征 p 的域上，…
 
-我们正处于定理 3.3.4.1.3（§3.3.4.1.3）的证明之中。该定理对特征 p 的域上无超出形式构成的空间 E 给出界 [GL_k(W):𝒫]·dim E ≤ (1+κ)μ^N。其证明的第一步需要一个可计算的体积，本节正是提供这一体积。定理 3.3.4.1.3.1（§3.3.4.1.3.1）证明 dim E ≤ [L : I∩L]·vol(C∩Σ)。这里 L 是 Levi 子群，I 是 Iwahori 子群。C 是一个超出锥，Σ 是由每个字母的次数落在 [n+k, n+k+1] 中的指数构成的条带。随后，上级证明将 C 平移到 0 层锥（其在每个条带中所占的份额是已知的），并利用旗计数消去指标。
+*如何用锥体积界定 E 的维数？*
 
-一个形式属于 E，当且仅当它的所有 Levi 平移在那些于指标对 (a, a+1) 处超出量大于 h 的指数上都为零。这一条件只约束一对指标。然而，锥 C 在每一对相邻指标处都施加 Frobenius 不等式：其在 (a, a+1) 处的超出量至多为 h+N(k+1)，在其余每一对处至多为 0。困难在于：要用一个由许多条件切出的区域的体积，去界定一个仅由一个条件定义的空间。
+期刊分档：**关键**
 
-所用工具是一个 Stepanov 型辅助多项式，其中以 Frobenius 代换 x ↦ x^m（m = q^t）代替重数。取 m^{kN} 个无超出形式 F_u，以从 kN 个变量到 {0,…,m−1} 的函数 u 为指标。然后构造 Ψ(F) = ∑_u x^{γ(u)} F_u(x^m)。填充指数 γ(u) 模 m 同余于 u，且每个字母的次数落在 [mk, mk+m) 中。读取映射记录平移 r·Ψ(F) 的系数，其中 r 遍历 I∩L 在 L 中的陪集代表元；读取位置为点 mλ，其中 λ 取遍 (C∩Σ)∩m⁻¹ℤ^{kN}。这便把维数界转化为格点计数。
+**陈述：**在特征 p 的域上，关于相邻指标对 (a, a+1) 的无超出形式空间 E 满足 dim E ≤ [L : I∩L]·vol(C∩Σ)；证明使用 Stepanov 型辅助多项式，其中以 Frobenius 代换 x ↦ x^m 代替重数。
 
-由于 m 是 q 的幂，代换 x ↦ x^m 与 GL_k(W) 作用交换（引理 3.3.4.1.3.1b）。因此 Ψ(F) 的平移沿填充分解。在所有平移中取权最小的一项，设其指数为 α。由次数可知 α/m 属于 Σ。无超出性连同填充的超出量界 N(k+1) 控制了指标对 (a, a+1)；这一损失仅来自填充。根引理给出在其余每一对处超出量 ≤ 0。于是读取映射是单射，从而 m^{kN}·dim E ≤ [L:I∩L]·#(C∩Σ∩m⁻¹ℤ^{kN})。令 m → ∞ 即得体积。微妙之处在于，根引理的假设必须对每个 g ∈ L 成立，而不仅对代表元成立。这一点来自分解 g⁻¹r = ηr′（其中 η ∈ I∩L）、极小性，以及 Iwahori 元素不降低权这一事实——后者成立是因为非三角位置的元素落在 pK = 0 中。
+**为什么需要：**这一步让证明可以用一个区域的大小来限制例外的数目。父节点以 Levi 子群的陪集数和正层无超额锥在薄层内的体积为起点，再把这个区域平移到零层无超额锥内。若没有维数与体积之间的这层联系，薄层体积占比公式就无法给出无超额形式空间的维数上界。
 
-唯一的小节，命题 3.3.4.1.3.1.1（§3.3.4.1.3.1.1），即根引理。设某个指数在每个 Levi 平移的各项中具有最小权，且其系数不为零。那么，只要权差 c(u_s) − c(ū_s) 落在 [2/5, 8/5] 中，它对每个字母以及同一 Levi 块内每一对不同指标都满足 Frobenius 不等式 E·q ≤ M（超出量 ≤ 0）。由于此处 w = 0，其整除性假设退化为单纯的非零条件。在每一对 b ≠ a 的 (b, b+1) 处以 l = 0 应用该命题，恰好给出 C 在 (a, a+1) 之外的锥条件。下面我们转向这一命题。
+**怎么证** (*AI 测试所用的总结原文*)：对 q 的幂 m，利用与 Levi 平移可交换的 Frobenius 伸缩，以及覆盖模 m 每个剩余类的经次数调整的单项式移位，将 m^{kN} 个无超额形式合并到一个 Stepanov 多项式中。由 Iwahori 三角性，在各右陪集代表给出的平移中选出的最小权重项，在整个 Levi 轨道上也具有最小权重。对块内的每个相邻对应用 [TwistingData.root_lemma]，在偶数字母上取权重 b，在奇数字母上取权重 −b，并令 l = 0。由于 w² = p = 0 在 K 中迫使 w = 0，整除性假设化为较低权重项在整个轨道上消失，以及所选项不消失。移位次数保证缩放后落在板状区域内，无超额性以及移位超额不超过总移位次数这一事实给出块边界的界 h + N(k+1)。因此，在满足块内不等式的条件下，从各代表的平移中读取缩放后的锥与板状区域交集内的系数给出单射，且格点数除以 m^{kN} 后趋于该体积。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 子问题：**根引理** → [定理 2.3.4.1.3.1.1 · 根引理](2.3.4.1.3.1.1_root-lemma/)
+>
+> 证明的关键是找到一个非零系数，使其指数缩放后满足锥对各块内部的限制。无超额条件只约束分块边界处的那对相邻指标，仅凭这一点，还无法排除输入非零而读出的系数全为零的情形。Iwahori 子群的三角性保证，在陪集代表的作用下找到的最小权重在整个 Levi 轨道上仍然最小，因而可用[定理 2.3.4.1.3.1.1](2.3.4.1.3.1.1_root-lemma/) 确认选中的系数确实会被读到。
+
+#### 依赖 (7)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**子定理 (1)**
+
+- [定理 2.3.4.1.3.1.1 · 根引理](2.3.4.1.3.1.1_root-lemma/) — *为何最小权指数满足 Frobenius 不等式？* — 在每一对 b ≠ a 的相邻指标 (b, b+1) 处，以权 ω、l = 0 以及在 a′ 处的两块标记应用根引理（定理 2.3.4.1.3.1.1）。它表明最小权指数 α 满足 e_i^{b,b+1}(α) ≤ 0，从而给出 C 在指标对 (a, a+1) 之外的锥条件。
+
+**引理 (6)**
+
+本节用到 6 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 2.3.4.1.3.1.A2](../../../../../../../../long_paper.md#a-TwistingData-excessWeight_mem_Icc) · [引理 2.3.4.1.3.1.A3](../../../../../../../../long_paper.md#a-TwistingData-frobenius_pow_congr) · [引理 2.3.4.1.3.1.A4](../../../../../../../../long_paper.md#a-TwistingData-p_dvd_letterMatrix_of_mem_parahoric) · [引理 2.3.4.1.3.1.A5](../../../../../../../../long_paper.md#a-TwistingData-polyAction_polyOfCoeffs) · [引理 2.3.4.1.3.1.A6](../../../../../../../../long_paper.md#a-aeval_sub_mem_of_gaussFiltration) · [引理 2.3.4.1.3.1.A7](../../../../../../../../long_paper.md#a-isBounded_inter_slab)
+
+[打开附录 A](../../../../../../../../long_paper.md#app-3-3-4-1-3-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -46,10 +87,10 @@ The one subsection, Proposition 3.3.4.1.3.1.1 (§3.3.4.1.3.1.1), is the root lem
 
 - `TwistingData.finrank_excessCond_le_volume` — [units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked/2.3.4.1_elementary-divisors-frobenius-twisted-hecke-operators/2.3.4.1.3_dimension-excess-free-forms-modulo-p/2.3.4.1.3.1_dimension-bound-via-cone-volume/Proof.lean:33](Proof.lean#L33)
 
-**Parent:** [Theorem 2.3.4.1.3: Dimension of excess-free forms modulo p: the index of the two-block parahoric …](../)
+**Parent:** [Theorem 2.3.4.1.3 · Dimension of excess-free forms modulo p: the index of the two-block parahoric …](../)
 
 **Theorems below it:**
 
-- [Theorem 2.3.4.1.3.1.1: The root lemma](2.3.4.1.3.1.1_root-lemma/)
+- [Theorem 2.3.4.1.3.1.1 · The root lemma](2.3.4.1.3.1.1_root-lemma/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked/2.3.4.1_elementary-divisors-frobenius-twisted-hecke-operators/2.3.4.1.3_dimension-excess-free-forms-modulo-p/2.3.4.1.3.1_dimension-bound-via-cone-volume`.

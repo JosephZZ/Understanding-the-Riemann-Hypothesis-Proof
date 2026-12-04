@@ -1,4 +1,4 @@
-<!-- Theorem 3.1.1.1.1 (§3.1.1.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../long_paper.md -->
+<!-- Theorem 3.1.1.1.1 (§3.1.1.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../long_paper.md -->
 
 <a id="u-U0-4-1-1-1-3"></a>
 
@@ -14,7 +14,7 @@
 
 (4) Kernel bound. That integral is bounded by the top kernel ([Lemma 3.1.1.1.1.A28](../../../../../../../long_paper.md#a-IntegralPlace-IsStdLevel-lintegral_energy_le_topKernel)).
 
-The depth lies in two places. First, the packets must be disjoint: two blocks with the same class, the same tail vector and the same coset data must coincide. This is a rigidity property of rational elements of the Bessel subgroup ([Lemma 3.1.1.1.1.A25](../../../../../../../long_paper.md#a-Filling-eq_and_mem_classUnip_of_besselS)). Second, the constants must match exactly. The mass ratio μ_Z is compared with the packet constant through two index formulas (Lemmas [3.1.1.1.1.A10](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-card_reducedImage_mul) and [3.1.1.1.1.A12](../../../../../../../long_paper.md#a-Filling-card_reducedImage_besselS)) and the identity u·v = 1 ([Lemma 3.1.1.1.1.A11](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-g_pow_mul_unipotentMass)), with no loss.
+The depth lies in two places. First, the packets must be disjoint: two blocks with the same class, the same tail vector and the same coset data must coincide. This is a rigidity property of rational elements of the Bessel subgroup ([Proposition 3.1.1.1.1.A25](../../../../../../../long_paper.md#a-Filling-eq_and_mem_classUnip_of_besselS)). Second, the constants must match exactly. The mass ratio μ_Z is compared with the packet constant through two index formulas (Lemmas [3.1.1.1.1.A10](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-card_reducedImage_mul) and [3.1.1.1.1.A12](../../../../../../../long_paper.md#a-Filling-card_reducedImage_besselS)) and the identity u·v = 1 ([Lemma 3.1.1.1.1.A11](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-g_pow_mul_unipotentMass)), with no loss.
 
 **Notation.**
 - G_T is the unitary group over A = ∏_{w∈T}E_w, and 𝖬 is its Haar measure. 𝖬 is right invariant ([Lemma 3.1.1.1.1.A2](../../../../../../../long_paper.md#a-Level-isMulRightInvariant_groupMeasure)).
@@ -66,11 +66,11 @@ This vector depends only on g(i) := (c_i, y_i). For z₀ in the image s := g(J) 
 
 (a) By [Lemma 3.1.1.1.1.A1](../../../../../../../long_paper.md#a-Level-IntermediateGroup-exists_coset), Z is the union of the finitely many cosets K(g)ζ̂. Each has measure 𝖬(K(g)) by right invariance ([Lemma 3.1.1.1.1.A2](../../../../../../../long_paper.md#a-Level-isMulRightInvariant_groupMeasure)). Hence 𝖬(Z) ≤ |Z/K(g)|·𝖬(K(g)).
 
-(b) By [Lemma 3.1.1.1.1.A11](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-g_pow_mul_unipotentMass), u·v = 1. Hence v ∈ (0,∞) and v⁻² = u².
+(b) By [Lemma 3.1.1.1.1.A11](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-g_pow_mul_unipotentMass) and the integrality of g⁻¹ outside T, u·v = 1. Hence v ∈ (0,∞) and v⁻² = u².
 
 (c) In a standard level, K(1) is the box of the level and μ_H(K(1)) = 1.
 
-(d) We apply the index formula, [Lemma 3.1.1.1.1.A10](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-card_reducedImage_mul), to B = H(𝔸_f) and μ = μ_H, and check its hypotheses.
+(d) Using the integrality of g⁻¹ outside T, we apply the index formula, [Lemma 3.1.1.1.1.A10](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-card_reducedImage_mul), to B = H(𝔸_f) and μ = μ_H, and check its hypotheses.
 - If x ∈ H(𝔸_f), then x_T ∈ H_T by the prescribed-column argument of Step 1 ([Lemma 3.1.1.1.1.A5](../../../../../../../long_paper.md#a-Membership-mem-map_mem_unitriangularOn)), and μ_H is right invariant under x_T ([Lemma 3.1.1.1.1.A9](../../../../../../../long_paper.md#a-Level-measureH_spec)).
 - μ_H is carried by H_T, and by [Lemma 3.1.1.1.1.A8](../../../../../../../long_paper.md#a-Filling-exists_toPlaces_eq) every z ∈ H_T is x_T for some x ∈ H(𝔸_f) integral outside T.
 
@@ -78,7 +78,7 @@ The formula gives |H̄|·μ_H(K(g)) = μ_H(K(1)) = 1.
 
 The index formula is stated and proved for an arbitrary subgroup B of G(𝔸_f), not only for subgroups of the lattice stabiliser; the group it counts is the reduction of B ∩ K_f. Accordingly, H̄ here is the reduced image of H, namely the reduction of H(𝔸_f) ∩ K_f, and this is the group that enters S̄ and the packet constant.
 
-(e) By [Lemma 3.1.1.1.1.A12](../../../../../../../long_paper.md#a-Filling-card_reducedImage_besselS), |S̄| = |H̄|·u.
+(e) With the Weil data on E, [Lemma 3.1.1.1.1.A12](../../../../../../../long_paper.md#a-Filling-card_reducedImage_besselS) gives |S̄| = |H̄|·u.
 
 Combining (a)–(e):
 μ_Z = 𝖬(Z)𝖬(K(g))v⁻²
@@ -101,13 +101,13 @@ Since γz is the image of z under (γ⁻¹)⁻¹, [Theorem 3.1.1.1.1.A21](../../
 
 Next, since c_i = c_k,
 h_{c'_i}⁻¹σh_{c'_k} = (h_{c_i}⁻¹γ_ih_{c'_i})⁻¹(h_{c_k}⁻¹γ_kh_{c'_k}) = x_i⁻¹x_k.
-This element is integral outside T by (vi). Its component at T is (x_i)_T⁻¹(x_k)_T = l_il_k⁻¹ ∈ K(g). By [Lemma 3.1.1.1.1.A6](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-mem_principalLevel_iff) it lies in the principal level.
+This element is integral outside T by (vi). Its component at T is (x_i)_T⁻¹(x_k)_T = l_il_k⁻¹ ∈ K(g). Since g⁻¹ is integral outside T, [Lemma 3.1.1.1.1.A6](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-mem_principalLevel_iff) shows that it lies in the principal level.
 <a id="l-4-1-1-1-1b"></a>
 Lemma 3.1.1.1.1b.25 now gives c'_i = c'_k and σ ∈ 𝖴_{c'_i}(g) ⊆ 𝖴(E). By [Theorem 3.1.1.1.1.A23](../../../../../../../long_paper.md#a-unipotentBelow_eq_besselU), 𝖴 is the unipotent group below the top floor. So σ ∈ H_n ∩ 𝖴, and σ = 1 by [Theorem 3.1.1.1.1.A24](../../../../../../../long_paper.md#a-eq_one_of_mem_floorGroup_inf). That is, γ_i = γ_k.
 
 Next we compare the reductions. Since A(i,b) = A(k,b), the two elements given by (0.1) for i and for k share the representative â := â(i,b). Their quotient
 [(n_i)_T⁻¹b̂â⁻¹]·[(n_k)_T⁻¹b̂â⁻¹]⁻¹ = (n_i)_T⁻¹(n_k)_T
-lies in K(g). By [Lemma 3.1.1.1.1.A7](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-reduction_eq_iff), n̄_i = n̄_k.
+lies in K(g). Using the integrality of g⁻¹ outside T again, [Lemma 3.1.1.1.1.A7](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-reduction_eq_iff) gives n̄_i = n̄_k.
 
 Thus (c_i, c'_i, n̄_i, γ_i) = (c_k, c'_k, n̄_k, γ_k), and i = k by (i). ∎
 
@@ -128,7 +128,7 @@ We check the hypotheses of [Proposition 3.1.1.1.1.A26](../../../../../../../long
 Lemma 3.1.1.1.1b.26 therefore provides a neighbourhood U of e_{z₀} such that, for e, k, y' as in the claim,
 μ_H(K(g))·∑_{θ∈Θ}(Re v_θ\*Rv_θ)⁺ ≤ 𝓔(y'), where v_θ(p) = 𝒥(ω_p, l_θ)_{n_θ}.
 
-We compute v_θ for θ = (i,b). Apply [Proposition 3.1.1.1.1.A27](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-correlation_smul_eq_cosetAmplitude) with σ = γ_i, the Weyl datum a_p, the classes c_i, c'_i, the element n_i and the cosets (b, A(i,b)). Its hypotheses are (ii), (vii) and (0.1). It gives
+We compute v_θ for θ = (i,b). Apply [Proposition 3.1.1.1.1.A27](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-correlation_smul_eq_cosetAmplitude) with σ = γ_i, the Weyl datum a_p, the classes c_i, c'_i, the element n_i and the cosets (b, A(i,b)). Its hypotheses here are (ii), (vii), (0.1) and the integrality of g⁻¹ outside T. It gives
 v_θ(p)·B_i(p) = κ_ϱ(ω_p,1)·𝖬(K(g))·A^{(i)}_p.
 
 Take the inner product antilinear in the first variable. Using (viii), then this identity, then (ix),
@@ -141,7 +141,7 @@ This is real, nonnegative and independent of b.
 Summing over Θ and using (2.1),
 μ_H(K(g))·∑_θ(Re v_θ\*Rv_θ)⁺ = μ_H(K(g))·𝖬(K(g))²·|Z/K(g)|·G·∑_{g(i)=z₀}Y_i ≥ G·(μ_Z/D)·∑_{g(i)=z₀}Y_i = c(z₀). ∎
 
-*Step 5 (Siegel's formula at T).* We apply [Proposition 3.1.1.1.1.A19](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-siegel_sum_le_lintegral_quadric) with the finite set s, the weights c and f = 𝓔. Let z₀ = g(i₀) = (c, y), with c = c_{i₀} and y = y_{i₀}. We check its hypotheses.
+*Step 5 (Siegel's formula at T).* Using the Weil data on E and the integrality assumptions outside T, we apply [Proposition 3.1.1.1.1.A19](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-siegel_sum_le_lintegral_quadric) with the finite set s, the weights c and f = 𝓔. Let z₀ = g(i₀) = (c, y), with c = c_{i₀} and y = y_{i₀}. We check its hypotheses.
 - N·y\*y = tt̄ − N², by Step 1.
 - h_c⁻¹y is integral outside T. Indeed, x_{i₀} is integral outside T by (vi), so its entries are integral there ([Theorem 3.1.1.1.1.A16](../../../../../../../long_paper.md#a-Membership-mem-isIntMatrix)). In particular its column x_{i₀}z = e(t, h_c⁻¹y) is integral outside T. This tail vector is the coordinate vector, in the lattice basis, of the vector whose X₀-coordinates are h_c⁻¹y. The lattice basis is invertible over the integers outside T, so by [Theorem 3.1.1.1.1.A17](../../../../../../../long_paper.md#a-mulVec_mem_intVectors_iff) that vector is integral outside T. In particular h_c⁻¹y is integral outside T.
 - The orbit condition is [Lemma 3.1.1.1.1c](#l-4-1-1-1-1c).

@@ -1,16 +1,16 @@
-<!-- Theorem 2.1.1 (§2.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../long_paper.md -->
+<!-- Theorem 2.1.1 (§2.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../long_paper.md -->
 
 <a id="u-U0-3-1-3"></a>
 
 #### 2.1.1. The iterated unfolding identity
 
-This section proves that, at every stage k of the chain, the Petersson period of the k-fold theta lift of a Poincaré series against an arbitrary form z on U(Y_k) can be written in a fixed algebraic shape. It equals a constant κ times a linear functional L applied to a vector w. The constant κ depends neither on the twist nor on z, the source form or L. The vector w is an admissible, level-invariant combination of values of an arbitrary vector-valued function S. The only hypothesis is that the functional values L(S([y])) describe, up to a factor a(ξ), the stage-k unfolded Bessel periods of z.
+This section proves that, at every stage k of the chain, the Petersson period of the k-fold theta lift of a Poincaré series against an arbitrary form z on U(Y_k) can be written in a fixed algebraic shape. It equals a constant κ times a linear functional L applied to a vector w. The constant κ depends neither on the twist nor on z, the source form or L. The vector w is an admissible, level-invariant combination of values of an arbitrary vector-valued function S. For a grading with Gram parameter equal to the level prime of the fixed admissible data, the period hypothesis is that the functional values L(S([y])) describe, up to a factor a(ξ), the stage-k unfolded Bessel periods of z over the quotient of U(Y_k)(𝔸) by the left action of the rational points of the grading’s Bessel subgroup.
 
 The proof is an induction on k, and each step combines three ingredients. Adjointness of the theta lift moves the last lift onto z. The one-step unfolding of a Bessel period under a theta lift ([Theorem 2.1.1.A13](../../../../../long_paper.md#a-Grading-integral_besselGroup_unfold), due to B. Wang) converts a Bessel period on U(Y_k) into a Bessel period on U(Y_{k+1}). Integration over a cut ([Proposition 2.1.1.A11](../../../../../long_paper.md#a-Grading-exists_integral_eq_sum_over_cut)) converts the remaining integral over B(F)∖U(Y_k)(𝔸) into a finite sum over a set of cosets, weighted by inverse cover multiplicities. The depth of the step lies in the stage cuts of [Theorem 2.1.1.1](2.1.1.1_finite-cuts-controlled-cover-multiplicities/paper.md), proved in the next section. These are finite sets of cosets for which the weights 1/c(t) are integral away from the conductor norm n_ϑ and are stable under the column level. The present section turns those cuts into the identity. The weighted sum is absorbed into a new function S′, so the induction hypothesis applies at stage k. Each step multiplies the size bound by N = g^{f𝗇²}, the bound for the number of classes in a cut when the twist is unramified.
 
 **1. Setting and notation**
 
-Throughout, admissible data are fixed. E is the CM field of the data, F = E⁺, 𝔸 = 𝔸_F and 𝔸_f is the finite adeles. We have m = 2ϱ + 2. The hermitian spaces Y_0, …, Y_m over E have dim Y_j = r + jt. Write 𝗇 = r + mt + 1, g = g₀g₁, f for the number of infinite places of E, and
+Throughout, admissible data D with level prime D.N are fixed. E is the CM field of the data, F = E⁺, 𝔸 = 𝔸_F and 𝔸_f is the finite adeles. We have m = 2ϱ + 2. The hermitian spaces Y_0, …, Y_m over E have dim Y_j = r + jt. Write 𝗇 = r + mt + 1, g = g₀g₁, f for the number of infinite places of E, and
 
   N = g^{f𝗇²}.
 
@@ -26,9 +26,9 @@ and lift j+1 is the normalised map Θ_{j+1} = [K₀ : K_j(ϑ)]·θ_{Φ_j} from f
 
   θ\*_{Φ_j}z(g) = ∫_{[U(Y_{j+1})]} θ_j(ω(g, h)Φ_j)·z(h) dh.
 
-By [Lemma 2.1.1.A6](../../../../../long_paper.md#a-Data-isArrow_datumY), θ_{Φ_j} sends forms of the type of Y_j (which are rapidly decreasing) to forms of the type of Y_{j+1}. Likewise θ\*_{Φ_j} sends forms of the conjugate type on U(Y_{j+1}) (also rapidly decreasing) to forms of the conjugate type on U(Y_j). We write Θ^{(k)} = Θ_k ∘ ⋯ ∘ Θ_1 on the forms of principal level on Y_0, with Θ^{(0)} the identity.
+By [Proposition 2.1.1.A6](../../../../../long_paper.md#a-Data-isArrow_datumY), θ_{Φ_j} sends forms of the type of Y_j (which are rapidly decreasing) to forms of the type of Y_{j+1}. Likewise θ\*_{Φ_j} sends forms of the conjugate type on U(Y_{j+1}) (also rapidly decreasing) to forms of the conjugate type on U(Y_j). We write Θ^{(k)} = Θ_k ∘ ⋯ ∘ Θ_1 on the forms of principal level on Y_0, with Θ^{(0)} the identity.
 
-**Poincaré series.** The filling data attached to the admissible data fit Y_0 and its lattice ([Lemma 2.1.1.A4](../../../../../long_paper.md#a-Data-filling_fits)) and are admissible ([Lemma 2.1.1.A5](../../../../../long_paper.md#a-Data-instIsAdmissibleEFilling)). They provide truncated Bessel functions W_a on G_0, where a runs over a finite index set of pairs (class, coordinate), and coordinates φ_a of a source form φ. For a subgroup Δ of Γ = U(Y_0)(F) put
+**Poincaré series.** The filling data attached to the admissible data fit Y_0 and its lattice ([Proposition 2.1.1.A4](../../../../../long_paper.md#a-Data-filling_fits)) and are admissible ([Lemma 2.1.1.A5](../../../../../long_paper.md#a-Data-instIsAdmissibleEFilling)). They provide truncated Bessel functions W_a on G_0, where a runs over a finite index set of pairs (class, coordinate), and coordinates φ_a of a source form φ. For a subgroup Δ of Γ = U(Y_0)(F) put
 
   𝒫_Δφ(g) = Σ_a φ_a Σ_{γ∈Δ} W_a(γg).
 
@@ -40,7 +40,7 @@ The Poincaré series 𝒫φ is the form of principal level on Y_0 with 𝒫φ = 
 
   P_{k+1}(ξ, y)[Y′]\(h) = ∫_{[B_{𝒴_k}]} P_k(ξ, y)[𝒴_k]\(ρx)·C_{Y′}(ω(ρx, h)Φ_k) dρ,   x = (ξ_k, y_k),
 
-where C_{Y′} denotes the constant term along Y′ of the theta function. This is one unfolding step of the theta integral of lift k+1 at the point x. Two facts about these functions are used. P_k(ξ, y)[𝒴_k] is generic for 𝒴_k ([Lemma 2.1.1.A7](../../../../../long_paper.md#a-Data-isGeneric_unfoldStage)). P_k(ξ, y) depends on ξ and y only through ξ_0, …, ξ_{k−1} and y_0, …, y_{k−1} ([Lemma 2.1.1.A9](../../../../../long_paper.md#a-Data-unfoldStage_update)).
+where C_{Y′} denotes the constant term along Y′ of the theta function. This is one unfolding step of the theta integral of lift k+1 at the point x. Two facts about these functions are used. P_k(ξ, y)[𝒴_k] is generic for 𝒴_k ([Proposition 2.1.1.A7](../../../../../long_paper.md#a-Data-isGeneric_unfoldStage)). P_k(ξ, y) depends on ξ and y only through ξ_0, …, ξ_{k−1} and y_0, …, y_{k−1} ([Lemma 2.1.1.A9](../../../../../long_paper.md#a-Data-unfoldStage_update)).
 
 **Admissible combinations.** R_n ⊂ ℂ is the ring of numbers integral away from n: those z with |ι(z)|_ℓ ≤ 1 for every prime ℓ ∤ n and every ring homomorphism ι : ℂ → ℂ_ℓ. Let (v(x))_{x∈𝒳} be vectors in a complex vector space. A vector z is an admissible combination of them, with support A, modulus n, denominator d, condition p and size B, if z = Σ_x r(x)v(x) for a finitely supported r with three properties:
 - r is supported in A;
@@ -53,7 +53,7 @@ We write z ∈ Adm(v; A, n, d, p, B).
 
 **2. Statement**
 
-**Theorem 2.1.1.** Let 0 ≤ k ≤ m. Let Y be a grading of Y_k with string length m−1−k if k ≤ m−1 and string length 0 if k = m. Let a be a complex function of tuples ξ = (ξ_0, …, ξ_m), ξ_i ∈ G_{i,∞}. Then there is κ ∈ ℂ with the following property. Take any twist ϑ, any complex vector space M and any map S : ∏_{i=0}^{m} G_{i,f}/K_i(ϑ) → M. Then there is w ∈ M such that:
+**Theorem 2.1.1.** Let 0 ≤ k ≤ m. Let Y be a grading of Y_k with Gram parameter D.N and string length m−1−k if k ≤ m−1 and string length 0 if k = m. Let a be a complex function of tuples ξ = (ξ_0, …, ξ_m), ξ_i ∈ G_{i,∞}. Then there is κ ∈ ℂ with the following property. Take any twist ϑ, any complex vector space M and any map S : ∏_{i=0}^{m} G_{i,f}/K_i(ϑ) → M. Then there is w ∈ M such that:
 
 (i) w ∈ Adm(y ↦ S([y]); all, n_ϑ, 1, Q = ∅, N^k). Here y = (y_i) runs over the tuples whose entries are integral away from n_ϑ, and [y] = ([y_i]).
 
@@ -67,7 +67,7 @@ Then
 
   ∫_{[U(Y_k)]} z·Θ^{(k)}(𝒫φ) = κ·L(w).
 
-The case k = m (with a grading of string length 0) is included. It is obtained by the same inductive step from k = m−1; see the end of §4.5.
+The case k = m (where the grading has Gram parameter D.N and string length 0) is included. It is obtained by the same inductive step from k = m−1; see the end of §4.5.
 
 **3. Results used**
 
@@ -86,7 +86,7 @@ The remaining tools are [Lemma 2.1.1.A10](../../../../../long_paper.md#a-Filling
 
 **4. Proof of [Theorem 2.1.1](paper.md)**
 
-We induct on k. The statement for k is proved simultaneously for all gradings Y of Y_k of the stated string length and all functions a.
+We induct on k. The statement for k is proved simultaneously for all gradings Y of Y_k with Gram parameter D.N and the stated string length and all functions a.
 
 **4.1 The case k = 0**
 
@@ -104,11 +104,11 @@ The application with Δ = B also shows that z·𝒫_Bφ = z·P_0(1, 1)[Y] is int
 
 **4.2 The inductive step: construction**
 
-Let 0 ≤ k ≤ m−1 and assume [Theorem 2.1.1](paper.md) at stage k for all gradings of Y_k of string length m−1−k and all functions. Let Y be a grading of Y_{k+1} of the stated length: m−2−k if k+1 ≤ m−1, and 0 if k+1 = m. Its string is that of 𝒴_k shortened by one, so [Theorem 2.1.1.A13](../../../../../long_paper.md#a-Grading-integral_besselGroup_unfold) applies to the pair (𝒴_k, Y). Let a be given.
+Let 0 ≤ k ≤ m−1 and assume [Theorem 2.1.1](paper.md) at stage k for all gradings of Y_k with Gram parameter D.N and string length m−1−k and all functions. Let Y be a grading of Y_{k+1} with Gram parameter D.N and the stated length: m−2−k if k+1 ≤ m−1, and 0 if k+1 = m. Its string is that of 𝒴_k shortened by one, so [Theorem 2.1.1.A13](../../../../../long_paper.md#a-Grading-integral_besselGroup_unfold) applies to the pair (𝒴_k, Y). Let a be given.
 
 Write 𝒴 = 𝒴_k and B_f for its finite Bessel group. [Theorem 2.1.1.1](2.1.1.1_finite-cuts-controlled-cover-multiplicities/paper.md) provides A ⊂ G_{k,f} and, for each ϑ, a finite set T_ϑ satisfying (T1)–(T3). Write c = c_{A,T_ϑ}.
 
-For each tuple ξ let a_ξ be the function x_∞ ↦ a(ξ[k↦x_∞]) on G_{k,∞}. Here ξ[k↦x_∞] is the tuple ξ with its k-th entry replaced by x_∞. [Proposition 2.1.1.A11](../../../../../long_paper.md#a-Grading-exists_integral_eq_sum_over_cut), applied to 𝒴, A and a_ξ, gives a constant κ(ξ). We now regard ξ ↦ κ(ξ) as a new function of tuples. Apply the induction hypothesis at stage k to the grading 𝒴 (string length m−1−k) and this function. It gives a constant κ′, and we prove [Theorem 2.1.1](paper.md) at stage k+1 with κ = κ′. Neither A nor the κ(ξ) depend on ϑ, so κ′ depends only on k and a.
+For each tuple ξ let a_ξ be the function x_∞ ↦ a(ξ[k↦x_∞]) on G_{k,∞}. Here ξ[k↦x_∞] is the tuple ξ with its k-th entry replaced by x_∞. [Proposition 2.1.1.A11](../../../../../long_paper.md#a-Grading-exists_integral_eq_sum_over_cut), applied to 𝒴, A and a_ξ, gives a constant κ(ξ). We now regard ξ ↦ κ(ξ) as a new function of tuples. Apply the induction hypothesis at stage k to the grading 𝒴 (Gram parameter D.N and string length m−1−k) and this function. It gives a constant κ′, and we prove [Theorem 2.1.1](paper.md) at stage k+1 with κ = κ′. Neither A nor the κ(ξ) depend on ϑ, so κ′ depends only on k and a.
 
 Now let ϑ, M, S be given and put n = n_ϑ, T = T_ϑ. Define S′ : ∏_i G_{i,f}/K_i(ϑ) → M by
 
@@ -160,7 +160,7 @@ By (T1), t ↦ pt is a bijection of T onto itself. By [Lemma 2.1.1.A17](../../..
 
 Let z be a form of the conjugate type on U(Y_{k+1}), φ a ramified source form and L : M → ℂ linear, and assume (H_{k+1}) for the grading Y.
 
-*Moving the last lift.* Put F = Θ^{(k)}(𝒫φ) and z′ = [K₀ : K_k(ϑ)]·θ\*_{Φ_k}(z). By [Lemma 2.1.1.A6](../../../../../long_paper.md#a-Data-isArrow_datumY), z′ is a form of the conjugate type on U(Y_k). By [Theorem 2.1.1.A16](../../../../../long_paper.md#a-IsArrow-integral_mul_formLift_swap), applicable by [Lemma 2.1.1.A6](../../../../../long_paper.md#a-Data-isArrow_datumY), and linearity in the scalar [K₀ : K_k(ϑ)]:
+*Moving the last lift.* Put F = Θ^{(k)}(𝒫φ) and z′ = [K₀ : K_k(ϑ)]·θ\*_{Φ_k}(z). By [Proposition 2.1.1.A6](../../../../../long_paper.md#a-Data-isArrow_datumY), z′ is a form of the conjugate type on U(Y_k). By [Theorem 2.1.1.A16](../../../../../long_paper.md#a-IsArrow-integral_mul_formLift_swap), applicable by [Proposition 2.1.1.A6](../../../../../long_paper.md#a-Data-isArrow_datumY), and linearity in the scalar [K₀ : K_k(ϑ)]:
 
   ∫_{[U(Y_{k+1})]} z·Θ^{(k+1)}(𝒫φ) = [K₀ : K_k(ϑ)] ∫_{[U(Y_{k+1})]} z·θ_{Φ_k}(F) = ∫_{[U(Y_k)]} z′·F.   (4.2)
 
@@ -170,7 +170,7 @@ Let z be a form of the conjugate type on U(Y_{k+1}), φ a ramified source form a
 
 We apply [Proposition 2.1.1.A11](../../../../../long_paper.md#a-Grading-exists_integral_eq_sum_over_cut) with the following data:
 - the grading 𝒴, the subgroup A and the function a_ξ;
-- the generic function P ([Lemma 2.1.1.A7](../../../../../long_paper.md#a-Data-isGeneric_unfoldStage)) and the automorphic function z′;
+- the generic function P ([Proposition 2.1.1.A7](../../../../../long_paper.md#a-Data-isGeneric_unfoldStage)) and the automorphic function z′;
 - J = K_k(ϑ), the finite set T, and b(t) = L(S([y][k↦t])).
 
 Integrability of f = P·z′ is assumed, and T is stable under B_f ∩ A by (T1). If f(x) ≠ 0, then P(x) ≠ 0. Since φ is ramified and y_0 ∈ K(g), (T3) shows that c([x_f]) divides a power of n, so c([x_f]) ≠ 0.
@@ -183,7 +183,7 @@ Writing out z′ gives
 
   ∫_{[B_𝒴]} f(ρx) dρ = [K₀ : K_k(ϑ)] ∫_{[B_𝒴]} P(ρx) ∫_{[U(Y_{k+1})]} θ_k(ω(ρx, h)Φ_k)·z(h) dh dρ.
 
-Forms of the conjugate type are continuous and rapidly decreasing, by [Lemma 2.1.1.A6](../../../../../long_paper.md#a-Data-isArrow_datumY). So [Theorem 2.1.1.A13](../../../../../long_paper.md#a-Grading-integral_besselGroup_unfold), applied to the pair (𝒴, Y) and the generic function P, shows two things: P′_x·z is integrable on B_Y(F)∖G_{k+1}, and the double integral equals ∫_{B_Y(F)∖G_{k+1}} P′_x·z.
+Forms of the conjugate type are continuous and rapidly decreasing, by [Proposition 2.1.1.A6](../../../../../long_paper.md#a-Data-isArrow_datumY). So [Theorem 2.1.1.A13](../../../../../long_paper.md#a-Grading-integral_besselGroup_unfold), applied to the pair (𝒴, Y) and the generic function P, shows two things: P′_x·z is integrable on B_Y(F)∖G_{k+1}, and the double integral equals ∫_{B_Y(F)∖G_{k+1}} P′_x·z.
 
 Put ξ′ = ξ[k↦x_∞] and y′ = y[k↦x_f]. By definition, P′_x = P_{k+1}(ξ, y)[Y] computed with the point (ξ_k, y_k) replaced by x. By [Lemma 2.1.1.A9](../../../../../long_paper.md#a-Data-unfoldStage_update), P_k(ξ′, y′)[𝒴] = P_k(ξ, y)[𝒴], since only the k-th entries changed. Hence P′_x = P_{k+1}(ξ′, y′)[Y].
 

@@ -1,40 +1,97 @@
-# 4.3.1.3 Integrality and size of the line multipliers
+# Theorem 4.3.1.3 · Integrality and size of the line multipliers
 
-*Theorem 4.3.1.3* · `U0.5.3.1.7.1`
+*How does a single β₁ make line multipliers integral and small?*
 
-**Question.** How does a single β₁ make line multipliers integral and small?
+`U0.5.3.1.7.1` · Journal tier: **technical**
 
-**Statement.** Integrality and smallness of line multipliers: for each lift index j there is one nonzero constant β₁ such that, for every choice i, twist ϑ and point h, the conjugated scaled line multiplier conj(β₁·y^{ϑ,j}_{Q_i}(h)) is integral at every prime not dividing the norm N(Q) of the ramified places of ϑ, and, when ϑ is unramified everywhere, has squared size at most exp(r·B₀) at every conjugate.
+**Statement:** For each lift index j there is a single nonzero constant β₁, independent of the choice i, the twist ϑ and the point h, such that conj(β₁·y^{ϑ,j}_{Q_i}(h)) has p-adic gauge at most 1 at h for every prime p prime to N(Q), and, when Q = ∅, has squared Weyl norm at most exp(r·B₀) under every automorphism of ℂ.
 
-**Summary (core idea).** Up to two factors of the chosen group order, which clear the stabiliser weights of the class sums, the line multiplier is a double class sum of products of three theta kernels modulo ideals—the carrier coefficient, the theta constant of the lift and the L⁺-theta function against the line polynomial—so a single constant that clears the denominators of the line polynomial and of these three kernels works for every twist, choice and point. Integrality at a prime p not dividing N(Q) comes from moving each class representative by a rational element to a point integral above p (the two scalar kernels are unchanged, while the vector kernel changes by the Schur matrix of the translation, by the translation identity for the vector kernel (Lemma 3): both characters of the L⁺-kernel equal μ, of weight −#D_τ, so its automorphy factor cancels exactly against the determinant factor of the #D_τ stacked determinants, and by the CM property Φ_τ(γ̄) = conj Φ_τ(γ) the remaining Schur matrix S(γ⁻¹) is exactly the change of the p-adic gauge from h to γh, whence the conjugate in conj(β₁y)) and applying the integrality of theta kernels modulo an ideal, whose modulus contains N(Q)·g²; the size bound comes from the archimedean bounds for these kernels and for the line polynomial on short bases, all of whose costs (class numbers, residue-ring sizes, the denominator) are of logarithmic size far below r·B₀.
+**Why it is needed:** This step keeps the pieces used in the comparison under control. When testing the orthogonal complement of the common image, the parent cancels the nonzero line scale in the unfolded pairing. If that factor vanished, the vanishing pairing would leave the individual integrals undetermined. The parent also needs the multiplier bounds to show that the defining sums are integral away from the conductor and have controlled size at every conjugate in the untwisted case.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Sign change expresses the conjugated scaled multiplier as a weighted double class sum of conjugates of products of three definite theta kernels, with the scalar lift kernel conjugated inside each product and the uniform scale absorbing the sign-change factor, stabiliser denominators, normalisers from [Proposition 4.3.1.3.A13](../../../../../../long_paper.md#a-exists_modKernel_integral_bound), and the hook denominator from [Proposition 4.3.1.3.A4](../../../../../../long_paper.md#a-Data-exists_denom_linePolyCoords). For p ∤ N(Q), weak approximation makes the translated arguments integral. The left translation δ = (1, δ₁, δ₂) on I_{3m−j} ⊕ I_{6m+1} ⊕ I_{3m}, extended by the identity on the first k+j−1 columns, fixes the standard determinant rows and replaces Y by Yδ₁ᵀ. Short-basis lattice membership from [Theorem 4.3.1.3.A9](../../../../../../long_paper.md#a-Space-exists_short_basis_stdSpace) gives integral polynomial coefficients after hook scaling. Both vector-kernel characters have weight wt_τ(μ) = e_j − w_j(τ) = −#D_τ, so the automorphy factor from [Proposition 4.3.1.3.A17](../../../../../../long_paper.md#a-modKernel_embFin_mul) cancels the determinant factor from [Lemma 4.3.1.3.A24](../../../../../../long_paper.md#a-twoSidedSubst_stackedDetProd), leaving the Schur action from [Proposition 4.3.1.3.A23](../../../../../../long_paper.md#a-twoSidedSubst_firstColsCoord) that CM conjugation identifies with gauge transport to the integral point, where [Proposition 4.3.1.3.A13](../../../../../../long_paper.md#a-exists_modKernel_integral_bound) applies. For Q = ∅, Weyl duality reduces the vector estimate to scalar kernel bounds, the same basis has entries bounded by g⁴ at every complex embedding by scale comparison so [Proposition 4.3.1.3.A7](../../../../../../long_paper.md#a-Data-weylNormSq_linePolyCoords_le) controls the test polynomials, and combining the kernel bounds, datum bound, and class counts from [Proposition 4.3.1.3.A3](../../../../../../long_paper.md#a-Data-card_stdClasses_le_exp) gives squared Weyl norm at most exp(r·B₀) at every conjugate by scale comparison.
 
-Theorem 5.3.1 (§5.3.1) builds, for each lift index j, comparison maps Ξ_ϑ from tables to forms on V_j. Beyond proportionality, it must show that Ξ_ϑ is integral away from the conductor of ϑ and that Ξ_1 has controlled size. Both maps are assembled from scaled line multipliers conj(β₁·y(h)), and the same constant appears as the prefactor conj(β₁) of the pairing R(F, ζ). Proposition 5.3.1.3 (§5.3.1.3) supplies this line scale β₁. Its non-vanishing lets the parent cancel the prefactor, and its normalising effect yields the integrality and size inputs.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The line multiplier y(h) is a vector whose coordinates are indexed by the tableaux of the weight k⁺. It equals a scalar theta constant Θ₁(h) times a class sum, over U(I_{3m}), of carrier coefficients multiplied by vectors of theta kernels. Integrality at p is measured by a gauge: one first untwists the vector by the Schur matrix of h⁻¹, then takes the largest p-adic absolute value of its coordinates. The scale β₁ = M_k²·c₂·H·c₀·conj(c₁)·c combines a stabiliser-order bound M_k, the hook-number denominator H and the constants of crude theta-kernel bounds. It depends only on j, so a single scale serves uniformly for every choice i, every twist ϑ and every point h.
+> **The crux** · technique: **Determinant cancellation under translation**
+>
+> The proof hinges on carrying the vector theta kernel’s integrality bound back from the translated point to the original point, where the p-adic gauge uses a different frame. A leftover determinant factor could introduce a p-adic denominator even when every coordinate at the translated point is integral. Determinant cancellation under translation works because at each embedding the character weight is the negative of the number of stacked determinants. After complex conjugation, the remaining Schur matrix gives exactly the change of frame required by the gauge.
 
-A priori the multipliers carry hook-number denominators, class-sum weights 1/#Γ_c and polynomial coefficients built from a basis matrix. Worse, the crude integrality bound for theta kernels applies only at points integral above p. The proposition proves two things. First, conj(β₁·y) is integral in the gauge for every prime p prime to N(Q). Second, when Q = ∅, its squared Weyl norm is at most exp(r·B₀) at every conjugate.
+### Depends on (23)
 
-A sign change of the left space turns the scalar theta constant into a conjugate theta kernel, so conj(β₁y) becomes a weighted double class sum of products of three kernels, each integral and small. To reach points integral above p, one translates by rational points. The scalar kernels are unchanged because the relevant characters have weight 0. The vector kernel changes exactly by a Schur matrix, since the automorphy factor and the stacked-determinant factor cancel. By the CM property, this Schur matrix is the conjugate of the change of gauge from h to γh, so the gauge absorbs it. The delicate step is the translation identity, Lemma 5.3.1.3c. Each row of the stacked determinants must transform correctly, and the weight of μ at τ, equal to −#D_τ, must match. The conjugation bookkeeping explains why the statement concerns conj(β₁y). The size bound is routine apart from one input: a short-basis theorem for hermitian lattices, which keeps the polynomial coefficients below g⁴.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Propositions (7)**
+
+- [Proposition 4.3.1.3.A3](../../../../../../long_paper.md#a-Data-card_stdClasses_le_exp) (**given to the AI**) `Uniform class count` — A standard definite unitary group of rank ≤ nₘ has at most exp(x³⁰) classes at any open compact level K containing the principal level at π̄_g·π.
+- [Proposition 4.3.1.3.A4](../../../../../../long_paper.md#a-Data-exists_denom_linePolyCoords) (**given to the AI**) `Uniform hook denominator` — For each j, some n ≤ 31m·Σ_τ #D_τ and integer 0 < H ≤ n^(3n) make every H·Q^(Y)_{i,l} homogeneous of degree n with coefficients in the subring generated by Φ_τ(Y_ab).
+- [Proposition 4.3.1.3.A7](../../../../../../long_paper.md#a-Data-weylNormSq_linePolyCoords_le) (**given to the AI**) `Line polynomial Weyl bound` — If all |φΦ_τ(Y_ab)| and |φ(z_x)| are ≤ g⁴, the first-column coordinate vector y = (φ(Q^(Y)_{i,l}(z)))_l satisfies ‖y‖² ≤ (g⁹)^(31m·Σ_τ #D_τ).
+- [Proposition 4.3.1.3.A13](../../../../../../long_paper.md#a-exists_modKernel_integral_bound) (**given to the AI**) `kernel integrality bound` — Some c ≠ 0 gives |ι_p(c·θ)| ≤ 1 under the integrality conditions at p ∤ q, and |σ(c·θ)| ≤ e^(x₁)·M·B when the rank and degree bounds hold and q = 1.
+- [Proposition 4.3.1.3.A17](../../../../../../long_paper.md#a-modKernel_embFin_mul) (**given to the AI**) `Rational kernel translation` — For rational γ, γ′, translating (g,h) to (γg,γ′h) replaces P by P^(Φ(γ′⁻¹),Φ(γ)) and multiplies the modified kernel by ∏_τ Φ_τ(det γ′)^(−e_τ)·Φ_τ(det γ)^(e′_τ).
+- [Proposition 4.3.1.3.A23](../../../../../../long_paper.md#a-twoSidedSubst_firstColsCoord) (**given to the AI**) `First-column equivariance` — If (F′)^(c,diag(1,G)) = s·F, then (Σ_{l′} S_κ(c)_{ll′}·coord_{l′}(F′))^(c,G) = s·coord_l(F) for each first-column coordinate l of weight κ.
+- [Proposition 4.3.1.3c (translation identity for the vector kernel)](paper.md#l-5-3-1-3c) — Translation identity: for δ = (1, δ₁, δ₂) ∈ U(L⁺)(E), γ ∈ U(V″)(E), the θ₂-vector with H·Q^{(Y)} at (g, h) equals S(γ⁻¹) times that with H·Q^{(Yδ₁ᵀ)} at (δg, γh).
+
+**Lemmas (16)**
+
+16 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 2.3.3.A6](../../../../../../long_paper.md#a-Data-hasWeight_liftChar) · [Lemma 4.1.3.A6](../../../../../../long_paper.md#a-Data-card_classAut_dvd_chosenGroupOrder) · [Lemma 4.3.1.3.A2](../../../../../../long_paper.md#a-Data-card_detIndex) · [Proposition 4.3.1.3.A3](../../../../../../long_paper.md#a-Data-card_stdClasses_le_exp) (**given to the AI**) · [Proposition 4.3.1.3.A4](../../../../../../long_paper.md#a-Data-exists_denom_linePolyCoords) (**given to the AI**) · [Lemma 4.3.1.3.A5](../../../../../../long_paper.md#a-Data-norm_mul_gProd_pow_mem_modulus) · [Lemma 4.3.1.3.A6](../../../../../../long_paper.md#a-Data-twistedChi_hasWeight) · [Proposition 4.3.1.3.A7](../../../../../../long_paper.md#a-Data-weylNormSq_linePolyCoords_le) (**given to the AI**) · [Lemma 4.3.1.3.A8](../../../../../../long_paper.md#a-Modulus-card_resRing_le) · [Proposition 4.3.1.3.A13](../../../../../../long_paper.md#a-exists_modKernel_integral_bound) (**given to the AI**) · [Lemma 4.3.1.3.A15](../../../../../../long_paper.md#a-levelModulus_ideal_le) · [Proposition 4.3.1.3.A17](../../../../../../long_paper.md#a-modKernel_embFin_mul) (**given to the AI**) · [Lemma 4.3.1.3.A22](../../../../../../long_paper.md#a-sum_mem_integralAbove) · [Proposition 4.3.1.3.A23](../../../../../../long_paper.md#a-twoSidedSubst_firstColsCoord) (**given to the AI**) · [Lemma 4.3.1.3.A24](../../../../../../long_paper.md#a-twoSidedSubst_stackedDetProd) (**given to the AI**) · [Lemma 4.4.A10](../../../../../../long_paper.md#a-Parameters-cycloConductor_mem_different)
+
+[Open Appendix A](../../../../../../long_paper.md#app-5-3-1-3)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.3.1.7.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.3.1.3)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../long_paper.md#u-U0-5-3-1-7-1))
+- Lean: `Data.lineMultiplier_integral_and_small` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 单个 β₁ 如何使线乘子既是整的又是小的？
+#### 定理 4.3.1.3 · 线乘子的整性与大小
 
-定理 5.3.1（§5.3.1）对每个提升指标 j 构造从数表到 V_j 上形式的比较映射 Ξ_ϑ。除比例性之外，它还须证明 Ξ_ϑ 在 ϑ 的导子之外是整的，并且 Ξ_1 的大小受控。这两个映射都由缩放后的线乘子 conj(β₁·y(h)) 拼装而成，而同一常数又作为配对 R(F, ζ) 的前置因子 conj(β₁) 出现。命题 5.3.1.3（§5.3.1.3）提供这一线尺度 β₁。它的非零性使父定理得以消去该前置因子，而它的归一化作用则给出整性与大小方面的输入。
+*单个 β₁ 如何使线乘子既是整的又是小的？*
 
-线乘子 y(h) 是一个向量，其坐标由权 k⁺ 的 Young 表标记。它等于一个标量 theta 常数 Θ₁(h) 乘以一个在 U(I_{3m}) 上的类和，该类和由载体系数与 theta 核向量的乘积构成。在 p 处的整性用一个规范来度量：先用 h⁻¹ 的 Schur 矩阵对向量解除扭曲，再取其各坐标 p 进绝对值的最大值。尺度 β₁ = M_k²·c₂·H·c₀·conj(c₁)·c 综合了稳定子阶数界 M_k、钩长数分母 H 以及 theta 核粗略界中的常数。它只依赖于 j，因此单一尺度对每个选择 i、每个扭曲 ϑ 和每个点 h 一致适用。
+期刊分档：**技术性**
 
-先验地，这些乘子带有钩长数分母、类和权重 1/#Γ_c，以及由一个基矩阵构造的多项式系数。更糟的是，theta 核的粗略整性界只适用于在 p 之上为整的点。该命题证明两件事。第一，对每个与 N(Q) 互素的素数 p，conj(β₁·y) 在该规范下是整的。第二，当 Q = ∅ 时，它在每个共轭处的 Weyl 范数平方至多为 exp(r·B₀)。
+**陈述：**一个仅依赖于提升指标 j 的非零常数 β₁，使得对所有与 N(Q) 互素的素数 p，每个共轭线乘子 conj(β₁·y^{ϑ,j}_{Q_i}(h)) 在 h 处的规范下都是 p 进整的；并且当 Q = ∅ 时，它在每个共轭处的 Weyl 范数平方至多为 exp(r·B₀)。
 
-对左空间作符号变换，可将标量 theta 常数变为一个共轭 theta 核，从而 conj(β₁y) 成为三个核之乘积的加权二重类和，其中每个核都是整的且较小。为了到达在 p 之上为整的点，用有理点作平移。标量核保持不变，因为相关特征的权为 0。向量核恰好改变一个 Schur 矩阵，因为自守因子与堆叠行列式因子相互抵消。由 CM 性质，这个 Schur 矩阵是规范从 h 变到 γh 时变换的共轭，因此被规范吸收。精细的一步是平移恒等式，即引理 5.3.1.3c。堆叠行列式的每一行都必须正确变换，并且 μ 在 τ 处的权（等于 −#D_τ）必须匹配。共轭的记账解释了为何命题陈述的对象是 conj(β₁y)。大小界除一个输入外都是常规的：该输入是关于 hermitian 格的短基定理，它使多项式系数保持在 g⁴ 以下。
+**为什么需要：**这一步把后面用来作比较的各项控制在一定范围内。检验共同像的正交补时，上一级证明要在展开的配对中约去非零的线缩放因子。若这个因子为零，即使配对消失，也无法推出各个积分消失。上一级证明还要用线乘子的估计来说明定义比较映射的和式在导子之外具有整性，并且在未扭曲时的每个共轭处都有大小控制。
+
+**怎么证** (*AI 测试所用的总结原文*)：变号后，取共轭的缩放乘子可表示为对类的加权二重求和，求和项是三个定号 theta 核的乘积的共轭。每个乘积内部的标量提升核也取共轭，统一的缩放因子吸收变号因子、稳定子分母、[exists_modKernel_integral_bound] 给出的归一化因子以及 [Data.exists_denom_linePolyCoords] 给出的钩长分母。当 p ∤ N(Q) 时，弱逼近使平移后的变元为整。I_{3m−j} ⊕ I_{6m+1} ⊕ I_{3m} 上的左平移 δ = (1, δ₁, δ₂) 在前 k+j−1 列上以恒等作用扩张，固定标准行列式的各行，并将 Y 替换为 Yδ₁ᵀ。由 [Space.exists_short_basis_stdSpace] 可知短基属于相应的格，从而按钩长缩放后多项式系数为整。两个向量核的特征标均具有权重 wt_τ(μ) = e_j − w_j(τ) = −#D_τ，因此 [modKernel_embFin_mul] 给出的自守因子与 [twoSidedSubst_stackedDetProd] 给出的行列式因子相消，留下 [twoSidedSubst_firstColsCoord] 给出的 Schur 作用。CM 共轭将该作用识别为到整点的规范输运，因而可在该点应用 [exists_modKernel_integral_bound]。当 Q = ∅ 时，Weyl 对偶性将向量估计归结为标量核的界。由尺度比较，同一基的条目在每个复嵌入下均以 g⁴ 为界，因此 [Data.weylNormSq_linePolyCoords_le] 控制测试多项式。结合核的界、数据的界和 [Data.card_stdClasses_le_exp] 给出的类数，再作尺度比较，得到每个共轭处的 Weyl 范数平方至多为 exp(r·B₀)。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**平移下行列式因子的抵消**
+>
+> 证明的关节在于把向量 theta 核的整性界从平移后的点传回平移前的点 h，因为两处的 p 进度量采用不同的坐标系。即使平移后的每个坐标都是整的，未消去的行列式因子仍可能引入 p 进分母。平移时的行列式因子之所以能抵消，是因为在每个嵌入下，特征标的权恰好是堆叠行列式个数的相反数。剩下的 Schur 矩阵经复共轭后，恰好给出该度量所需的坐标变换。
+
+#### 依赖 (23)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**命题 (7)**
+
+- [命题 4.3.1.3.A3](../../../../../../long_paper.md#a-Data-card_stdClasses_le_exp) (**AI 测试中提供**) `Uniform class count` — 秩 ≤ nₘ 的标准定酉群在任何包含 π̄_g·π 处主层级的开紧层级 K 上至多有 exp(x³⁰) 个类。
+- [命题 4.3.1.3.A4](../../../../../../long_paper.md#a-Data-exists_denom_linePolyCoords) (**AI 测试中提供**) `Uniform hook denominator` — 对每个 j，存在 n ≤ 31m·Σ_τ #D_τ 和整数 0 < H ≤ n^(3n)，使每个 H·Q^(Y)_{i,l} 都是 n 次齐次多项式，且系数属于 Φ_τ(Y_ab) 生成的子环。
+- [命题 4.3.1.3.A7](../../../../../../long_paper.md#a-Data-weylNormSq_linePolyCoords_le) (**AI 测试中提供**) `Line polynomial Weyl bound` — 若所有 |φΦ_τ(Y_ab)| 和 |φ(z_x)| 均 ≤ g⁴，则首列坐标向量 y = (φ(Q^(Y)_{i,l}(z)))_l 满足 ‖y‖² ≤ (g⁹)^(31m·Σ_τ #D_τ)。
+- [命题 4.3.1.3.A13](../../../../../../long_paper.md#a-exists_modKernel_integral_bound) (**AI 测试中提供**) `kernel integrality bound` — 存在 c ≠ 0，使 p ∤ q 时在整性条件下有 |ι_p(c·θ)| ≤ 1，且在满足秩与次数界并有 q = 1 时，|σ(c·θ)| ≤ e^(x₁)·M·B。
+- [命题 4.3.1.3.A17](../../../../../../long_paper.md#a-modKernel_embFin_mul) (**AI 测试中提供**) `Rational kernel translation` — 对有理元 γ, γ′，将 (g,h) 平移为 (γg,γ′h) 会把 P 替换为 P^(Φ(γ′⁻¹),Φ(γ))，并将修正核乘以 ∏_τ Φ_τ(det γ′)^(−e_τ)·Φ_τ(det γ)^(e′_τ)。
+- [命题 4.3.1.3.A23](../../../../../../long_paper.md#a-twoSidedSubst_firstColsCoord) (**AI 测试中提供**) `First-column equivariance` — 若 (F′)^(c,diag(1,G)) = s·F，则对每个权 κ 的首列坐标 l，有 (Σ_{l′} S_κ(c)_{ll′}·coord_{l′}(F′))^(c,G) = s·coord_l(F)。
+- [命题 4.3.1.3c (translation identity for the vector kernel)](paper.md#l-5-3-1-3c) — 平移恒等式：对 δ = (1, δ₁, δ₂) ∈ U(L⁺)(E)、γ ∈ U(V″)(E)，以 H·Q^{(Y)} 在 (g, h) 处的 θ₂ 向量等于 S(γ⁻¹) 乘以以 H·Q^{(Yδ₁ᵀ)} 在 (δg, γh) 处的 θ₂ 向量。
+
+**引理 (16)**
+
+本节用到 16 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 2.3.3.A6](../../../../../../long_paper.md#a-Data-hasWeight_liftChar) · [引理 4.1.3.A6](../../../../../../long_paper.md#a-Data-card_classAut_dvd_chosenGroupOrder) · [引理 4.3.1.3.A2](../../../../../../long_paper.md#a-Data-card_detIndex) · [命题 4.3.1.3.A3](../../../../../../long_paper.md#a-Data-card_stdClasses_le_exp) (**AI 测试中提供**) · [命题 4.3.1.3.A4](../../../../../../long_paper.md#a-Data-exists_denom_linePolyCoords) (**AI 测试中提供**) · [引理 4.3.1.3.A5](../../../../../../long_paper.md#a-Data-norm_mul_gProd_pow_mem_modulus) · [引理 4.3.1.3.A6](../../../../../../long_paper.md#a-Data-twistedChi_hasWeight) · [命题 4.3.1.3.A7](../../../../../../long_paper.md#a-Data-weylNormSq_linePolyCoords_le) (**AI 测试中提供**) · [引理 4.3.1.3.A8](../../../../../../long_paper.md#a-Modulus-card_resRing_le) · [命题 4.3.1.3.A13](../../../../../../long_paper.md#a-exists_modKernel_integral_bound) (**AI 测试中提供**) · [引理 4.3.1.3.A15](../../../../../../long_paper.md#a-levelModulus_ideal_le) · [命题 4.3.1.3.A17](../../../../../../long_paper.md#a-modKernel_embFin_mul) (**AI 测试中提供**) · [引理 4.3.1.3.A22](../../../../../../long_paper.md#a-sum_mem_integralAbove) · [命题 4.3.1.3.A23](../../../../../../long_paper.md#a-twoSidedSubst_firstColsCoord) (**AI 测试中提供**) · [引理 4.3.1.3.A24](../../../../../../long_paper.md#a-twoSidedSubst_stackedDetProd) (**AI 测试中提供**) · [引理 4.4.A10](../../../../../../long_paper.md#a-Parameters-cycloConductor_mem_different)
+
+[打开附录 A](../../../../../../long_paper.md#app-5-3-1-3)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,6 +99,6 @@ A sign change of the left space turns the scalar theta constant into a conjugate
 
 - `Data.lineMultiplier_integral_and_small` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers/Proof.lean:383](Proof.lean#L383)
 
-**Parent:** [Theorem 4.3.1: Comparison forms: for the j-th lift there are integral forms Ξ_ϑ on V_j …](../)
+**Parent:** [Theorem 4.3.1 · Comparison forms: for the j-th lift there are integral forms Ξ_ϑ on V_j …](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.1_comparison-forms/4.3.1.3_integrality-size-line-multipliers`.

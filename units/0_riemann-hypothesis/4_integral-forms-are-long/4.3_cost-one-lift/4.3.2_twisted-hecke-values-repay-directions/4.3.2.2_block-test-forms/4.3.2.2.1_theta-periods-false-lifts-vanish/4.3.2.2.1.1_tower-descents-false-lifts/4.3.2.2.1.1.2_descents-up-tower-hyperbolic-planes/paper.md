@@ -1,10 +1,10 @@
-<!-- Theorem 4.3.2.2.1.1.2 (§4.3.2.2.1.1.2): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../../long_paper.md -->
+<!-- Theorem 4.3.2.2.1.1.2 (§4.3.2.2.1.1.2): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-3-2-3-1-1-2"></a>
 
 ###### 4.3.2.2.1.1.2. Descents up a tower of hyperbolic planes
 
-**What this section proves.** Let Y be an automorphic function on a totally definite unitary group U(V) of dimension n, and suppose all theta descents of Y to U(W) vanish. We show that all descents of Y to U(W′), W′ = W ⊕ ℍ^p, with the character twisted by υ_1^p, vanish as well. This needs two conditions: Y is killed by the Hecke polynomial H_w(X) at a split place w with |X| = q_w^{(r+2−2n)/2}, where r = dim W, and n > 2r + 2p + 3.
+**What this section proves.** Let Y be an automorphic function on the unitary group U(V) of a hermitian space V of dimension n that is positive definite at every infinite place, and suppose all theta descents of Y to U(W) vanish. We show that all descents of Y to U(W′), W′ = W ⊕ ℍ^p, with the character twisted by υ_1^p, vanish as well. The splitting is adapted, and each of W, V, and W′ has a chosen adelic frame whose Gram matrix is the identity at every finite place and the same diagonal sign matrix at every infinite place. We also assume that Y is killed by the Hecke polynomial H_w(X) at a split place w with |X| = q_w^{(r+2−2n)/2}, where r = dim W, and n > 2r + 2p + 3.
 
 **Idea.** We induct on p, adding one plane at a time. Let F be a new descent, a function on U(W′)(𝔸). Two facts are combined.
 
@@ -24,7 +24,7 @@
   η_d(w) := q_w^{d/2} · (η^{bc}υ^{−d})(ϖ_w).
 The value includes the unitary twist υ^{−d}. For example, for the trivial character, 1_d(w) = q_w^{d/2}υ(ϖ_w)^{−d}, which carries the phase υ(ϖ_w)^{−d}. Because η^{bc}υ^{−d} is unitary and unramified at w, |η_d(w)| = q_w^{d/2} ([Theorem 4.3.2.2.1.1.A4](../../../../../../../../../long_paper.md#a-HeckeChar-norm_atUnif)). Only these absolute values enter the estimates below. The exact values, phases included, enter the transfer identity.
 
-**1.2 Hermitian spaces, lattices, heights.** A hermitian space U of dimension d is E^d with a hermitian matrix J_U, together with an adelic frame x_U ∈ GL_d(𝔸) satisfying x_U* J_U x_U = ε_U, the standard diagonal sign form.
+**1.2 Hermitian spaces, lattices, heights.** A hermitian space U of dimension d is E^d with a hermitian matrix J_U, together with an adelic frame x_U ∈ GL_d(𝔸) satisfying x_U* J_U x_U = ε_U, the standard form that is the identity at every finite place and the same diagonal sign matrix at every infinite place.
 - We let the adelic group act in frame coordinates: U(U)(𝔸) is the unitary group of ε_U over 𝔸.
 - A rational point γ of U(J_U) acts as γ_A := x_U^{−1} γ x_U.
 - [U(U)] := U(U)(E)\U(U)(𝔸).
@@ -66,7 +66,7 @@ We say that *the descents of Y to U(U) with character η vanish at S* if Θ_η(�
 **1.5 Adapted splittings and the zero term.** An adapted splitting of W′ over W with p planes consists of:
 - rational isotropic vectors k_1,…,k_p and k̃_1,…,k̃_p of W′ with ⟨k_i,k_j⟩ = ⟨k̃_i,k̃_j⟩ = 0 and ⟨k̃_i,k_j⟩ = δ_ij;
 - an isometric embedding ι of W onto their orthogonal complement;
-such that the adelic frame is orthonormal at the infinite places and integral at the finite places.
+such that the splitting frame in the chosen adelic coordinates is orthonormal at the infinite places and integral at the finite places.
 
 For the pair (W′,V), the *isotropic directions along k* are the maps x ↦ Σ_i u_i⟨k_i,x⟩ with u_i ∈ V. These are exactly the maps W′ → V that vanish on the orthogonal complement of span(k_1,…,k_p). They form an adelic space ≅ 𝔸_E^{np}, and we write 𝔨(b) for the direction with coordinate vector b.
 
@@ -79,7 +79,8 @@ An adapted splitting with p = l + 1 planes factors in two stages ([Theorem 4.2.1
 **2. The theorem**
 
 **Theorem 4.3.2.2.1.1.2.** We work in the setting of the precise statement:
-- V is totally definite of dimension n, and W′ = ι(W) ⊕ ℍ^p is adapted, with r = dim W, m = r + 2p, and n > 2r + 2p + 3;
+- V has dimension n and is positive definite at every infinite place, and W′ = ι(W) ⊕ ℍ^p is adapted, with r = dim W, m = r + 2p, and n > 2r + 2p + 3;
+- each of W, V, and W′ has a chosen adelic frame whose Gram matrix is the identity at every finite place and the same diagonal sign matrix at every infinite place;
 - a is a character of 𝔸_E^1/E^1, and S is a set of finite places;
 - w is split, w̄ ∈ S, and a^{bc} is unramified at w̄;
 - Y is automorphic on U(V)(𝔸), spherical at w, with H_w(X)Y = 0 for some X with |X| = q^{(r+2−2n)/2}.
@@ -96,7 +97,7 @@ We prove the theorem by induction on p, simultaneously for all W′ and all adap
   Θ_a(f;Y)(g) = ∫_{[U(V)]} θ((ω_a(g,h)f)⁰) Y(h) dh = 0
 by [Proposition 4.3.2.2.1.1.2.A1](../../../../../../../../../long_paper.md#a-DescentsVanish-integral_sourceTerm_eq_zero) with p = 0. The hypothesis of [Proposition 4.3.2.2.1.1.2.A1](../../../../../../../../../long_paper.md#a-DescentsVanish-integral_sourceTerm_eq_zero) is exactly the vanishing of the descents to U(W).
 
-*Inductive step, p = l + 1 ≥ 1.* By [Theorem 4.2.1.1.1.1.1.1.A11](../../../../../../../../../long_paper.md#a-exists_isBaseAdapted_stage), choose an adapted one-plane splitting of W′ over W₁ = W ⊕ ℍ^l, with new isotropic vector k and dual vector k̃, whose composite with the tautological splitting of W₁ over W has the same frame and the same embedding. The tautological splitting is adapted and 2r + 2l + 3 < n. The induction hypothesis therefore gives:
+*Inductive step, p = l + 1 ≥ 1.* By [Theorem 4.2.1.1.1.1.1.1.A11](../../../../../../../../../long_paper.md#a-exists_isBaseAdapted_stage), choose an adapted one-plane splitting of W′ over W₁ = W ⊕ ℍ^l, with new isotropic vector k and dual vector k̃, whose composite with the tautological splitting of W₁ over W has the same frame and the same embedding. The direct sum adelic frame on W₁ has the Gram matrix specified in 1.2. The tautological splitting is adapted and 2r + 2l + 3 < n. The induction hypothesis therefore gives:
 
 (IH) the descents of Y to U(W₁) with character aυ_1^l vanish at S.
 
@@ -186,7 +187,7 @@ which is the coordinate vector of ξ at g. Equality of the finite coordinates tr
 
 **(4.2)** *For all g and h: |ℓ(ω_χ(g₁,h)f)| ≤ M₀.*
 
-Fix g and h, and set L_{g,h} := ℓ∘ω_χ(g₁,h), ρ := ht(h) and H := ht(g). Since V is totally definite, ρ = 1 by 1.2; in particular ρ ≥ 1. Also H > 0. We check the hypotheses of [Theorem 4.3.2.2.1.1.2.A5](../../../../../../../../../long_paper.md#a-exists_norm_name_le).
+Fix g and h, and set L_{g,h} := ℓ∘ω_χ(g₁,h), ρ := ht(h) and H := ht(g). Since V is positive definite at every infinite place, ρ = 1 by 1.2; in particular ρ ≥ 1. Also H > 0. We check the hypotheses of [Theorem 4.3.2.2.1.1.2.A5](../../../../../../../../../long_paper.md#a-exists_norm_name_le).
 
 *Norm bound.* Let φ ∈ 𝒮 and b ∈ 𝔸_E^n. By [Theorem 4.2.1.1.1.2.A5](../../../../../../../../../long_paper.md#a-Space-varrho_pairWeil), ϱ(𝔨(b))ω_χ(g₁,h)φ = ω_χ(g₁,h)ϱ(y′)φ for a suitable adelic y′. By [Theorem 4.3.2.2.1.A15](../../../../../../../../../long_paper.md#a-ThetaKernel-theta_rat_mul), θ(ω_χ(g₁,h)ψ) = θ(ω_χ(g,h)ψ). By [Theorem 4.3.2.2.1.1.2.A7](../../../../../../../../../long_paper.md#a-ThetaKernel-moderate_growth), |θ(ω_χ(g,h)ψ)| ≤ C‖ψ‖(ht(g)ht(h))^A. Since ‖ϱ(y′)φ‖ = ‖φ‖, we obtain
   |θ(ω_χ(g₁,h)φ) − θ(ϱ(𝔨(b))ω_χ(g₁,h)φ)| ≤ 2C‖φ‖(ρH)^A.

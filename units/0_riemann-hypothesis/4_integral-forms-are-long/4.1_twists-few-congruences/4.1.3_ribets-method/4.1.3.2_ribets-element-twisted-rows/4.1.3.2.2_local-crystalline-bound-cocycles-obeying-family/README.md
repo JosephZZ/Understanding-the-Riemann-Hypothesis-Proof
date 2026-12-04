@@ -1,40 +1,85 @@
-# 4.1.3.2.2 A local crystalline bound for cocycles obeying a family
+# Theorem 4.1.3.2.2 · A local crystalline bound for cocycles obeying a family
 
-*Theorem 4.1.3.2.2* · `U0.5.1.3.2.2.1`
+*How far from crystalline can cocycles obeying the family's relations be?*
 
-**Question.** How far from crystalline can cocycles obeying the family's relations be?
+`U0.5.1.3.2.2.1` · Journal tier: **technical**
 
-**Statement.** Locally at ℓ, a cocycle of a block that obeys all linear relations of a family in a local class fails to obey the crystalline relations of the block by at most the crystalline classes of its Tate dual that are not cup-orthogonal to the class.
+**Statement:** Locally at ℓ, a mod-ℓ^m cocycle of ρ that obeys every linear relation among the matrices u_x(g) − 1 fails to obey the relations of the crystalline cocycles of L = O^d[ρ∘η] by a length at most λ(Z_f(L^∨(1)); L^{⊥𝒬}), the length of the crystalline cocycles of the Tate dual modulo those cup-orthogonal to the whole local class 𝒬.
 
-**Summary (core idea).** By local Tate duality, the reductions mod ℓ^m of the crystalline cocycles of L have the crystalline cocycles of L^∨(1) as their orthogonal, so the defect is bounded once every cocycle obeying the relations of the family cups to a coboundary with every class cup-orthogonal to the local class. This holds because, by an Artin–Rees argument, such a cocycle is the image under an equivariant map of a crystalline cocycle on an auxiliary lattice of the class — the graph of the cocycle inside a sum of copies of the family — and the failure of a lift of that map to be equivariant is absorbed into a pairing modulo ℓ^m whose defect is crystalline.
+**Why it is needed:** This step puts a limit on one of the losses in the overall argument. When bounding the row and cyclotomic cocycles, the parent uses local Tate duality to account for the gap between the relations imposed by the family and the crystalline relations. Without this estimate, the parent would have a loss at ℓ it could not account for when bounding the valuation of the Ribet element’s coefficient.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Crystalline reductions of the block obey its crystalline relations, so the defect is bounded by the relative length of the restricted cocycles modulo those reductions. The Artin–Rees graph [Proposition 4.1.3.2.2.A2](../../../../../../../long_paper.md#a-obeyingCocycles-exists_graph_subrepresentation) realizes each restricted cocycle as an equivariant image of a graph cocycle that is crystalline by saturation [Theorem 4.1.3.2.2.A8](../../../../../../../long_paper.md#a-crysCocycles-of_smul) because a nonzero multiple is a coboundary, and jointly injective columns put the graph lattice in the class [Theorem 4.1.3.2.2.A11](../../../../../../../long_paper.md#a-Lift-InClass-of_jointly_injective). The graph images and the block’s crystalline reductions are continuous cocycles by equivariance and [Theorem 4.1.3.2.2.A7](../../../../../../../long_paper.md#a-crysCocycles-continuous_comp), and integral lifts of their equivariant maps define pairings with the Tate dual modulo ℓ^m because the divided equivariance defects are crystalline by the same saturation, so cup-orthogonality to the class supplies the cup coboundaries needed for [Lemma 4.1.3.2.2.A1](../../../../../../../long_paper.md#a-IsPotCrys-relIndex_dvd_of_orthogonal) to give the required index divisibility.
 
-Theorem 5.1.3.2 (§5.1.3.2) builds a Ribet element from a first-order expansion, and each term of that expansion has a cost. The row block ψR_x is paid for by its short Selmer module together with a crystalline loss at the places above ℓ. The cyclotomic blocks also draw on that crystalline-loss bound. This section supplies the fourth step of the parent's plan. It turns the global loss of a block at one place above ℓ into a local invariant of the block, which can then be estimated and fed into the final budget v_ℓ(Mk³·d) ≤ r'·β_ℓ.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The invariant is built from the cup-orthogonal module L^{⊥𝒬}, attached to L = O^d[ρ∘η] and a local class 𝒬 of lattices. It consists of the maps c : Γ → L^∨(1) whose cup product bounds against every crystalline cocycle of every lattice Y in 𝒬, for every pairing of Y and L^∨(1) modulo ℓ^{m'}. Such a pairing is a dual vector ψ whose equivariance defect g·ψ − ψ is ℓ^{m'} times a crystalline cocycle. The defect of the block is λ(Z_f(L^∨(1)); L^{⊥𝒬}). It is the length of the crystalline cocycles of the Tate dual, taken modulo those that are cup-orthogonal to all of 𝒬.
+> **The crux** · technique: **Artin–Rees graph construction**
+>
+> The proof hinges on showing that the cup products needed for local Tate duality are coboundaries. The family’s linear relations leave open whether the cocycle has a crystalline lift in L, so orthogonality on L leaves these cup products uncontrolled. The Artin–Rees graph construction makes the matrix projection injective, so one can check on the matrix component alone that a nonzero multiple is a coboundary. This gives a crystalline representative on a lattice in 𝒬, where the assumed orthogonality supplies the required vanishing.
 
-In the parent's argument, a cocycle of ρ modulo ℓ^m is known only to satisfy every linear relation among the matrices u_x(g) − 1. It need not be the reduction of a crystalline cocycle of L. Its cup products with L^{⊥𝒬} are therefore not controlled directly, and neither is its local deviation λ(C; C^f) from the crystalline condition. The proposition proves that λ(C; C^f) ≤ λ(Z_f(L^∨(1)); L^{⊥𝒬}).
+### Depends on (2)
 
-Local Tate duality for crystalline conditions gives the required index bound once every such cocycle has a lift whose cup products with L^{⊥𝒬} bound. To produce these lifts, the Artin–Rees lemma builds an auxiliary graph lattice Y ⊂ M_n(O)^X × V. On Y, a cocycle obeying the family's relations becomes t∘a, where a is a genuine crystalline cocycle of Y and t : Y → V is equivariant. Y lies in 𝒬 because its column maps are jointly injective. Lifting t to p : Y → L leaves an equivariance defect divisible by ℓ^m, so p is a pairing modulo ℓ^m. Cup-orthogonality against Y then yields exactly the bounding that duality needs. The subtle point is that Y varies with the cocycle, so orthogonality must be imposed against all of 𝒬 rather than against L alone. Crystallinity of a holds because ℓ^{mk}·a(γ) and η(γ)·β − β have the same first component and the first projection is injective on Y, so the second components never need to be compared. The next section then estimates this local defect at a single place above ℓ.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Propositions (1)**
+
+- [Proposition 4.1.3.2.2.A2](../../../../../../../long_paper.md#a-obeyingCocycles-exists_graph_subrepresentation) (**given to the AI**) `exists_graph_subrepresentation` — If c annihilates all θ killing every u_x − 1, there are k ≥ 0 and a G-stable Y ⊂ M × (O/a)^d, injective onto M, with ((u_x(g)−1)_x + a^k v, c(g)) ∈ Y.
+
+**Lemmas (1)**
+
+1 routine result used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 4.1.3.2.2.A1](../../../../../../../long_paper.md#a-IsPotCrys-relIndex_dvd_of_orthogonal)
+
+[Open Appendix A](../../../../../../../long_paper.md#app-5-1-3-2-2)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.1.3.2.2.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.1.3.2.2)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../long_paper.md#u-U0-5-1-3-2-2-1))
+- Lean: `relLength_obeyingCocycles_le` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 满足族关系的上闭链离晶体条件多远？
+#### 定理 4.1.3.2.2 · 服从族的上闭链的局部晶体界
 
-定理 5.1.3.2（§5.1.3.2）由一个一阶展开构造出一个 Ribet 元，而该展开中的每一项都有其代价。行块 ψR_x 的代价由其短 Selmer 模连同在 ℓ 上方各位处的晶体损失来支付。分圆块同样要用到这一晶体损失界。本节提供上级论证计划中的第四步：它把一个块在 ℓ 上方某一位处的整体损失转化为该块的一个局部不变量，此不变量随后可以被估计，并代入最终的预算 v_ℓ(Mk³·d) ≤ r'·β_ℓ。
+*满足族关系的上闭链离晶体条件多远？*
 
-该不变量由杯积正交模 L^{⊥𝒬} 构造而成，它附属于 L = O^d[ρ∘η] 以及格的一个局部类 𝒬。它由满足如下条件的映射 c : Γ → L^∨(1) 组成：对 𝒬 中的每个格 Y、Y 与 L^∨(1) 之间的每个模 ℓ^{m'} 配对，以及 Y 的每个晶体上闭链，c 与之的杯积都是上边缘。这样的配对是一个对偶向量 ψ，其等变缺陷 g·ψ − ψ 等于 ℓ^{m'} 乘以一个晶体上闭链。该块的亏量为 λ(Z_f(L^∨(1)); L^{⊥𝒬})，即 Tate 对偶的晶体上闭链模去其中与整个 𝒬 杯积正交者之后所得的长度。
+期刊分档：**技术性**
 
-在上级论证中，关于 ρ 的一个模 ℓ^m 上闭链，人们仅知道它满足矩阵 u_x(g) − 1 之间的所有线性关系。它未必是 L 的某个晶体上闭链的约化。因此，它与 L^{⊥𝒬} 的杯积无法直接控制，它相对于晶体条件的局部偏差 λ(C; C^f) 也同样无法直接控制。本命题证明 λ(C; C^f) ≤ λ(Z_f(L^∨(1)); L^{⊥𝒬})。
+**陈述：**在 ℓ 处局部地看，ρ 的一个满足矩阵 u_x(g) − 1 之间所有线性关系的模 ℓ^m 上闭链，其偏离 L = O^d[ρ∘η] 的晶体上闭链所满足关系的程度，以长度计至多为 λ(Z_f(L^∨(1)); L^{⊥𝒬})，即 Tate 对偶的晶体上闭链模去其中与整个局部类 𝒬 杯积正交者之后所得的长度。
 
-一旦每个这样的上闭链都有一个提升，使其与 L^{⊥𝒬} 的杯积均为上边缘，晶体条件下的局部 Tate 对偶便给出所需的指数界。为构造这些提升，利用 Artin–Rees 引理构造一个辅助的图格 Y ⊂ M_n(O)^X × V。在 Y 上，一个满足该族关系的上闭链成为 t∘a，其中 a 是 Y 的一个真正的晶体上闭链，而 t : Y → V 是等变的。由于 Y 的各列映射联合单射，Y 属于 𝒬。将 t 提升为 p : Y → L 时，留下的等变缺陷可被 ℓ^m 整除，因此 p 是一个模 ℓ^m 配对。于是，与 Y 的杯积正交性恰好给出对偶所需的上边缘性质。微妙之处在于 Y 随上闭链而变化，因此正交性必须对整个 𝒬 施加，而不能仅对 L 施加。a 的晶体性成立，是因为 ℓ^{mk}·a(γ) 与 η(γ)·β − β 具有相同的第一分量，且第一投影在 Y 上是单射，因此从不需要比较第二分量。下一节随后在 ℓ 上方的单个位处估计这一局部亏量。
+**为什么需要：**这一步给整个论证中的一项损失设定了上限。上层定理在估计行块和分圆块的余循环时，用局部 Tate 对偶性来控制族所施加的关系与晶体关系之间的差距。缺少这一估计，上层定理在给 Ribet 元的系数赋值求上界时，就无法计入 ℓ 处的这项损失。
+
+**怎么证** (*AI 测试所用的总结原文*)：该块的晶体约化满足其晶体关系，因此缺陷以受限上闭链模这些约化的相对长度为上界。Artin–Rees 图 [obeyingCocycles.exists_graph_subrepresentation] 将每个受限上闭链实现为图上的一个上闭链的等变像。由于该图上的上闭链的一个非零倍数是上边界，饱和性 [crysCocycles.of_smul] 保证它是晶体的。各列映射联合单射，因此由 [Lift.InClass.of_jointly_injective] 可知图格属于该类。由等变性和 [crysCocycles.continuous_comp]，这些图上的上闭链的像与该块的晶体约化都是连续上闭链。其等变映射的整提升定义了与 Tate 对偶的模 ℓ^m 配对，因为由同一饱和性可知，对等变性缺陷取商后所得的量仍是晶体的。因此，与该类的杯积正交性给出所需的杯积上边界，从而由 [IsPotCrys.relIndex_dvd_of_orthogonal] 得到所需的指数整除性。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**Artin–Rees 图像构造**
+>
+> 证明的关键是验证局部 Tate 对偶所要求的杯积都是上边界。表示族的线性关系并不能确定该上循环在 L 中是否有晶体提升，因此仅凭 L 上的正交性无法控制这些杯积。Artin–Rees 图像构造使到矩阵分量的投影成为单射，因此只需在矩阵分量上验证图像中的上循环的某个非零倍数是上边界。这样就在 𝒬 中的一个格上得到了晶体代表，从而可用假设中的正交性推出所需的杯积类消失。
+
+#### 依赖 (2)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**命题 (1)**
+
+- [命题 4.1.3.2.2.A2](../../../../../../../long_paper.md#a-obeyingCocycles-exists_graph_subrepresentation) (**AI 测试中提供**) `exists_graph_subrepresentation` — 若 c 零化所有零化每个 u_x − 1 的 θ，则存在 k ≥ 0 及 G-稳定的 Y ⊂ M × (O/a)^d，其到 M 的投影单射，且 ((u_x(g)−1)_x + a^k v, c(g)) ∈ Y。
+
+**引理 (1)**
+
+本节用到 1 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 4.1.3.2.2.A1](../../../../../../../long_paper.md#a-IsPotCrys-relIndex_dvd_of_orthogonal)
+
+[打开附录 A](../../../../../../../long_paper.md#app-5-1-3-2-2)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,6 +87,6 @@ Local Tate duality for crystalline conditions gives the required index bound onc
 
 - `relLength_obeyingCocycles_le` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.2_local-crystalline-bound-cocycles-obeying-family/Proof.lean:548](Proof.lean#L548)
 
-**Parent:** [Theorem 4.1.3.2: Ribet's element for twisted rows](../)
+**Parent:** [Theorem 4.1.3.2 · Ribet's element for twisted rows](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.2_local-crystalline-bound-cocycles-obeying-family`.

@@ -1,40 +1,99 @@
-# 4.4.1 Twisted lift pairings are stage-0 grid periods
+# Theorem 4.4.1 · Twisted lift pairings are stage-0 grid periods
 
-*Theorem 4.4.1* · `U0.5.4.1.1`
+*How do twisted lift pairings become stage-0 grid periods?*
 
-**Question.** How do twisted lift pairings become stage-0 grid periods?
+`U0.5.4.1.1` · Journal tier: **technical**
 
-**Statement.** Twisted lift pairings are grid periods: there is a surjection r, independent of the twist, from the forms of grid level on the bordered space at the far end of the first column onto the forms of principal level on Y₀, such that pairing any form Ξ on Y_m with the twisted chain of lifts of rφ gives, after multiplying by the level index, one fixed multiple of a stage-0 grid period with tidy data.
+**Statement:** After multiplying by the level index [K₀ : K_Y(ϑ, m)], the pairing of any form Ξ on Y_m with the twisted chain of lifts L_ϑ(rφ) equals a fixed constant α times a stage-0 grid period P₀(Λ; ϑ, Ξ, φ; g) with tidy data Λ(ϑ) of order 4m on path 0, where r : G_m → 𝒜₀ is a single surjection, independent of the twist, from grid-level forms at node (0, m) of the bordered grid onto forms of principal level on Y₀.
 
-**Summary (core idea).** The descent along the first column of a grid is adjoint to the chain of lifts, so pairing a form on Y_m with the chain of lifts of a form on Y₀ becomes a restriction period over Y₀ of descended forms; the descents are short sums of evaluations at edge data, and averaging over coset representatives of the node levels makes this datum equivariant under admissible families, i.e. a tidy stage-0 grid period. The map r is restriction to Y₀ after the bordered descent, which is onto because it is adjoint to the weighted chain, injective by the triangle theorem, and r stays onto because no nonzero form on Y₀ is orthogonal to all restrictions of deep-level forms on Y₀ ⊕ ⟨1⟩.
+**Why it is needed:** This step puts the quantities the proof needs to control into a form it can work with. Theorem 4.4 uses it to push a short spanning set of grid-level forms down to Y₀ and to express the lift pairings with delta forms as periods on the first path. Without this step, the transfer to the last path would have no starting periods for a spanning set on Y₀.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): At the real point g supplied by [Theorem 4.4.1.1 · Deep-level restrictions detect forms on Y₀: for a suitable real point g, a form …](4.4.1.1_deep-level-restrictions-detect-forms-y0/), compose untwisted bordered descent with the chosen-level Petersson representative map for restriction [Lemma 4.4.1.A2](../../../../../long_paper.md#a-Data-exists_restrict_bordered), which is surjective by detection and preserves twisted-level pairings by compact averaging. Adjointness [Lemma 4.4.1.A4](../../../../../long_paper.md#a-Data-iotaPlus_adjoint_weightedChain) and weighted-chain injectivity [Proposition 4.4.1.A5](../../../../../long_paper.md#a-IsTriangle-eq_zero_of_weightedChain) in the bordered triangle [Theorem 4.2.1 · The triangle of lifts and descents](../../4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/) make bordered descent surjective, and matching level indices to triangle weights lets adjointness move the lift chain onto Ξ and restriction give the diagonal period of the two descents weighted by the terminal index. [Proposition 4.4.1.A1](../../../../../long_paper.md#a-Data-exists_isTidy_diagonalPeriodForm_eq) expands the descents into finer matrix indicators and uses character-weighted coset averaging, with block extension and simultaneous translation invariance, to obtain a stage-0 grid period tidy of order 4m on path 0, with a twist-independent scalar from weight-to-grid-index ratios.
 
-Theorem 5.4 (§5.4) has to control the coordinates of the twisted chain of lifts ι_ϑ(y), namely its pairings with automorphic functions of delta forms, for a spanning set of forms y of principal level on Y₀. Its plan pushes these pairings through a bordered grid until they become end periods. Theorem 5.4.1 is the first step of that plan. It rewrites every such pairing as a grid period at the start of the grid, on path 0, with constants that do not depend on the twist.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is a transport map r from grid-level forms φ at the far end (0, m) of the first column of the grid to forms of principal level on Y₀. To build rφ, descend φ to Y₀ ⊕ ⟨1⟩ by the untwisted composite descent, restrict the result along x ↦ (x ⊕ 1)g at a fixed real point g, and take the Petersson representative of this restriction. For forms f on Y₀ fixed by K_Y(ϑ, 0) for some twist ϑ, such as the descended form of Ξ, pairing against rφ then computes the stage-0 diagonal period D_g of f against the untwisted descent of φ. The theorem states the following. After multiplication by the level index [K₀ : K_Y(ϑ, m)], the pairing of any form Ξ on Y_m with the twisted chain L_ϑ(rφ) equals a fixed constant α times a stage-0 grid period with tidy data Λ(ϑ) of order 4m on path 0. Before this result, the pairings depended on ϑ through lifts taken modulo 𝔪_ϑ. Afterwards the twist enters only through Λ(ϑ) and the period itself, while r, g and α are uniform in ϑ. Later stages rely on exactly this uniformity.
+> **The crux** · technique: **Averaging over node-level cosets**
+>
+> The proof hinges on making the edge coefficients transform correctly under every admissible family of translations while still giving the same diagonal period. The edge-by-edge expansion gives the required rule only within the node levels, which falls short of tidiness. Character-weighted averaging over the cosets of the node levels gives the full transformation rule and preserves the period because translating both factors together preserves the integral.
 
-Lemma 5.4.1b identifies the level index in each twisted lift with the triangle weight w_n(ϑ) = |GL_{r_n}(O/𝔪_ϑ)|. A theta lift is adjoint to its transpose by Fubini, and together these facts move the whole weighted chain onto Ξ. The pairing thus becomes the integral of the descended Ξ against y, and the choice y = rφ turns it into a diagonal period D_g. Expanding this period over edge data then produces a tidy grid period. The subtle point is that the expansion into leg descents is equivariant only under node levels. Averaging over coset representatives, using invariance of D_g under simultaneous translation, upgrades it to equivariance under all admissible families. This step also requires careful bookkeeping that compares weights over 𝔪_ϑ with indices over 𝔟_ϑ.
+### Depends on (10)
 
-Theorem 5.4 also needs r to be surjective, so that a short spanning set at the far end of the grid yields a spanning set on Y₀. Proposition 5.4.1d supplies half of this: the untwisted descent maps the grid-level forms at (0, m) onto those at (0, 0), by an orthogonality argument that reduces to injectivity of weighted chains on base vectors of a triangle. The other half comes from the subsection, Proposition 5.4.1.1 (§5.4.1.1), which provides the real point g and shows that a form of principal level on Y₀ orthogonal to all such translated restrictions must vanish. The grid periods produced here are then climbed to later paths by Proposition 5.4.2 (§5.4.2).
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+Also given to the AI: [Theorem 4.2.1 · The triangle of lifts and descents](../../4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/)
+
+**Sub-theorems (1)**
+
+- [Theorem 4.4.1.1 · Deep-level restrictions detect forms on Y₀: for a suitable real point g, a form …](4.4.1.1_deep-level-restrictions-detect-forms-y0/) — *Why do translated deep-level restrictions detect forms on Y₀?* — Supplies the real point g and the fact that a form of principal level on Y₀ orthogonal to all restrictions x ↦ ψ((x ⊕ 1)g) of grid-level forms ψ ∈ G₀ is zero;
+
+**Propositions (2)**
+
+- [Proposition 4.4.1.A1](../../../../../long_paper.md#a-Data-exists_isTidy_diagonalPeriodForm_eq) (**given to the AI**) `tidy diagonal period identity` — There are C ∈ ℂ independent of the twist and grid data Λ(ϑ), tidy of order 4m on path 0, with w_m(ϑ)·D_g(ι^ϑ_0 Ξ, ι^Z_0 φ) = C·P₀(Λ; ϑ, Ξ, φ; g).
+- [Proposition 4.4.1.A5](../../../../../long_paper.md#a-IsTriangle-eq_zero_of_weightedChain) (**given to the AI**) `weighted chain injectivity` — In the triangle, the weighted chain of the first n arrows in row i is injective on base vectors: if i + n ≤ m and U⁽ⁿ⁾(jᵢy) = 0, then y = 0.
+
+**Lemmas (7)**
+
+7 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 2.1.1.1.A7](../../../../../long_paper.md#a-Data-levelY_le_chosenLevel) · [Lemma 4.4.1.A2](../../../../../long_paper.md#a-Data-exists_restrict_bordered) · [Lemma 4.4.1.A3](../../../../../long_paper.md#a-Data-gridModulus_one_ideal) · [Lemma 4.4.1.A4](../../../../../long_paper.md#a-Data-iotaPlus_adjoint_weightedChain) · [Proposition 4.4.1.A5](../../../../../long_paper.md#a-IsTriangle-eq_zero_of_weightedChain) (**given to the AI**) · [Lemma 4.4.1.A6](../../../../../long_paper.md#a-LevelPlaces-ker_reductionK₀_eq) · [Lemma 4.4.1.A9](../../../../../long_paper.md#a-diagonal_period_translation)
+
+[Open Appendix A](../../../../../long_paper.md#app-5-4-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.4.1.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.4.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../long_paper.md#u-U0-5-4-1-1))
+- Lean: `Data.exists_isTidy_integral_eq_gridPeriod` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 扭提升配对如何化为第0阶网格周期？
+#### 定理 4.4.1 · 扭提升配对是第 0 阶段网格周期
 
-定理 5.4（§5.4）需要对 Y₀ 上一组主水平形式 y 的张成集，控制扭提升链 ι_ϑ(y) 的坐标，即它与 delta 形式的自守函数之间的配对。其方案是将这些配对沿一个带边网格逐步推进，直至它们成为终端周期。定理 5.4.1 是该方案的第一步：它把每个这样的配对改写为网格起点、即路径 0 上的网格周期，且所涉常数与扭无关。
+*扭提升配对如何化为第0阶网格周期？*
 
-新引入的对象是一个传输映射 r，它把网格第一列远端 (0, m) 处的网格水平形式 φ 映为 Y₀ 上的主水平形式。构造 rφ 的方法如下：先用非扭复合下降将 φ 下降到 Y₀ ⊕ ⟨1⟩，再在一个固定实点 g 处沿 x ↦ (x ⊕ 1)g 对所得结果作限制，最后取该限制的 Petersson 代表元。对于 Y₀ 上对某个扭 ϑ 被 K_Y(ϑ, 0) 固定的形式 f（例如 Ξ 的下降形式），与 rφ 配对便计算出 f 与 φ 的非扭下降之间的第 0 阶段对角周期 D_g。定理的内容如下：乘以水平指数 [K₀ : K_Y(ϑ, m)] 之后，Y_m 上任意形式 Ξ 与扭链 L_ϑ(rφ) 的配对，等于一个固定常数 α 乘以路径 0 上、带有 4m 阶整齐数据 Λ(ϑ) 的第 0 阶段网格周期。在此结果之前，这些配对经由模 𝔪_ϑ 所取的提升而依赖于 ϑ；在此之后，扭只通过 Λ(ϑ) 和周期本身进入，而 r、g 与 α 关于 ϑ 一致。后续各阶段所依赖的正是这种一致性。
+期刊分档：**技术性**
 
-引理 5.4.1b 将每个扭提升中的水平指数等同于三角权 w_n(ϑ) = |GL_{r_n}(O/𝔪_ϑ)|。由 Fubini 定理，theta 提升与其转置互为伴随；结合这两点，可将整个加权链转移到 Ξ 上。于是配对化为下降后的 Ξ 与 y 的积分，而取 y = rφ 便将其化为对角周期 D_g。再将该周期按边数据展开，即得到一个整齐的网格周期。微妙之处在于：展开为腿下降的过程仅在节点水平下是等变的。利用 D_g 在同时平移下的不变性，对陪集代表元取平均，可将其提升为在所有容许族下的等变性。这一步还需要细致的簿记，以比较 𝔪_ϑ 上的权与 𝔟_ϑ 上的指数。
+**陈述：**乘以水平指数 [K₀ : K_Y(ϑ, m)] 之后，Y_m 上任意形式 Ξ 与扭提升链 L_ϑ(rφ) 的配对，等于一个固定常数 α 乘以路径 0 上、带有 4m 阶整齐数据 Λ(ϑ) 的第 0 阶段网格周期 P₀(Λ; ϑ, Ξ, φ; g)；其中 r : G_m → 𝒜₀ 是一个与扭无关的单一满射，将带边网格节点 (0, m) 处的网格水平形式映到 Y₀ 上的主水平形式。
 
-定理 5.4 还需要 r 是满射，以便网格远端的一个简短张成集能给出 Y₀ 上的张成集。命题 5.4.1d 提供了其中一半：非扭下降将 (0, m) 处的网格水平形式满射到 (0, 0) 处的网格水平形式，其证明是一个正交性论证，归结为加权链在三角形基向量上的单射性。另一半来自子节命题 5.4.1.1（§5.4.1.1），它给出实点 g，并证明 Y₀ 上与所有此类平移限制都正交的主水平形式必为零。此处得到的网格周期随后由命题 5.4.2（§5.4.2）提升到后续路径上。
+**为什么需要：**这一步把证明需要控制的量改写成后续可以处理的形式。定理 4.4 用它把一组短的网格层级形式下推成 Y₀ 上的张成集，并把提升与 δ 形式的配对写成第一条路径上的周期。少了这一步，就无法为 Y₀ 上的一组张成形式提供转移到最后一条路径所需的起始周期。
+
+**怎么证** (*AI 测试所用的总结原文*)：在 [Data.eq_zero_of_orthogonal_gridLevelForms] 给出的实点 g 处，将无扭曲的加边下降与限制的选定层级 Petersson 代表元映射 [Data.exists_restrict_bordered] 复合，后一个映射由检测性质可知是满射，并通过紧群平均保持扭曲层级的配对。加边三角形 [Data.exists_isTriangle] 中的伴随性 [Data.iotaPlus_adjoint_weightedChain] 和加权链的单射性 [IsTriangle.eq_zero_of_weightedChain] 使加边下降成为满射，而将层级指数与三角形权重对应起来后，可利用伴随性将提升链移到 Ξ 上，再通过限制得到以末端指数加权的两个下降的对角周期。[Data.exists_isTidy_diagonalPeriodForm_eq] 将下降展开为更细的矩阵示性函数，并结合分块扩张和同时平移不变性，利用按特征加权的陪集平均，得到路径 0 上具有 4m 阶整齐性的阶段 0 网格周期，其中与扭曲无关的标量来自权重与网格指数之比。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**对节点层级的陪集取平均**
+>
+> 证明的关键是让逐边展开的系数在每个容许的平移族作用下都按规定变换，同时仍给出同一个对角周期。逐边展开只在各节点的层子群内给出所需的变换规律，尚未满足数据的整齐性要求。对节点层子群的陪集按特征标加权平均，就能得到完整的变换规律，而两个因子同时平移保持积分值，因此平均也保留了周期值。
+
+#### 依赖 (10)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+AI 测试中还提供了：[定理 4.2.1 · 提升与下降的三角形](../../4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/)
+
+**子定理 (1)**
+
+- [定理 4.4.1.1 · 深层级限制检测 Y₀ 上的形式：对适当的实点 g，形式…](4.4.1.1_deep-level-restrictions-detect-forms-y0/) — *为何平移后的深层级限制能检测 Y₀ 上的形式？* — 给出实点 g，并证明 Y₀ 上与网格水平形式 ψ ∈ G₀ 的所有限制 x ↦ ψ((x ⊕ 1)g) 都正交的主水平形式为零；结合 ι^Z_0 到 G₀ 上的满射性，这证明了 r 是满射（证明的第 2 步）。
+
+**命题 (2)**
+
+- [命题 4.4.1.A1](../../../../../long_paper.md#a-Data-exists_isTidy_diagonalPeriodForm_eq) (**AI 测试中提供**) `tidy diagonal period identity` — 存在与扭无关的 C ∈ ℂ 及在路径 0 上 4m 阶整齐的网格数据 Λ(ϑ)，使 w_m(ϑ)·D_g(ι^ϑ_0 Ξ, ι^Z_0 φ) = C·P₀(Λ; ϑ, Ξ, φ; g)。
+- [命题 4.4.1.A5](../../../../../long_paper.md#a-IsTriangle-eq_zero_of_weightedChain) (**AI 测试中提供**) `weighted chain injectivity` — 在该三角形中，第 i 行前 n 个箭头的加权链在基部向量上是单射，即若 i + n ≤ m 且 U⁽ⁿ⁾(jᵢy) = 0，则 y = 0。
+
+**引理 (7)**
+
+本节用到 7 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 2.1.1.1.A7](../../../../../long_paper.md#a-Data-levelY_le_chosenLevel) · [引理 4.4.1.A2](../../../../../long_paper.md#a-Data-exists_restrict_bordered) · [引理 4.4.1.A3](../../../../../long_paper.md#a-Data-gridModulus_one_ideal) · [引理 4.4.1.A4](../../../../../long_paper.md#a-Data-iotaPlus_adjoint_weightedChain) · [命题 4.4.1.A5](../../../../../long_paper.md#a-IsTriangle-eq_zero_of_weightedChain) (**AI 测试中提供**) · [引理 4.4.1.A6](../../../../../long_paper.md#a-LevelPlaces-ker_reductionK₀_eq) · [引理 4.4.1.A9](../../../../../long_paper.md#a-diagonal_period_translation)
+
+[打开附录 A](../../../../../long_paper.md#app-5-4-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 - [support/](support) — original Lean declarations (definitions, library lemmas, bookkeeping) used only by this theorem and the theorems below it, placed here as their most specific common section; verbatim.
@@ -45,10 +104,10 @@ Theorem 5.4 also needs r to be surjective, so that a short spanning set at the f
 
 Other declarations of the own layer: 1 (see [index.tsv](../../../../../index.tsv)).
 
-**Parent:** [Theorem 4.4: Crude rows: integral twisted lifts and bounded conjugates](../)
+**Parent:** [Theorem 4.4 · Crude rows: integral twisted lifts and bounded conjugates](../)
 
 **Theorems below it:**
 
-- [Theorem 4.4.1.1: Deep-level restrictions detect forms on Y₀: for a suitable real point g, a form …](4.4.1.1_deep-level-restrictions-detect-forms-y0/)
+- [Theorem 4.4.1.1 · Deep-level restrictions detect forms on Y₀: for a suitable real point g, a form …](4.4.1.1_deep-level-restrictions-detect-forms-y0/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0`.

@@ -1,44 +1,87 @@
-# 2.3.4.1.2 An approximate projector modulo w^c
+# Theorem 2.3.4.1.2 · An approximate projector modulo w^c
 
-*Theorem 2.3.4.1.2* · `U0.3.3.3.1.2`
+*How to build an approximate projector onto excess-condition forms modulo w^c?*
 
-**Question.** How to build an approximate projector onto excess-condition forms modulo w^c?
+`U0.3.3.3.1.2` · Journal tier: **key idea**
 
-**Statement.** Approximate projector: from two Levi-invariant class means of polynomials in generic matrices one builds a matrix Z whose values satisfy the excess condition modulo w^c, and divided-power diagonal weights b intertwining ρ(γᵀ) with ρ(γ)ᵀ, such that diag(b)Z acts as p^{(k+k²)o₀N²} times the identity, modulo w^c, against forms satisfying the excess condition.
+**Statement:** For every level θ and every c ≥ 0, this section builds a matrix Z and divided-power weights b such that every ZF satisfies the excess condition at level θ modulo w^c. Against any form satisfying the excess condition at level θ−(4c+2), diag(b)Z acts as the scalar p^{(k+k²)o₀N²} modulo w^c, and diag(b) intertwines ρ(γᵀ) with ρ(γ)ᵀ.
 
-**Summary (core idea).** Apply a Levi-invariant class mean letter by letter to the polynomial entries of the generic Frobenius operator: the mean that sees all weights returns p^{k²o₀N²} times the value at the identity, which is the identity matrix, and subtracting a second mean that agrees with it above a weight threshold makes the values obey the excess condition, while divided-power diagonal weights b supply the missing p^{ko₀N²} and intertwine ρ(γᵀ) with ρ(γ)ᵀ. Every correction term vanishes modulo w^c, because a coefficient of the Frobenius operator is divisible by w^c as soon as the monomial's weight lies far from the excess of its row.
+**Why it is needed:** This step lets the proof count the exceptions that can make its bound larger. The parent uses the weighted transpose identity to put the Hecke sum in pairing form. The pairing lemma then needs the auxiliary pairing to agree with a scalar matrix modulo w^c to associate each exceptional elementary divisor with an excess-free residue form, with the resulting forms linearly independent.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Apply a Levi-invariant class mean letter by letter to the polynomial entries of the generic Frobenius operator: the mean that sees all weights returns p^{k²o₀N²} times the value at the identity, which is the identity matrix, and subtracting a second mean that agrees with it above a weight threshold makes the values obey the excess condition, while divided-power diagonal weights b supply the missing p^{ko₀N²} and intertwine ρ(γᵀ) with ρ(γ)ᵀ. Every correction term vanishes modulo w^c, because a coefficient of the Frobenius operator is divisible by w^c as soon as the monomial's weight lies far from the excess of its row.
 
-We are inside the proof of Theorem 3.3.4.1 (§3.3.4.1), which bounds the elementary divisors of a Frobenius-twisted Hecke operator. There, after a diagonal change of variables, the operator is rewritten as 𝒯₂ᵀ(𝒰⊗diag b)𝒯₁, and a pairing lemma compares the middle matrix Q₂ᵀ(𝒰⊗diag b)Q₁ with a scalar multiple of the identity. Theorem 3.3.4.1.2 (§3.3.4.1.2) supplies the matrix Z and the weight vector b that make this comparison possible.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is an approximate projector modulo w^c. For a level θ and c ≥ 0, Z is built by evaluating the generic Frobenius operator Φ, entry by entry, against a tensor product over letters of differences μ_j = κ_j − λ_j. Here κ_j is a full Levi-invariant class mean and λ_j is a truncated mean that agrees with κ_j on monomials of high row weight. The result is then rescaled by multinomial weights b′. The divided-power weights b satisfy b_βb′_β = p^{ko₀N²}.
+> **The crux** · sub-problem: **Frobenius coefficient divisibility** → [Theorem 2.3.4.1.2.2 · What this section proves](2.3.4.1.2.2_pow-dvd-coeff-conj-frob-operator/)
+>
+> The truncation must make high-excess output vanish modulo w^c while preserving the scalar action in the weighted pairing. The cutoff selects monomials, so high-excess rows can still survive, and the corrections from truncation could change the pairing. Moving conjugation onto the Frobenius operator lets [Theorem 2.3.4.1.2.2](2.3.4.1.2.2_pow-dvd-coeff-conj-frob-operator/) handle both directions of the gap, with low row weight against high excess in the image and high row weight against low excess in the corrections.
 
-Three properties must hold at once. First, every ZF satisfies the excess condition at level θ modulo w^c. Second, against any test form y satisfying the stronger excess condition at level θ−(4c+2), diag(b)Z acts as the scalar p^{(k+k²)o₀N²} modulo w^c. Third, diag(b) intertwines ρ(γᵀ) with ρ(γ)ᵀ, which is what lets the parent write the left half of its factorization as a transpose.
+### Depends on (6)
 
-The full mean turns Φ into a scalar multiple of the identity, because only monomials of degree ≤ D occur (a degree bound makes the cutoff D in the full mean harmless) and every generic Frobenius matrix becomes I at the identity. The difference κ − λ sees only balanced monomials of low row weight, so divisibility of Frobenius coefficients forces property (i). If we expand μ multilinearly, every error term contains a truncated mean in some letter. That mean is a combination of Levi conjugates of forms that see only high row weight. Lemma 3.3.4.1.2a moves the conjugation onto Φ, and the intertwining (iii) carries the excess condition on y through it, so divisibility applies again. The subtle bookkeeping is in the thresholds: θ−(2c+1) and θ−(4c+2) are chosen so that each gap exceeds 2c+1.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
-The depth lies in the two subsections, which this section assembles. Proposition 3.3.4.1.2.1 (§3.3.4.1.2.1) constructs the class means. It gives their Levi invariance, their vanishing on unbalanced monomials, their value at the identity, and the reduction of each truncated mean to Levi-conjugated generators. Proposition 3.3.4.1.2.2 (§3.3.4.1.2.2) then proves the divisibility by w^c of Frobenius coefficients, which yields both property (i) and the vanishing of the error terms.
+**Sub-theorems (2)**
+
+- [Theorem 2.3.4.1.2.1 · A Levi-invariant class mean](2.3.4.1.2.1_levi-invariant-class-mean/) — *How to average over Levi conjugates without dividing by p?* — Theorem CM (Levi-invariant class means) supplies, for each letter, the full mean κ_j (Q always true) and the truncated mean λ_j (row weight > θ−(2c+1)).
+- [Theorem 2.3.4.1.2.2 · What this section proves](2.3.4.1.2.2_pow-dvd-coeff-conj-frob-operator/) — *Why does w^c divide Frobenius coefficients far from the excess?* — Theorem FD (Frobenius coefficient divisibility) shows that w^c divides the coefficient of x^ν in Φ(ψ)_{βγ} for the Levi-conjugated twisted generic matrices, when ν is balanced off one letter i and …
+
+**Lemmas (4)**
+
+4 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 2.3.4.1.2.A1](../../../../../../../long_paper.md#a-ClassMean-exists_invariant_diagonal_form) · [Lemma 2.3.4.1.2.A2](../../../../../../../long_paper.md#a-TwistingData-degree_le_of_coeff_frobOperator) · [Lemma 2.3.4.1.2.A3](../../../../../../../long_paper.md#a-TwistingData-frobOperator_map) · [Lemma 2.3.4.1.2.A4](../../../../../../../long_paper.md#a-exists_tensor_dual)
+
+[Open Appendix A](../../../../../../../long_paper.md#app-3-3-4-1-2)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.3.3.3.1.2>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-2.3.4.1.2)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../long_paper.md#u-U0-3-3-3-1-2))
+- Lean: `TwistingData.exists_projector` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 如何构造模 w^c 下到满足超额条件的形式上的近似投影算子？
+#### 定理 2.3.4.1.2 · 模 w^c 的近似投影算子
 
-我们正处于定理 3.3.4.1（§3.3.4.1）的证明之中，该定理给出 Frobenius 扭曲的 Hecke 算子的初等因子的界。在那里，经过一次对角变量替换，该算子被改写为 𝒯₂ᵀ(𝒰⊗diag b)𝒯₁，并由一个配对引理将中间矩阵 Q₂ᵀ(𝒰⊗diag b)Q₁ 与单位矩阵的一个标量倍作比较。定理 3.3.4.1.2（§3.3.4.1.2）提供了使这一比较得以进行的矩阵 Z 和权向量 b。
+*如何构造模 w^c 下到满足超额条件的形式上的近似投影算子？*
 
-新引入的对象是模 w^c 的近似投影算子。对水平 θ 和 c ≥ 0，Z 的构造方式是：将一般 Frobenius 算子 Φ 逐个元素地作用于差 μ_j = κ_j − λ_j 关于各字母的张量积上并取值。这里 κ_j 是完整的 Levi 不变类平均，λ_j 是截断平均，它在行权较高的单项式上与 κ_j 一致。然后再用多项式系数权 b′ 对结果重新缩放。除幂权 b 满足 b_βb′_β = p^{ko₀N²}。
+期刊分档：**关键**
 
-必须同时满足三条性质。第一，每个 ZF 都在模 w^c 意义下满足水平 θ 的超额条件。第二，对任何满足更强的、水平为 θ−(4c+2) 的超额条件的检验形式 y，diag(b)Z 在模 w^c 意义下作用为标量 p^{(k+k²)o₀N²}。第三，diag(b) 将 ρ(γᵀ) 与 ρ(γ)ᵀ 缠结起来，正是这一点使得上层证明可以把其分解的左半部分写成转置。
+**陈述：**对每个水平 θ 和每个 c ≥ 0，本节构造矩阵 Z 和除幂权 b，使得每个 ZF 都在模 w^c 意义下满足水平 θ 的超额条件；对任何满足水平 θ−(4c+2) 的超额条件的形式，diag(b)Z 在模 w^c 意义下作用为标量 p^{(k+k²)o₀N²}；并且 diag(b) 将 ρ(γᵀ) 与 ρ(γ)ᵀ 缠结起来。
 
-完整平均把 Φ 变为单位矩阵的标量倍，因为只出现次数 ≤ D 的单项式（一个次数界使完整平均中的截断 D 无害），并且每个一般 Frobenius 矩阵在单位元处都变为 I。差 κ − λ 只看到行权较低的平衡单项式，因此 Frobenius 系数的整除性迫使性质 (i) 成立。若将 μ 多重线性地展开，则每个误差项都在某个字母上含有一个截断平均。该平均是只看到高行权的形式的 Levi 共轭的线性组合。引理 3.3.4.1.2a 将共轭转移到 Φ 上，而缠结性质 (iii) 将 y 上的超额条件带过这一共轭，于是整除性再次适用。微妙的记账在于阈值：θ−(2c+1) 和 θ−(4c+2) 的选取使得每个间隔都超过 2c+1。
+**为什么需要：**这一步让证明能够数清可能使上界变大的例外。父节点用加权转置恒等式把 Hecke 和写成配对的形式。配对引理需要辅助配对矩阵在模 w^c 意义下与某个数量矩阵同余，才能为每个例外初等因子配上一个无超额剩余形式，并保证所得形式线性无关。
 
-深度在于两个子节，本节将它们组装起来。命题 3.3.4.1.2.1（§3.3.4.1.2.1）构造类平均，给出它们的 Levi 不变性、在不平衡单项式上的消失性、在单位元处的取值，以及将每个截断平均化归为 Levi 共轭生成元的方法。随后命题 3.3.4.1.2.2（§3.3.4.1.2.2）证明 Frobenius 系数被 w^c 整除，由此同时得到性质 (i) 和误差项的消失。
+**怎么证** (*AI 测试所用的总结原文*)：对一般 Frobenius 算子的多项式元素逐字母地施加一个 Levi 不变的类平均：看到所有权的平均返回 p^{k²o₀N²} 乘以在单位元处的值，即单位矩阵；减去另一个在某权阈值以上与之一致的平均，可使这些值满足超出条件，而除幂对角权 b 补足所缺的 p^{ko₀N²}，并使 ρ(γᵀ) 与 ρ(γ)ᵀ 相互缠结。每个修正项模 w^c 均为零，因为一旦单项式的权远离其所在行的超出量，Frobenius 算子的系数便被 w^c 整除。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 子问题：**Frobenius 系数整除性** → [定理 2.3.4.1.2.2 · 本节所证内容](2.3.4.1.2.2_pow-dvd-coeff-conj-frob-operator/)
+>
+> 截断既要让输出中超额高的行在模 w^c 意义下消失，又要保住加权配对中的标量作用。截断按单项式筛选，超额高的行仍可能留下，而截断产生的修正项也可能改变配对值。把共轭移到弗罗贝尼乌斯算子上后，[定理 2.3.4.1.2.2](2.3.4.1.2.2_pow-dvd-coeff-conj-frob-operator/) 就能处理方向相反的两种差距，即像中的低行权重与高超额之差，以及修正项中的高行权重与低超额之差。
+
+#### 依赖 (6)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**子定理 (2)**
+
+- [定理 2.3.4.1.2.1 · Levi 不变的类平均](2.3.4.1.2.1_levi-invariant-class-mean/) — *如何不除以 p 而对 Levi 共轭取平均？* — 定理 CM（Levi 不变类平均）为每个字母提供完整平均 κ_j（Q 恒为真）和截断平均 λ_j（行权 > θ−(2c+1)）。它给出它们的 Levi 不变性、在不平衡单项式上的消失性，以及在次数不超过 D 时的取值 p^{k²o₀N}·α(I)。其性质 (d) 使每个修正项 −λ_s 都可以化归为生成元 l∘c_s(u)。
+- [定理 2.3.4.1.2.2 · 本节所证内容](2.3.4.1.2.2_pow-dvd-coeff-conj-frob-operator/) — *为何远离超额的 Frobenius 系数被 w^c 整除？* — 定理 FD（Frobenius 系数整除性）证明：对于 Levi 共轭的扭曲一般矩阵，当 ν 在除一个字母 i 之外是平衡的，且 |e_{i+ℓ}(β) − rw(ν_i)| > 2c+1 时，w^c 整除 Φ(ψ)_{βγ} 中 x^ν 的系数。借助引理 2.3.4.1.2a，它同时给出 (i) 以及 (ii) 中所有误差项的消失。
+
+**引理 (4)**
+
+本节用到 4 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 2.3.4.1.2.A1](../../../../../../../long_paper.md#a-ClassMean-exists_invariant_diagonal_form) · [引理 2.3.4.1.2.A2](../../../../../../../long_paper.md#a-TwistingData-degree_le_of_coeff_frobOperator) · [引理 2.3.4.1.2.A3](../../../../../../../long_paper.md#a-TwistingData-frobOperator_map) · [引理 2.3.4.1.2.A4](../../../../../../../long_paper.md#a-exists_tensor_dual)
+
+[打开附录 A](../../../../../../../long_paper.md#app-3-3-4-1-2)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -46,11 +89,11 @@ The depth lies in the two subsections, which this section assembles. Proposition
 
 - `TwistingData.exists_projector` — [units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked/2.3.4.1_elementary-divisors-frobenius-twisted-hecke-operators/2.3.4.1.2_exists-projector/Proof.lean:41](Proof.lean#L41)
 
-**Parent:** [Theorem 2.3.4.1: Elementary divisors of Frobenius-twisted Hecke operators](../)
+**Parent:** [Theorem 2.3.4.1 · Elementary divisors of Frobenius-twisted Hecke operators](../)
 
 **Theorems below it:**
 
-- [Theorem 2.3.4.1.2.1: A Levi-invariant class mean](2.3.4.1.2.1_levi-invariant-class-mean/)
-- [Theorem 2.3.4.1.2.2: In a row β of the Levi-conjugated generic Frobenius operator, w^c divides the …](2.3.4.1.2.2_pow-dvd-coeff-conj-frob-operator/)
+- [Theorem 2.3.4.1.2.1 · A Levi-invariant class mean](2.3.4.1.2.1_levi-invariant-class-mean/)
+- [Theorem 2.3.4.1.2.2 · What this section proves](2.3.4.1.2.2_pow-dvd-coeff-conj-frob-operator/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked/2.3.4.1_elementary-divisors-frobenius-twisted-hecke-operators/2.3.4.1.2_exists-projector`.

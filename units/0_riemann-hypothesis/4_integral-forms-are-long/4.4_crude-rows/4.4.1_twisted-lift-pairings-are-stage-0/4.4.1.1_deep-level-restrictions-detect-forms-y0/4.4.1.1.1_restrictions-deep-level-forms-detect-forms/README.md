@@ -1,40 +1,89 @@
-# 4.4.1.1.1 Restrictions of deep-level forms detect forms of large-gap type
+# Theorem 4.4.1.1.1 · Restrictions of deep-level forms detect forms of large-gap type
 
-*Theorem 4.4.1.1.1* · `U0.5.4.1.1.1.1`
+*Why does orthogonality to deep-level restrictions force y to vanish?*
 
-**Question.** Why does orthogonality to deep-level restrictions force y to vanish?
+`U0.5.4.1.1.1.1` · Journal tier: **technical**
 
-**Statement.** Deep-level restrictions detect forms: under explicit size conditions on the Harish-Chandra parameters, the level and the branching integrals, there is a real point g such that a form of type λ and principal level on U(V) that is orthogonal to all restrictions x ↦ φ((x ⊕ 1)g) of forms φ of type λ' and deep principal level on U(V ⊕ ⟨1⟩) is zero.
+**Statement:** Under the explicit size conditions (i)–(v) on the gap and order A, the parameters λ′, the constants β and m, and the level a (|Φ_w(a)| ≥ R), if a form y on U(V) of large-gap discrete-series type λ and of the chosen level 𝒦 is orthogonal to all restrictions h ↦ φ((h ⊕ 1)(ω,1)) of forms φ on U(V ⊕ ⟨1⟩) of type λ′ and deep principal level K_Z(a), where ω is a real point whose branching integrals I_w(ω_w) are bounded below by ν₀β^{−N} as in (vi), then y = 0.
 
-**Summary (core idea).** A Poincaré series on U(V ⊕ ⟨1⟩) of very deep level a, built from a translate of the discrete series coefficient of λ', reduces near any point x away from the cusp to a single term, so pairing its restriction with y gives, by the reproducing property of y and the rank-one formula, y(x) times the product over the infinite places of the branching integrals ∫ψ_λ(r) conj ψ_λ'(ω⁻¹(r⊕1)ω) dr, up to an error of size sup|y|/m (this estimate is applied at the same point x for every translate α = (z ⊕ 1)ω, which turns (R(ψ_ω)y)(xz) into (R(ψ_α)y)(x), and since ‖α_w‖ ≤ ‖z_w‖‖ω_w‖ the error grows only polynomially in z and is integrable against the reproducing kernel e of y); the assumed lower bound for these integrals then forces |y(x)| ≤ sup|y|/2. Near the cusp the same bound follows from Siegel's argument together with the smoothness of y, and a form that is everywhere at most half its own supremum vanishes.
+**Why it is needed:** This step makes sure the proof’s tests leave nothing undetected. The parent checks the parameter gaps and the depth of the grid level, then uses Laplace’s method to bound the branching integrals at its chosen rotations. It applies this criterion at the real point assembled from those rotations. Without the criterion, the parent could have all those bounds and still have no way to deduce vanishing from orthogonality to the translated restrictions.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Take g = ω and use [Theorem 4.4.1.1.1.A9](../../../../../../../long_paper.md#a-isCuspKernel_typeKernel) and [Theorem 4.4.1.1.1.A4](../../../../../../../long_paper.md#a-Space-exists_kernel_form) to build deep-level Poincaré tests whose periods vanish by orthogonality, while away from the cusp [Proposition 4.4.1.1.1.A16](../../../../../../../long_paper.md#a-norm_poincare_period_sub_le) isolates the subgroup convolution by splitting 2A decay between an integrable shifted envelope and a packing bound on congruence-separated last columns. With α = (z ⊕ 1)ω, kernel averaging via [Theorem 4.4.1.1.1.A3](../../../../../../../long_paper.md#a-Space-IsForm-realConv_translate) gives y(x) times the branching product, while 4A decay from [Theorem 4.4.1.1.1.A14](../../../../../../../long_paper.md#a-norm_dsCoeff_le_pow) absorbs the polynomial error weight and [Theorem 4.4.1.1.1.A8](../../../../../../../long_paper.md#a-integral_tail_le) controls the remaining mass so the branching lower bounds yield halving. Near the cusp, square-root interpolation of 4A decay with [Theorem 4.4.1.1.1.A15](../../../../../../../long_paper.md#a-norm_dsCoeff_sub_le) controls translated kernel differences in L¹, so reproduction bounds variation at scale m⁻² and [Theorem 4.4.1.1.1.A2](../../../../../../../long_paper.md#a-Space-IsForm-norm_le_of_firstMinimum_lt) gives the same halving, forcing vanishing by [Theorem 4.4.1.1.1.A10](../../../../../../../long_paper.md#a-le_of_halving).
 
-Proposition 5.4.1.1 (§5.4.1.1) must find a real point g of the unitary group of Z₀,₀ = Y₀ ⊕ ⟨1⟩ such that a principal-level form on Y₀ orthogonal to every translated restriction of a grid-level form on Z₀,₀ must vanish. Its plan has two parts. The first is a vanishing criterion: deep-level Poincaré series and the rank-one formula reduce vanishing to a lower bound for certain branching integrals. The second is that lower bound itself, obtained by Laplace's method after choosing a rotation. Proposition 5.4.1.1.1 (§5.4.1.1.1) supplies the first part, under explicit size conditions. The parent then only has to check that the grid level is deep enough and that the branching integrals are not too small.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is the branching integral I_w(ω_w) = ∫ ψ_{λ_w}(r)·conj ψ_{λ′_w}(ω_w⁻¹(r ⊕ 1)ω_w) dr over U(s). It measures how strongly the lowest-K-type coefficient of the discrete series λ′ of U(s ⊕ 1), restricted to U(s) after rotation by ω_w, overlaps the coefficient of λ_w. The criterion is of halving type. At a point x where |y| is at least half its supremum, orthogonality forces |y(x)| ≤ sup|y|/2, and therefore y = 0.
+> **The crux** · technique: **Congruence separation and packing**
+>
+> Away from the cusp, the proof hinges on isolating the subgroup convolution in a period that vanishes by orthogonality. If too many cosets contribute at comparable distances, their combined error can swamp the branching-weighted value of \(y(x)\) after averaging. Congruence separation and packing use the deep level and the lower bound on the shortest lattice vector to separate the images of the added basis vector at the real places, then count them by distance so that rapid decay controls the entire tail.
 
-There are two obstacles. First, a near-maximum point of |y| might lie deep in the cusp. Second, away from the cusp, the period of y against a Poincaré series on U(Z) is an infinite sum over U(Z)(E), and it must be shown to collapse to one computable term. Both must be controlled with explicit constants. Every error term has to carry a factor 1/m, while the branching integrals lose only β^{−Nf}.
+### Depends on (4)
 
-Near the cusp, Siegel's estimate, Lemma 5.4.1.1.1a, rules out x. A Lipschitz bound for the kernel shows that y varies too little at scale m⁻². This case uses only that bound and the reproducing property, not orthogonality. Away from the cusp, the proof unfolds the period over cosets of U(Z)(E)/U(V)(E). The deep level a, through a congruence condition, forces the vectors attached to nontrivial cosets to be at least d² apart. A packing estimate then makes their total contribution small, leaving the single term μ_a·(R(ψ_α)y)(x). Orthogonality makes the period zero. The proof then averages over translates α = j(u)ω against e(u) and applies the rank-one formula, which turns this term into y(x)·∏_w I_w(ω_w), with error ≪ sup|y|/β. The lower bound |I_w(ω_w)| ≥ ν₀β^{−N} beats this error. The delicate points are the restriction lemma's separation and packing argument, and the bookkeeping d = m, R = m^{3n+2}, β^{20A(f+1)} ≤ m.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+Also given to the AI: [Theorem 4.4.1.1.1.A2](../../../../../../../long_paper.md#a-Space-IsForm-norm_le_of_firstMinimum_lt) · [Theorem 4.4.1.1.1.A8](../../../../../../../long_paper.md#a-integral_tail_le) · [Theorem 4.4.1.1.1.A14](../../../../../../../long_paper.md#a-norm_dsCoeff_le_pow) · [Theorem 4.4.1.1.1.A15](../../../../../../../long_paper.md#a-norm_dsCoeff_sub_le)
+
+**Propositions (1)**
+
+- [Proposition 4.4.1.1.1.A16](../../../../../../../long_paper.md#a-norm_poincare_period_sub_le) (**given to the AI**) `norm_poincare_period_sub_le` — Under the standing hypotheses, ψ is integrable and |∫_{[U(V)]} Σ_γ K(γ,h)F(h)dh − μ_a·(R(ψ)F)(x)| ≤ μ_a·L·S·10/d.
+
+**Lemmas (3)**
+
+3 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 4.4.A8](../../../../../../../long_paper.md#a-Data-piGBar_dvd_gridLevelGen) · [Lemma 4.4.A9](../../../../../../../long_paper.md#a-Data-principalLevel_le_chosenLevel) · [Lemma 4.4.A10](../../../../../../../long_paper.md#a-Parameters-cycloConductor_mem_different)
+
+[Open Appendix A](../../../../../../../long_paper.md#app-5-4-1-1-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.4.1.1.1.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.4.1.1.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../long_paper.md#u-U0-5-4-1-1-1-1))
+- Lean: `eq_zero_of_petersson_restrict_eq_zero` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 为何与深层级限制正交迫使 y 为零？
+#### 定理 4.4.1.1.1 · 深层级形式的限制检测大间隙型形式
 
-命题 5.4.1.1（§5.4.1.1）需要找到 Z₀,₀ = Y₀ ⊕ ⟨1⟩ 的酉群中的一个实点 g，使得 Y₀ 上的主水平形式若与 Z₀,₀ 上网格水平形式的每一个平移限制都正交，则必为零。其方案分为两部分。第一部分是一个消没判别法：深水平 Poincaré 级数与秩一公式把消没问题归结为某些分歧积分的下界。第二部分是该下界本身，在选定一个旋转之后由 Laplace 方法得到。命题 5.4.1.1.1（§5.4.1.1.1）在明确的大小条件下给出第一部分。于是上级命题只需验证网格水平足够深，并且分歧积分不太小。
+*为何与深层级限制正交迫使 y 为零？*
 
-新引入的对象是分歧积分 I_w(ω_w) = ∫ ψ_{λ_w}(r)·conj ψ_{λ′_w}(ω_w⁻¹(r ⊕ 1)ω_w) dr，积分在 U(s) 上进行。它度量 U(s ⊕ 1) 的离散序列 λ′ 的最低 K 型系数经 ω_w 旋转后限制到 U(s) 上时，与 λ_w 的系数重叠的程度。该判别法属于“减半”型：在 |y| 至少达到其上确界一半的点 x 处，正交性迫使 |y(x)| ≤ sup|y|/2，从而 y = 0。
+期刊分档：**技术性**
 
-这里有两个障碍。第一，|y| 的近似最大值点可能位于尖点深处。第二，在远离尖点处，y 与 U(Z) 上一个 Poincaré 级数的周期是关于 U(Z)(E) 的无穷和，必须证明它坍缩为单独一个可计算的项。两者都必须用明确的常数加以控制。每个误差项都必须带有因子 1/m，而分歧积分只损失 β^{−Nf}。
+**陈述：**在关于间隙与阶 A、参数 λ′、常数 β 与 m 以及水平 a（|Φ_w(a)| ≥ R）的明确大小条件 (i)–(v) 下，设 ω 是一个实点，其分歧积分 I_w(ω_w) 如 (vi) 所示以 ν₀β^{−N} 为下界；若 U(V) 上一个具有大间隙离散序列型 λ 且属于所选水平 𝒦 的形式 y，与 U(V ⊕ ⟨1⟩) 上所有型为 λ′、深主水平为 K_Z(a) 的形式 φ 的限制 h ↦ φ((h ⊕ 1)(ω,1)) 都正交，则 y = 0。
 
-在尖点附近，Siegel 估计（引理 5.4.1.1.1a）排除了 x：核的 Lipschitz 界表明 y 在尺度 m⁻² 上变化太小。这一情形只用到该界与再生性质，不用正交性。在远离尖点处，证明将周期按 U(Z)(E)/U(V)(E) 的陪集展开。深水平 a 通过一个同余条件迫使非平凡陪集所对应的向量彼此相距至少 d²。随后一个堆积估计使它们的总贡献很小，只剩下单独一项 μ_a·(R(ψ_α)y)(x)。正交性使周期为零。接着证明对平移 α = j(u)ω 以 e(u) 为权作平均，并应用秩一公式，把这一项化为 y(x)·∏_w I_w(ω_w)，误差 ≪ sup|y|/β。下界 |I_w(ω_w)| ≥ ν₀β^{−N} 压过这一误差。精细之处在于限制引理中的分离与堆积论证，以及参数记账 d = m，R = m^{3n+2}，β^{20A(f+1)} ≤ m。
+**为什么需要：**这一步保证证明中的检验不会漏掉需要找出的对象。父定理先核对参数间隔和网格层级的深度，再用拉普拉斯方法给出所选旋转处的分支积分下界。随后，父定理在由这些旋转组成的实点处应用这一消失判据。少了这个判据，即使得到了这些界，父定理也无法从与所有平移限制正交推出形式为零。
+
+**怎么证** (*AI 测试所用的总结原文*)：取 g = ω，并用 [isCuspKernel_typeKernel] 和 [Space.exists_kernel_form] 构造深层级的 Poincaré 测试函数，其周期积分由正交性而消失，而在远离尖点处，[norm_poincare_period_sub_le] 将 2A 衰减分配给可积的平移包络与由同余条件分隔的末列的堆积界，从而分离出子群卷积。取 α = (z ⊕ 1)ω，通过 [Space.IsForm.realConv_translate] 对核取平均，得到 y(x) 乘以分支乘积，而 [norm_dsCoeff_le_pow] 给出的 4A 衰减吸收多项式误差权重，[integral_tail_le] 控制剩余质量，因而分支下界给出减半估计。在尖点附近，将 4A 衰减与 [norm_dsCoeff_sub_le] 的估计作平方根插值，可在 L¹ 中控制平移后的核之差，因而再生性质控制尺度 m⁻² 上的变动，[Space.IsForm.norm_le_of_firstMinimum_lt] 给出同样的减半估计，再由 [le_of_halving] 得出消失性。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**同余分离与堆积估计**
+>
+> 远离尖点时，证明的关键是从因正交性而消失的周期积分中分离出子群对应的卷积项。如果距离相近的陪集太多，它们的累积误差就可能在取平均后淹没由分支积分的乘积加权的 \(y(x)\)。同余分离与堆积估计利用深层同余条件和最短格向量长度的下界，使新增基向量的不同像在无穷处彼此分开，再按距离计数，从而用快速衰减控制其余各项的总和。
+
+#### 依赖 (4)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+AI 测试中还提供了：[定理 4.4.1.1.1.A2](../../../../../../../long_paper.md#a-Space-IsForm-norm_le_of_firstMinimum_lt) · [定理 4.4.1.1.1.A8](../../../../../../../long_paper.md#a-integral_tail_le) · [定理 4.4.1.1.1.A14](../../../../../../../long_paper.md#a-norm_dsCoeff_le_pow) · [定理 4.4.1.1.1.A15](../../../../../../../long_paper.md#a-norm_dsCoeff_sub_le)
+
+**命题 (1)**
+
+- [命题 4.4.1.1.1.A16](../../../../../../../long_paper.md#a-norm_poincare_period_sub_le) (**AI 测试中提供**) `norm_poincare_period_sub_le` — 在基本假设下，ψ 可积，且 |∫_{[U(V)]} Σ_γ K(γ,h)F(h)dh − μ_a·(R(ψ)F)(x)| ≤ μ_a·L·S·10/d。
+
+**引理 (3)**
+
+本节用到 3 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 4.4.A8](../../../../../../../long_paper.md#a-Data-piGBar_dvd_gridLevelGen) · [引理 4.4.A9](../../../../../../../long_paper.md#a-Data-principalLevel_le_chosenLevel) · [引理 4.4.A10](../../../../../../../long_paper.md#a-Parameters-cycloConductor_mem_different)
+
+[打开附录 A](../../../../../../../long_paper.md#app-5-4-1-1-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,6 +91,6 @@ Near the cusp, Siegel's estimate, Lemma 5.4.1.1.1a, rules out x. A Lipschitz bou
 
 - `eq_zero_of_petersson_restrict_eq_zero` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0/4.4.1.1_deep-level-restrictions-detect-forms-y0/4.4.1.1.1_restrictions-deep-level-forms-detect-forms/Proof.lean:365](Proof.lean#L365)
 
-**Parent:** [Theorem 4.4.1.1: Deep-level restrictions detect forms on Y₀: for a suitable real point g, a form …](../)
+**Parent:** [Theorem 4.4.1.1 · Deep-level restrictions detect forms on Y₀: for a suitable real point g, a form …](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0/4.4.1.1_deep-level-restrictions-detect-forms-y0/4.4.1.1.1_restrictions-deep-level-forms-detect-forms`.

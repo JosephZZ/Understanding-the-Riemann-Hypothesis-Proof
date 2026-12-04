@@ -1,10 +1,12 @@
-<!-- Theorem 4.3.2.1.3 (§4.3.2.1.3): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../long_paper.md -->
+<!-- Theorem 4.3.2.1.3 (§4.3.2.1.3): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-3-2-2-3"></a>
 
 ###### 4.3.2.1.3. Paired derivatives of a theta product at a nonsplit prime
 
-This section proves the following. Let p be a prime that does not split in K. Let Θ be a theta product whose coefficients are controlled by one copy of a function N and whose inverse is controlled by five copies. Then for every Frobenius packing (i, y) there is a single exponent b ≤ n with |b| = Σ y_σ(p^{i_σ}+1) that admits a six-fold split of size p^{(1−1/(p−1))|τ| + ρ_p|b| + Σ v_p(τ_σ!)}.
+Fix a positive integer N₀ divisible by 18480, a prime d with N₀ ∣ 2(d + 1) and N₀ ∤ d + 1, and a level s ∈ ℕ. Set K = ℚ(√−d) and E = K(ζ), where ζ is a primitive root of unity of order N₀·3^{⌊log₃ s⌋+5}·2^s, with ⌊log₃ 0⌋ interpreted as 0. Let Φ be the group of infinite places of E.
+
+This section proves the following. Let p be a prime that does not split in K. Let Θ be a theta product at level s whose coefficients are controlled by one copy of a function N and whose inverse is controlled by five copies. Then for every Frobenius packing (i, y) there is a single exponent b ≤ n with |b| = Σ y_σ(p^{i_σ}+1) that admits a six-fold split of size p^{(1−1/(p−1))|τ| + ρ_p|b| + Σ v_p(τ_σ!)}.
 
 The idea is to differentiate F = Θ(ϖz) once along the partner variable z_{σ*} for each of the y_σ slots of each place σ. The normal form of [Theorem 4.3.2.1.3.1](4.3.2.1.3.1_normal-form-theta-products-nonsplit-prime/paper.md) writes F = exp(κΨ)·V with Ψ, V integral and |κ| > 1. Hence a derivative of Q·F, with Q integral, equals κ·R·F with R again integral, and each derivative gains a factor |κ| = p^{1−1/(p−1)}.
 
@@ -49,7 +51,7 @@ and for every place x and every exponent e:
 
 **The theorem**
 
-**Theorem 4.3.2.1.3.** Let p be a prime with χ_K(p) ≠ 1, and let N, n and (i, y) be as above, with (i, y) a Frobenius packing for n. Let Θ be a theta product with δ = r = 1 and one copy of each variable. Assume Θ(0) = 1, Θ is carried by one copy of N, and Θ⁻¹ is carried by five copies of N. Then there are exponents b ≤ n and τ ≤ n with
+**Theorem 4.3.2.1.3.** With N₀, d, s and E as above, let p be a prime with χ_K(p) ≠ 1, and let N, n and (i, y) be as above, with (i, y) a Frobenius packing for n. Let Θ be a theta product at level s with δ = r = 1 and one copy of each variable. Assume Θ(0) = 1, Θ is carried by one copy of N, and Θ⁻¹ is carried by five copies of N. Then there are exponents b ≤ n and τ ≤ n with
 
   |b| = Σ_σ y_σ(p^{i_σ}+1),  |τ| = Σ_σ y_σ,
 
@@ -61,9 +63,9 @@ such that b has a six-fold split of size p^{c_p|τ| + ρ_p|b| + Σ_σ v_p(τ_σ!
 
 First suppose y_σ = 0 for every σ. Take b = τ = 0. Then |b| = 0 = Σ y_σ(p^{i_σ}+1), |τ| = 0 = Σ y_σ, and b ≤ n, τ ≤ n. The required size is p^0 = 1, since v_p(0!) = 0. The constant coefficients of Θ and Θ⁻¹ both equal 1. Since Θ⁻¹ is carried by five copies of N, the exponent 0 has a five-fold split of size 1. Since Θ is carried by one copy, 0 has a one-fold split of size 1. By [Theorem 4.3.2.1.A9](../../../../../../../long_paper.md#a-HasLargeSplit-mul), 0 = 0 + 0 has a six-fold split of size 1·1 = 1, which proves the theorem in this case.
 
-From now on assume some place is active. By packing condition (a), χ_K(p) = −1, so p is inert in K. By [Lemma 2.3.4.A2](../../../../../../../long_paper.md#a-Parameters-thirteen_le_of_chiK_ne_one), p ≥ 13. In particular c_p = 1 − 1/(p−1) > 0.
+From now on assume some place is active. By packing condition (a), χ_K(p) = −1, so p is inert in K. By [Lemma 2.3.4.A2](../../../../../../../long_paper.md#a-Parameters-thirteen_le_of_chiK_ne_one) for the fixed N₀ and d, p ≥ 13. In particular c_p = 1 − 1/(p−1) > 0.
 
-Take ϖ from [Theorem 4.3.2.1.3.1](4.3.2.1.3.1_normal-form-theta-products-nonsplit-prime/paper.md), and κ, Ψ, V from [Theorem 4.3.2.1.3.1](4.3.2.1.3.1_normal-form-theta-products-nonsplit-prime/paper.md) for our Θ. Put
+Take ϖ from [Theorem 4.3.2.1.3.1](4.3.2.1.3.1_normal-form-theta-products-nonsplit-prime/paper.md) at level s, and κ, Ψ, V from [Theorem 4.3.2.1.3.1](4.3.2.1.3.1_normal-form-theta-products-nonsplit-prime/paper.md) for our Θ. Put
 
   F := Θ(ϖz) = exp(κΨ)·V ∈ ℂ_p[[z]].
 

@@ -1,40 +1,91 @@
-# 4.1.1 A labelled column whose labels are the twisted labels of an apt tuple, with no …
+# Theorem 4.1.1 · A labelled column whose labels are the twisted labels of an apt tuple, with no …
 
-*Theorem 4.1.1* · `U0.5.1.1.1`
+*Why do twisted apt labels make a column a row?*
 
-**Question.** Why do twisted apt labels make a column a row?
+`U0.5.1.1.1` · Journal tier: **technical**
 
-**Statement.** A labelled column whose labels are the twisted labels of an apt tuple, with no extra level and with jumps of row type, is a row: a primitive label at a level prime forces big image and a scalar inertia element, and the tame eigenvalues bound the determinants at the level primes.
+**Statement:** A labelled column whose labels are the twisted labels of apt labels, with empty extra level and jumps of row type, satisfies the three local conditions at the level primes (a determinant bound, big image on every lattice, and a scalar inertia element of large residual order) and is therefore a row.
 
-**Summary (core idea).** At a level prime g_l ≠ ℓ the apt tuple supplies a label that is primitive (or X − 1 in rank one). Twisting by a character of order dividing M_ω, where M_ω² | q − 1, keeps it primitive. So a tame inertia element s acts with eigenvalues the Frobenius orbit ι(ξ^{q^i}) of a generator ξ of 𝔽_{q^{r'}}^×. These eigenvalues stay distinct after reduction, which forces every lattice to span all matrices and makes a Frobenius power scalar. A suitable power of s acts by the norm of ξ, whose order contains the prime-to-ℓ factor p^{s+6} of M_ω and is therefore residually large. At every place above g₀g₁, each tame eigenvalue is a root of unity ≠ 1 of order dividing g^d − 1 with d ≤ r, so v_ℓ(det(R(γ) − 1)) is at most the rank times the crude unit.
+**Why it is needed:** This step checks that the objects prepared for the next stage can be used there. Theorem 4.1 uses it to certify the twisted labelled columns as rows when assembling the finite list for the good lifts and rank-one lines. That certification is needed to apply the twisting theorem to the whole list and obtain a single twist that works for all of them.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): At level places away from ℓ, [Proposition 4.1.1.A23](../../../../../long_paper.md#a-exists_inertia_eigenvalues) and semisimplicity from finite inertia image give a uniform inertia exponent prime to the residue characteristic, while [Lemma 4.1.1.A28](../../../../../long_paper.md#a-norm_natCast_le_norm_sub_of_pow_eq_one) and [Lemma 4.1.1.A20](../../../../../long_paper.md#a-ellVal_le_crudeUnit) bound both determinant valuations by r′·cr_ℓ because the tame generator and its conjugate inverse have no eigenvalue 1. At a chosen place above g_l≠ℓ, [Proposition 4.1.1.A26](../../../../../long_paper.md#a-isChosen_chosenPlace) gives trivial tame twist and hence ψ_w=ω_w^j, so the scaling factor has order dividing M_ω and [Lemma 4.1.1.A16](../../../../../long_paper.md#a-IsPrimitiveLabel-scaleRoots) preserves primitivity using M_ω²∣q−1, while [Theorem 4.1.1.A25](../../../../../long_paper.md#a-frobenius_conj_pow_injOn) and [Lemma 4.1.1.A29](../../../../../long_paper.md#a-norm_pow_sub_pow_eq_one) give distinct reductions in the primitive case, letting Frobenius cycling on tame-exponent-one inertia from [Theorem 4.1.1.A13](../../../../../long_paper.md#a-IsPlaceOver-tame_inertia) yield full matrix span for every lattice over sufficiently large coefficient rings and a scalar r′-th arithmetic Frobenius power by [Theorem 4.1.1.A10](../../../../../long_paper.md#a-IsLatticeIn-span_eq_top_of_tame_pair). The norm from [Lemma 4.1.1.A15](../../../../../long_paper.md#a-IsPrimitiveLabel-isPrimitiveRoot_prod_roots), or the name of ω_w^{−j} in rank one, gives a common power y of the inertia eigenvalues and hence scalar inertia, with M_ω∣j·ord(y) by the norm order or [Lemma 4.1.1.A2](../../../../../long_paper.md#a-Data-orderOf_ω), so the prime-to-ℓ part of M_ω exceeding j(4r′+2) forces residual order greater than 4r′+2.
 
-Theorem 5.1 (§5.1) attaches an ℓ-adic row to each relevant Hecke eigensystem and then chooses a single anticyclotomic twist that makes all the twisted Selmer groups short. The twisting theorem that produces this twist, Theorem 5.1.2 (§5.1.2), applies only to rows. So the parent needs to know that its objects really are rows. Specifically, the twist of the given column by the avatar of the inverse character must be a row. Proposition 5.1.1 (§5.1.1) supplies this, and with it the big-image and scalar hypotheses of the twisting theorem.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The result is a criterion for rowness. A row is a conjugate self-dual ℓ-adic Galois representation that is a column of empty level with jumps of row type, and that also satisfies three local conditions at the level primes g₀, g₁. The first is a determinant bound: at places above g₀g₁ not above ℓ, for a suitable element γ (the tame generator at chosen places), the ℓ-adic valuation of det(R(γ′) − 1) is at most n·cr_ℓ for both γ′ = γ and γ′ = (γ^c)^{-1}. The second is big image: every lattice over a large enough coefficient ring spans the full matrix algebra, and a suitable element acts on it by a scalar. The third asks for an inertia element at a place above g₀g₁ (not above ℓ) acting by a scalar y such that (y^{ℓ^a})^t stays residually different from 1 for all a ≥ 0 and 1 ≤ t ≤ 4n + 2.
+> **The crux** · technique: **Keeping the Frobenius orbit distinct after reduction**
+>
+> The proof hinges on keeping the Frobenius orbit of a tame inertia eigenvalue distinct after reduction. If two eigenvalues merge, the tame-pair criterion loses the ability to distinguish their eigenlines and cannot give the full matrix span on every lattice. Since the degree is a power of three, a collision would put an ℓ-power of a primitive label root in the subfield of index three. But q ≡ 1 mod 9 forces the corresponding multiplicative group index to have two distinct prime divisors, so it cannot divide a power of ℓ.
 
-The first two row conditions are hypotheses. The three local ones are not visible from the column, which only provides polynomial information through its labels. These are finite-field polynomials, and at a chosen place an inertia element of tame exponent 1 is killed by the polynomial built from the roots of the twisted label. The section has to turn this polynomial information into determinant, image and scalar statements.
+### Depends on (14)
 
-Aptness guarantees a chosen place above each level prime carrying either a primitive label of rank n or, in rank one, the label X − 1. In the primitive case the roots generate 𝔽_{q^n}^×. Because n is a power of 3 and q ≡ 1 mod 9, the n Frobenius conjugates stay pairwise distinct after every ℓ-power map. Frobenius permutes these residually distinct eigenvalues cyclically, which yields full span of every lattice. This distinctness is the subtle point. Otherwise 1 + Q + Q², with Q a power of q, would be a power of ℓ, which is impossible since it is ≡ 3 mod 9 and exceeds 3. All roots share a common e-th power, so R(s)^e is a scalar of controlled order. In rank one only the weaker divisibility M_ω | j·x holds, but the size conditions 2^s = m^{22} ≥ x^{11} > m(4r_D + 2) still force the required residual nontriviality. Finally, the tame eigenvalues x ≠ 1 above g₀g₁ satisfy x^{g_i^d − 1} = 1 with bounded d. This bounds v_ℓ(x − 1) and hence the determinant. The arguments rest on the structure of tame inertia, Frobenius acting through the cyclotomic character, a residual-irreducibility criterion for tame pairs, and standard finite-field facts.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+Also given to the AI: [Theorem 4.1.1.A25](../../../../../long_paper.md#a-frobenius_conj_pow_injOn)
+
+**Propositions (2)**
+
+- [Proposition 4.1.1.A23](../../../../../long_paper.md#a-exists_inertia_eigenvalues) (**given to the AI**) `inertia eigenvalue candidates` — Each s∈I_A admits μ with #μ=|r|+t and y^(g_l^(|r|!)−1)=y^(g_l^d−1)=1 (1≤d≤r_D). P=∏(X−y) kills s on R and conjugate s⁻¹. At t=0, 1∉μ for γ, tame generator at chosen v.
+- [Proposition 4.1.1.A26](../../../../../long_paper.md#a-isChosen_chosenPlace) (**given to the AI**) `Local Twist Triviality` — If L gives the level places of ϑ, each chosen wᵢ of L is a chosen place of the data, divides π̄, lies above g₀g₁, and the tame part of ϑ is trivial there.
+
+**Lemmas (12)**
+
+12 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 4.1.1.A2](../../../../../long_paper.md#a-Data-orderOf_ω) · [Lemma 4.1.1.A3](../../../../../long_paper.md#a-Data-q_eq_g) · [Lemma 4.1.1.A15](../../../../../long_paper.md#a-IsPrimitiveLabel-isPrimitiveRoot_prod_roots) · [Lemma 4.1.1.A16](../../../../../long_paper.md#a-IsPrimitiveLabel-scaleRoots) · [Lemma 4.1.1.A20](../../../../../long_paper.md#a-ellVal_le_crudeUnit) · [Proposition 4.1.1.A23](../../../../../long_paper.md#a-exists_inertia_eigenvalues) (**given to the AI**) · [Proposition 4.1.1.A26](../../../../../long_paper.md#a-isChosen_chosenPlace) (**given to the AI**) · [Lemma 4.1.1.A28](../../../../../long_paper.md#a-norm_natCast_le_norm_sub_of_pow_eq_one) · [Lemma 4.1.1.A29](../../../../../long_paper.md#a-norm_pow_sub_pow_eq_one) · [Lemma 4.2.3.A1](../../../../../long_paper.md#a-Data-dvd_card_resField_sub_one) · [Lemma 4.2.3.A6](../../../../../long_paper.md#a-Data-r_pow) · [Lemma 4.2.A11](../../../../../long_paper.md#a-Data-omega_zpow_mul_pow_eq_one)
+
+[Open Appendix A](../../../../../long_paper.md#app-5-1-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.1.1.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.1.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../long_paper.md#u-U0-5-1-1-1))
+- Lean: `IsLabelledColumn.isRow` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 为何扭转的适配标签使列成为行?
+#### 定理 4.1.1 · 标签为某适当元组之扭标签的带标签列，且无…
 
-定理 5.1（§5.1）为每个相关的 Hecke 特征系附上一个 ℓ-adic 行，然后选取单个反分圆扭转，使得所有扭转后的 Selmer 群都是短的。产生这一扭转的扭转定理，即定理 5.1.2（§5.1.2），只适用于行。因此母节需要知道它所处理的对象确实是行。具体而言，给定的列被逆特征的化身扭转之后必须是一个行。命题 5.1.1（§5.1.1）提供了这一点，并随之提供了扭转定理所需的大像假设和标量假设。
+*为何扭转的适配标签使列成为行?*
 
-该结果是一个判定“行性”的准则。行是一个共轭自对偶的 ℓ-adic Galois 表示，它是一个空水平、具有行型跳跃的列，并且还在水平素数 g₀、g₁ 处满足三个局部条件。第一个是行列式界：在位于 g₀g₁ 之上而不在 ℓ 之上的位处，对适当的元素 γ（在选定位处取驯顺生成元），对 γ′ = γ 和 γ′ = (γ^c)^{-1} 两者，det(R(γ′) − 1) 的 ℓ-adic 赋值都至多为 n·cr_ℓ。第二个是大像：在足够大的系数环上，每个格都张成整个矩阵代数，并且某个适当的元素在其上以标量作用。第三个要求在 g₀g₁ 之上（而不在 ℓ 之上）的某个位处存在一个惯性元素，它以标量 y 作用，使得对所有 a ≥ 0 和 1 ≤ t ≤ 4n + 2，(y^{ℓ^a})^t 在剩余意义下始终不等于 1。
+期刊分档：**技术性**
 
-前两个行条件是假设。三个局部条件则无法从列本身看出，列只通过其标签提供多项式信息。这些标签是有限域上的多项式，在选定位处，驯顺指数为 1 的惯性元素被由扭转标签的根构造的多项式零化。本节必须把这种多项式信息转化为关于行列式、像和标量的陈述。
+**陈述：**一个带标签的列，若其标签是适配标签的扭转标签，额外水平为空且具有行型跳跃，则它在水平素数处满足三个局部条件（行列式界、每个格上的大像，以及一个具有大剩余阶的标量惯性元素），因而是一个行。
 
-适配性保证在每个水平素数之上存在一个选定位，其上带有秩为 n 的本原标签，或在秩一情形下带有标签 X − 1。在本原情形，诸根生成 𝔽_{q^n}^×。由于 n 是 3 的幂且 q ≡ 1 mod 9，这 n 个 Frobenius 共轭在每次 ℓ 次幂映射之后仍两两不同。Frobenius 循环置换这些剩余意义下互不相同的特征值，由此得到每个格都张成整个空间。这种互异性是微妙之处。否则 1 + Q + Q²（Q 为 q 的某个幂）将是 ℓ 的幂，而这是不可能的，因为它 ≡ 3 mod 9 且大于 3。所有根有公共的 e 次幂，因此 R(s)^e 是一个阶可控的标量。在秩一情形只成立较弱的整除关系 M_ω | j·x，但大小条件 2^s = m^{22} ≥ x^{11} > m(4r_D + 2) 仍迫使所需的剩余非平凡性成立。最后，g₀g₁ 之上的驯顺特征值 x ≠ 1 满足 x^{g_i^d − 1} = 1，其中 d 有界。这给出 v_ℓ(x − 1) 的界，从而给出行列式的界。这些论证依赖于驯顺惯性的结构、Frobenius 通过分圆特征作用、驯顺对的剩余不可约性判据，以及标准的有限域事实。
+**为什么需要：**这一步确认前面准备好的对象能用在接下来的论证中。定理 4.1 在为好提升和秩一线构造有限个行时，用这一步确认经扭曲的带标签列确实是行。有了这一点，才能对整个有限族应用扭曲定理，选出一个对其中所有行都适用的扭曲。
+
+**怎么证** (*AI 测试所用的总结原文*)：在 ℓ 以外的层级位处，[exists_inertia_eigenvalues] 和由惯性像有限所得到的半单性给出一个与剩余特征互素的统一惯性指数。由于驯惯性生成元及其共轭逆元均无特征值 1，[norm_natCast_le_norm_sub_of_pow_eq_one] 和 [ellVal_le_crudeUnit] 给出两个行列式的赋值上界 r′·cr_ℓ。在 g_l≠ℓ 上方选定的位处，[isChosen_chosenPlace] 给出平凡的驯扭曲，因而 ψ_w=ω_w^j，故缩放因子的阶整除 M_ω，而 [IsPrimitiveLabel.scaleRoots] 利用 M_ω²∣q−1 保持本原性。[frobenius_conj_pow_injOn] 和 [norm_pow_sub_pow_eq_one] 在本原情形下给出两两不同的约化。借助 [IsPlaceOver.tame_inertia] 所给的驯指数为一的惯性上的 Frobenius 循环作用，[IsLatticeIn.span_eq_top_of_tame_pair] 给出充分大的系数环上每个格子的全矩阵张成性，并给出算术 Frobenius 的 r′ 次幂为标量。[IsPrimitiveLabel.isPrimitiveRoot_prod_roots] 给出的范数，或秩一情形下以 ω_w^{−j} 表示的元素，给出惯性特征值的共同幂值 y，从而相应的惯性幂作用为标量。由范数的阶或 [Data.orderOf_ω] 得到 M_ω∣j·ord(y)，因此当 M_ω 的与 ℓ 互素部分超过 j(4r′+2) 时，约化后的阶大于 4r′+2。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**保持 Frobenius 轨道在约化后两两不同**
+>
+> 证明的关键是让驯惯性特征值的弗罗贝尼乌斯轨道在约化后仍两两不同。若两个特征值重合，驯对判据就无法区分相应的特征线，也就无法据此推出每个格上的表示像都张成整个矩阵代数。由于扩张次数是 3 的幂，一旦发生重合，本原标签的一个根取某个 ℓ 幂次后就会落入一个子域，原扩域在该子域上是三次扩张。但 q ≡ 1 mod 9 保证相应乘法群的指数有两个不同的素因子，因此这个指数不可能整除 ℓ 的任何幂。
+
+#### 依赖 (14)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+AI 测试中还提供了：[定理 4.1.1.A25](../../../../../long_paper.md#a-frobenius_conj_pow_injOn)
+
+**命题 (2)**
+
+- [命题 4.1.1.A23](../../../../../long_paper.md#a-exists_inertia_eigenvalues) (**AI 测试中提供**) `inertia eigenvalue candidates` — 每个 s∈I_A 都有多重集 μ，满足 #μ=|r|+t，且其中每个 y 满足 y^(g_l^(|r|!)−1)=y^(g_l^d−1)=1 (1≤d≤r_D)。P=∏(X−y) 零化 R 上的 s 及 s⁻¹ 的共轭。当 t=0 时，存在 γ 使 1∉μ；若 v 是选定的位，则 γ 为选定的驯惯性生成元。
+- [命题 4.1.1.A26](../../../../../long_paper.md#a-isChosen_chosenPlace) (**AI 测试中提供**) `Local Twist Triviality` — 若 L 给出 ϑ 的级位，则 L 的每个选定位 wᵢ 都是数据的选定位，整除 π̄，位于 g₀g₁ 上方，且 ϑ 的驯分量在该处平凡。
+
+**引理 (12)**
+
+本节用到 12 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 4.1.1.A2](../../../../../long_paper.md#a-Data-orderOf_ω) · [引理 4.1.1.A3](../../../../../long_paper.md#a-Data-q_eq_g) · [引理 4.1.1.A15](../../../../../long_paper.md#a-IsPrimitiveLabel-isPrimitiveRoot_prod_roots) · [引理 4.1.1.A16](../../../../../long_paper.md#a-IsPrimitiveLabel-scaleRoots) · [引理 4.1.1.A20](../../../../../long_paper.md#a-ellVal_le_crudeUnit) · [命题 4.1.1.A23](../../../../../long_paper.md#a-exists_inertia_eigenvalues) (**AI 测试中提供**) · [命题 4.1.1.A26](../../../../../long_paper.md#a-isChosen_chosenPlace) (**AI 测试中提供**) · [引理 4.1.1.A28](../../../../../long_paper.md#a-norm_natCast_le_norm_sub_of_pow_eq_one) · [引理 4.1.1.A29](../../../../../long_paper.md#a-norm_pow_sub_pow_eq_one) · [引理 4.2.3.A1](../../../../../long_paper.md#a-Data-dvd_card_resField_sub_one) · [引理 4.2.3.A6](../../../../../long_paper.md#a-Data-r_pow) · [引理 4.2.A11](../../../../../long_paper.md#a-Data-omega_zpow_mul_pow_eq_one)
+
+[打开附录 A](../../../../../long_paper.md#app-5-1-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 - [support/](support) — original Lean declarations (definitions, library lemmas, bookkeeping) used only by this theorem and the theorems below it, placed here as their most specific common section; verbatim.
@@ -43,6 +94,6 @@ Aptness guarantees a chosen place above each level prime carrying either a primi
 
 - `IsLabelledColumn.isRow` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.1_labelled-column-whose-labels-are-twisted/Proof.lean:570](Proof.lean#L570)
 
-**Parent:** [Theorem 4.1: Twists with few congruences](../)
+**Parent:** [Theorem 4.1 · Twists with few congruences](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.1_labelled-column-whose-labels-are-twisted`.

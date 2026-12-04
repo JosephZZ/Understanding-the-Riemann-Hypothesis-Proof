@@ -1,4 +1,4 @@
-<!-- Theorem 4.1.3.2.3.2.1.1 (§4.1.3.2.3.2.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../../../long_paper.md -->
+<!-- Theorem 4.1.3.2.3.2.1.1 (§4.1.3.2.3.2.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-1-3-2-2-2-2-1-1"></a>
 
@@ -29,7 +29,7 @@ Let S = (Y, C, α) and S′ = (L, C′, α′) be two pairing sides. Here Y and 
 
 The extension lattice of S is Ỹ := Y ⊕ C with g(y, c₀) := (gy + α(c₀)(g), c₀). This is a representation by the cocycle identity. The second projection pr₂: Ỹ → C is equivariant when C carries the trivial action; the first projection pr₁: Ỹ → Y is not equivariant. The lattice L̃ = L ⊕ C′ is defined in the same way.
 
-Let P be a pairing of Y and L modulo ℓ^m, with reduction ⟨·,·⟩: Y × L → ℤ/ℓ^m(1). By [Theorem 4.1.3.2.3.2.1.1.A4](../../../../../../../../../../long_paper.md#a-Lift-Pairing-modPairing_rho),
+Let P be a pairing of Y and L modulo ℓ^m, consisting of an O-linear map ψ: Y ⊗_O L → O(1), a crystalline cocycle b with values in Hom_O(Y ⊗_O L, O(1)) satisfying g·ψ − ψ = ℓ^m b(g) for all g ∈ Γ, and a ℤ_ℓ-linear functional λ: O → ℤ_ℓ. Its O-balanced reduction ⟨·,·⟩: Y × L → ℤ/ℓ^m(1) sends (y, l) to λ(ψ(y ⊗ l)) modulo ℓ^m. By [Theorem 4.1.3.2.3.2.1.1.A4](../../../../../../../../../../long_paper.md#a-Lift-Pairing-modPairing_rho),
   ⟨gy, gl⟩ = χ(g)·⟨y, l⟩.
 
 1.3. Coefficients and the small part.

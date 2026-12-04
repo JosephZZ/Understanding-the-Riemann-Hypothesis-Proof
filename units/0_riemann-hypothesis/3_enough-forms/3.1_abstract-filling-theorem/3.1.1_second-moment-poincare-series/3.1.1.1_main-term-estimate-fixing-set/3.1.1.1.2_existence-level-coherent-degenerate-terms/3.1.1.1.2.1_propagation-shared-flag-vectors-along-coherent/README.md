@@ -1,40 +1,73 @@
-# 3.1.1.1.2.1 Propagation of shared flag vectors along a coherent term
+# Theorem 3.1.1.1.2.1 · Propagation of shared flag vectors along a coherent term
 
-*Theorem 3.1.1.1.2.1* · `U0.4.1.1.1.4.1`
+*How does coherence push shared flag vectors up the flag?*
 
-**Question.** How does coherence push shared flag vectors up the flag?
+`U0.4.1.1.1.4.1` · Journal tier: **key idea**
 
-**Statement.** If γ is coherent and the frame f and its translate γf have a shared flag vector at index a with leading coefficients (c, c′), then c c̄ = c′ c̄′, and they have a shared flag vector with the same leading coefficients at every index b ≥ a.
+**Statement:** For a coherent rational element γ, a vector lying in both the partial flag ⟨f_1,…,f_a⟩ and its γ-translate ⟨γf_1,…,γf_a⟩ with top coefficients (c, c′) forces |c|² = |c′|² and propagates to a shared vector with the same top coefficients at every higher index.
 
-**Summary (core idea).** By downward induction on a: at the top index the norm of the shared vector, computed on both sides, gives c c̄ = c′ c̄′ because z is the only frame vector of nonzero norm and γ is an isometry; below the top, shifting the coefficients up by one gives candidate vectors at a+1 that can be corrected into a shared vector exactly when every linear functional killing both flag spans up to a takes the same value on them. For such a functional, the Eichler transformation built from the shared vector at a and the vector representing the functional lies in 𝖴 ∩ γ𝖴γ⁻¹, so coherence equates the additive character at t times the two values for every t ∈ E, and density of E in the finite adeles with nondegeneracy of the finite additive character forces the values to agree.
+**Why it is needed:** This step rules out exceptions that would force the required pattern to start earlier. The parent chooses the least index from which normal form holds and uses this result to show that a nonzero shared vector whose coefficients in the translated frame vanish from that index onward would force normal form to hold from an earlier index. Both contradictions depend on ruling out such vectors, whether they arise from a vanishing leading minor or from the last column of the adjugate at the top index.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): By downward induction on a: at the top index the norm of the shared vector, computed on both sides, gives c c̄ = c′ c̄′ because z is the only frame vector of nonzero norm and γ is an isometry; below the top, shifting the coefficients up by one gives candidate vectors at a+1 that can be corrected into a shared vector exactly when every linear functional killing both flag spans up to a takes the same value on them. For such a functional, the Eichler transformation built from the shared vector at a and the vector representing the functional lies in 𝖴 ∩ γ𝖴γ⁻¹, so coherence equates the additive character at t times the two values for every t ∈ E, and density of E in the finite adeles with nondegeneracy of the finite additive character forces the values to agree.
 
-We are inside the proof of Proposition 4.1.1.1.2 (§4.1.1.1.2), which shows that a coherent rational element γ with vanishing term discriminant has a level j ≤ ϱ. That argument takes the least index j from which γ is in normal form and needs this index to be rigid: any relation f x = γ f y with y vanishing from index j on must be trivial. Rigidity is the content of Lemma 4.1.1.1.2.A2, and its downward induction is driven by the propagation result proved in this section. The parent uses it twice, once to show D_j ≠ 0 and once, through the adjugate column, to exclude j = ϱ + 1. This section is also the only place in that part of the argument where coherence is used.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is a shared flag vector at index a with leading coefficients (c, c′). It is a pair of coefficient vectors x, y ∈ E^{ϱ+1} with f x = γ f y, x_a = c, y_a = c′, and x_b = y_b = 0 for all b > a. Here f = (e_1,…,e_ϱ, z) is the frame. Such a pair records a vector lying both in the partial flag ⟨f_1,…,f_a⟩ and in its translate ⟨γf_1,…,γf_a⟩, together with its top coefficient on each side.
+> **The crux** · technique: **Eichler transformations as character tests**
+>
+> The lift hinges on showing that every linear functional vanishing on both original flag spans takes equal values on the two shifted vectors. Any difference survives adjustments to the lower coefficients, while coherence compares character values on elements of 𝖴 conjugate by γ. Eichler transformations built from the shared vector and the functional encode the two values in the character arguments of such a pair. Varying the common scale forces the functional values to agree by density and nondegeneracy of the additive character.
 
-Coherence is an analytic hypothesis: the unipotent character satisfies θ(u) = θ(u′) whenever u, u′ ∈ 𝖴(E) and uγ = γu′. This section converts it into a linear-algebraic statement about how the frame meets its γ-translate. If the two flags share a vector at index a, then they share one with the same leading coefficients at every b ≥ a, and moreover |c|² = |c′|².
+### Depends on (7)
 
-The argument is a downward induction on the index. At the top index, hermitian norms are compared. Since z is the only frame vector of nonzero norm, |x_{ϱ+1}|² = |y_{ϱ+1}|². The norm identity is proved only there and is inherited through the induction. The inductive step is Corollary 4.1.1.1.2.1b, which raises a shared vector from index a to a+1. First the coefficients are shifted up by one. By linear duality, the shifted combinations can be corrected into a shared vector exactly when l(f x↑) = l(γ f y↑) for every functional l killing both partial flags. To obtain this equality, one builds an Eichler transformation u = E(r·f x, γv, ς), where γv represents l. Its center r·f x lies in the isotropic span ⟨e_1,…,e_a⟩ and its second vector γv represents a functional killing both flags; together these make u block upper unitriangular. The relation uγ = γu′ holds automatically because γ(f y) = f x. The normalisations need care: ς = τh(v,v) with τ + τ̄ = 1 makes u an isometry, and r = −gϖt cancels the normalisation of θ. The two character values are then ψ_f(t·l(f x↑)) and ψ_f(t·l(γ f y↑)). Density of E in 𝔸_f and nondegeneracy of ψ_f force them to agree.
+**Lemmas (7)**
+
+7 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 3.1.1.1.A1](../../../../../../../../long_paper.md#a-Filling-levelPrime_prime) · [Lemma 3.1.1.1.2.1.A2](../../../../../../../../long_paper.md#a-Filling-simpleRootSum_adelicToFin) · [Lemma 3.1.1.1.2.1.A3](../../../../../../../../long_paper.md#a-Filling-simpleRootSum_ratToAdelic) · [Lemma 3.1.1.1.2.1.A4](../../../../../../../../long_paper.md#a-Filling-varpi_ne_zero) · [Lemma 3.1.1.1.2.1.A10](../../../../../../../../long_paper.md#a-exists_mem_besselU_eq_eichlerMap) · [Lemma 3.1.1.1.2.1.A12](../../../../../../../../long_paper.md#a-exists_star_vecMul_eq) · [Lemma 3.1.1.1.2.1.A13](../../../../../../../../long_paper.md#a-frameImage_mulVec)
+
+[Open Appendix A](../../../../../../../../long_paper.md#app-4-1-1-1-2-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.4.1.1.1.4.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-3.1.1.1.2.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../../long_paper.md#u-U0-4-1-1-1-4-1))
+- Lean: `Filling.hasCommonFlagVector_of_le` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 相干性如何将共享旗向量沿旗向上推?
+#### 定理 3.1.1.1.2.1 · 共享旗向量沿相干项的传播
 
-我们处于命题 4.1.1.1.2（§4.1.1.1.2）的证明之中。该命题表明：项判别式为零的相容有理元 γ 的层级 j ≤ ϱ。该论证取使 γ 从该指标起处于正规形式的最小指标 j，并要求这一指标是刚性的：任何满足 y 从指标 j 起为零的关系 f x = γ f y 都必须是平凡的。刚性正是引理 4.1.1.1.2.A2 的内容，而该引理中的向下归纳由本节证明的传播结果所推动。上级论证两次用到这一结果：一次用于证明 D_j ≠ 0，另一次通过伴随矩阵的列来排除 j = ϱ + 1。在论证的这一部分中，本节也是唯一用到相容性的地方。
+*相干性如何将共享旗向量沿旗向上推?*
 
-新引入的对象是指标 a 处、首项系数为 (c, c′) 的共享旗向量。它是一对系数向量 x, y ∈ E^{ϱ+1}，满足 f x = γ f y，x_a = c，y_a = c′，且对所有 b > a 有 x_b = y_b = 0。这里 f = (e_1,…,e_ϱ, z) 是标架。这样一对向量记录了一个同时位于部分旗 ⟨f_1,…,f_a⟩ 及其平移 ⟨γf_1,…,γf_a⟩ 中的向量，以及它在两侧各自的最高系数。
+期刊分档：**关键**
 
-相容性是一个分析性假设：只要 u, u′ ∈ 𝖴(E) 且 uγ = γu′，幂幺特征就满足 θ(u) = θ(u′)。本节将其转化为一个关于标架与其 γ-平移如何相交的线性代数命题：若两个旗在指标 a 处共享一个向量，则它们在每个 b ≥ a 处都共享一个具有相同首项系数的向量，并且 |c|² = |c′|²。
+**陈述：**对相容有理元 γ，若一个向量同时位于部分旗 ⟨f_1,…,f_a⟩ 及其 γ-平移 ⟨γf_1,…,γf_a⟩ 中，且最高系数为 (c, c′)，则必有 |c|² = |c′|²，并且它可以传播为每个更高指标处具有相同最高系数的共享向量。
 
-论证是对指标的向下归纳。在最高指标处，比较 Hermite 范数。由于 z 是唯一范数非零的标架向量，有 |x_{ϱ+1}|² = |y_{ϱ+1}|²。范数恒等式只在该处证明，并通过归纳被继承下去。归纳步骤是推论 4.1.1.1.2.1b，它把一个共享向量从指标 a 提升到 a+1。首先将系数整体上移一位。由线性对偶，移位后的线性组合能被修正为一个共享向量，当且仅当对每个同时零化两个部分旗的泛函 l 都有 l(f x↑) = l(γ f y↑)。为得到这一等式，构造 Eichler 变换 u = E(r·f x, γv, ς)，其中 γv 代表 l。其中心 r·f x 位于迷向张成空间 ⟨e_1,…,e_a⟩ 中，而其第二个向量 γv 代表一个零化两个旗的泛函；二者合起来使 u 为分块上单位三角的。由于 γ(f y) = f x，关系 uγ = γu′ 自动成立。各项归一化需要仔细处理：取 ς = τh(v,v) 且 τ + τ̄ = 1 使 u 成为等距，而 r = −gϖt 抵消了 θ 的归一化。于是两个特征值分别为 ψ_f(t·l(f x↑)) 和 ψ_f(t·l(γ f y↑))。E 在 𝔸_f 中的稠密性以及 ψ_f 的非退化性迫使二者相等。
+**为什么需要：**这一步排除了会迫使所需规律更早成立的例外。上一层证明取正规形开始成立的最小指标，并用本结果说明，若某个非零共有向量在平移后的标架中从该指标起的系数全为零，正规形就会从更早的指标开始成立。无论是从顺序主子式为零出发，还是在最高指标处利用伴随矩阵的最后一列，两处反证都依赖于排除这样的向量。
+
+**怎么证** (*AI 测试所用的总结原文*)：对 a 作向下归纳：在最高指标处，在两边计算共享向量的范数给出 c c̄ = c′ c̄′，因为 z 是唯一范数非零的标架向量且 γ 是等距；在最高指标之下，将系数上移一位得到 a+1 处的候选向量，它们可以修正为一个共享向量，当且仅当每个零化两个旗直到 a 的张成的线性泛函在它们上取相同的值。对这样的泛函，由 a 处的共享向量和表示该泛函的向量构造的 Eichler 变换属于 𝖴 ∩ γ𝖴γ⁻¹，因此相干性使得对每个 t ∈ E，t 处的加法特征乘以两个值彼此相等，而 E 在有限阿代尔中的稠密性连同有限加法特征的非退化性迫使两个值一致。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**用 Eichler 变换检验特征标**
+>
+> 要把共有向量提升一阶，关键是证明，任何在原来两个旗标子空间上都为零的线性泛函，在两个移位向量上的取值都相同。只要这两个取值有差，调整低阶系数就无法消除这个差，而相干性只比较 𝖴 中由 γ 共轭的元素的特征标值。用共有向量和该泛函构造一对这样的 Eichler 变换，就能把两个泛函值分别写进特征标的自变量。让两边的缩放因子同步变化，再利用稠密性和加法特征标的非退化性，就能推出两个泛函值相等。
+
+#### 依赖 (7)
+
+**引理 (7)**
+
+本节用到 7 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 3.1.1.1.A1](../../../../../../../../long_paper.md#a-Filling-levelPrime_prime) · [引理 3.1.1.1.2.1.A2](../../../../../../../../long_paper.md#a-Filling-simpleRootSum_adelicToFin) · [引理 3.1.1.1.2.1.A3](../../../../../../../../long_paper.md#a-Filling-simpleRootSum_ratToAdelic) · [引理 3.1.1.1.2.1.A4](../../../../../../../../long_paper.md#a-Filling-varpi_ne_zero) · [引理 3.1.1.1.2.1.A10](../../../../../../../../long_paper.md#a-exists_mem_besselU_eq_eichlerMap) · [引理 3.1.1.1.2.1.A12](../../../../../../../../long_paper.md#a-exists_star_vecMul_eq) · [引理 3.1.1.1.2.1.A13](../../../../../../../../long_paper.md#a-frameImage_mulVec)
+
+[打开附录 A](../../../../../../../../long_paper.md#app-4-1-1-1-2-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,6 +75,6 @@ The argument is a downward induction on the index. At the top index, hermitian n
 
 - `Filling.hasCommonFlagVector_of_le` — [units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.2_existence-level-coherent-degenerate-terms/3.1.1.1.2.1_propagation-shared-flag-vectors-along-coherent/Proof.lean:110](Proof.lean#L110)
 
-**Parent:** [Theorem 3.1.1.1.2: Existence of a level for coherent degenerate terms](../)
+**Parent:** [Theorem 3.1.1.1.2 · Existence of a level for coherent degenerate terms](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.2_existence-level-coherent-degenerate-terms/3.1.1.1.2.1_propagation-shared-flag-vectors-along-coherent`.

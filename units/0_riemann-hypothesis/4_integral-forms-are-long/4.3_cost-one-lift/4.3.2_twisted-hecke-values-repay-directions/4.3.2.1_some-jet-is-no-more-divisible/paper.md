@@ -1,10 +1,10 @@
-<!-- Theorem 4.3.2.1 (§4.3.2.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../long_paper.md -->
+<!-- Theorem 4.3.2.1 (§4.3.2.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../long_paper.md -->
 
 <a id="u-U0-5-3-2-2"></a>
 
 ##### 4.3.2.1. Some jet is no more divisible than predicted: for degrees n_σ near the nominal …
 
-**Theorem 4.3.2.1.** Let the parameters, the admissible data and the notation be as in the precise statement: E = K(ζ_{N₁}), Φ its CM type with f places, g = g₀g₁ = ππ̄, k = r + 1 − m, w the nominal weight, F(p) the forced divisibility, κ₀ the vacuum scale, per the jet scale, V = Hom(E, E^{12}) with Taylor variables z_{σ,j}, T_c the scaled Taylor series and D_{𝔪,x₀} the indicator datum. Let (n_σ)_{σ∈Φ} be natural numbers with w(σ) ≤ n_σ ≤ w(σ) + x^{42}. Then there is t ≠ 0 with |σ(t)| ≤ exp(fmb/k) for all automorphisms σ of ℂ such that for every modulus 𝔪 with ideal (π̄), every prime p and every ring homomorphism ι : ℂ → ℂ_p, some x₀ and some γ with Σ_j γ_{σ,j} = n_σ satisfy
+**Theorem 4.3.2.1.** Let the parameters, the admissible data and the notation be as in the precise statement: E = K(ζ_{N₁}), Φ its CM type with f places, g = g₀g₁ = ππ̄, k = r + 1 − m, w the nominal weight, F(p) the forced divisibility, κ₀ the vacuum scale, per the jet scale, V = Hom(E, E^{12}) with Taylor variables z_{σ,j}, T_c the scaled Taylor series and D_{𝔪,x₀} the indicator datum. Let (n_σ)_{σ∈Φ} be natural numbers with w(σ) ≤ n_σ ≤ w(σ) + x^{42}. Then there is t ≠ 0 with |σ(t)| ≤ exp(fmb/k) for all automorphisms σ of ℂ such that for every modulus 𝔪 with ideal (π̄), every prime p and every ring homomorphism ι : ℂ → ℂ_p, some 12×1 matrix x₀ over 𝒪_E/𝔪 and some γ with Σ_j γ_{σ,j} = n_σ satisfy
 
   |ι(κ₀^{12}·∏_σ n_σ!·coeff_γ T_{π̄·per}(D_{𝔪,x₀}) / t)|_p ≥ p^{−F(p)}.
 

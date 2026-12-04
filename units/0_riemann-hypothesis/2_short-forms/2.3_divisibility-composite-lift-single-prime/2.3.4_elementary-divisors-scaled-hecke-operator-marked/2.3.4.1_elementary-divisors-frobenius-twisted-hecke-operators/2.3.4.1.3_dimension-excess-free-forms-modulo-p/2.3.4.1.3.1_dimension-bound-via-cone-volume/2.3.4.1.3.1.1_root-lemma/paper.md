@@ -1,10 +1,10 @@
-<!-- Theorem 2.3.4.1.3.1.1 (§2.3.4.1.3.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../../long_paper.md -->
+<!-- Theorem 2.3.4.1.3.1.1 (§2.3.4.1.3.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../../long_paper.md -->
 
 <a id="u-U0-3-3-3-1-3-1-1"></a>
 
 ###### 2.3.4.1.3.1.1. The root lemma
 
-**Theorem 2.3.4.1.3.1.1.** Let the twisting data be given: a commutative local ring W whose residue field has q = P^N elements, where P = p^{o₀} ≥ 5 for a prime p; a commutative ring R; ring homomorphisms ι_s : W → R for the letters s ∈ ℤ/N; a parity on letters; and an element w ∈ R with w² = p, such that ι_{s+1}(y) ≡ ι_s(y)^P mod pR for all y ∈ W. Let R[x] be the polynomial ring in the variables x_{b,s} (b an index in {1,…,k}, s a letter). The group GL_k(W) acts on R[x] by g·x_{c,s} = Σ_b (g_s)_{bc} x_{b,s}, where g_s = ι_s(g) for s even and g_s = ι_s(g^{-T}) for s odd. Let τ be a labelling of the indices and Levi(τ) the matrices whose (b,b′) entry vanishes whenever τ(b) ≠ τ(b′).
+**Theorem 2.3.4.1.3.1.1.** Let the twisting data be given: a commutative local ring W whose residue field has q = P^N elements, where P = p^{o₀} ≥ 5 for a prime p; a commutative ring R; unital ring homomorphisms ι_s : W → R for the letters s ∈ ℤ/N; a parity on letters such that for every s ∈ ℤ/N, s+1 is even exactly when s is odd; and an element w ∈ R with w² = p, such that ι_{s+1}(y) ≡ ι_s(y)^P mod pR for all y ∈ W. Let R[x] be the polynomial ring in the variables x_{b,s} (b an index in {1,…,k}, s a letter). The group GL_k(W) acts on R[x] by g·x_{c,s} = Σ_b (g_s)_{bc} x_{b,s}, where g_s = ι_s(g) for s even and g_s = ι_s(g^{-T}) for s odd. Let τ be a labelling of the indices and Levi(τ) the matrices whose (b,b′) entry vanishes whenever τ(b) ≠ τ(b′).
 
 Fix indices a ≠ a′ with τ(a) = τ(a′), a letter i, an integer l ≥ 0, f ∈ R[x], an exponent α, and real weights c on the variables. For each letter s define the root variable u_s and the conjugate root variable ū_s: u_s = x_{a′,s} and ū_s = x_{a,s} if s is even, and u_s = x_{a,s} and ū_s = x_{a′,s} if s is odd. Write c·β = Σ_z c_z β_z. Assume:
 (i) 2/5 ≤ c(u_s) − c(ū_s) ≤ 8/5 for every letter s;
@@ -14,20 +14,20 @@ Then the excess of α at letter i is ≤ 0. That is, with ⟨n⟩ ∈ {0,…,N�
   Σ_s P^{1+⟨s−1−i⟩} α(u_s) ≤ Σ_s P^{⟨s−i⟩} α(ū_s).
 Equivalently, with P_s = P^{⟨s−i⟩}: q·α(u_i) + Σ_{s≠i} P_s α(u_s) ≤ Σ_s P_s α(ū_s).
 
-This section proves the following. Suppose an exponent α is a least term of every Levi translate of a polynomial f, measured by w-adic order plus a weighting c, and suppose its coefficient is not divisible by w^{l+1}. Then α obeys the Frobenius inequality at each letter i. The proof is an instance of Stepanov's method.
+This section proves the following. For twisting data with unital ring homomorphisms ι_s : W → R and alternating parity on ℤ/N, suppose an exponent α is a least term of every Levi translate of a polynomial f, measured by w-adic order plus a weighting c, and suppose its coefficient is not divisible by w^{l+1}. Then α obeys the Frobenius inequality at each letter i. The proof is an instance of Stepanov's method.
 
 We attach a new variable T to the conjugate root variables and collapse the root variable u_i onto ū_i. This produces a single one-variable polynomial Φ (in T, with coefficients in R/w^{l+1}R), and we read Φ in two different weightings.
 
 - In the first weighting, Φ has degree at most M, and its coefficient of T^M is f_α ≢ 0. So Φ is a nonzero polynomial of degree ≤ M.
 - In the second weighting, we apply the Levi elements g_r = (swap of a, a′)·(transvection by ±r) for every r ∈ W, then shift T by ι_i(r). The Frobenius congruence turns the shift into a gain of w² = p. This shows that Φ vanishes to order E at the point ι_i(r).
 
-Choose one lift r from each of the q residue classes of W. Any two chosen lifts differ by a unit of W, so their images ι_i(r) have pairwise unit differences in R/w^{l+1}R. Counting zeros with multiplicity then gives E·q ≤ deg Φ ≤ M, which is the claim.
+Choose one lift r from each of the q residue classes of W. Any two chosen lifts differ by a unit of W. Since ι_i is unital, their images ι_i(r) have pairwise unit differences in R/w^{l+1}R. Counting zeros with multiplicity then gives E·q ≤ deg Φ ≤ M, which is the claim.
 
 The depth lies in two choices. First, the auxiliary degrees m and e and the slope ω are arranged so that u_i and ū_i have the same weight in both weightings. This lets one coefficient be read twice. Second, the sign of the transvection is chosen so that the Taylor shift is exactly cancelled by the Frobenius identity (T + ι_i(r))^q ≡ T^q + ι_i(r).
 
 **1. Setting and notation**
 
-**Data and the properties used.** We work with twisting data: a prime p, P = p^{o₀} ≥ 5, letters s ∈ ℤ/N with ring homomorphisms ι_s : W → R, a parity on letters, w ∈ R with w² = p, and the Frobenius congruence ι_{s+1}(y) ≡ ι_s(y)^P (mod pR).
+**Data and the properties used.** We work with twisting data: a prime p, P = p^{o₀} ≥ 5, letters s ∈ ℤ/N with unital ring homomorphisms ι_s : W → R, a parity on letters such that for every s ∈ ℤ/N, s+1 is even exactly when s is odd, w ∈ R with w² = p, and the Frobenius congruence ι_{s+1}(y) ≡ ι_s(y)^P (mod pR).
 
 Only the following properties are used in this section:
 - W is a commutative local ring;
@@ -200,7 +200,7 @@ We have shown:
 - Φ ∈ A[T] is nonzero with deg Φ ≤ M ([Proposition 2.3.4.1.3.1.1e](#l-3-3-4-1-3-1-1e));
 - T^E divides Φ(T + ῑ_i(r)) for every r ∈ W ([Lemma 2.3.4.1.3.1.1h](#l-3-3-4-1-3-1-1h)).
 
-Apply [Lemma 2.3.4.1.3.1.1.A3](../../../../../../../../../long_paper.md#a-stepanov_count) to the ring homomorphism W → R → A, y ↦ ῑ_i(y). Recall the mechanism: choose one lift from each of the q residue classes of W. Any two chosen lifts differ by a unit of W, so their images have pairwise unit differences in A. The q polynomials (T − ῑ_i(r))^E are therefore pairwise coprime divisors of Φ. By [Lemma 2.3.4.1.4.A1](../../../../../../../../../long_paper.md#a-TwistingData-card_residueField), the residue field of W has q elements. We obtain
+Apply [Lemma 2.3.4.1.3.1.1.A3](../../../../../../../../../long_paper.md#a-stepanov_count) to the ring homomorphism W → R → A, y ↦ ῑ_i(y). Recall the mechanism: choose one lift from each of the q residue classes of W. Any two chosen lifts differ by a unit of W. Since the composite W → R → A is unital, their images have pairwise unit differences in A. The q polynomials (T − ῑ_i(r))^E are therefore pairwise coprime divisors of Φ. By [Lemma 2.3.4.1.4.A1](../../../../../../../../../long_paper.md#a-TwistingData-card_residueField), the residue field of W has q elements. We obtain
   E·q ≤ deg Φ ≤ M,
 which is (1.1). Dividing by q > 0 gives the excess inequality. ∎
 

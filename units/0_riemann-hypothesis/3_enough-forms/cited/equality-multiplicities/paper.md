@@ -1,4 +1,4 @@
-<!-- Known result (Labesse 2011): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../long_paper.md -->
+<!-- Known result (Labesse 2011): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../long_paper.md -->
 
 <a id="u-U0-4-2-1"></a>
 

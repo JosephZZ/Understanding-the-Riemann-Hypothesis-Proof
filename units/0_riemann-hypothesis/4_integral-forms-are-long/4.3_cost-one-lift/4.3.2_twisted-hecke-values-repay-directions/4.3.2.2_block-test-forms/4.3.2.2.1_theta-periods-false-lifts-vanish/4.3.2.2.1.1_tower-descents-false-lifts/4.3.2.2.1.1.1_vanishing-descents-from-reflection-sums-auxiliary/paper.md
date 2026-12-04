@@ -1,10 +1,10 @@
-<!-- Theorem 4.3.2.2.1.1.1 (§4.3.2.2.1.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../../long_paper.md -->
+<!-- Theorem 4.3.2.2.1.1.1 (§4.3.2.2.1.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-3-2-3-1-1-1"></a>
 
 ###### 4.3.2.2.1.1.1. Vanishing of descents from reflection sums and the auxiliary datum
 
-**What this section proves.** Let y be an algebraic modular form on the definite group U(V) of rank n that has the level and character attached to the auxiliary pair. Let Y_y be the conjugate of one of its matrix coefficients. We show that all theta descents of Y_y to U(W) vanish, for every Schwartz datum that is the vacuum at the finite places outside the level places S = M ∪ Q and their conjugates. The hypotheses are three: (M) the reflection sums at the chosen places M kill y; (Q) the characters ψ_w at the twist places are non-trivial; (A) the descents vanish for the single family of data (polynomial Fock vector) ⊗ (auxiliary datum Υ).
+**What this section proves.** Let y be an algebraic modular form on the definite group U(V) of rank n that has the weight, level and character attached to the auxiliary pair. Let W be the hermitian space of rank r < n of the auxiliary pair, with a chosen adelic frame whose Gram matrix is the same prescribed sign diagonal at every infinite place and the identity at every finite place. Let Y_y be the conjugate of one of its matrix coefficients. We show that all theta descents of Y_y to U(W) vanish, for every Schwartz datum that is the vacuum at the finite places outside the level places S = M ⊔ Q and their conjugates. The hypotheses are three: (M) the reflection sums at the chosen places M kill y; (Q) the characters ψ_w at the twist places are non-trivial; (A) the descents vanish for the single family of data (polynomial Fock vector) ⊗ (auxiliary datum Υ).
 
 The content is that the datum over S ∪ S̄ may be an arbitrary Schwartz–Bruhat function, whereas (A) tests only one of them. By density it is enough to treat indicators of cosets z + tÔ_S. For such a coset we form, at each level place w, an (n+r)×r matrix X_w out of z_w and t_w, and look at its elementary divisors. Two cases arise.
 
@@ -17,13 +17,13 @@ The depth lies in this dichotomy and in one choice of normalisation. At the twis
 
 **Local notation.** For a finite place w of E we write E_w, O_w, 𝔪_w, ϖ_w and k_w for the completion, its integers, the maximal ideal, a uniformiser and the residue field. |·|_w is the valuation, so integral means |x|_w ≤ 1 and 𝔪_w means |x|_w < 1. For an integral matrix X we write X̄ for its residue.
 
-**The pair.** S = M ⊔ Q is a finite set of distinct finite places, each split over F, with S ∩ S̄ = ∅. For w ∈ S, ψ_w is a character of k_w^×, extended by ψ_w(0) = 0; its values on k_w^× lie on the unit circle. ι : {1,…,r} ↪ {1,…,n} is a block of coordinates, and J ∈ Mat_{n×r} is its inclusion matrix, J_{ab} = [a = ι(b)]. Note J^T J = 1_r, and J^T X is the r×r matrix of ι-rows of an n×r matrix X. J̃ = (J ; 0) ∈ Mat_{(n+r)×r} is the inclusion of ι into the first n of n+r coordinates.
+**The pair.** S = M ⊔ Q is a finite set of distinct finite places, each split over F, with S ∩ S̄ = ∅. For w ∈ S, ψ_w is a character of k_w^×, extended by ψ_w(0) = 0; its values on k_w^× lie on the unit circle. W has rank r and a chosen adelic frame whose Gram matrix is the same prescribed sign diagonal at every infinite place and the identity at every finite place. ι : {1,…,r} ↪ {1,…,n} is a block of coordinates with r < n, and J ∈ Mat_{n×r} is its inclusion matrix, J_{ab} = [a = ι(b)]. Note J^T J = 1_r, and J^T X is the r×r matrix of ι-rows of an n×r matrix X. J̃ = (J ; 0) ∈ Mat_{(n+r)×r} is the inclusion of ι into the first n of n+r coordinates.
 
-**Groups and forms.** K₀ is the maximal compact subgroup of U(V)(𝔸_f). At w ∈ S the local group of U(V) is GL_n(E_w), and red_w : K₀ → GL_n(k_w) is reduction. π is right translation on algebraic modular forms. ρ_M is the representation of ∏_{w∈M} GL_r(k_w) on forms of level K_O and character χ_O:
+**Groups and forms.** K₀ is the maximal compact subgroup of U(V)(𝔸_f). At w ∈ S the local group of U(V) is GL_n(E_w), and red_w : K₀ → GL_n(k_w) is reduction. π is right translation on algebraic modular forms. On forms of the pair's weight, level K_O and character χ_O, right translation by k ∈ K_O acts by the scalar χ_O(k) = ∏_{w∈Q} ψ_w(det(J^T red_w(k) J))^{-1}. ρ_M is the representation of ∏_{w∈M} GL_r(k_w) on these forms:
 
 ρ_M(s) = ∏_{w∈M} ψ_w(det s_w)·π(S_s),
 
-where S_s ∈ K₀ lifts diag(s_w, 1) on the ι-block at w ∈ M and is trivial at Q. We extend ρ_M linearly to the group algebra. For a form y′ put
+where S_s ∈ K₀ reduces to diag(s_w, 1) on the ι-block at w ∈ M and to the identity at w ∈ Q. We extend ρ_M linearly to the group algebra. For a form y′ put
 
 Y_{y′}(h) = conj u(ρ(h_∞)^{-1} y′(h_f)).
 
@@ -91,7 +91,7 @@ Then C_q(c(s)·ρ_M(s_M) y) = C_z(y), where c(s) = ∏_{w∈S} ψ_w(det s_w)^{-1
 - for w ∈ M, τ_w J = J s_w;
 - for w ∈ Q, τ_w^T J = J s_w^T (apply [Theorem 4.3.2.2.1.1.1.A10](../../../../../../../../../long_paper.md#a-eq_inclMatrix_mul_iff) to τ_w^T, whose ι-block is s_w^T).
 
-These are the hypotheses of [Lemma 4.3.2.2.1.A2](../../../../../../../../../long_paper.md#a-AuxPair-smul_chosenGLRep_eq), which gives π(k)y = c(s)·ρ_M(s_M) y.
+These are the hypotheses of [Proposition 4.3.2.2.1.A2](../../../../../../../../../long_paper.md#a-AuxPair-smul_chosenGLRep_eq), which gives π(k)y = c(s)·ρ_M(s_M) y.
 
 *Step 4: transport.* By [Lemma 4.3.2.2.1.1.1a](#l-5-3-2-2-1-1-1a),
 

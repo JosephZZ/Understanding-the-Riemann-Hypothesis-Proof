@@ -1,10 +1,10 @@
-<!-- Theorem 3.1.1.1.3 (§3.1.1.1.3): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../long_paper.md -->
+<!-- Theorem 3.1.1.1.3 (§3.1.1.1.3): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../long_paper.md -->
 
 <a id="u-U0-4-1-1-1-5"></a>
 
 ###### 3.1.1.1.3. Coherent-pair bound: for a stable set of terms all of one level j, the energy …
 
-**Overview.** We fix an admissible filling datum over a stably unramified CM field E. For a stable set T of rational elements that all have one level j, [Theorem 3.1.1.1.3](paper.md) compares the energy of the cut amplitude sums with the energy carried by a chosen set R of links. The excess is at most C/(b³⁰·4^{ϱ+1−j}).
+**Overview.** We fix an admissible filling datum over a stably unramified CM field E (one containing a primitive 5040-th root of unity). For a stable set T of rational elements that all have one level j, [Theorem 3.1.1.1.3](paper.md) compares the energy of the cut amplitude sums with the energy carried by a chosen set R of links. The excess is at most C/(b³⁰·4^{ϱ+1−j}).
 
 The proof groups the terms of T by their links and expands the square of each amplitude sum. The diagonal pairs whose link lies in R make up exactly the link energy. Every other pair of links is bounded through the class-size bound ([Theorem 3.1.1.1.3.1](3.1.1.1.3.1_class-size-bound-amplitude-sums-one/paper.md)) by products cs_j(G_j(γ))·cs_j(G_j(γ′)) of class sizes of class gauges of two congruent near class representatives γ, γ′.
 
@@ -110,7 +110,7 @@ where the sum runs over the γ ∈ T that are terms over (c,s,c′) and near cla
 
 **1. The theorem**
 
-**Theorem 3.1.1.1.3.** Let the datum be admissible over a stably unramified CM field E. Let j ∈ {0,…,ϱ+1}, let T be a stable set of rational elements all of level j, and let X ≥ 1 be an integer. Let Ω ⊆ 𝖦 be a set all of whose elements satisfy the fixing condition with norm at least X. Let R be a set of subspaces of W ⊕ W, and let w ≥ 0 and C be real numbers such that:
+**Theorem 3.1.1.1.3.** Let the datum be admissible over a stably unramified CM field E (one containing a primitive 5040-th root of unity). Let j ∈ {0,…,ϱ+1}, let T be a stable set of rational elements all of level j, and let X ≥ 1 be an integer. Let Ω ⊆ 𝖦 be a set all of whose elements satisfy the fixing condition with norm at least X. Let R be a set of subspaces of W ⊕ W, and let w ≥ 0 and C be real numbers such that:
 (i) C ≥ 𝖽₁;
 (ii) C ≥ τ²⁰𝖽₁ if some γ ∈ T that is a term over some (c,s,c′) with s ∈ Ω is in normal form from index 0;
 (iii) C ≥ τ¹²𝖽/X^k if j = ϱ+1 and some subspace of W ⊕ W does not belong to R.

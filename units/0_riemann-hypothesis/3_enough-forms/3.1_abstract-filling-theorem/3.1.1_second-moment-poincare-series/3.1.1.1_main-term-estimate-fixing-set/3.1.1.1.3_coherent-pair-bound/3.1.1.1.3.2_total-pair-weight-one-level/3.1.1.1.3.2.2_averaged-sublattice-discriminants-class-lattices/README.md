@@ -1,40 +1,91 @@
-# 3.1.1.1.3.2.2 Averaged sublattice discriminants of the class lattices
+# Theorem 3.1.1.1.3.2.2 · Averaged sublattice discriminants of the class lattices
 
-*Theorem 3.1.1.1.3.2.2* · `U0.4.1.1.1.5.2.2`
+*Why does averaging over classes save a power of N?*
 
-**Question.** Why does averaging over classes save a power of N?
+`U0.4.1.1.1.5.2.2` · Journal tier: **technical**
 
-**Statement.** Class-averaged sublattice-discriminant bound: for an admissible datum and every s ≥ 0, the sum over all classes c and all subspaces T of X₀ of codimension s of disc(L_c ∩ T)^{−(k+1)} is at most #{classes}·N^{−kf}·τ^{s+1}.
+**Statement:** For every s ≥ 0, the sum of disc(L_c ∩ T)^{−(k+1)} over all classes c ∈ 𝒞 and all subspaces T ⊆ X₀ of codimension s is at most #𝒞·N^{−kf}·τ^{s+1}, with τ = b^{kf/4}.
 
-**Summary (core idea).** Averaging over the right translates by the cosets of the lattice stabiliser in the maximal compact subgroup — at least (N^k/b)^f of them by the large-index hypothesis — reduces the class sum to a single lattice uÔ^k, where the zeta-type bound for sublattice discriminants applies. The gain comes from the level: in the translate indexed by a coset, the lattice L_c ∩ T is forced to have the coordinate given by one row of that coset divisible by π̄, which multiplies its discriminant by an index; different cosets have different rows modulo π̄, so these index weights add up to only N^{f(s+1)}, far less than the number of cosets.
+**Why it is needed:** This step keeps the contributions small enough to add up across all groups. After counting the first terms and their partners, the parent sums inverse powers of the discriminants over classes and common links at each codimension. Without the saving in the level parameter N, the normalization would leave an uncanceled factor, and the bound would no longer halve from one layer to the next.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Average over right translates by representatives for the cosets of the pulled-back lattice stabiliser in K₀, using rational transport and [Lemma 3.1.1.1.3.2.2.A15](../../../../../../../../../long_paper.md#a-Filling-isIntMatrix_middleBaseChange_mul) to put each transported class sublattice inside a single-row congruence sublattice whose index in the corresponding sublattice of uÔ^k lower-bounds the discriminant ratio. The relative-product test [Lemma 3.1.1.1.3.2.2.A5](../../../../../../../../../long_paper.md#a-Filling-inclHFin_mem_latStabilizer) separates the inverse rows of the column-level-adjusted representatives modulo π̄, so [Proposition 3.1.1.1.3.2.1.A11](../../../../../../../../../long_paper.md#a-Filling-tsum_inv_index_pow_le_of_congr) bounds the inverse-index sum per subspace and [Proposition 3.1.1.1.3.2.2.A9](../../../../../../../../../long_paper.md#a-Filling-tsum_sublatticeDisc_inv_le) bounds the remaining single-lattice sum, with [Lemma 3.1.1.1.3.2.2.A2](../../../../../../../../../long_paper.md#a-Filling-IsAdmissible-le_relIndex) supplying the level saving and [Proposition 3.1.1.1.3.2.2.A8](../../../../../../../../../long_paper.md#a-Filling-size_le), [Proposition 3.1.1.1.A5](../../../../../../../../../long_paper.md#a-Filling-ϱ_le_k) and [Lemma 3.1.1.1.3.1.2.A1](../../../../../../../../../long_paper.md#a-Filling-IsAdmissible-N_le) absorbing the losses into τ^{s+1}. Right-translation invariance from [Theorem 3.1.1.1.3.2.2.A13](../../../../../../../../../long_paper.md#a-classIntegral_sum) transfers the pointwise average bound to the class sum via [Theorem 3.1.1.1.3.2.2.A12](../../../../../../../../../long_paper.md#a-classIntegral_eq_classSum), with unit weights from [Lemma 3.1.1.1.3.2.2.A3](../../../../../../../../../long_paper.md#a-Filling-classSum_eq_sum).
 
-We are inside the proof of Proposition 4.1.1.1.3.2 (§4.1.1.1.3.2), which bounds the total pair weight at a fixed level j by 2τ², with τ = b^{kf/4}, by layering the pairs according to the codimension of their common link T. In each layer the term weight splits into a discriminant factor disc(L_c ∩ T) and further index factors. The preceding Proposition 4.1.1.1.3.2.1 (§4.1.1.1.3.2.1) bounds, by a lattice-point count of labelled terms, a weighted sum whose weights are multiples of the frame-value index. This section handles the discriminant factor: for every s ≥ 0, the sum of disc(L_c ∩ T)^{−(k+1)} over all classes c and all subspaces T ⊆ X₀ of codimension s is at most #𝒞·N^{−kf}·τ^{s+1}. This factor cancels the count weight (2τ²)^s down to 2^{−s}τ² per layer.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-For a single lattice uÔ^k, a crude zeta-type count bounds Σ_T disc(T ∩ uÔ^k)^{−(k+1)} by a quantity that does not depend on the level N at all. The parent, however, needs a saving of N^{−kf} on the class sum. That saving must come from the structure of the class lattices L_c, where a base change places the denominator π̄ in one coordinate, the row k₀, and from averaging over the many cosets of the lattice stabiliser.
+> **The crux** · technique: **Coset averaging using one row**
+>
+> The proof hinges on getting a saving in N by controlling the discriminant weights on each subspace. The reference lattice bound is independent of N, so applying it to each coset gives the same bound after averaging. **Coset averaging using one row** uses the row’s divisibility condition to strengthen the discriminant lower bound and its residue modulo π̄ to distinguish the cosets, keeping the weighted sum small enough for division by the number of cosets to give the required saving.
 
-The new tool is a coset index. Fix u ∈ G and translate a class by the cosets φ of K₀ ∩ ι⁻¹K_V in K₀. Let r(φ) be the k₀-th row of the inverse coset representative. For a subspace T′, form the Ô-span M′ of the entries of r(φ)·u⁻¹·m, where m is a basis of T′ ∩ uÔ^k; the index ι_φ(T′) = [M′ : M′ ∩ π̄Ô] measures how far that row fails to be divisible by π̄ on T′. After a rational isometry P, one has disc(L_c ∩ T) ≥ d_u(PT)·ι_φ(PT).
+### Depends on (20)
 
-Distinct cosets have rows incongruent modulo π̄, so an index-weighted lattice count bounds Σ_φ ι_φ^{−(k+1)} by N^{f(s+1)}, while there are at least (N^k/b)^f cosets. Because only the single row k₀ matters, the loss is N^{f(s+1)} rather than N^{fk(s+1)}, against a coset count of order N^{fk}; the size hypotheses, with k ≥ 2000n, absorb the constants into τ^{s+1}. Two further points are delicate: the coset representative must be adjusted so that a correcting factor lies in the stabiliser, which uses level compatibility; and the passage from a bound for every translate u to a bound for the class sum is not combinatorial but uses positivity and right-translation invariance of the invariant integral over Γ\G, which expresses that integral as a weighted class sum.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+**Propositions (4)**
+
+- [Proposition 3.1.1.1.3.2.2.A8](../../../../../../../../../long_paper.md#a-Filling-size_le) (**given to the AI**) `Single-lattice constant bound` — (200·f·k·rd_E)¹⁰⁰⁰ ≤ b.
+- [Proposition 3.1.1.1.3.2.1.A11](../../../../../../../../../long_paper.md#a-Filling-tsum_inv_index_pow_le_of_congr) (**given to the AI**) `tsum_inv_index_pow_le_of_congr` — Index-weighted lattice count: if every K-congruent subset D ⊆ B has at most x elements, then Σ_{a∈B} ω(a)^{−l} ≤ [Ô : dÔ]^{|σ|(|σ|+s′)}·x.
+- [Proposition 3.1.1.1.3.2.2.A9](../../../../../../../../../long_paper.md#a-Filling-tsum_sublatticeDisc_inv_le) (**given to the AI**) `Uniform single-lattice bound` — For u ∈ U(E^k)(𝔸_f) and s ≥ 0, Σ_{T ⊆ E^k, codim T = s} disc(T ∩ uÔ^k)^(−(k+1)) ≤ (200fk·rd_E)^(f(k+1)s).
+- [Proposition 3.1.1.1.A5](../../../../../../../../../long_paper.md#a-Filling-ϱ_le_k) (**given to the AI**) `Rank growth bound` — 1000(2ϱ + 2) ≤ k.
+
+**Lemmas (16)**
+
+16 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 3.1.1.1.3.1.2.A1](../../../../../../../../../long_paper.md#a-Filling-IsAdmissible-N_le) · [Lemma 3.1.1.1.3.2.2.A1](../../../../../../../../../long_paper.md#a-Filling-IsAdmissible-columnLevel_eq) · [Lemma 3.1.1.1.3.2.2.A2](../../../../../../../../../long_paper.md#a-Filling-IsAdmissible-le_relIndex) · [Lemma 3.1.1.1.3.2.2.A3](../../../../../../../../../long_paper.md#a-Filling-classSum_eq_sum) · [Lemma 3.1.1.1.3.2.2.A4](../../../../../../../../../long_paper.md#a-Filling-hasFiniteType_columnLevel) · [Lemma 3.1.1.1.3.2.2.A5](../../../../../../../../../long_paper.md#a-Filling-inclHFin_mem_latStabilizer) · [Lemma 3.1.1.1.3.2.2.A6](../../../../../../../../../long_paper.md#a-Filling-piBar_mem) · [Lemma 3.1.1.1.3.2.2.A7](../../../../../../../../../long_paper.md#a-Filling-piBar_mul_star) · [Proposition 3.1.1.1.3.2.2.A8](../../../../../../../../../long_paper.md#a-Filling-size_le) (**given to the AI**) · [Proposition 3.1.1.1.3.2.2.A9](../../../../../../../../../long_paper.md#a-Filling-tsum_sublatticeDisc_inv_le) (**given to the AI**) · [Lemma 3.1.1.1.3.2.2.A15](../../../../../../../../../long_paper.md#a-Filling-isIntMatrix_middleBaseChange_mul) · [Lemma 3.1.1.1.3.4.A10](../../../../../../../../../long_paper.md#a-Filling-sublatticeDisc_mul_index_sq_le) · [Lemma 3.1.1.1.3.A13](../../../../../../../../../long_paper.md#a-Filling-principalLevel_eq_unitaryLevel) · [Lemma 3.1.1.1.3.A16](../../../../../../../../../long_paper.md#a-Filling-gram_classCoordX₀) · [Proposition 3.1.1.1.A5](../../../../../../../../../long_paper.md#a-Filling-ϱ_le_k) (**given to the AI**) · [Lemma 3.1.1.1.A12](../../../../../../../../../long_paper.md#a-Filling-tailScale_pow_four)
+
+[Open Appendix A](../../../../../../../../../long_paper.md#app-4-1-1-1-3-2-2)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.4.1.1.1.5.2.2>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-3.1.1.1.3.2.2)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../../../long_paper.md#u-U0-4-1-1-1-5-2-2))
+- Lean: `Filling.sum_latticeDisc_inv_le` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 为何对类取平均能省出 N 的幂次？
+#### 定理 3.1.1.1.3.2.2 · 类格的平均子格判别式
 
-我们处于命题 4.1.1.1.3.2（§4.1.1.1.3.2）的证明之中。该命题按配对的公共链接 T 的余维数对配对进行分层，从而把固定层级 j 上的总配对权重界定为 2τ²，其中 τ = b^{kf/4}。在每一层中，项的权重分解为一个判别式因子 disc(L_c ∩ T) 与其他若干指标因子。前一个命题 4.1.1.1.3.2.1（§4.1.1.1.3.2.1）通过对带标记的项作格点计数，界定了一个加权和，其权重是标架值指标的倍数。本节处理判别式因子：对每个 s ≥ 0，disc(L_c ∩ T)^{−(k+1)} 对所有类 c 以及所有余维数为 s 的子空间 T ⊆ X₀ 求和，至多为 #𝒞·N^{−kf}·τ^{s+1}。这一因子将计数权重 (2τ²)^s 抵消为每层 2^{−s}τ²。
+*为何对类取平均能省出 N 的幂次？*
 
-对单个格 uÔ^k，一个粗略的 zeta 型计数可将 Σ_T disc(T ∩ uÔ^k)^{−(k+1)} 界定为一个完全不依赖于水平 N 的量。然而，上级论证需要在类和上节省一个因子 N^{−kf}。这一节省必须来自类格 L_c 的结构——在那里，一次基变换把分母 π̄ 置于某一个坐标即第 k₀ 行中——以及来自对格稳定子的众多陪集取平均。
+期刊分档：**技术性**
 
-新工具是一个陪集指标。固定 u ∈ G，并用 K₀ ∩ ι⁻¹K_V 在 K₀ 中的陪集 φ 平移一个类。令 r(φ) 为陪集代表元之逆的第 k₀ 行。对子空间 T′，取 m 为 T′ ∩ uÔ^k 的一组基，并令 M′ 为 r(φ)·u⁻¹·m 各分量的 Ô-张成；指标 ι_φ(T′) = [M′ : M′ ∩ π̄Ô] 度量了该行在 T′ 上偏离被 π̄ 整除的程度。经过一个有理等距 P 之后，有 disc(L_c ∩ T) ≥ d_u(PT)·ι_φ(PT)。
+**陈述：**对每个 s ≥ 0，disc(L_c ∩ T)^{−(k+1)} 对所有类 c ∈ 𝒞 以及所有余维数为 s 的子空间 T ⊆ X₀ 求和，至多为 #𝒞·N^{−kf}·τ^{s+1}，其中 τ = b^{kf/4}。
 
-不同陪集的行模 π̄ 互不同余，因此一个以指标加权的格点计数可将 Σ_φ ι_φ^{−(k+1)} 界定为 N^{f(s+1)}，而陪集个数至少为 (N^k/b)^f。由于只有单独一行 k₀ 起作用，损失是 N^{f(s+1)} 而非 N^{fk(s+1)}，与之相比陪集个数的量级为 N^{fk}；在 k ≥ 2000n 的条件下，规模假设将各常数吸收进 τ^{s+1}。另有两点较为微妙：必须调整陪集代表元，使得一个修正因子落在稳定子中，这要用到水平相容性；而从对每个平移 u 成立的界过渡到类和的界并非组合论证，而是利用 Γ\G 上不变积分的正性与右平移不变性，该积分可表示为一个加权类和。
+**为什么需要：**这一步压低了各组的贡献，使它们加起来仍然足够小。上一步数过首项及其配对项后，在每个余维层内，对各个类和公共链接求判别式负幂之和。少了级别参数 N 所带来的节省，归一化时就会留下一个未消去的因子，无法得到逐层减半的上界。
+
+**怎么证** (*AI 测试所用的总结原文*)：对拉回的格稳定子在 K₀ 中的陪集代表元所给出的右平移取平均，利用有理传输和 [Filling.isIntMatrix_middleBaseChange_mul] 将每个传输后的类子格置于一个单行同余子格中，该同余子格在 uÔ^k 的相应子格中的指数给出判别式之比的下界。相对乘积检验 [Filling.inclHFin_mem_latStabilizer] 使经列层级调整的代表元的逆矩阵行在模 π̄ 意义下彼此可区分，因此 [Filling.tsum_inv_index_pow_le_of_congr] 控制每个子空间上的指数倒数之和，而 [Filling.tsum_sublatticeDisc_inv_le] 控制剩余的单格求和，其中 [Filling.IsAdmissible.le_relIndex] 提供层级上的节省，[Filling.size_le]、[Filling.ϱ_le_k] 和 [Filling.IsAdmissible.N_le] 将损失吸收到 τ^{s+1} 中。由 [classIntegral_sum] 给出的右平移不变性通过 [classIntegral_eq_classSum] 将逐点平均的界传递到类和，权重由 [Filling.classSum_eq_sum] 给出，均为一。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**用单行同余条件作陪集平均**
+>
+> 证明的关键在于控制每个子空间上的判别式权重，从而在平均后得到 N 的负幂因子。参考格的计数上界与 N 无关，若对每个陪集都套用这个上界，取平均后上界依然相同。**用单行做陪集平均**时，同一行的整除条件抬高了判别式的下界，而它模 π̄ 的余类又能区分各个陪集，使加权和足够小，除以陪集数后就能得到所需的负幂因子。
+
+#### 依赖 (20)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**命题 (4)**
+
+- [命题 3.1.1.1.3.2.2.A8](../../../../../../../../../long_paper.md#a-Filling-size_le) (**AI 测试中提供**) `Single-lattice constant bound` — (200·f·k·rd_E)¹⁰⁰⁰ ≤ b。
+- [命题 3.1.1.1.3.2.1.A11](../../../../../../../../../long_paper.md#a-Filling-tsum_inv_index_pow_le_of_congr) (**AI 测试中提供**) `tsum_inv_index_pow_le_of_congr` — 按指数加权的格计数：若每个 K-同余子集 D ⊆ B 至多有 x 个元素，则 Σ_{a∈B} ω(a)^{−l} ≤ [Ô : dÔ]^{|σ|(|σ|+s′)}·x。
+- [命题 3.1.1.1.3.2.2.A9](../../../../../../../../../long_paper.md#a-Filling-tsum_sublatticeDisc_inv_le) (**AI 测试中提供**) `Uniform single-lattice bound` — 对 u ∈ U(E^k)(𝔸_f) 和 s ≥ 0，有 Σ_{T ⊆ E^k, codim T = s} disc(T ∩ uÔ^k)^(−(k+1)) ≤ (200fk·rd_E)^(f(k+1)s)。
+- [命题 3.1.1.1.A5](../../../../../../../../../long_paper.md#a-Filling-ϱ_le_k) (**AI 测试中提供**) `Rank growth bound` — 1000(2ϱ + 2) ≤ k。
+
+**引理 (16)**
+
+本节用到 16 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 3.1.1.1.3.1.2.A1](../../../../../../../../../long_paper.md#a-Filling-IsAdmissible-N_le) · [引理 3.1.1.1.3.2.2.A1](../../../../../../../../../long_paper.md#a-Filling-IsAdmissible-columnLevel_eq) · [引理 3.1.1.1.3.2.2.A2](../../../../../../../../../long_paper.md#a-Filling-IsAdmissible-le_relIndex) · [引理 3.1.1.1.3.2.2.A3](../../../../../../../../../long_paper.md#a-Filling-classSum_eq_sum) · [引理 3.1.1.1.3.2.2.A4](../../../../../../../../../long_paper.md#a-Filling-hasFiniteType_columnLevel) · [引理 3.1.1.1.3.2.2.A5](../../../../../../../../../long_paper.md#a-Filling-inclHFin_mem_latStabilizer) · [引理 3.1.1.1.3.2.2.A6](../../../../../../../../../long_paper.md#a-Filling-piBar_mem) · [引理 3.1.1.1.3.2.2.A7](../../../../../../../../../long_paper.md#a-Filling-piBar_mul_star) · [命题 3.1.1.1.3.2.2.A8](../../../../../../../../../long_paper.md#a-Filling-size_le) (**AI 测试中提供**) · [命题 3.1.1.1.3.2.2.A9](../../../../../../../../../long_paper.md#a-Filling-tsum_sublatticeDisc_inv_le) (**AI 测试中提供**) · [引理 3.1.1.1.3.2.2.A15](../../../../../../../../../long_paper.md#a-Filling-isIntMatrix_middleBaseChange_mul) · [引理 3.1.1.1.3.4.A10](../../../../../../../../../long_paper.md#a-Filling-sublatticeDisc_mul_index_sq_le) · [引理 3.1.1.1.3.A13](../../../../../../../../../long_paper.md#a-Filling-principalLevel_eq_unitaryLevel) · [引理 3.1.1.1.3.A16](../../../../../../../../../long_paper.md#a-Filling-gram_classCoordX₀) · [命题 3.1.1.1.A5](../../../../../../../../../long_paper.md#a-Filling-ϱ_le_k) (**AI 测试中提供**) · [引理 3.1.1.1.A12](../../../../../../../../../long_paper.md#a-Filling-tailScale_pow_four)
+
+[打开附录 A](../../../../../../../../../long_paper.md#app-4-1-1-1-3-2-2)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,6 +93,6 @@ Distinct cosets have rows incongruent modulo π̄, so an index-weighted lattice 
 
 - `Filling.sum_latticeDisc_inv_le` — [units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.2_averaged-sublattice-discriminants-class-lattices/Proof.lean:126](Proof.lean#L126)
 
-**Parent:** [Theorem 3.1.1.1.3.2: Total pair weight at one level](../)
+**Parent:** [Theorem 3.1.1.1.3.2 · Total pair weight at one level](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.2_total-pair-weight-one-level/3.1.1.1.3.2.2_averaged-sublattice-discriminants-class-lattices`.

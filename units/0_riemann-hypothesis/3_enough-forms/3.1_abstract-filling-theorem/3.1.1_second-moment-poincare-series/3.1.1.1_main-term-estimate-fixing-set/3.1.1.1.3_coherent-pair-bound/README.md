@@ -1,44 +1,107 @@
-# 3.1.1.1.3 Coherent-pair bound: for a stable set of terms all of one level j, the energy …
+# Theorem 3.1.1.1.3 · Crude reduction: the energy of the cut amplitude sums exceeds the link energy by a small error (Theorem 1)
 
-*Theorem 3.1.1.1.3* · `U0.4.1.1.1.5`
+*Why does level-j energy barely exceed the link energy?*
 
-**Question.** Why does level-j energy barely exceed the link energy?
+`U0.4.1.1.1.5` · Journal tier: **key idea**
 
-**Statement.** Coherent-pair bound: for a stable set of terms all of one level j, the energy of the cut amplitude sums exceeds the link energy of a chosen set R of links by at most C/(b³⁰·4^{ϱ+1−j}).
+**Statement:** For a stable set T of rational elements all of one level j, and a set Ω of reductions satisfying the fixing condition with norm at least X, if the link energy of T over Ω and a chosen set R of links is at most wν², then the energy of T over Ω is at most w + C/(b³⁰·4^{ϱ+1−j}), provided C dominates 𝖽₁ and, in the relevant cases, τ²⁰𝖽₁ and τ¹²𝖽/X^k.
 
-**Summary (core idea).** Sort the terms by link and expand the square: diagonal blocks with link in R are the link energy, and every other pair of links is bounded, via the class-size bound, by products of class sizes of near class representatives over the same (c, s, c′), which must be compared with the pair weights produced by lattice-point counting. The comparison is the link-pairing estimate (its splitting of one link against another is proved in its own section): the leading minor of a term controls the discriminant of the directions of its link complementary to the common link of the pair (forcing the common link to have small codimension), the two complements pair integrally and nondegenerately so their discriminants cannot both be small, and when the two links coincide at the top level the vectors fixed by s modulo chosen primes of total norm at least X supply the extra factor X.
+**Why it is needed:** This step keeps the terms left out of the main calculation from spoiling the bound. The parent uses it in the crude reduction to control the errors from the Bessel tails and degenerate terms, leaving the link energy of the nondegenerate terms to estimate. Separate link-block estimates miss the interactions between different links and the contributions of omitted blocks, so they cannot control the full sum on their own. When every chosen place has a fixing condition, the parent takes the link set to be empty and obtains the bound directly from the reduction.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Use the triangle inequality to bound the squared amplitude norm by the square of the sum of the link amplitude norms, so the diagonal pairs in R give the link energy and [Theorem 3.1.1.1.3.1 · The class-size bound for amplitude sums of one level](3.1.1.1.3.1_class-size-bound-amplitude-sums-one/) bounds the remaining pairs by class-size products of congruent near representatives. Apply [Theorem 3.1.1.1.3.4 · The link-pairing estimate](3.1.1.1.3.4_link-pairing-estimate/) in both orders for gauge and codimension control, using integral lifts from [Theorem 3.1.1.1.3.3 · The lifting lemma](3.1.1.1.3.3_lifting-lemma/) and the fixing-norm gain for coincident top-level links from [Proposition 3.1.1.1.3.A24](../../../../../../../long_paper.md#a-Filling-le_genIndex_det_of_fixesNormAtLeast), then use [Lemma 3.1.1.1.3.A23](../../../../../../../long_paper.md#a-Filling-liouville_gram) for a discriminant gain per complementary direction because [Proposition 3.1.1.1.3.A19](../../../../../../../long_paper.md#a-mem_link_iff_orthogonal) gives nondegeneracy and the trivial reduction of the position of γγ′⁻¹ gives divisibility by g on integral lifts. These bounds, admissibility, and the hypotheses on C control the class-size products by symmetrized pair weights, and [Theorem 3.1.1.1.3.2 · Total pair weight at one level](3.1.1.1.3.2_total-pair-weight-one-level/) bounds the normalized excess by 4C/τ, which the tail-scale bound reduces to the stated error.
 
-Theorem 4.1.1.1 (§4.1.1.1) bounds the energy of the amplitude sums over a fixing set one link block at a time. It evaluates surviving blocks on the open cell, controls blocks with a common top entry by one top-kernel quadratic form, and sums over frequencies. That strategy controls only the link energy, the sum of squared norms of separate link blocks. Proposition 4.1.1.1.3 closes the gap: for a stable set of terms of one level j, the true energy is the link energy plus a negligible error. The parent's plan calls it the analytic core behind its error terms.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-Each amplitude sum A_T(c, s, c′) splits as Σ_Λ A_{T,Λ}, with one block for each link Λ = link γ in W ⊕ W. The result is a near-orthogonality statement. For any chosen set R of links, the energy over a set Ω of reductions exceeds the link energy Σ_{Λ∈R}‖A_{T,Λ}‖² by at most C/(b³⁰·4^{ϱ+1−j}). Two invariants drive this. The class gauge G_j(γ) measures a single term. The pair invariant P(γ, γ′) measures the lattice of the common link of two terms.
+> **The crux** · sub-problem: **Splitting two links at their intersection** → [Theorem 3.1.1.1.3.4 · The link-pairing estimate](3.1.1.1.3.4_link-pairing-estimate/)
+>
+> The proof hinges on making the class-size products for pairs left out of the link energy small enough that their sum fits within the error bound. Shared directions pair to zero, so a nonzero intersection makes the full pairing determinant vanish, and coincident links leave no transverse directions. Applied in both orders, [Theorem 3.1.1.1.3.4](3.1.1.1.3.4_link-pairing-estimate/) lets the product formula turn divisibility of the transverse pairing into a saving while retaining the gain from the fixing condition when top-level links coincide.
 
-Expanding the square of an amplitude sum grouped by links produces all pairs of links. The diagonal pairs whose link lies in R make up exactly the link energy, and the remaining pairs must be shown to be negligible. Bounding each block by class sizes leaves products cs_j(G_j(γ))·cs_j(G_j(γ′)) over pairs of congruent terms, and these must be summable. This section shows that each such product is at most (C/τ³)(W_j(γ,γ′) + W_j(γ′,γ)), where the W_j are pair weights. Since the total pair weight is at most 2τ², the off-diagonal error is at most 4C/τ after normalising by ν², and 4C/τ ≤ C/(b³⁰·4^{ϱ+1−j}).
+### Depends on (25)
 
-The comparison rests on a link-pairing estimate, P(γ,γ′)·P(γ′,γ)·x′² ≤ (2/g)^{2if}·G_j(γ)·G_j(γ′). It says that two congruent terms with small gauges share a link with a small lattice. The factor (2/g)^{2if} records the gain when the links meet in codimension i ≥ 1. The estimate combines three inputs. First, a lifting result bounds the link discriminant by Δ_j(γ). Second, two explicit test vectors bound the cost of the part of the link transverse to X₀×X₀; here the leading minor complements the term discriminant. Third, a Liouville inequality, built from the product formula and Cauchy–Schwarz for Gram determinants, applies to the link-form pairing of the transverse parts of the two links. This pairing is integral after division by g, because γγ′⁻¹ lies in the principal level subgroup. The subtle part is bookkeeping. Proposition 4.1.1.1.3c tracks three squared discriminants. An extra factor appears only when j = ϱ+1 and i = 0. The final exponent comparison needs a case split on j and i.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
-The subsections supply these pieces in turn. Proposition 4.1.1.1.3.1 (§4.1.1.1.3.1), the class-size bound, shows that a block vanishes unless s agrees. Otherwise its norm is at most ν·Σ cs_j(G_j(γ)), and this turns the square into class-size products over pairs. Proposition 4.1.1.1.3.2 (§4.1.1.1.3.2) bounds the total pair weight at level j by 2τ². Applied to both orders of each pair, it gives the off-diagonal bound. Proposition 4.1.1.1.3.3 (§4.1.1.1.3.3), the lifting lemma, rescales any basis of a link so that it lifts integrally with controlled discriminant. This bounds the whole link lattice before it is split.
+Also given to the AI: [Proposition 3.1.1.1.3.4.A9](../../../../../../../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq)
+
+**Sub-theorems (4)**
+
+- [Theorem 3.1.1.1.3.1 · The class-size bound for amplitude sums of one level](3.1.1.1.3.1_class-size-bound-amplitude-sums-one/) — *How are amplitude sums at a single level bounded by class sizes?* — Class-size bound (Theorem 3.1.1.1.3.1): each link block ‖A_{T,Λ}(c,s,c′)‖ vanishes unless s agrees, and otherwise is at most ν·Σ cs_j(G_j(γ)) over near class representatives with link Λ.
+- [Theorem 3.1.1.1.3.2 · Total pair weight at one level](3.1.1.1.3.2_total-pair-weight-one-level/) — *How is the total pair weight at one level bounded?* — Total pair weight (Theorem 3.1.1.1.3.2): Σ W_j(γ,γ′) ≤ 2τ² for each level.
+- [Theorem 3.1.1.1.3.3 · The lifting lemma](3.1.1.1.3.3_lifting-lemma/) — *Why does a term's leading minor bound its link's discriminant?* — Lifting lemma (Theorem 3.1.1.1.3.3): every basis of link γ can be rescaled to have integral lifts at c with d(v,e)·(i_j(κ)i_j(κ⁻¹)𝔡(κ))² ≤ Δ_j(γ)².
+- [Theorem 3.1.1.1.3.4 · The link-pairing estimate](3.1.1.1.3.4_link-pairing-estimate/) — Link-pairing estimate (Theorem 3.1.1.1.3.4): splits link γ into a basis of link γ ∩ link γ′ plus i transverse vectors y with integral lifts and (P(γ,γ′)·x′)²·d(y,v) ≤ G_j(γ)², and gives k ≤ dim T° + …
+
+**Propositions (3)**
+
+- [Proposition 3.1.1.1.3.A9](../../../../../../../long_paper.md#a-Filling-pow_le_tailScale) (**given to the AI**) `Tail scale power bound` — If e ≤ 10⁵·n⁹·f, then b^e ≤ τ.
+- [Proposition 3.1.1.1.3.A19](../../../../../../../long_paper.md#a-mem_link_iff_orthogonal) (**given to the AI**) `maximal isotropy of links` — A vector of W ⊕ W lies in link γ iff it is F-orthogonal to link γ; i.e. link γ is a maximal isotropic subspace for F.
+- [Proposition 3.1.1.1.3.A24](../../../../../../../long_paper.md#a-Filling-le_genIndex_det_of_fixesNormAtLeast) (**given to the AI**) `fixing-norm index bound` — If κ's reduction fixes with norm at least x and t₁, t₂ pair to zero with all e_a, κe_a, then x ≤ [δ] whenever δ, their 2×2 pairing determinant with z, κz, is invertible.
+
+**Lemmas (18)**
+
+18 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 3.1.1.1.3.A6](../../../../../../../long_paper.md#a-Filling-submoduleIndex_smul_intVectors) · [Lemma 3.1.1.1.3.A7](../../../../../../../long_paper.md#a-Filling-IsAdmissible-codimFactor_le_one) · [Lemma 3.1.1.1.3.A8](../../../../../../../long_paper.md#a-Filling-IsAdmissible-mainEnergy_le) · [Proposition 3.1.1.1.3.A9](../../../../../../../long_paper.md#a-Filling-pow_le_tailScale) (**given to the AI**) · [Lemma 3.1.1.1.3.A10](../../../../../../../long_paper.md#a-Filling-summable_amplitude) · [Lemma 3.1.1.1.3.A11](../../../../../../../long_paper.md#a-Filling-termsOver-mul) · [Lemma 3.1.1.1.3.A12](../../../../../../../long_paper.md#a-Filling-termsOver-inv) · [Lemma 3.1.1.1.3.A13](../../../../../../../long_paper.md#a-Filling-principalLevel_eq_unitaryLevel) · [Lemma 3.1.1.1.3.A14](../../../../../../../long_paper.md#a-Filling-isUnimodular_latMiddle) · [Lemma 3.1.1.1.3.A15](../../../../../../../long_paper.md#a-Filling-classCoord_conj_splitGram) · [Lemma 3.1.1.1.3.A16](../../../../../../../long_paper.md#a-Filling-gram_classCoordX₀) · [Lemma 3.1.1.1.3.A17](../../../../../../../long_paper.md#a-Filling-gram_linkForm_eq_zero_of_le_link) · [Lemma 3.1.1.1.3.A18](../../../../../../../long_paper.md#a-Filling-finrank_link) · [Proposition 3.1.1.1.3.A19](../../../../../../../long_paper.md#a-mem_link_iff_orthogonal) (**given to the AI**) · [Lemma 3.1.1.1.3.A20](../../../../../../../long_paper.md#a-Filling-linkMetric_posDef) · [Lemma 3.1.1.1.3.A21](../../../../../../../long_paper.md#a-Filling-HasLevel-minorNorm_pos) · [Lemma 3.1.1.1.3.A22](../../../../../../../long_paper.md#a-Filling-one_le_xRowsIndex_and_saturationIndex) · [Lemma 3.1.1.1.3.A23](../../../../../../../long_paper.md#a-Filling-liouville_gram)
+
+[Open Appendix A](../../../../../../../long_paper.md#app-4-1-1-1-3)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.4.1.1.1.5>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-3.1.1.1.3)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../long_paper.md#u-U0-4-1-1-1-5))
+- Lean: `Filling.energy_le_of_level_pairs` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 为何 j 层能量几乎不超过链能量？
+#### 定理 3.1.1.1.3 · Crude reduction: the energy of the cut amplitude sums exceeds the link energy by a small error (Theorem 1)
 
-定理 4.1.1.1（§4.1.1.1）逐个链接块地界定固定集上振幅和的能量。它在开胞腔上计算存活的块，用一个顶核二次型控制具有共同顶端分量的块，并对频率求和。这一策略只控制链接能量，即各个链接块范数平方之和。命题 4.1.1.1.3 填补了这一缺口：对于同一层级 j 的项构成的稳定集，真实能量等于链接能量加上一个可忽略的误差。上级证明的计划称之为其误差项背后的分析核心。
+*为何 j 层能量几乎不超过链能量？*
 
-每个振幅和 A_T(c, s, c′) 分解为 Σ_Λ A_{T,Λ}，其中对 W ⊕ W 中的每个链接 Λ = link γ 各有一个块。该结果是一个近正交性命题。对任意选定的链接集合 R，在约化集合 Ω 上的能量超出链接能量 Σ_{Λ∈R}‖A_{T,Λ}‖² 的部分至多为 C/(b³⁰·4^{ϱ+1−j})。驱动这一结果的是两个不变量。类规度 G_j(γ) 度量单个项。对不变量 P(γ, γ′) 度量两个项的公共链接的格。
+期刊分档：**关键**
 
-将按链接分组的振幅和平方展开，会产生所有链接对。链接属于 R 的对角对恰好构成链接能量，而其余的对必须证明是可忽略的。用类大小界定每个块后，剩下的是对同余项对求和的乘积 cs_j(G_j(γ))·cs_j(G_j(γ′))，这些乘积必须是可求和的。本节证明每个这样的乘积至多为 (C/τ³)(W_j(γ,γ′) + W_j(γ′,γ))，其中 W_j 是对权重。由于总对权重至多为 2τ²，按 ν² 归一化后非对角误差至多为 4C/τ，而 4C/τ ≤ C/(b³⁰·4^{ϱ+1−j})。
+**陈述：**对于全部属于同一层级 j 的有理元构成的稳定集 T，截断振幅和在约化集合 Ω 上的能量超出任意选定的链接集合 R 所承载的链接能量的部分至多为 C/(b³⁰·4^{ϱ+1−j})。
 
-这一比较依赖于一个链接配对估计：P(γ,γ′)·P(γ′,γ)·x′² ≤ (2/g)^{2if}·G_j(γ)·G_j(γ′)。它表明，两个规度较小的同余项共享一个格较小的链接。因子 (2/g)^{2if} 记录了链接在余维数 i ≥ 1 处相交时的增益。该估计结合了三个要素。第一，一个提升结果用 Δ_j(γ) 界定链接判别式。第二，两个显式测试向量界定链接中横截于 X₀×X₀ 的部分的代价；这里首主子式与项判别式互补。第三，一个由乘积公式和 Gram 行列式的 Cauchy–Schwarz 不等式构造的 Liouville 不等式，被应用于两个链接横截部分的链接形式配对。该配对除以 g 后是整的，因为 γγ′⁻¹ 属于主层级子群。微妙之处在于记账。命题 4.1.1.1.3c 需要追踪三个平方判别式。额外因子仅在 j = ϱ+1 且 i = 0 时出现。最后的指数比较需要对 j 和 i 分情形讨论。
+**为什么需要：**这一步控制主要计算中略去的项，使它们不致破坏所需的上界。上一步在粗略化简中用这个结果控制贝塞尔尾项和退化项造成的误差，只留下非退化项的链接能量需要估计。逐块估计无法涵盖不同链接之间的交叉项，也无法涵盖未选入的块的贡献，因此单靠这些估计无法控制总和。若每个选定位点都施加了固定向量条件，上一步就取空链接集，直接由化简得到所需上界。
 
-各小节依次提供这些部分。命题 4.1.1.1.3.1（§4.1.1.1.3.1），即类大小界，表明除非 s 相符，否则块为零；在 s 相符时其范数至多为 ν·Σ cs_j(G_j(γ))，这将平方转化为对各对求和的类大小乘积。命题 4.1.1.1.3.2（§4.1.1.1.3.2）将层级 j 上的总对权重界定为 2τ²。将其应用于每一对的两种次序，即得到非对角界。命题 4.1.1.1.3.3（§4.1.1.1.3.3），即提升引理，对链接的任意基进行重标度，使其能以受控的判别式整提升。这在链接格被拆分之前界定了整个链接格。
+**怎么证** (*AI 测试所用的总结原文*)：用三角不等式，以各链接的振幅范数之和的平方作为振幅范数平方的上界。这样，R 中的对角对给出链接能量，而 [Filling.enorm_amplitudeSum_le_classSize] 用同余的邻近代表元所对应的类大小的乘积来界定其余各对。按两种次序应用 [Filling.exists_link_split_le_classGauge] 来控制规范量和余维，利用 [Filling.exists_lifts_linkDiscSq_le] 给出的整提升以及 [Filling.le_genIndex_det_of_fixesNormAtLeast] 给出的重合顶层链接的固定范数增益。随后用 [Filling.liouville_gram] 在每个补方向上获得判别式增益，因为 [mem_link_iff_orthogonal] 给出非退化性，而 γγ′⁻¹ 的位置具有平凡的约化，从而在整提升上得到被 g 整除的性质。这些界、容许性以及关于 C 的假设通过对称化的配对权重控制类大小的乘积，而 [Filling.sum_pairWeight_le] 给出归一化超额的上界 4C/τ，尾部尺度界再将其降至所述误差。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 子问题：**沿交集分解两个链接** → [定理 3.1.1.1.3.4 · The link-pairing estimate](3.1.1.1.3.4_link-pairing-estimate/)
+>
+> 证明的关键是压低链能量未涵盖的那些配对的类大小乘积，使它们的总和落在所需的误差范围内。公共方向与两边的配对都为零，因此只要交集非零，完整配对的行列式就为零，而两条链重合时，横向方向也全部消失。对每一对按两个次序应用[定理 3.1.1.1.3.4](3.1.1.1.3.4_link-pairing-estimate/)，就能用乘积公式把横向配对的整除性转化为增益，并在最高层的两条链重合时保住固定条件带来的增益。
+
+#### 依赖 (25)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+AI 测试中还提供了：[命题 3.1.1.1.3.4.A9](../../../../../../../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq)
+
+**子定理 (4)**
+
+- [定理 3.1.1.1.3.1 · 单层振幅和的类大小界](3.1.1.1.3.1_class-size-bound-amplitude-sums-one/) — *单一层级的振幅和如何由类大小给出上界？* — 定理 3.1.1.1.3.1（类大小界）：证明每个链接块 A_{T,Λ}(c,s,c′) 除非 s 相符否则为零，在 s 相符时其范数至多为对近类代表元求和的 ν·Σ_γ cs_j(G_j(γ))；这将展开后的平方转化为对 (γ,γ′) 对求和的类大小乘积之和。
+- [定理 3.1.1.1.3.2 · 单层的总对权重](3.1.1.1.3.2_total-pair-weight-one-level/) — *单一层级上的配对权重总和如何得到上界？* — 定理 3.1.1.1.3.2（总对权重）：给出界 Σ_{c,c′}Σ_{γ,γ′} W_j(γ,γ′) ≤ 2τ²；将其应用于每一对的两种次序，即可把逐点界 (C/τ³)(W_j(γ,γ′)+W_j(γ′,γ)) 转化为总非对角界 4Cν²/τ。
+- [定理 3.1.1.1.3.3 · 提升引理](3.1.1.1.3.3_lifting-lemma/) — *为何项的首主子式能界住其链接的判别式？* — 定理 3.1.1.1.3.3（提升引理）：对 link γ 的任意基 v，给出一个 adèle 重标度 e，使其在 c 处有整提升，且 d(v,e)·(i_j(κ)i_j(κ⁻¹)𝔡(κ))² ≤ Δ_j(γ)²；用于定理 3.1.1.1.3.4 的步骤 (b′)，在整个链接格被拆分为公共部分、核横截部分和对横截部分之前界定其判别式。
+- [定理 3.1.1.1.3.4 · The link-pairing estimate](3.1.1.1.3.4_link-pairing-estimate/)
+
+**命题 (3)**
+
+- [命题 3.1.1.1.3.A9](../../../../../../../long_paper.md#a-Filling-pow_le_tailScale) (**AI 测试中提供**) `Tail scale power bound` — 若 e ≤ 10⁵·n⁹·f，则 b^e ≤ τ。
+- [命题 3.1.1.1.3.A19](../../../../../../../long_paper.md#a-mem_link_iff_orthogonal) (**AI 测试中提供**) `maximal isotropy of links` — W ⊕ W 中的向量属于 link γ 当且仅当它与 link γ 关于 F 正交；即 link γ 是 F 的极大迷向子空间。
+- [命题 3.1.1.1.3.A24](../../../../../../../long_paper.md#a-Filling-le_genIndex_det_of_fixesNormAtLeast) (**AI 测试中提供**) `fixing-norm index bound` — 若 κ 的约化以范数至少 x 满足固定条件，且 t₁、t₂ 与所有 e_a、κe_a 的乘积为零，则当它们与 z、κz 的 2×2 乘积行列式 δ 可逆时，x ≤ [δ]。
+
+**引理 (18)**
+
+本节用到 18 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 3.1.1.1.3.A6](../../../../../../../long_paper.md#a-Filling-submoduleIndex_smul_intVectors) · [引理 3.1.1.1.3.A7](../../../../../../../long_paper.md#a-Filling-IsAdmissible-codimFactor_le_one) · [引理 3.1.1.1.3.A8](../../../../../../../long_paper.md#a-Filling-IsAdmissible-mainEnergy_le) · [命题 3.1.1.1.3.A9](../../../../../../../long_paper.md#a-Filling-pow_le_tailScale) (**AI 测试中提供**) · [引理 3.1.1.1.3.A10](../../../../../../../long_paper.md#a-Filling-summable_amplitude) · [引理 3.1.1.1.3.A11](../../../../../../../long_paper.md#a-Filling-termsOver-mul) · [引理 3.1.1.1.3.A12](../../../../../../../long_paper.md#a-Filling-termsOver-inv) · [引理 3.1.1.1.3.A13](../../../../../../../long_paper.md#a-Filling-principalLevel_eq_unitaryLevel) · [引理 3.1.1.1.3.A14](../../../../../../../long_paper.md#a-Filling-isUnimodular_latMiddle) · [引理 3.1.1.1.3.A15](../../../../../../../long_paper.md#a-Filling-classCoord_conj_splitGram) · [引理 3.1.1.1.3.A16](../../../../../../../long_paper.md#a-Filling-gram_classCoordX₀) · [引理 3.1.1.1.3.A17](../../../../../../../long_paper.md#a-Filling-gram_linkForm_eq_zero_of_le_link) · [引理 3.1.1.1.3.A18](../../../../../../../long_paper.md#a-Filling-finrank_link) · [命题 3.1.1.1.3.A19](../../../../../../../long_paper.md#a-mem_link_iff_orthogonal) (**AI 测试中提供**) · [引理 3.1.1.1.3.A20](../../../../../../../long_paper.md#a-Filling-linkMetric_posDef) · [引理 3.1.1.1.3.A21](../../../../../../../long_paper.md#a-Filling-HasLevel-minorNorm_pos) · [引理 3.1.1.1.3.A22](../../../../../../../long_paper.md#a-Filling-one_le_xRowsIndex_and_saturationIndex) · [引理 3.1.1.1.3.A23](../../../../../../../long_paper.md#a-Filling-liouville_gram)
+
+[打开附录 A](../../../../../../../long_paper.md#app-4-1-1-1-3)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 - [support/](support) — original Lean declarations (definitions, library lemmas, bookkeeping) used only by this theorem and the theorems below it, placed here as their most specific common section; verbatim.
@@ -49,13 +112,13 @@ The subsections supply these pieces in turn. Proposition 4.1.1.1.3.1 (§4.1.1.1.
 
 Other declarations of the own layer: 1 (see [index.tsv](../../../../../../../index.tsv)).
 
-**Parent:** [Theorem 3.1.1.1: The main-term estimate on a fixing set](../)
+**Parent:** [Theorem 3.1.1.1 · The main-term estimate on a fixing set](../)
 
 **Theorems below it:**
 
-- [Theorem 3.1.1.1.3.1: The class-size bound for amplitude sums of one level](3.1.1.1.3.1_class-size-bound-amplitude-sums-one/)
-- [Theorem 3.1.1.1.3.2: Total pair weight at one level](3.1.1.1.3.2_total-pair-weight-one-level/)
-- [Theorem 3.1.1.1.3.3: The lifting lemma](3.1.1.1.3.3_lifting-lemma/)
-- [Theorem 3.1.1.1.3.4: The link-pairing estimate](3.1.1.1.3.4_link-pairing-estimate/)
+- [Theorem 3.1.1.1.3.1 · The class-size bound for amplitude sums of one level](3.1.1.1.3.1_class-size-bound-amplitude-sums-one/)
+- [Theorem 3.1.1.1.3.2 · Total pair weight at one level](3.1.1.1.3.2_total-pair-weight-one-level/)
+- [Theorem 3.1.1.1.3.3 · The lifting lemma](3.1.1.1.3.3_lifting-lemma/)
+- [Theorem 3.1.1.1.3.4 · The link-pairing estimate](3.1.1.1.3.4_link-pairing-estimate/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound`.

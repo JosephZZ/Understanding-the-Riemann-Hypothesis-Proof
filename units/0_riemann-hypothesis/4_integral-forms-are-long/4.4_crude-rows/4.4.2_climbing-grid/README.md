@@ -1,44 +1,97 @@
-# 4.4.2 Climbing the grid
+# Theorem 4.4.2 · Climbing the grid
 
-*Theorem 4.4.2* · `U0.5.4.1.2`
+*How is a period moved from path 0 to path j?*
 
-**Question.** How is a period moved from path 0 to path j?
+`U0.5.4.1.2` · Journal tier: **key idea**
 
-**Statement.** Periods climb the grid: for j ≤ m, tidy data on path 0 can be replaced by tidy data on path j, of order larger by 2j², so that the stage-0 periods are the stage-j periods divided by one scalar d(ϑ) costing 2j² squares.
+**Statement:** For every j ≤ m there is a route of cost 2j² from path 0 to path j. Tidy data on the first path of the two grids 𝒱 and 𝒵 can be traded for tidy data on path j, of order larger by 2j². If the stage-j diagonal periods of the new data are proportional to a function T of the triple, then the stage-0 periods of the old data are proportional to T/d(ϑ) for a single scalar d(ϑ) costing 2j² squares.
 
-**Summary (core idea).** By induction it suffices to pass from path j to path j+1: in each of the two grids the transport to the diagonal node (j, j) is rewritten, by j square identities, as transport to (j, j+1) followed by one descent, and then the seesaw identity together with the flip of the line identifies the two grids so that one more square identity carries the diagonal period at (j, j) to the diagonal period at (j+1, j+1). Every square identity contributes a constant costing one square and raises the order of the tidy data by 2, while the constants from the line flip are powers of residue cardinalities and cost nothing, so the step costs at most 4j+2 squares and the whole climb at most 2j².
+**Why it is needed:** This step puts the quantities the proof needs to control into a form it can estimate. Theorem 4.4 uses it to transfer the lift pairings from periods on the first path to end periods on the last path, with one rescaling factor shared by all pairings for each twist. Without this transfer, the end-period estimates would leave the denominators of the twisted lift values and the sizes of the untwisted values at their conjugates uncontrolled.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Compose adjacent routes from path s to path s+1 using [Theorem 4.2.1.1 · One square](../../4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/) and [Theorem 4.4.2.1 · Crossing a square](4.4.2.1_crossing-square/) to push each descent past s row lifts and cross the central square, raising tidy order by 4s+2 at that step and by 2j² on reaching path j. Split off the diagonal line by [Lemma 4.4.2.A2](../../../../../long_paper.md#a-Data-gridSpace_diag) and identify the common space by [Lemma 4.4.2.A3](../../../../../long_paper.md#a-Data-gridSpace_subdiag), so [Theorem 4.4.2.A8](../../../../../long_paper.md#a-exists_modKernel_flip_line) Fourier-transforms the column indicator and transforms the line polynomial, with odd diagonal block ranks supplying splitting characters 1 and υ. Two applications of [Theorem 4.4.2.A9](../../../../../long_paper.md#a-seesaw_periods) use the next diagonal’s line theta kernel as a shared weight on the common space to transfer proportionality backward at every real translate, with the inner seesaw matching each block polynomial with its product with the fixed flipped line polynomial, the outer seesaw matching spanning block–line products [Theorem 4.2.1.1.A9](../../../../../long_paper.md#a-mem_rename_range_mul) with their block factors, the central move relating the outer seesaw’s incoming Fourier sum of weights to the inner seesaw’s outgoing row-indicator pairing, and the divisor costing at most 2s+1 squares per step by multiplying the square normalizations [Proposition 4.2.1.A8](../../../../../long_paper.md#a-Data-exists_isTameFor_costsSquares_one) and dividing by the zero-cost flip factor [Lemma 4.2.A2](../../../../../long_paper.md#a-Data-CostsSquares-of_norm_sq_eq_mul_card_zpow).
 
-Theorem 5.4 (§5.4) recovers the coordinates of the twisted chains of lifts as pairings, and Theorem 5.4.1 (§5.4.1) has just turned each pairing into a stage-0 grid period with tidy data of order 4m on path 0. Integrality and size, however, are only available for end periods on the last path. Proposition 5.4.2 is the transport step in between. Taken with j = m, it moves the period from path 0 to path m and produces the scalar c(ϑ), costing 2m² squares, that appears in the parent statement.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new notion is a route of cost k from path i to path j. Path j is the set of edges obtained by descending the leg from (0,m) to height j and then lifting j times along the row, in both grids 𝒱 and 𝒵. A route consists of a scalar d(ϑ) costing k squares, together with a recipe. The recipe turns any functional Λ that is tidy of order n for path i into one tidy of order n + k for path j. If the new stage-j periods are proportional to a function T of the triple, then the old stage-i periods are proportional to T/d(ϑ). Here the stage-j period is a diagonal period, an integral over the unitary group at the diagonal node (j,j) pairing the transports of Ξ in 𝒱 and of φ in 𝒵. Tidiness means equivariance with a fixed character, plus being a short root-of-unity combination of boundedly many point evaluations. The theorem asserts a route of cost 2j² from path 0 to path j.
+> **The crux** · technique: **Two seesaws and Fourier duality for a line**
+>
+> The move between adjacent diagonal nodes hinges on matching the two theta-kernel factorizations on the common space W. If the incoming Fourier weights are off, the square law cannot link the periods and pass proportionality back. Two seesaws bring both periods to W, where Fourier duality for a line uses splitting characters from odd ranks to sum over rows k with weights from column x₂. Using the square law, [Theorem 4.4.2.1](4.4.2.1_crossing-square/) gives (5.2), which §5.6 uses to match the averages up to a scalar, with y₂ supplying outgoing indicator weights.
 
-The two grids meet only through two identifications: at the diagonal, X¹_{j,j} = X⁰_{j,j} ⊕ L_j, and at the sub-diagonal, X¹_{j,j+1} = X⁰_{j+1,j} = W_j. Moving the period therefore requires two things. Descents must be pushed past lifts in each grid, and the extra line of the 𝒵-grid must be carried from one diagonal node to the next. Throughout, three quantities must stay controlled: the tidiness order, the scalar picked up, and the exact gluing of the two grids.
+### Depends on (15)
 
-Routes compose (Lemma 5.4.2a), so everything reduces to a single step from path j to path j+1 (Proposition 5.4.2b), of cost 4j + 2. In each grid, the descent at height j is pushed past the j lifts of the row by j square laws (Lemma 5.4.2e). A seesaw at (j,j) and Fourier duality for a line then carry L_j over to L_{j+1}. Between these moves, one square law swaps descent and lift on the common space W, where the descent of 𝒱 meets the lift of 𝒵. A second seesaw at (j+1,j+1) then reassembles the diagonal period. Since 2j² + 4j + 2 = 2(j+1)², the induction closes. One point needs care. The line flip applies because every diagonal space has odd rank, so the line factor carries the trivial splitting character at the incoming diagonal and one power of υ at the outgoing one. Also, the scalar in fact costs only j² squares; the bound 2j² is recorded to match the growth of the tidiness order.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
-The engine behind every crossing is Proposition 5.4.2.1 (§5.4.2.1). Given a square law for the two routes around a square, it trades data tidy of order n on the incoming edges for data tidy of order n + 2 on the outgoing edges, at the price of a Fourier transform in one block. It is applied once for each lift crossed and once more for the glued square, with L_j as the Fourier block. We turn to it next.
+Also given to the AI: [Theorem 4.2.1.1 · One square](../../4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/)
+
+**Sub-theorems (1)**
+
+- [Theorem 4.4.2.1 · Crossing a square](4.4.2.1_crossing-square/) — *How does tidy data cross a square at cost two?* — The square-crossing exchange: given a square law for the two routes around a square, it trades data tidy of order n for the two incoming edges for data tidy of order n+2 for the two outgoing edges, …
+
+**Propositions (1)**
+
+- [Proposition 4.2.1.A8](../../../../../long_paper.md#a-Data-exists_isTameFor_costsSquares_one) (**given to the AI**) `Tameness and square cost` — For the given pair and each twist ϑ, (νϑⁿ)⁻¹ is tame for 𝔪 = M^eQ(ϑ), and any c with |c(ϑ)|² = C·Λ(𝔪; (νϑⁿ)⁻¹; z) for twist-independent C costs one square.
+
+**Lemmas (13)**
+
+13 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 4.1.3.2.3.A1](../../../../../long_paper.md#a-Data-t_odd) · [Lemma 4.2.A1](../../../../../long_paper.md#a-Data-CostsSquares-mul) · [Lemma 4.2.1.A4](../../../../../long_paper.md#a-Data-CostsSquares-one) · [Lemma 4.2.1.A5](../../../../../long_paper.md#a-Data-card_gridIndex) · [Proposition 4.2.1.A8](../../../../../long_paper.md#a-Data-exists_isTameFor_costsSquares_one) (**given to the AI**) · [Lemma 4.2.1.A13](../../../../../long_paper.md#a-Data-omega_eq_one_of_not_isChosen) · [Lemma 4.2.A2](../../../../../long_paper.md#a-Data-CostsSquares-of_norm_sq_eq_mul_card_zpow) · [Lemma 4.2.A12](../../../../../long_paper.md#a-Data-omega_zpow_ne_one) · [Lemma 4.4.2.A1](../../../../../long_paper.md#a-Data-card_gridIndex_le) · [Lemma 4.4.2.A2](../../../../../long_paper.md#a-Data-gridSpace_diag) · [Lemma 4.4.2.A3](../../../../../long_paper.md#a-Data-gridSpace_subdiag) · [Lemma 4.4.2.A4](../../../../../long_paper.md#a-Data-isEdgeFamily_grid) · [Lemma 4.4.2.A5](../../../../../long_paper.md#a-Data-mu₀_hasWeight)
+
+[Open Appendix A](../../../../../long_paper.md#app-5-4-2)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.4.1.2>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.4.2)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../long_paper.md#u-U0-5-4-1-2))
+- Lean: `Data.gridPeriod_climb` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 如何把周期从路径 0 移到路径 j？
+#### 定理 4.4.2 · 沿网格攀升
 
-定理 5.4（§5.4）将扭曲提升链的坐标还原为配对，而定理 5.4.1（§5.4.1）刚刚把每个配对转化为路径 0 上、带有 4m 阶整齐数据的第 0 阶段网格周期。然而，整性与大小估计只对最后一条路径上的端周期可用。命题 5.4.2 正是介于两者之间的传输步骤。取 j = m 时，它把周期从路径 0 移到路径 m，并产生母命题中出现的、代价为 2m² 个方格的标量 c(ϑ)。
+*如何把周期从路径 0 移到路径 j？*
 
-新概念是从路径 i 到路径 j 的代价为 k 的路线。路径 j 是这样得到的边集：在网格 𝒱 和 𝒵 中，都沿着腿从 (0,m) 下降到高度 j，然后沿行提升 j 次。一条路线由一个代价为 k 个方格的标量 d(ϑ) 与一个配方组成。该配方把任何对路径 i 为 n 阶整齐的泛函 Λ 转化为对路径 j 为 n + k 阶整齐的泛函。若新的第 j 阶段周期与三元组的某个函数 T 成比例，则旧的第 i 阶段周期与 T/d(ϑ) 成比例。这里第 j 阶段周期是一个对角周期，即在对角节点 (j,j) 处酉群上的积分，它配对 Ξ 在 𝒱 中的传输与 φ 在 𝒵 中的传输。整齐性是指：关于一个固定特征标等变，并且是有界多个点取值的短单位根组合。该定理断言存在一条从路径 0 到路径 j、代价为 2j² 的路线。
+期刊分档：**关键**
 
-两个网格仅通过两个等同相联系：在对角线上，X¹_{j,j} = X⁰_{j,j} ⊕ L_j；在次对角线上，X¹_{j,j+1} = X⁰_{j+1,j} = W_j。因此，移动周期需要两件事：在每个网格中必须把下降推过提升，并且必须把 𝒵 网格中多出的那条线从一个对角节点携带到下一个对角节点。在整个过程中，必须控制三个量：整齐性的阶、所获得的标量，以及两个网格的精确粘合。
+**陈述：**对每个 j ≤ m，存在一条从路径 0 到路径 j、代价为 2j² 的路线。两个网格 𝒱 和 𝒵 的第一条路径上的整齐数据可以换成路径 j 上的整齐数据，其阶增大 2j²。若新数据的第 j 阶段对角周期与三元组的某个函数 T 成比例，则旧数据的第 0 阶段周期与 T/d(ϑ) 成比例，其中 d(ϑ) 是单个代价为 2j² 个方格的标量。
 
-路线可以复合（引理 5.4.2a），因此一切归结为从路径 j 到路径 j+1 的单步（命题 5.4.2b），其代价为 4j + 2。在每个网格中，借助 j 个方格律（引理 5.4.2e），把高度 j 处的下降推过该行的 j 次提升。随后，(j,j) 处的一个跷跷板与一条线的 Fourier 对偶把 L_j 携带到 L_{j+1}。在这些操作之间，一个方格律在公共空间 W 上交换下降与提升，在那里 𝒱 的下降与 𝒵 的提升相遇。接着，(j+1,j+1) 处的第二个跷跷板重新组装出对角周期。由于 2j² + 4j + 2 = 2(j+1)²，归纳得以完成。有一点需要小心：线翻转之所以适用，是因为每个对角空间都具有奇数秩，从而线因子在进入的对角处携带平凡的分裂特征标，在离开的对角处携带 υ 的一次幂。此外，标量实际上只需代价 j² 个方格；记录界 2j² 是为了与整齐性阶的增长相匹配。
+**为什么需要：**这一步把证明需要控制的量化成可以估计的形式。定理 4.4 用它把提升配对从第一条路径上的周期转到最后一条路径上的末端周期，同一扭曲下的所有配对共用一个缩放标量。缺少这一步，末端周期的估计就无法控制扭曲提升值的分母，也无法约束未扭曲提升值在各个共轭处的大小。
 
-每一次穿越背后的引擎是命题 5.4.2.1（§5.4.2.1）。给定绕一个方格的两条路线的方格律，它以在一个分块中做 Fourier 变换为代价，把入边上的 n 阶整齐数据换成出边上的 n + 2 阶整齐数据。对每次穿越的提升使用它一次，对粘合的方格再使用一次，此时以 L_j 作为 Fourier 分块。我们接下来转向它。
+**怎么证** (*AI 测试所用的总结原文*)：用 [one_square] 和 [Data.IsTidy.exists_square_move] 复合从路径 s 到路径 s+1 的相邻路线，将每次下降移过 s 次行提升并穿过中央方格，使整齐阶在该步提高 4s+2，到达路径 j 时累计提高 2j²。用 [Data.gridSpace_diag] 分离出对角线，并用 [Data.gridSpace_subdiag] 识别公共空间，从而由 [exists_modKernel_flip_line] 对列示性函数作傅里叶变换并变换直线多项式，其中奇数秩的对角块给出分裂特征标 1 和 υ。两次应用 [seesaw_periods]，以紧接着的对角线的直线 theta 核作为公共空间上的共同权重，在每个实平移处向后传递比例关系。内层跷跷板将每个块多项式与它和固定的翻转后直线多项式的乘积相匹配，外层跷跷板将起张成作用的块–直线乘积 [mem_rename_range_mul] 与其块因子相匹配，中央移动将外层跷跷板传入的权重傅里叶和与内层跷跷板传出的行示性函数配对联系起来。将方格归一化因子 [Data.exists_isTameFor_costsSquares_one] 相乘，再除以零代价的翻转因子 [Data.CostsSquares.of_norm_sq_eq_mul_card_zpow]，所得除因子每步至多耗费 2s+1 个方格。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**两次跷跷板与一维空间的傅里叶对偶**
+>
+> 在相邻的对角节点之间过渡，关键在于让两种 theta 核分解在公共空间 W 上衔接起来。若入边的傅里叶权重有偏差，方格律就无法联结两侧的周期，也就无法把比例关系传回前一个节点。两次应用跷跷板恒等式把两侧的周期转到 W 上，再借助奇数秩给出的分裂特征标，利用直线的傅里叶对偶对行指标 k 求和，权重来自列 x₂。[定理 4.4.2.1](4.4.2.1_crossing-square/) 以方格律为假设得到 (5.2)，第 5.6 节用它将两侧的平均值联系起来，两者相差一个标量因子，出边的权重由 y₂ 的示性函数给出。
+
+#### 依赖 (15)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+AI 测试中还提供了：[定理 4.2.1.1 · 单个方格](../../4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/)
+
+**子定理 (1)**
+
+- [定理 4.4.2.1 · 穿越一个方格](4.4.2.1_crossing-square/) — *整齐数据如何以代价 2 越过一个方格？* — 方格穿越交换：给定绕一个方格的两条路线的方格律，它把两条入边上的 n 阶整齐数据换成两条出边上的 n+2 阶整齐数据，并在一个分块中做 Fourier 变换。在引理 4.4.2e 中对每次穿越的提升使用一次，在第 2 步中对粘合的方格使用一次（以线 L_j 作为 Fourier 分块），从而得到 Π_{j+1} 上的整齐族 Φ₀。
+
+**命题 (1)**
+
+- [命题 4.2.1.A8](../../../../../long_paper.md#a-Data-exists_isTameFor_costsSquares_one) (**AI 测试中提供**) `Tameness and square cost` — 对给定的对和每个扭曲 ϑ，(νϑⁿ)⁻¹ 对 𝔪 = M^eQ(ϑ) 是驯的；若 |c(ϑ)|² = C·Λ(𝔪; (νϑⁿ)⁻¹; z) 且 C 与扭曲无关，则 c 的平方代价为一。
+
+**引理 (13)**
+
+本节用到 13 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 4.1.3.2.3.A1](../../../../../long_paper.md#a-Data-t_odd) · [引理 4.2.A1](../../../../../long_paper.md#a-Data-CostsSquares-mul) · [引理 4.2.1.A4](../../../../../long_paper.md#a-Data-CostsSquares-one) · [引理 4.2.1.A5](../../../../../long_paper.md#a-Data-card_gridIndex) · [命题 4.2.1.A8](../../../../../long_paper.md#a-Data-exists_isTameFor_costsSquares_one) (**AI 测试中提供**) · [引理 4.2.1.A13](../../../../../long_paper.md#a-Data-omega_eq_one_of_not_isChosen) · [引理 4.2.A2](../../../../../long_paper.md#a-Data-CostsSquares-of_norm_sq_eq_mul_card_zpow) · [引理 4.2.A12](../../../../../long_paper.md#a-Data-omega_zpow_ne_one) · [引理 4.4.2.A1](../../../../../long_paper.md#a-Data-card_gridIndex_le) · [引理 4.4.2.A2](../../../../../long_paper.md#a-Data-gridSpace_diag) · [引理 4.4.2.A3](../../../../../long_paper.md#a-Data-gridSpace_subdiag) · [引理 4.4.2.A4](../../../../../long_paper.md#a-Data-isEdgeFamily_grid) · [引理 4.4.2.A5](../../../../../long_paper.md#a-Data-mu₀_hasWeight)
+
+[打开附录 A](../../../../../long_paper.md#app-5-4-2)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 - [support/](support) — original Lean declarations (definitions, library lemmas, bookkeeping) used only by this theorem and the theorems below it, placed here as their most specific common section; verbatim.
@@ -49,10 +102,10 @@ The engine behind every crossing is Proposition 5.4.2.1 (§5.4.2.1). Given a squ
 
 Other declarations of the own layer: 3 (see [index.tsv](../../../../../index.tsv)).
 
-**Parent:** [Theorem 4.4: Crude rows: integral twisted lifts and bounded conjugates](../)
+**Parent:** [Theorem 4.4 · Crude rows: integral twisted lifts and bounded conjugates](../)
 
 **Theorems below it:**
 
-- [Theorem 4.4.2.1: Crossing a square](4.4.2.1_crossing-square/)
+- [Theorem 4.4.2.1 · Crossing a square](4.4.2.1_crossing-square/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.2_climbing-grid`.

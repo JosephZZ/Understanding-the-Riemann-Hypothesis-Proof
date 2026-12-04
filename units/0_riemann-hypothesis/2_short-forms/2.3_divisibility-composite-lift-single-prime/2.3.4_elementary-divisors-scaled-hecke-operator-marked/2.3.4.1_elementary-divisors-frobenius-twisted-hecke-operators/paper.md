@@ -1,10 +1,10 @@
-<!-- Theorem 2.3.4.1 (§2.3.4.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../long_paper.md -->
+<!-- Theorem 2.3.4.1 (§2.3.4.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../long_paper.md -->
 
 <a id="u-U0-3-3-3-1"></a>
 
 ##### 2.3.4.1. Elementary divisors of Frobenius-twisted Hecke operators
 
-**What is proved.** Let T be twisting data over a commutative local ring W with values in a valuation domain O of characteristic 0, and let p be a non-unit of O. A Frobenius-twisted Hecke operator acts on O^{X×I}. It sums, over the cosets ω of the two-block parahoric subgroup 𝒫 ⊂ GL_k(W), the matrices ρ(g)·diag(p^{depth})·ρ(γ_ω^{-1}), tensored with invertible multiplicity matrices. We show that every endomorphism Y presented by such an operator preserves the image lattice. Modulo p^m it is surjective onto that lattice up to an index p^l with l ≤ (z + κm + y)|X||I|.
+**What is proved.** Let T be twisting data over a commutative local ring W with values in a valuation domain O of characteristic 0, and let p be a non-unit of O. A Frobenius-twisted Hecke operator acts on O^{X×I}. It sums, over the cosets ω of the two-block parahoric subgroup 𝒫 ⊂ GL_k(W), the matrices ρ(g)·diag(p^{depth})·ρ(γ_ω^{-1}), tensored with invertible multiplicity matrices. In ρ(g), the symmetric powers use ι_s(g) at letters marked even by T and ι_s((gᵀ)⁻¹) at letters marked odd by T. The fixed classical choice operator selects γ_ω from the fiber over ω of the quotient map. We show that every endomorphism Y presented by such an operator preserves the image lattice. Modulo p^m it is surjective onto that lattice up to an index p^l with l ≤ (z + κm + y)|X||I|.
 
 **Idea.** Write p^{depth} = w^{depth}·w^{depth}. Up to the diagonal change of variables G ↦ b⊙G, the operator becomes 𝒯₂ᵀ(𝒰⊗diag b)𝒯₁:
 - 𝒯₁ and 𝒯₂ are depth-weighted translation matrices;
@@ -25,16 +25,16 @@ Three ingredients then control the index:
 *Forms.* Mon_k(n) is the set of exponent vectors of total degree n in k variables, and μ := |Mon_k(n)|. Φ is the set of monomial families β = (β_s)_{s∈ℤ/N}, β_s ∈ Mon_k(n), so |Φ| = μ^N. For a ring R, vectors in R^Φ are called forms. For λ, F ∈ R^Φ write λ·F := Σ_α λ_α F_α, and b⊙F for the coordinatewise product.
 
 *Twisting data.* T consists of:
-- the prime p, the exponent o₀ and P = p^{o₀};
-- letters ι_s : W → O;
+- the prime p, the exponent o₀ and P = p^{o₀} ≥ 5;
+- letters ι_s : W → O with alternating even and odd marks;
 - w ∈ O with w² = p.
 
-For g ∈ GL_k(W), ρ(g) := ⊗_s Sym^n(ι_s(g)) is a Φ×Φ matrix, and g ↦ ρ(g) is a group homomorphism. gᵀ denotes the transpose.
+For g ∈ GL_k(W), ρ(g) := ⊗_s Sym^n(g_s) is a Φ×Φ matrix, and g ↦ ρ(g) is a group homomorphism. Here g_s = ι_s(g) at even letters and g_s = ι_s((gᵀ)⁻¹) at odd letters, and gᵀ denotes the transpose.
 
 *Reduction.* 𝔪 is the maximal ideal of O and 𝔽 = O/𝔪 its residue field. T̄ is the twisting data obtained by composing all letters and w with O → 𝔽. Its representation ρ̄(g) is the entrywise reduction of ρ(g).
 
 *Parahoric.* 𝒫 ⊂ GL_k(W) is the parahoric subgroup of the two-block labelling at r: the matrices whose block {i<r}×{j≥r} lies in the maximal ideal of W.
-- 𝒢 := GL_k(W)/𝒫 is the (finite) set of left cosets, and γ_ω is the fixed representative of ω = γ_ω𝒫.
+- 𝒢 := GL_k(W)/𝒫 is the (finite) set of left cosets, and γ_ω is the representative selected by the fixed classical choice operator from the fiber over ω of the quotient map, so ω = γ_ω𝒫.
 - L_r is the Levi subgroup: the block-diagonal matrices with blocks of sizes r and k−r.
 - depth(β) is the depth of β with respect to this labelling, and D := diag(p^{depth β})_β.
 
@@ -69,7 +69,7 @@ This is a submodule. Two special cases are used:
 - X, H, I are finite sets, J : I → Φ×H is a bijection, and J(i) = (i₁, i₂);
 - src : X×𝒢 → X, g : X×𝒢 → GL_k(W) and u : X×𝒢 → GL_H(O) are maps such that (x, ω) ↦ (src(x,ω), (g_{(x,ω)}ᵀ)^{-1}𝒫) is injective.
 
-Define A on O^{X×I} by
+Using the letter representation ρ and the representatives γ_ω specified above, define A on O^{X×I} by
 
 (AF)(x, i) = Σ_{ω∈𝒢} Σ_{j∈I} u_{(x,ω)}(i₂, j₂)·[ρ(g_{(x,ω)}) D ρ(γ_ω^{-1})]_{j₁ i₁}·F(src(x,ω), j).
 
@@ -77,7 +77,7 @@ Let f : O^{X×I} → 𝓜 be O-linear and Y ∈ End_O(𝓜) with Y∘f = f∘A, 
 
 Two remarks on the statement:
 - Only a commutative local ring is required of W. No discreteness of the valuation on W is used.
-- The second matrix in A is ρ(γ_ω^{-1}), the representation of the *inverse* of the chosen representative of the left coset ω = γ_ω𝒫.
+- The second matrix in A is ρ(γ_ω^{-1}), the representation of the *inverse* of the representative selected by the fixed classical choice operator for the left coset ω = γ_ω𝒫.
 
 **3. Results used**
 
@@ -121,7 +121,7 @@ Then there are matrices Q ((E×Φ)×(Ξ′×Φ)), d (square on Ξ′×Φ) and R 
 
 *The element w.* Since p = w² is not a unit, w is not a unit, so w ∈ 𝔪. By [Lemma 2.3.4.1.A2](../../../../../../long_paper.md#a-TwistingData-w_ne_zero), w ≠ 0.
 
-*The residue field.* Since p ∈ 𝔪, p = 0 in 𝔽, so 𝔽 has characteristic p ([Theorem 2.3.4.1.A1](../../../../../../long_paper.md#a-CharP-of_eq_zero)). Hence Theorems [2.3.4.1.3](2.3.4.1.3_dimension-excess-free-forms-modulo-p/paper.md) and [2.3.4.1.4](2.3.4.1.4_dimension-deep-forms-modulo-p/paper.md) apply to T̄, which satisfies the same size conditions.
+*The residue field.* Since p ∈ 𝔪, p = 0 in 𝔽, so 𝔽 has characteristic p ([Theorem 2.3.4.1.A1](../../../../../../long_paper.md#a-CharP-of_eq_zero)). Hence Theorems [2.3.4.1.3](2.3.4.1.3_dimension-excess-free-forms-modulo-p/paper.md) and [2.3.4.1.4](2.3.4.1.4_dimension-deep-forms-modulo-p/paper.md) apply to T̄, which still has P ≥ 5 and satisfies the same size conditions.
 
 *Index sets.* Φ is finite; let x₀ := max_β depth β. Put
 - E₀ := H×X×𝒢;
@@ -249,7 +249,7 @@ since c/2 ≤ y. So Y has type (p, 𝒜, m, (z+κm+y)|X||I|). ∎
 
 **5. Remarks**
 
-**5.1 (conventions).** The cosets are left cosets ω = γ_ω𝒫, and the operator uses ρ(γ_ω^{-1}). This is what makes the second translation g₂ = γ_ω^{-1} hit every coset in Step 1. The injectivity hypothesis is stated with the cosets (g_{(x,ω)}ᵀ)^{-1}𝒫 for the same reason.
+**5.1 (conventions).** The cosets are left cosets ω = γ_ω𝒫. The fixed classical choice operator selects γ_ω from the fiber over ω of the quotient map, and the operator uses ρ(γ_ω^{-1}). This is what makes the second translation g₂ = γ_ω^{-1} hit every coset in Step 1. The injectivity hypothesis is stated with the cosets (g_{(x,ω)}ᵀ)^{-1}𝒫 for the same reason.
 
 **5.2 (how [Theorem 2.3.4.1.1](2.3.4.1.1_depth-factorization-matrix-translates/paper.md) is obtained; see the section on the depth factorisation).**
 1. *The left-invertible factor.* Choose a section of the source map e ↦ (s(e), g_e^{-1}𝒫) onto Ξ′×𝒢. A Hermite factorisation over the valuation domain then extracts the left-invertible factor Q of the depth-weighted translation matrix 𝒯.

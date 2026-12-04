@@ -1,44 +1,113 @@
-# 4.1 Twists with few congruences
+# Theorem 4.1 · Twists with few congruences
 
-*Theorem 4.1* · `U0.5.1`
+*How to choose, for each ℓ, a twist with few congruences?*
 
-**Question.** How to choose, for each ℓ, a twist with few congruences?
+`U0.5.1` · Journal tier: **technical** · on the crux path
 
-**Statement.** Every admissible datum admits a regular family of m-fold twists: one twist for each prime ℓ and each ι : ℂ ≃ ℚ̄_ℓ, unramified at ℓ, whose powers have few congruences at ℓ and controlled L-value ratios.
+**Statement:** For every prime ℓ and every ι : ℂ ≃ ℚ̄_ℓ one can choose a single anticyclotomic m-fold twist θ_ι whose modulus is prime to ℓ, at whose powers the good lifts and the rank-one lines have ι-adic denominators at most γ_ℓ = β_ℓ·log ℓ with Σ_ℓ γ_ℓ ≤ B₀, and at whose powers the inverse L-value ratios of ramified pairs have height at most x^999; this is a regular family of twists.
 
-**Summary (core idea).** For each prime ℓ, the ℓ-adic Galois representation of every lift W_j → V_j and of every rank-one lift from U(1) is, at every twist ϑ, the twist by the ℓ-adic avatar of ϑ⁻¹ of one fixed representation (a "row") plus a string of cyclotomic powers, and the twisting theorem then produces a single anticyclotomic m-fold twist, of modulus prime to ℓ, whose first m powers make the Selmer groups of all these finitely many twisted rows short while keeping the ℓ-adic size of the L-value ratios of ramified pairs bounded. Ribet's method converts short Selmer groups into small congruence denominators for the lifts, and since the per-prime budgets are built from ℓ-adic valuations of fixed integers (a group order, a bound for odd class groups of E, factorials), they sum over all ℓ to at most B₀ and x^999 respectively.
+**Why it is needed:** This step finds one change that works throughout the calculation. Theorem 4 uses that choice at each prime and embedding to compare the twisted and untwisted chain determinants. A loss of control at any stage would break the estimate that adds up the single-lift height bounds to bound the reciprocal squared ratio.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Label rigidity [Proposition 4.1.A5](../../../../long_paper.md#a-Data-hasRigidLabels_spaceW) and the sign gaps let [Proposition 4.1.A4](../../../../long_paper.md#a-Data-goodForms_inf_eigenPart_eq_bot) transfer good eigensystems from W_j to standard W_m, where [Theorem 4.1.A34](../../../../long_paper.md#a-sphericalCompat_std) attaches Frobenius-compatible representations and [Proposition 4.1.A31](../../../../long_paper.md#a-isLabelledColumn_of_hasProductLabel) makes them columns using apt good-tuple product labels. The trivial character supplies rank-one columns, while the uniform weight floor b/x₁, rank-sized offsets from −sgn(σ)w_j(σ) for initial-block and rank-one jumps, and conjugate pairing give row type, with only the m-entry block contributing to the low-jump count because ς_q(σ)+w_j(σ) there is an odd half-gap multiple of magnitude below mh, so [Claim 4.1a](paper.md#l-5-1a) gives finitely many rows serving every tame twist and [Theorem 4.1.2 · The twisting theorem: for finitely many rows and any exponent M, one …](4.1.2_twisting-theorem/) gives one m-fold twist per (ℓ, ι) with modulus norm prime to ℓ and simultaneous Selmer and local inverse-ratio bounds at its first m powers. At the common Selmer exponent, [Theorem 4.1.3 · Ribet's method: the ℓ-adic denominator of a space of lifts](4.1.3_ribets-method/) bounds denominators using e₀ for good lifts and the X−1 tuple idempotent for rank-one lines, while prime factorisation, the summable tail and scale estimates give budget B₀ using the uniform odd-class bound X≤2^{4(N_E+t+3)^27}h_E from [Theorem 4.1.A25](../../../../long_paper.md#a-exists_length_shaOdd_le), with h_E controlled by [Theorem 4.1.A21](../../../../long_paper.md#a-classNumber_le) and [Proposition 4.4.1.1.A4](../../../../long_paper.md#a-Data-hasLogBound_rootDisc), and give inverse-ratio height at most x^999 via [Lemma 4.1.A14](../../../../long_paper.md#a-HeightLe-of_le).
 
-Theorem 5 (§5) bounds the main amount h_main from above. It shows that D_r·(h_main − 3·log b·𝓑) ≤ V + 2δ. To do so it compares the twisted chain determinants Z(θ_ι) with the untwisted ones Z(1), at one well-chosen twist θ_ι for every prime ℓ and every embedding ι : ℂ ≃ ℚ̄_ℓ. Two height bounds then meet through the product formula. The first is an integrality bound V + 2δ + b·D_r for the family Z(θ_ι)/Z(1). The second is the bound 2·D_r·(2 log b·𝓑 − h_main) for the inverse squared family, obtained by factoring the chain into single lifts. Both bounds need the twists to be good in a precise sense. Theorem 5.1 (§5.1) supplies these twists: it constructs, for every (ℓ, ι), a single anticyclotomic m-fold twist θ_ι, and the resulting collection is a regular family of twists.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-A family θ = (θ_ι) is regular when three conditions hold. (a) The modulus of θ_ι has norm prime to ℓ. (b) The twist has few congruences: at every power θ_ι^j, the image 𝒵_j(ϑ) of the j-th good lift, cut out by the good idempotent e₀, and each rank-one line ℂ·Ξ_p(ϑ) have ι-adic denominator at most γ_ℓ = β_ℓ·log ℓ, with Σ_ℓ γ_ℓ ≤ B₀. (c) The inverse ratios of partial L-values of ramified pairs, ι ↦ ρ_p(θ_ι^j, s)⁻¹, have height at most x^999. The ι-adic denominator of a space of lifts measures its congruences with the orthogonal forms. The local budget is the row budget β_ℓ = h₂^{27}(cr_ℓ + v_ℓ(X)) + 4f·loss_ℓ, where cr_ℓ = v_ℓ(Mk) + 2^{−ℓ}, Mk is the product of the orders |GL_{rt}(𝔽_w)| over the chosen places, and X is the integer coming from the bound for odd classes. Regularity is exactly the hypothesis of the cost-of-one-lift bound and of the bound for the constants of the factorisation. The coprime modulus also enters the integrality bound.
+> **The crux** · sub-problem: **One twist for all rows and powers** → [Theorem 4.1.2 · The twisting theorem: for finitely many rows and any exponent M, one …](4.1.2_twisting-theorem/)
+>
+> The determinant comparison hinges on controlling congruences and inverse L-value ratios at successive powers of a single twist. Choosing twists separately could give bounds for pieces of different chains, leaving gaps in the estimate for any one determinant. [Theorem 4.1.2](4.1.2_twisting-theorem/) chooses the auxiliary places jointly for the entire finite list of rows.
 
-The difficulty is simultaneity and uniformity. Different eigensystems, different rank-one lines and different powers j could each demand a different twist, while the parent argument allows only one twist per (ℓ, ι). The local denominator bounds must also be uniform enough to sum over all primes ℓ to at most B₀. In addition, the L-value ratios at the same twist must stay controlled. This section produces one twist that serves all finitely many eigensystems, all rank-one lines and all powers 1 ≤ j ≤ m at once.
+### Depends on (41)
 
-The key idea is to translate congruences into Galois cohomology. Ribet's method bounds the ι-adic denominator of a space of lifts by the length of a twisted Selmer group of an ℓ-adic row. A row is attached once to each eigensystem and describes the Galois representations of its lifts at every twist simultaneously. Only finitely many eigensystems (from good forms on W_m) and finitely many rank-one pairs occur. Hence a single anticyclotomic twist can make all the twisted Selmer modules modulo ℓ^M short at once, with M = ⌊rβ_ℓ⌋ + 1, and the denominator is then at most β_ℓ log ℓ. Lemma 5.1e uses prime factorisation, Σ_ℓ v_ℓ(A) log ℓ ≤ log A, to turn the local budgets into the global bound Σ β_ℓ log ℓ ≤ B₀. Two checks are delicate. The first is verifying that the relevant objects are rows (Lemmas 5.1c and 5.1d). This means translating the Harish-Chandra weight into Hodge–Tate jumps and checking the row conditions, using Lemma 5.1b (w_j(σ) > 3h₂²). The second is transferring eigensystems of good forms from W_j to W_m, the standard positive definite hermitian space on which the attached Galois representations are available. This transfer rests on rigidity of labels and a trace comparison.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
-The three subsections carry out this plan. Proposition 5.1.1 (§5.1.1) shows that a labelled column with twisted apt labels, empty extra level and jumps of row type satisfies three local conditions at the level primes, and is therefore a row. Those conditions are a determinant bound, big image on every lattice, and a scalar inertia element of large residual order. It is an ingredient of Theorem 5.1a, from which Lemmas 5.1c and 5.1d obtain the rows used for the rank-one lines and for the good eigensystems. Theorem 5.1.2 (§5.1.2), the twisting theorem, takes this finite family of rows and M = ⌊rβ_ℓ⌋ + 1 and chooses the twist θ_ι. Its auxiliary modulus gives (a), its short twisted Selmer modules at every power feed (b), and its lower bound on L-value ratios yields (c). Theorem 5.1.3 (§5.1.3), Ribet's method, converts the short Selmer modules into the bound β_ℓ·log ℓ on the ι-adic denominators of 𝒵_j(ϑ) and ℂ·Ξ_p(ϑ). Together with the summation bound of Lemma 5.1e, this gives (b). We take them in turn.
+Also given to the AI: [Claim 4.1a](paper.md#l-5-1a)
+
+**Sub-theorems (3)**
+
+- [Theorem 4.1.1 · A labelled column whose labels are the twisted labels of an apt tuple, with no …](4.1.1_labelled-column-whose-labels-are-twisted/) — *Why do twisted apt labels make a column a row?* — An ingredient of Claim 4.1a (§5.1.1): it shows that the twist of the given labelled column by the avatar of the inverse character is a row, since an inertia element at a level prime gives big image …
+- [Theorem 4.1.2 · The twisting theorem: for finitely many rows and any exponent M, one …](4.1.2_twisting-theorem/) — *How to choose one twist making all twisted Selmer modules short?* — Theorem 4.1.2: for the finite family of rows and M = ⌊rβ_ℓ⌋ + 1, chooses the m-fold twist θ_ι.
+- [Theorem 4.1.3 · Ribet's method: the ℓ-adic denominator of a space of lifts](4.1.3_ribets-method/) — *How do short Selmer modules bound the ℓ-adic denominator of lifts?* — Theorem 4.1.3 (Ribet's method): converts the short twisted Selmer modules into the bound β_ℓ·log ℓ on the ι-adic denominators of 𝒵_j(ϑ) (Step 4) and of ℂ·Ξ_p(ϑ) (Step 5), giving condition (b).
+
+**Propositions (7)**
+
+- [Proposition 4.1.A4](../../../../long_paper.md#a-Data-goodForms_inf_eigenPart_eq_bot) (**given to the AI**) `real-sign transfer` — For rigidly labelled V and V′ differing only in real signs, with parameter gaps ≥ 2r⁸ for both, vanishing of good forms in the q-part on V′ implies vanishing on V.
+- [Proposition 4.4.1.1.A4](../../../../long_paper.md#a-Data-hasLogBound_rootDisc) (**given to the AI**) `root discriminant bound` — The root discriminant of E satisfies x^{10} ≤ rd_E ≤ x^{12}.
+- [Proposition 4.1.A5](../../../../long_paper.md#a-Data-hasRigidLabels_spaceW) (**given to the AI**) `Source label rigidity` — For 1 ≤ j ≤ m, Wⱼ has rigid labels: each Hecke-eigen part has at most one degree-r primitive label at each chosen place above g₀ or g₁.
+- [Proposition 4.1.A29](../../../../long_paper.md#a-isApt_rank_one) (**given to the AI**) `Rank-one label aptness` — For a rank-one critical pair p and any twist ϑ, the labels X − 1 at all chosen places are apt for the descent pair O_p(ϑ) of the lift from U(1).
+- [Proposition 4.1.A31](../../../../long_paper.md#a-isLabelledColumn_of_hasProductLabel) (**given to the AI**) `Product-label criterion` — Under the product-label hypotheses, R is a labelled column for O of level S, with Hodge–Tate jumps of κ and labels cᵢ·(X − 1)^(n−r).
+- [Proposition 4.1.A36](../../../../long_paper.md#a-IsLabelledColumn-twist_avatar) `twist_avatar` — The twist R′ = χ_ℓ ⊗ R is a labelled column for O with parameter k₁, jumps J(σ) − m_σ, extra level S, and each label c_i’s roots multiplied by x_i.
+- [Proposition 4.1.1.A26](../../../../long_paper.md#a-isChosen_chosenPlace) `Local Twist Triviality` — If L gives the level places of ϑ, each chosen wᵢ of L is a chosen place of the data, divides π̄, lies above g₀g₁, and the tame part of ϑ is trivial there.
+
+**Lemmas (31)**
+
+31 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 2.3.3.A6](../../../../long_paper.md#a-Data-hasWeight_liftChar) · [Proposition 4.1.1.A26](../../../../long_paper.md#a-isChosen_chosenPlace) · [Lemma 4.1.A2](../../../../long_paper.md#a-Data-finite_eigenPart) · [Lemma 4.1.2.A10](../../../../long_paper.md#a-Data-IsChosen-not_star) · [Lemma 4.1.A3](../../../../long_paper.md#a-Data-finite_pair) · [Lemma 4.1.3.2.A2](../../../../long_paper.md#a-Data-algebraMap_mem_cycloField) · [Lemma 4.1.3.A16](../../../../long_paper.md#a-chiOneInv_spec) · [Proposition 4.1.A4](../../../../long_paper.md#a-Data-goodForms_inf_eigenPart_eq_bot) (**given to the AI**) · [Proposition 4.1.A5](../../../../long_paper.md#a-Data-hasRigidLabels_spaceW) (**given to the AI**) · [Lemma 4.1.A6](../../../../long_paper.md#a-Data-instIsStdERowIndexSpaceWM) · [Lemma 4.1.A7](../../../../long_paper.md#a-Data-isCentralProj_e₀) · [Lemma 4.1.A8](../../../../long_paper.md#a-Data-isEigenform_of_hasHeckePolyAt) · [Lemma 4.1.A9](../../../../long_paper.md#a-Data-lifts_auxLift) · [Lemma 4.1.A10](../../../../long_paper.md#a-Data-r_odd) · [Lemma 4.1.A11](../../../../long_paper.md#a-Data-range_goodLift_le) · [Lemma 4.1.A12](../../../../long_paper.md#a-Data-range_tupleIdem_le) · [Lemma 4.1.A14](../../../../long_paper.md#a-HeightLe-of_le) · [Lemma 4.1.A16](../../../../long_paper.md#a-LValueData-auxPair_lifts_trivialLift) · [Lemma 4.1.A23](../../../../long_paper.md#a-coprime_q_of_isAuxiliary) · [Lemma 4.1.A24](../../../../long_paper.md#a-exists_isHCParam_of_hasGap) · [Lemma 4.1.A28](../../../../long_paper.md#a-isApt_auxPair) · [Proposition 4.1.A29](../../../../long_paper.md#a-isApt_rank_one) (**given to the AI**) · [Proposition 4.1.A31](../../../../long_paper.md#a-isLabelledColumn_of_hasProductLabel) (**given to the AI**) · [Lemma 4.1.A32](../../../../long_paper.md#a-isRowType_auxPair) · [Lemma 4.1.A35](../../../../long_paper.md#a-trivialLift_mem_range_tupleProj_rank_one) · [Lemma 4.1.A37](../../../../long_paper.md#a-avatar_conjGal_mul) · [Lemma 4.1.A38](../../../../long_paper.md#a-isLabelledAt_avatar) · [Lemma 4.1.A39](../../../../long_paper.md#a-cycInv_eq_of_isFrob) · [Lemma 4.1.A40](../../../../long_paper.md#a-continuous_cycInv) · [Lemma 4.2.1.A13](../../../../long_paper.md#a-Data-omega_eq_one_of_not_isChosen) · [Proposition 4.4.1.1.A4](../../../../long_paper.md#a-Data-hasLogBound_rootDisc) (**given to the AI**)
+
+[Open Appendix A](../../../../long_paper.md#app-5-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../long_paper.md#u-U0-5-1))
+- Lean: `exists_isFitFamily` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 如何对每个 ℓ 选取同余很少的扭?
+#### 定理 4.1 · 同余较少的扭
 
-定理 5（§5）给出主量 h_main 的上界。它证明 D_r·(h_main − 3·log b·𝓑) ≤ V + 2δ。为此，它对每个素数 ℓ 和每个嵌入 ι : ℂ ≃ ℚ̄_ℓ，在一个精心选取的扭 θ_ι 处，比较扭链行列式 Z(θ_ι) 与未扭的 Z(1)。随后两个高度界通过乘积公式相会。第一个是族 Z(θ_ι)/Z(1) 的整性界 V + 2δ + b·D_r。第二个是逆平方族的界 2·D_r·(2 log b·𝓑 − h_main)，它通过把链分解为单个提升而得到。两个界都要求这些扭在某种精确意义下是好的。定理 5.1（§5.1）提供了这些扭：它对每个 (ℓ, ι) 构造一个反分圆 m 重扭 θ_ι，所得的集合构成一个正则扭族。
+*如何对每个 ℓ 选取同余很少的扭?*
 
-称族 θ = (θ_ι) 是正则的，如果以下三个条件成立。(a) θ_ι 的模的范数与 ℓ 互素。(b) 该扭只有少量同余：在每个幂 θ_ι^j 处，由好幂等元 e₀ 截出的第 j 个好提升的像 𝒵_j(ϑ)，以及每条秩一线 ℂ·Ξ_p(ϑ)，其 ι-进分母至多为 γ_ℓ = β_ℓ·log ℓ，且 Σ_ℓ γ_ℓ ≤ B₀。(c) 分歧对的部分 L 值之比的逆 ι ↦ ρ_p(θ_ι^j, s)⁻¹ 的高度至多为 x^999。提升空间的 ι-进分母度量它与正交形式之间的同余。局部预算是行预算 β_ℓ = h₂^{27}(cr_ℓ + v_ℓ(X)) + 4f·loss_ℓ，其中 cr_ℓ = v_ℓ(Mk) + 2^{−ℓ}，Mk 是在所选各位上阶 |GL_{rt}(𝔽_w)| 的乘积，X 是来自奇类界的整数。正则性恰好是单个提升代价界以及分解常数界的假设。互素的模也进入整性界。
+期刊分档：**技术性** · 在难点主线上
 
-困难在于同时性与一致性。不同的特征系、不同的秩一线以及不同的幂 j 可能各自要求不同的扭，而上层论证对每个 (ℓ, ι) 只允许一个扭。局部分母界还必须足够一致，使其对所有素数 ℓ 求和后至多为 B₀。此外，同一扭处的 L 值之比也必须保持受控。本节构造一个扭，同时适用于所有有限多个特征系、所有秩一线以及所有幂 1 ≤ j ≤ m。
+**陈述：**对每个素数 ℓ 和每个 ι : ℂ ≃ ℚ̄_ℓ，可以选取一个反分圆 m 重扭 θ_ι，其模与 ℓ 互素；在其各幂处，好提升与秩一线的 ι-进分母至多为 γ_ℓ = β_ℓ·log ℓ，且 Σ_ℓ γ_ℓ ≤ B₀；在其各幂处，分歧对的逆 L 值之比的高度至多为 x^999；这构成一个正则扭族。
 
-关键思想是把同余问题转化为 Galois 上同调问题。Ribet 方法用某个 ℓ-进行的扭 Selmer 群的长度来界定提升空间的 ι-进分母。行对每个特征系只附着一次，并同时描述其提升在每个扭处的 Galois 表示。只出现有限多个特征系（来自 W_m 上的好形式）和有限多个秩一对。因此，单个反分圆扭可以使所有模 ℓ^M 的扭 Selmer 模同时变短，其中 M = ⌊rβ_ℓ⌋ + 1，于是分母至多为 β_ℓ log ℓ。引理 5.1e 利用素因子分解 Σ_ℓ v_ℓ(A) log ℓ ≤ log A，把局部预算转化为整体界 Σ β_ℓ log ℓ ≤ B₀。有两处验证较为微妙。第一处是验证相关对象是行（引理 5.1c 和 5.1d）。这需要把 Harish-Chandra 权转化为 Hodge–Tate 跳跃，并利用引理 5.1b（w_j(σ) > 3h₂²）验证行条件。第二处是把好形式的特征系从 W_j 转移到 W_m，后者是标准正定 Hermite 空间，其上附着的 Galois 表示是可用的。这一转移依赖于标号的刚性和迹比较。
+**为什么需要：**这一步找到一种适用于整个计算过程的调整方式。定理 4 对每个素数及其上的每个嵌入，利用这一选择来比较扭曲前后的提升链行列式。只要有一步失去控制，就无法把各步提升的高度上界加起来，得到行列式比值平方的倒数的高度上界。
 
-三个小节实施这一计划。命题 5.1.1（§5.1.1）证明：一个具有扭适宜标号、空额外水平且跳跃为行型的带标号列，在水平素数处满足三个局部条件，因而是一个行。这些条件是：行列式界、在每个格上的大像，以及一个剩余阶很大的标量惯性元。它是定理 5.1a 的一个组成部分，引理 5.1c 和 5.1d 由定理 5.1a 得到用于秩一线和好特征系的行。定理 5.1.2（§5.1.2），即扭定理，取这一有限行族及 M = ⌊rβ_ℓ⌋ + 1，并选取扭 θ_ι。其辅助模给出 (a)，其在每个幂处的短扭 Selmer 模为 (b) 提供输入，其关于 L 值之比的下界给出 (c)。定理 5.1.3（§5.1.3），即 Ribet 方法，把短 Selmer 模转化为 𝒵_j(ϑ) 和 ℂ·Ξ_p(ϑ) 的 ι-进分母的界 β_ℓ·log ℓ。结合引理 5.1e 的求和界，这就给出 (b)。下面依次讨论。
+**怎么证** (*AI 测试所用的总结原文*)：标签刚性 [Data.hasRigidLabels_spaceW] 和符号间隙使 [Data.goodForms_inf_eigenPart_eq_bot] 能将良特征值系从 W_j 转移到标准 W_m。在 W_m 上，[sphericalCompat_std] 为这些特征值系配备与 Frobenius 相容的表示，[isLabelledColumn_of_hasProductLabel] 则利用适当的良元组乘积标签将这些表示构造成列。平凡特征标给出秩一列。统一的权重下界 b/x₁、初始块和秩一跳跃相对于 −sgn(σ)w_j(σ) 的秩大小偏移量，以及共轭配对，共同确定行类型。只有含 m 个条目的块对低跳跃计数有贡献，因为该块中的 ς_q(σ)+w_j(σ) 是半间隙的奇数倍，且绝对值小于 mh。因此，[exists_row_for_all_twists] 给出适用于所有驯扭曲的有限多个行，[exists_mFoldTwist_selmerLengthLe] 则对每个 (ℓ, ι) 给出一个 m 重扭曲，其模数的范数与 ℓ 互素，且其前 m 个幂同时满足塞尔默界和局部比值倒数的界。在共同的塞尔默指数处，[denominatorLe_rowBudget] 对良提升使用 e₀，对秩一直线使用 X−1 元组幂等元，从而控制分母。素因子分解、可求和的尾项和尺度估计结合 [exists_length_shaOdd_le] 给出的统一奇类界 X≤2^{4(N_E+t+3)^27}h_E，得到预算 B₀，其中 h_E 由 [classNumber_le] 和 [Data.hasLogBound_rootDisc] 控制，并经 [HeightLe.of_le] 得到比值倒数的高度至多为 x^999。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 子问题：**适用于所有行及各次幂的同一个扭曲** → [定理 4.1.2 · 扭转定理：对有限多行及任意指数 M，可…](4.1.2_twisting-theorem/)
+>
+> 行列式比较的关键，是在同一个扭曲的连续各次幂上同时控制同余和 L 值比的倒数。若逐项选取扭曲，所得的界可能分属不同的链，无法拼成对同一个行列式的完整估计。[定理 4.1.2](4.1.2_twisting-theorem/) 把有限多个行放在一起，为它们统一选取辅助素位。
+
+#### 依赖 (41)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+AI 测试中还提供了：[断言 4.1a](paper.md#l-5-1a)
+
+**子定理 (3)**
+
+- [定理 4.1.1 · 标签为某适当元组之扭标签的带标签列，且无…](4.1.1_labelled-column-whose-labels-are-twisted/) — *为何扭转的适配标签使列成为行?* — 断言 4.1a（§5.1.1）的一个组成部分：它证明给定带标号列被逆特征标的化身扭后是一个行，因为水平素数处的一个惯性元给出大像和一个标量幂。由此它支撑了本节在引理 4.1c（秩一线，L_p(1)）和引理 4.1d（好特征系，O_j(1)）中由断言 4.1a 得到的、服务于所有扭的行。
+- [定理 4.1.2 · 扭转定理：对有限多行及任意指数 M，可…](4.1.2_twisting-theorem/) — *如何选一个扭使所有扭后 Selmer 模都短?* — 定理 4.1.2：对有限行族及 M = ⌊rβ_ℓ⌋ + 1，选取 m 重扭 θ_ι。其输出给出一个辅助模（从而得到 (a)）、对每个幂的短扭 Selmer 模 (B2)，以及 |ι(ρ_p(ϑ,s)⁻¹)| ≤ exp(9cr_ℓ log ℓ)，由此得到 (c)。
+- [定理 4.1.3 · Ribet 方法：提升空间的 ℓ-进分母](4.1.3_ribets-method/) — *短 Selmer 模如何控制提升空间的 ℓ-进分母？* — 定理 4.1.3（Ribet 方法）：把短扭 Selmer 模转化为 𝒵_j(ϑ)（第 4 步）和 ℂ·Ξ_p(ϑ)（第 5 步）的 ι-进分母的界 β_ℓ·log ℓ，从而给出条件 (b)。
+
+**命题 (7)**
+
+- [命题 4.1.A4](../../../../long_paper.md#a-Data-goodForms_inf_eigenPart_eq_bot) (**AI 测试中提供**) `real-sign transfer` — 若刚性标记的 V 和 V′ 仅在实处符号上不同，且两者的参数间隙均 ≥ 2r⁸，则 V′ 上 q 部分的良好形式全为零意味着 V 上相应的良好形式也全为零。
+- [命题 4.4.1.1.A4](../../../../long_paper.md#a-Data-hasLogBound_rootDisc) (**AI 测试中提供**) `root discriminant bound` — E 的根判别式满足 x^{10} ≤ rd_E ≤ x^{12}。
+- [命题 4.1.A5](../../../../long_paper.md#a-Data-hasRigidLabels_spaceW) (**AI 测试中提供**) `Source label rigidity` — 对 1 ≤ j ≤ m，Wⱼ 具有刚性标记，即每个赫克特征部分在 g₀ 或 g₁ 上方的每个选定处至多有一个 r 次本原标记。
+- [命题 4.1.A29](../../../../long_paper.md#a-isApt_rank_one) (**AI 测试中提供**) `Rank-one label aptness` — 对秩一临界对 p 和任意扭曲 ϑ，各选定处的标记 X − 1 均适用于从 U(1) 提升的下降对 O_p(ϑ)。
+- [命题 4.1.A31](../../../../long_paper.md#a-isLabelledColumn_of_hasProductLabel) (**AI 测试中提供**) `Product-label criterion` — 在乘积标记假设下，R 是 O 的层级 S 的标记列，霍奇–泰特跳跃为 κ 的跳跃，标记为 cᵢ·(X − 1)^(n−r)。
+- [命题 4.1.A36](../../../../long_paper.md#a-IsLabelledColumn-twist_avatar) `twist_avatar` — 扭转 R′ = χ_ℓ ⊗ R 是 O 的带标签列，其参数为 k₁，跳跃为 J(σ) − m_σ，附加层级为 S，且每个标签 c_i 的根均乘以 x_i。
+- [命题 4.1.1.A26](../../../../long_paper.md#a-isChosen_chosenPlace) `Local Twist Triviality` — 若 L 给出 ϑ 的级位，则 L 的每个选定位 wᵢ 都是数据的选定位，整除 π̄，位于 g₀g₁ 上方，且 ϑ 的驯分量在该处平凡。
+
+**引理 (31)**
+
+本节用到 31 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 2.3.3.A6](../../../../long_paper.md#a-Data-hasWeight_liftChar) · [命题 4.1.1.A26](../../../../long_paper.md#a-isChosen_chosenPlace) · [引理 4.1.A2](../../../../long_paper.md#a-Data-finite_eigenPart) · [引理 4.1.2.A10](../../../../long_paper.md#a-Data-IsChosen-not_star) · [引理 4.1.A3](../../../../long_paper.md#a-Data-finite_pair) · [引理 4.1.3.2.A2](../../../../long_paper.md#a-Data-algebraMap_mem_cycloField) · [引理 4.1.3.A16](../../../../long_paper.md#a-chiOneInv_spec) · [命题 4.1.A4](../../../../long_paper.md#a-Data-goodForms_inf_eigenPart_eq_bot) (**AI 测试中提供**) · [命题 4.1.A5](../../../../long_paper.md#a-Data-hasRigidLabels_spaceW) (**AI 测试中提供**) · [引理 4.1.A6](../../../../long_paper.md#a-Data-instIsStdERowIndexSpaceWM) · [引理 4.1.A7](../../../../long_paper.md#a-Data-isCentralProj_e₀) · [引理 4.1.A8](../../../../long_paper.md#a-Data-isEigenform_of_hasHeckePolyAt) · [引理 4.1.A9](../../../../long_paper.md#a-Data-lifts_auxLift) · [引理 4.1.A10](../../../../long_paper.md#a-Data-r_odd) · [引理 4.1.A11](../../../../long_paper.md#a-Data-range_goodLift_le) · [引理 4.1.A12](../../../../long_paper.md#a-Data-range_tupleIdem_le) · [引理 4.1.A14](../../../../long_paper.md#a-HeightLe-of_le) · [引理 4.1.A16](../../../../long_paper.md#a-LValueData-auxPair_lifts_trivialLift) · [引理 4.1.A23](../../../../long_paper.md#a-coprime_q_of_isAuxiliary) · [引理 4.1.A24](../../../../long_paper.md#a-exists_isHCParam_of_hasGap) · [引理 4.1.A28](../../../../long_paper.md#a-isApt_auxPair) · [命题 4.1.A29](../../../../long_paper.md#a-isApt_rank_one) (**AI 测试中提供**) · [命题 4.1.A31](../../../../long_paper.md#a-isLabelledColumn_of_hasProductLabel) (**AI 测试中提供**) · [引理 4.1.A32](../../../../long_paper.md#a-isRowType_auxPair) · [引理 4.1.A35](../../../../long_paper.md#a-trivialLift_mem_range_tupleProj_rank_one) · [引理 4.1.A37](../../../../long_paper.md#a-avatar_conjGal_mul) · [引理 4.1.A38](../../../../long_paper.md#a-isLabelledAt_avatar) · [引理 4.1.A39](../../../../long_paper.md#a-cycInv_eq_of_isFrob) · [引理 4.1.A40](../../../../long_paper.md#a-continuous_cycInv) · [引理 4.2.1.A13](../../../../long_paper.md#a-Data-omega_eq_one_of_not_isChosen) · [命题 4.4.1.1.A4](../../../../long_paper.md#a-Data-hasLogBound_rootDisc) (**AI 测试中提供**)
+
+[打开附录 A](../../../../long_paper.md#app-5-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 - [support/](support) — original Lean declarations (definitions, library lemmas, bookkeeping) used only by this theorem and the theorems below it, placed here as their most specific common section; verbatim.
@@ -49,12 +118,12 @@ The three subsections carry out this plan. Proposition 5.1.1 (§5.1.1) shows tha
 
 Other declarations of the own layer: 3 (see [index.tsv](../../../../index.tsv)).
 
-**Parent:** [Theorem 4: Integral forms are long](../)
+**Parent:** [Theorem 4 · Integral forms are long](../)
 
 **Theorems below it:**
 
-- [Theorem 4.1.1: A labelled column whose labels are the twisted labels of an apt tuple, with no …](4.1.1_labelled-column-whose-labels-are-twisted/)
-- [Theorem 4.1.2: The twisting theorem: for finitely many rows and any exponent M, one …](4.1.2_twisting-theorem/)
-- [Theorem 4.1.3: Ribet's method: the ℓ-adic denominator of a space of lifts](4.1.3_ribets-method/)
+- [Theorem 4.1.1 · A labelled column whose labels are the twisted labels of an apt tuple, with no …](4.1.1_labelled-column-whose-labels-are-twisted/)
+- [Theorem 4.1.2 · The twisting theorem: for finitely many rows and any exponent M, one …](4.1.2_twisting-theorem/)
+- [Theorem 4.1.3 · Ribet's method: the ℓ-adic denominator of a space of lifts](4.1.3_ribets-method/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences`.

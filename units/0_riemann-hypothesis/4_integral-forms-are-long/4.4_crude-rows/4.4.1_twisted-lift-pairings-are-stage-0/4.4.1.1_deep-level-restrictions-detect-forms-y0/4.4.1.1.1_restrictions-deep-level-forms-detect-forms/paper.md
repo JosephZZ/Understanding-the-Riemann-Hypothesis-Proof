@@ -1,10 +1,10 @@
-<!-- Theorem 4.4.1.1.1 (§4.4.1.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../long_paper.md -->
+<!-- Theorem 4.4.1.1.1 (§4.4.1.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-4-1-1-1-1"></a>
 
 ###### 4.4.1.1.1. Restrictions of deep-level forms detect forms of large-gap type
 
-This section proves the following statement. Let y be a form on U(V) of large-gap type λ and of the chosen level. Suppose y is orthogonal to the restrictions h ↦ φ((h ⊕ 1)(g,1)) of all forms φ of type λ′ and deep principal level K_Z(a) on Z = V ⊕ ⟨1⟩, for a suitable real point g. Then y = 0.
+This section proves the following statement under hypotheses (i)–(vi), including the coordinate bound |λ_{w,i}| ≤ L/2 for all w, i. Let y be a form on U(V) of large-gap type λ and of the chosen level, with V equipped with the adelic frame specified in §0. Suppose y is orthogonal to the restrictions h ↦ φ((h ⊕ 1)(g,1)) of all forms φ of type λ′ and deep principal level K_Z(a) on Z = V ⊕ ⟨1⟩, for a suitable real point g. Then y = 0.
 
 The idea is to look at a point x where |y| is at least half of its supremum.
 
@@ -20,7 +20,7 @@ The depth lies in the restriction lemma and in the bookkeeping of constants. The
 **Field and groups.**
 - E is the CM field of the admissible data, with f infinite places w and chosen embeddings Φ_w.
 - 𝒪_E is the ring of integers, Ô the profinite completion, and 𝔸_f the finite adeles.
-- V is a hermitian space of rank n ≥ 1 and signature s.
+- V is a hermitian space of rank n ≥ 1 and signature s with a chosen adelic frame in which the Gram matrix is diag(s) at every infinite place and the identity at the finite adeles.
 - G_V = U(V)(𝔸_E), Γ_V = U(V)(E), and G_{V,∞} = ∏_w U(s), where U(s) is the real unitary group of diag(s). G_{V,f} is the finite part.
 - Points of G_V are written (r, k) with r ∈ G_{V,∞} and k ∈ G_{V,f}.
 
@@ -61,7 +61,7 @@ We set e(z) = ∏_w e_{λ_w}(z_w) on G_{V,∞} and e′ = ∏_w e_{λ′_w} on G
 
 I_w(ω_w) = ∫_{U(s)} ψ_{λ_w}(r)·conj ψ_{λ′_w}(ω_w⁻¹ (r ⊕ 1) ω_w) dr.
 
-**Theorem 4.4.1.1.1.** Assume hypotheses (i)–(vi) of the statement. Then there is g ∈ G_{Z,∞} with the following property. Let y be a form of type e and level 𝒦 such that ⟨y, h ↦ φ(j(h)(g,1))⟩ = 0 for every form φ of type e′ and level K_Z(a) on U(Z). Then y = 0.
+**Theorem 4.4.1.1.1.** Assume hypotheses (i)–(vi) of the statement, including the coordinate bound |λ_{w,i}| ≤ L/2 for all w, i. Then there is g ∈ G_{Z,∞} with the following property. Let y be a form of type e and level 𝒦 such that ⟨y, h ↦ φ(j(h)(g,1))⟩ = 0 for every form φ of type e′ and level K_Z(a) on U(Z). Then y = 0.
 
 We prove the Theorem with g = ω = (ω_w), where the ω_w are chosen as in (vi). Fix such a y.
 

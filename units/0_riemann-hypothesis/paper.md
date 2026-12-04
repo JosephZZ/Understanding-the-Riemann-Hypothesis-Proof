@@ -1,4 +1,4 @@
-<!-- Main Theorem: the section of the Full Proof for this theorem; the whole Full Proof is ../../long_paper.md -->
+<!-- Main Theorem: the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../long_paper.md -->
 
 <a id="u-U0"></a>
 
@@ -26,8 +26,9 @@ To turn (⋆) into a bound for the prime remainder at x, two further ingredients
 
 The deep inputs are proved in their own sections:
 - Theorems [2](2_short-forms/paper.md), [3](3_enough-forms/paper.md) and [4](4_integral-forms-are-long/paper.md) (the automorphic part);
-- [Claim 0a](#l-0a) (existence of admissible data);
 - [Theorem 1](1_one-sided-criterion/paper.md) (the one-sided criterion).
+
+The existence of admissible data ([Claim 0a](#l-0a)) is proved in part 5 of this section.
 
 **0. Notation and the results used**
 
@@ -160,6 +161,8 @@ The values of Θ_ϑ carry, for every σ ∈ Aut ℂ, a Hermitian norm ‖·‖_�
 - log x₁ = x^{ε/6} and (10⁶ log x)² ≤ log x₁;
 - log log b = ε log x;
 - #B ≥ T/log b.
+
+[Claim 0a](#l-0a) is proved in part 5 of this section.
 
 **Theorem 2 (short forms).** There is a rational q > 0 with the following properties, where B_s = q·𝔓_s for s ∈ 𝖦.
 - (a) Some set S of integral ramified source forms spans the space of ramified source forms and satisfies ‖Θ₁B_sφ‖²_σ ≤ exp(h_main − m·rem + log b·𝓑) for all φ ∈ S, s ∈ 𝖦 and σ ∈ Aut ℂ.
@@ -305,3 +308,78 @@ Adding the two bounds gives m·rem ≤ (log b)²·𝓑. ∎
 **Remarks.**
 1. The order a enters (⋆) on both sides, through rem and 𝓑. It cancels exactly in §3(d), so its rounding to a multiple of N₁ plays no role there. In §4(d) only the lower bound a ≥ xb is used.
 2. The two-scale structure is essential. The a-places see the b-places only through the residue class 1 mod N₀, and therefore rem isolates R_{N₀,d}(x). The scale x₁ produces the unavoidable auxiliary term R_{1,d}(x₁), and the window lemma kills it.
+
+**5. Proof of [Claim 0a](#l-0a)**
+
+All scales are fixed as explicit functions of x, and each arithmetic condition is then met by one existence result. Fix parameters (N₀, d) and 0 < ε < 1/100. Write κ = log x and W = x^{ε/6} = e^{εκ/6}. Let h be the class number of K = ℚ(√−d), and let C be the constant of the scale inequalities. Fix an integer A > max(594·N₀d/ε, 6).
+
+**Inputs.** Besides the definitions of §0, the proof uses five facts.
+- (I1) *Primes in short logarithmic windows.* Let M > 0 be a multiple of 4 and A ≥ 1. For all sufficiently large W, every k ≥ 2 with M^k ≤ W^A and every U ∈ [W, W^A], there is a prime p ≡ 1 (mod M^k) with U ≤ log p ≤ U + W. The modulus is at most (log p)^A, so this is the prime number theorem in arithmetic progressions in the Siegel–Walfisz range (Montgomery–Vaughan, Multiplicative Number Theory I, Cor. 11.19). Lean: `exists_prime_modEq_one_log_mem`.
+- (I2) *Pigeonhole in the class group.* Let (I_i, J_i), i = 0, …, h, be pairs of prime ideals of K with every I_iJ_i principal. Then I_iJ_j is principal for some i ≠ j. Indeed, two of the h + 1 classes [I_i] coincide, say [I_i] = [I_j], and [J_j] = [I_j]^{−1}. Lean: `exists_mul_principal`.
+- (I3) *Splitting in K.* A prime p with χ_K(p) = 1 splits in K: (p) = I·J with I, J prime ideals of norm p. Lean: `QuadField.prime_inert_or_eq_mul`, `QuadField.q_eq_iff_legendreSym_ne_neg_one`.
+- (I4) *Lifting the exponent at 2.* If q is an integer with |q| > 1, o ≥ 1 and q^o ≡ 1 (mod 2^{s+1}), then 2^s ≤ (|q| + 1)·o. Lean: `two_pow_le_of_pow_eq_one`.
+- (I5) *Behrend's sphere construction* (Behrend 1946). Let G, H be commutative groups, φ : G → H a homomorphism, c, g ∈ G, and n, M, L natural numbers with L > 0, such that φ(g) has finite order at least (L·M)ⁿ. Then there is a finite set B ⊆ {c·g^e : e ≥ 0} with #B ≥ Mⁿ/(n·M²) such that for all integers 0 < i < j ≤ L and all σ, τ, ρ ∈ B, φ(τ/σ)^j = φ(ρ/σ)^i implies φ(τ/σ) = 1. Lean: `exists_three_term_free`.
+
+**Step 0 (largeness of x).** W grows faster than every power of κ. So for all sufficiently large x the following hold simultaneously:
+- (a) (I1) applies at W with modulus N₀d and exponent bound A (N₀d is a multiple of 4, since 16 | 18480 | N₀);
+- (b) W ≥ 10¹²·κ²;
+- (c) W ≥ (8019·N₀ + 2)·10368^A·κ^{A+1};
+- (d) κ ≥ 2;
+- (e) W ≥ 2h + 10⁶;
+- (f) W ≥ exp(10¹²·C);
+- (g) W ≥ 8019·2^A·A·κ.
+
+Fix such an x.
+
+**Step 1 (m, r, s; conditions (1), (3), (4)).** Choose o ≥ 0 with 2^o ≤ √x < 2^{o+1}, and put m = 2^{o+1}. Then √x ≤ m ≤ 2√x. Choose e′ ≥ 0 with 3^{e′} ≤ x⁵ < 3^{e′+1}, and put r = 3^{e′+1} ∈ [x⁵, 3x⁵]. Put s = 22(o + 1), so that 2^s = m²² ≥ x¹¹. Since o ≤ κ/(2 log 2) and κ ≥ 2, s ≤ 22(κ/(2 log 2) + 1) ≤ 32κ. This is condition (1). Conditions (3) (with e = o) and (4) hold by construction.
+
+**Step 2 (the scales; condition (2)).** Take log x = κ, log x₁ = W and log b = W⁶. Then log x₁ = x^{ε/6} and log log b = 6·(εκ/6) = εκ, as required. Each scale inequality follows from Step 0:
+- 10¹²C ≤ εκ/6 ≤ εκ = log log b, by (f).
+- 100 log log b = 100εκ ≤ κ, since ε < 1/100.
+- 10⁶κ ≤ W, by (b).
+- 10⁶W ≤ W⁶, by (e).
+- 6 log log x₁ = 6 log W = εκ = log log b.
+
+Also (10⁶κ)² ≤ W = log x₁, by (b).
+
+**Step 3 (sizes of the moduli).** Let M_ω(s) = (N₀d)^{s+6}. Then M_ω(s)² ≤ W^A. Indeed
+
+log M_ω(s)² = 2(s + 6)·log(N₀d) ≤ (64κ + 12)·N₀d ≤ 99·N₀d·κ < A·εκ/6 = log W^A,
+
+by s ≤ 32κ, κ ≥ 2 and the choice of A. Since N₀d ≥ 2, also 2^s ≤ M_ω(s)² ≤ W^A. Because 2^s ≥ x¹¹ ≥ W, we can choose k ≥ 0 with 2^{Ak} ≤ 2^s/W < 2^{A(k+1)}.
+
+**Step 4 (primes in short windows; condition (9)).** Apply (I1) with exponent 2(s + 6) ≥ 2, which is allowed by Step 3. For every U ∈ [W, W^A] it gives a prime p ≡ 1 (mod M_ω(s)²) with log p ∈ [U, U + W]. Now let U ∈ [100 log b, 2^s] = [100W⁶, 2^s]. This interval lies in [W, W^A] by Step 3. Moreover √(log b) = W³ ≥ W, so [U, U + W] ⊆ [U, U + √(log b)]. This is condition (9).
+
+**Step 5 (the level primes and π; conditions (7), (8)).** For i = 0, …, h put U_i = 10W⁶ + 2iW. By (e) and A ≥ 7, U_i ∈ [W, W^A], and U_h + W ≤ 11W⁶. So Step 4 gives primes p_i ≡ 1 (mod M_ω(s)²) with log p_i ∈ [U_i, U_i + W].
+- The windows are disjoint and increasing, so the p_i are pairwise distinct.
+- log p_i ∈ [10W⁶, 11W⁶], that is, p_i ∈ [b¹⁰, b¹¹].
+- N₁(s)·d divides M_ω(s) = (N₀d)^{s+6}: we have 6 | N₀ and c ≤ s + 5, so N₁(s)·d = N₀·3^c·2^s·d divides N₀^{s+6}·d. Hence p_i ≡ 1 (mod N₁(s)·d). In particular p_i ≡ 1 (mod d), so χ_K(p_i) = (p_i/d) = 1.
+- By (I3), (p_i) = I_i·J_i with I_i, J_i prime ideals of norm p_i. Each I_iJ_i = (p_i) is principal.
+
+By (I2) there are i ≠ j with I_i·J_j = (α) principal. Norms in the imaginary quadratic field K are positive, so α·ᾱ = N(I_i)·N(J_j) = p_i·p_j. Put g₀ = p_i, g₁ = p_j and π = α. Then g₀ ≠ g₁ are primes ≡ 1 (mod N₁d), with M_ω(s)² | g_ι − 1 and g_ι ∈ [b¹⁰, b¹¹]. Also π·π̄ = g₀g₁. These are conditions (7) and (8).
+
+**Step 6 (the b-places; conditions (5), (6) and the count).** Identify the infinite places of E with (ℤ/N₁(s))^× ([Lemma 0.A7](../../long_paper.md#a-Parameters-card_placeClass_eq)). Let φ be reduction modulo 2^{s+1}, which divides N₁(s) because N₀ is even. Put c = ⌊log₃ s⌋ + 5 and M′ = N₀·3^c. Every prime dividing N₁(s) = N₀·3^c·2^s divides M′, so −1 and M′ + 1 are prime to N₁(s). They name places σ₋ and γ.
+
+*The order of γ.* Let o′ be the order of M′ + 1 modulo 2^{s+1}. By (I4), 2^s ≤ (M′ + 2)·o′.
+
+*Applying Behrend.* Apply (I5) to φ with base point σ₋, generator γ, n = A digits, digit bound M = 2^k and equation bound L = 324s. Its hypothesis is (324s·2^k)^A ≤ o′. To check it:
+- 3^{⌊log₃ s⌋} ≤ s gives M′ ≤ 243N₀s, hence M′ + 2 ≤ (8019N₀ + 2)κ by s ≤ 32κ.
+- With s ≤ 32κ and 2^{Ak} ≤ 2^s/W,
+
+  (324s·2^k)^A·(M′ + 2) ≤ (10368κ)^A·(8019N₀ + 2)κ·2^s/W ≤ 2^s,
+
+  by (c).
+- Hence (324s·2^k)^A ≤ 2^s/(M′ + 2) ≤ o′.
+
+(I5) yields a set B of places of the form σ₋γ^e with #B ≥ 2^{Ak}/(A·4^k). The three-term condition (6) holds for all 0 < i < j ≤ 324s.
+
+*Condition (5).* Every element of B is the class of −(M′ + 1)^e. This is ≡ −1 modulo every divisor of N₁(s) that divides M′ = N₀·3^c.
+
+*The count.*
+- T = 3^c·2^s ≤ 243s·2^s, and 2^s < W·2^{A(k+1)}. Hence T/log b ≤ 243s·2^A·2^{Ak}/W⁵.
+- From 2^{Ak} ≤ 2^s/W ≤ W^{A−1} we get 2^k ≤ W, so #B ≥ 2^{Ak}/(A·W²).
+- Hence T/log b ≤ #B as soon as 243·s·A·2^A ≤ W³. This follows from s ≤ 32κ, 243·32 ≤ 8019, (g) and W ≥ 1.
+
+**Step 7 (assembly).** The data are log x = κ, log x₁ = W and log b = W⁶; the numbers s, m, r of Step 1; the set B of Step 6 as the b-places; and the primes g₀, g₁ and the integer π of Step 5. Conditions (1)–(9) were checked in Steps 1–6. The additional properties in the statement of [Claim 0a](#l-0a) (log x₁ = x^{ε/6} ≥ (10⁶ log x)², log log b = ε log x and #B ≥ T/log b) were checked in Steps 2 and 6. ∎
+
+*Lean:* `exists_data` (units/0_riemann-hypothesis/Proof.lean). The steps above follow its proof.

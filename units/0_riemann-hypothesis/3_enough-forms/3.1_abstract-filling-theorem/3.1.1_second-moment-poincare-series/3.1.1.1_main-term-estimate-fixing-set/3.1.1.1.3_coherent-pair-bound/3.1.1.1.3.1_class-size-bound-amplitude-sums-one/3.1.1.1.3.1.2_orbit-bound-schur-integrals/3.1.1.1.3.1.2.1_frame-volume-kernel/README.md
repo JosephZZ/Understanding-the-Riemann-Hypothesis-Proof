@@ -1,40 +1,73 @@
-# 3.1.1.1.3.1.2.1 The frame-volume kernel
+# Theorem 3.1.1.1.3.1.2.1 · The frame-volume kernel
 
-*Theorem 3.1.1.1.3.1.2.1* · `U0.4.1.1.1.5.1.3.1`
+*How are all frame-volume ratios dominated by one integrable kernel?*
 
-**Question.** How are all frame-volume ratios dominated by one integrable kernel?
+`U0.4.1.1.1.5.1.3.1` · Journal tier: **key idea**
 
-**Statement.** Frame-volume kernel: for a point y of the real unitary group with Bessel size at most θ, the (k+n)-th power of the frame-volume ratio Δ(y)/Δ(γ⁻¹y), over all γ with prescribed frame Gram matrix, normal form from index j and X₀-part of the first j frame images affine in a k×σ matrix A, is dominated by one function K(A) whose total mass is at most ((2θ²)^j/|det z|)^{k+n}·(π^{|σ|}/(|σ|!·θ^{2|σ|}·|det R|²))^k.
+**Statement:** For y in the real unitary group G₁ with Bessel size at most θ, every frame-volume ratio (Δ(y)/Δ(γ⁻¹y))^{k+n} counts as admissible when γ has frame Gram matrix Z, is in normal form from index j, and has X₀-part V + A R ι_σ* ζ on the first j frame vectors; all admissible ratios are bounded by one kernel K(A) = c₀·det(1 + G(A)*G(A))^{−(k+n)}, with G(A) = AS + c affine in A, and Hua's determinant integral bounds the mass of K.
 
-**Summary (core idea).** After moving y by a unipotent Bessel element ω to operator norm at most θ, the normal form of γ reduces the inverse volume ratio Δ(γ⁻¹y)/Δ(y) to |det(1 + p*M)| on the first j frame vectors, and the Ostrowski–Taussky inequality compares this with det(1 + G*G), where G is affine in A; the needed positivity is Bessel's inequality for the contraction θ⁻¹(ωy)⁻¹F, made possible by (1 − J)J(1 − J) = −(1 − J)². The kernel is then a constant times det(1 + G*G)^{−(k+n)}, and Hua's upper bound for the determinant integral bounds its mass.
+**Why it is needed:** This step gives the proof one bound it can use for many terms at once. In the orbit estimate, the parent groups terms by the residues of their middle coordinates and uses the same kernel at each real place to control the local volume ratios at the corresponding lattice shifts. Without a common kernel of controlled mass, the disjointness of the translated averaging regions would not suffice to bound each residue class by one kernel integral times the box count.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Write I=Fι for the first j columns, t=γIz⁻¹, p=F*Jt, and M=BγI−ι for the volume projection B with BF=1. For b≥j, normal form gives Fx=γFy′ with x,y′ supported through b and |x_b|=y′_b=1. Unitarity gives p*x=z^{−*}I*JFy′=0 since I*JF=0. These pairs and the first j coordinate columns give triangular changes reducing Δ(γ⁻¹y)/Δ(y) to |det(1+p*M)|. Choose unipotent Bessel ω with ‖ωy‖≤θ and let T be θ times its leading unitriangular frame block. Set C=Tp*B, Θ=−CtT*, and Y=JtT*−C*. Then CF=Tp* cancels F*Y, giving Y*JY=W*W with W=X₀*Y and G=Wι_σ affine in A. From y⁻¹I=QT for the contraction Q=θ⁻¹(ωy)⁻¹I, D=Cy satisfies DQ=1. The identity (1−J)J(1−J)=−(1−J)² gives −CJC*=DD*, so Bessel and Ostrowski–Taussky bound det(1+G*G) by 2^j|det Θ|. Hua bounds the mass of the kernel proportional to det(1+G*G)^{−(k+n)}.
 
-We are inside the orbit bound for Schur integrals, Proposition 4.1.1.1.3.1.2 (§4.1.1.1.3.1.2), which controls the total Schur integral over the infinite double coset of a level-j term. That argument averages over unipotent translates of the base point and colours the orbit by residues of the middle frame data. Within a colour, the frame images differ by integral translates. At each real place the parent then needs a single function that dominates every frame-volume ratio it meets and whose mass can be computed. This section supplies that function and its mass bound.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The frame volume Δ(g) = |det(L* g⁻¹ F)| measures how g⁻¹ moves the frame F = (f_0, …, f_{n−1}) against the negative-eigenspace vectors L = (1 − J)F. A term γ is admissible when it has frame Gram matrix Z, is in normal form from index j, and has X₀-part V + A R ι_σ* ζ on the first j frame vectors. Here A is a free k×σ matrix. The frame-volume kernel is the function K(A) = c₀·det(1_σ + G(A)*G(A))^{−(k+n)}, with c₀ = ((2θ²)^j/|det ζ|)^{k+n} and G(A) = AS + c affine in A. For fixed frame data (ζ, R, S, c) it is a function of A alone, and the only feature of y it involves is the Bessel size θ.
+> **The crux** · technique: **Positivity for Ostrowski–Taussky**
+>
+> The proof hinges on showing that Θ + Θ* − (1 + W*W) is positive semidefinite. The indefinite form hides the sign that the determinant lower bound depends on. To apply Ostrowski–Taussky, the proof cancels the frame coordinates and uses an exact identity to turn the remaining indefinite term into a Euclidean Gram matrix. The difference then splits into a square from the negative line and a term whose positivity follows from Bessel’s inequality and the norm bound on the translated base point.
 
-Summing the ratios (Δ(y)/Δ(γ⁻¹y))^{k+n} over admissible γ requires a uniform, integrable majorant with explicit mass, and no feature of y other than θ may enter. The section proves Δ(γ⁻¹y)/Δ(y) ≥ (|det ζ|/(2θ²)^j)·det(1 + G*G) for every admissible γ, so every ratio is bounded by K(A). Because K is a negative power of det(1 + G*G) with G affine, Hua's determinant integral makes its mass explicit.
+### Depends on (4)
 
-First move y by an element ω of the unipotent Bessel group so that ‖ωy‖ ≤ θ. The normal form of γ then turns the inverse ratio into |det(1_j + p*M)|. Normalising by T = θ·N(ω)_{[j][j]} rewrites this as |det Θ|, which produces both the factor θ^{2j} and the factor θ^{2|σ|}. The Ostrowski–Taussky inequality gives |det H| ≤ 2^j|det Θ| with H = 1 + W*W, and det(1 + W*W) ≥ det(1 + G*G). The subtle point is the hypothesis Θ + Θ* − H ⪰ 0, which looks indefinite. It is in fact an exact identity, Θ + Θ* − H = D(1 − QQ*)D* + (uT*)*(uT*). This rests on −CJC* = DD*, which follows from (1 − J)J(1 − J) = −(1 − J)², together with DQ = 1. The matrix Q = θ⁻¹(ωy)⁻¹I is a contraction, so Bessel's inequality finishes the argument. This is the only place where the size of y enters.
+**Lemmas (4)**
+
+4 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 3.1.1.1.3.1.1.1.A26](../../../../../../../../../../long_paper.md#a-exists_norm_le_of_besselSize_le) · [Lemma 3.1.1.1.3.1.2.1.A2](../../../../../../../../../../long_paper.md#a-frameVector_eq_sum) · [Lemma 3.1.1.1.3.1.2.1.A3](../../../../../../../../../../long_paper.md#a-frameVolume_pos) · [Lemma 3.1.1.1.3.1.2.1.A6](../../../../../../../../../../long_paper.md#a-norm_inclMatrix_le_one)
+
+[Open Appendix A](../../../../../../../../../../long_paper.md#app-4-1-1-1-3-1-2-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.4.1.1.1.5.1.3.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-3.1.1.1.3.1.2.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../../../../long_paper.md#u-U0-4-1-1-1-5-1-3-1))
+- Lean: `exists_kernel_frameVolume_le` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 如何用一个可积核控制所有框架体积比？
+#### 定理 3.1.1.1.3.1.2.1 · 框架体积核
 
-我们处于 Schur 积分的轨道界，即命题 4.1.1.1.3.1.2（§4.1.1.1.3.1.2）之中；该命题控制 level-j 项的无限双陪集上 Schur 积分的总和。那里的论证对基点的幂单平移取平均，并按中间标架数据的剩余类对轨道着色。在同一颜色内，各标架像之间相差整平移。于是在每个实位处，上层论证需要一个单一的函数，它控制所遇到的每一个标架体积比，并且其质量可以计算。本节提供这一函数及其质量界。
+*如何用一个可积核控制所有框架体积比？*
 
-标架体积 Δ(g) = |det(L* g⁻¹ F)| 度量 g⁻¹ 如何相对于负特征子空间向量 L = (1 − J)F 移动标架 F = (f_0, …, f_{n−1})。若 γ 具有标架 Gram 矩阵 Z，自指标 j 起处于正规形，并且在前 j 个标架向量上的 X₀ 部分为 V + A R ι_σ* ζ，则称 γ 是容许的。这里 A 是一个自由的 k×σ 矩阵。标架体积核是函数 K(A) = c₀·det(1_σ + G(A)*G(A))^{−(k+n)}，其中 c₀ = ((2θ²)^j/|det ζ|)^{k+n}，G(A) = AS + c 关于 A 是仿射的。对固定的标架数据 (ζ, R, S, c)，它仅是 A 的函数，并且它所涉及的 y 的唯一特征是 Bessel 尺度 θ。
+期刊分档：**关键**
 
-对容许的 γ 求比值 (Δ(y)/Δ(γ⁻¹y))^{k+n} 之和，需要一个一致的、可积的、质量显式的控制函数，并且除 θ 之外 y 的任何其他特征都不得出现。本节证明：对每个容许的 γ，有 Δ(γ⁻¹y)/Δ(y) ≥ (|det ζ|/(2θ²)^j)·det(1 + G*G)，因此每个比值都以 K(A) 为界。由于 K 是 det(1 + G*G) 的负幂且 G 为仿射的，Hua 行列式积分使其质量得以显式给出。
+**陈述：**对实酉群 G₁ 中 Bessel 尺度至多为 θ 的 y，当 γ 具有标架 Gram 矩阵 Z、自指标 j 起处于正规形、且在前 j 个标架向量上的 X₀ 部分为 V + A R ι_σ* ζ 时，相应的标架体积比 (Δ(y)/Δ(γ⁻¹y))^{k+n} 记为容许的；所有容许比值都以同一个核 K(A) = c₀·det(1 + G(A)*G(A))^{−(k+n)} 为界，其中 G(A) = AS + c 关于 A 是仿射的，而 Hua 行列式积分给出 K 的质量界。
 
-首先用幂单 Bessel 群中的元素 ω 移动 y，使得 ‖ωy‖ ≤ θ。此时 γ 的正规形把逆比值化为 |det(1_j + p*M)|。用 T = θ·N(ω)_{[j][j]} 进行归一化，可将其改写为 |det Θ|，由此同时产生因子 θ^{2j} 与因子 θ^{2|σ|}。Ostrowski–Taussky 不等式给出 |det H| ≤ 2^j|det Θ|，其中 H = 1 + W*W，并且 det(1 + W*W) ≥ det(1 + G*G)。微妙之处在于假设 Θ + Θ* − H ⪰ 0，它看上去是不定的。事实上它是一个精确恒等式：Θ + Θ* − H = D(1 − QQ*)D* + (uT*)*(uT*)。这依赖于 −CJC* = DD*（它由 (1 − J)J(1 − J) = −(1 − J)² 推出）以及 DQ = 1。矩阵 Q = θ⁻¹(ωy)⁻¹I 是一个压缩，因此 Bessel 不等式完成论证。这是 y 的大小唯一出现的地方。
+**为什么需要：**这一步给出了一个可以同时控制许多项的上界。估计轨道时，上一级证明按中间坐标的剩余类分组，在每个实位用同一个核函数控制局部标架体积比，并按整数格给出的平移对核函数取值。若缺少积分可控的共同核函数，仅凭平移后的平均区域互不相交，还不足以把每个剩余类的贡献控制在一次核积分与盒内计数的乘积以内。
+
+**怎么证** (*AI 测试所用的总结原文*)：将前 j 列记为 I=Fι，令 t=γIz⁻¹，p=F*Jt，并对满足 BF=1 的体积投影 B 令 M=BγI−ι。对 b≥j，标准形给出 Fx=γFy′，其中 x,y′ 的支撑均限于前 b 个坐标，且 |x_b|=y′_b=1。由于 I*JF=0，酉性给出 p*x=z^{−*}I*JFy′=0。这些向量对和前 j 个坐标列给出三角变换，将 Δ(γ⁻¹y)/Δ(y) 化为 |det(1+p*M)|。选取满足 ‖ωy‖≤θ 的 Bessel 幺幂元 ω，令 T 为其位于首部的单位三角标架块的 θ 倍。令 C=Tp*B，Θ=−CtT*，Y=JtT*−C*。于是 CF=Tp* 使 F*Y 中的项相消，得到 Y*JY=W*W，其中 W=X₀*Y，且 G=Wι_σ 关于 A 为仿射的。对于收缩算子 Q=θ⁻¹(ωy)⁻¹I，由 y⁻¹I=QT 可知 D=Cy 满足 DQ=1。恒等式 (1−J)J(1−J)=−(1−J)² 给出 −CJC*=DD*，因此 Bessel 和 Ostrowski–Taussky 不等式给出 det(1+G*G) 的上界 2^j|det Θ|。Hua 给出了与 det(1+G*G)^{−(k+n)} 成正比的核的质量上界。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**Ostrowski–Taussky 比较所需的半正定性**
+>
+> 证明的关键是说明 Θ + Θ* − (1 + W*W) 为半正定。原来的型是不定的，难以直接看出这个差矩阵的符号，而行列式下界的推导恰恰依赖这一点。为应用 Ostrowski–Taussky 不等式，证明先消去标架坐标，再用一个恒等式把余下的不定项化为欧氏内积的 Gram 矩阵。这样，差矩阵就分成两项：一项是负定直线贡献的平方项，另一项的半正定性则由平移后基点的范数界和贝塞尔不等式保证。
+
+#### 依赖 (4)
+
+**引理 (4)**
+
+本节用到 4 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 3.1.1.1.3.1.1.1.A26](../../../../../../../../../../long_paper.md#a-exists_norm_le_of_besselSize_le) · [引理 3.1.1.1.3.1.2.1.A2](../../../../../../../../../../long_paper.md#a-frameVector_eq_sum) · [引理 3.1.1.1.3.1.2.1.A3](../../../../../../../../../../long_paper.md#a-frameVolume_pos) · [引理 3.1.1.1.3.1.2.1.A6](../../../../../../../../../../long_paper.md#a-norm_inclMatrix_le_one)
+
+[打开附录 A](../../../../../../../../../../long_paper.md#app-4-1-1-1-3-1-2-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,6 +75,6 @@ First move y by an element ω of the unipotent Bessel group so that ‖ωy‖ �
 
 - `exists_kernel_frameVolume_le` — [units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.1_class-size-bound-amplitude-sums-one/3.1.1.1.3.1.2_orbit-bound-schur-integrals/3.1.1.1.3.1.2.1_frame-volume-kernel/Proof.lean:109](Proof.lean#L109)
 
-**Parent:** [Theorem 3.1.1.1.3.1.2: Orbit bound for Schur integrals](../)
+**Parent:** [Theorem 3.1.1.1.3.1.2 · Orbit bound for Schur integrals](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set/3.1.1.1.3_coherent-pair-bound/3.1.1.1.3.1_class-size-bound-amplitude-sums-one/3.1.1.1.3.1.2_orbit-bound-schur-integrals/3.1.1.1.3.1.2.1_frame-volume-kernel`.

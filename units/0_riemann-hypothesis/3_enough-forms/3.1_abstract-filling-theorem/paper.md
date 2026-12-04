@@ -1,4 +1,4 @@
-<!-- Theorem 3.1 (§3.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../long_paper.md -->
+<!-- Theorem 3.1 (§3.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../long_paper.md -->
 
 <a id="u-U0-4-1"></a>
 
@@ -8,7 +8,7 @@
 
 **What this section proves.** We prove the abstract filling theorem. Suppose a family of source vectors Qe_ι (ι ∈ 𝒞×ℬ) in a unitary representation of 𝖦 = 𝖦₀ × 𝖦₁ has Gram correlations ⟨ρ(s)Qe_κ, Qe_ι⟩ equal to a positive multiple of the amplitude sums. Then for every subspace F of the range of the good projection R = ρ(g₀⊗g₁), some projected translate Rρ(s)Q pulls F back to a subspace of dimension at most about (1+φ)/2 of the source space, where φ is the share of F.
 
-The idea is a second-moment argument. Choose an orthonormal basis (f_y) of F. The dimension of the preimage is controlled by the Hilbert–Schmidt mass H_s = Σ_{ι,y}|⟨f_y, ρ(s)Pe_ι⟩|² of the normalised translate, up to two errors: P is not exactly an isometry, and ρ(s)P has mass outside R. Averaging H_s over 𝖦 turns the problem into the size of a single tensor Σ_s w_s. Its squared norm is |𝖦| times the total energy of the amplitude sums, which the second-moment theorem bounds by (1+9b⁻⁴)𝖽. The arithmetic depth sits in that theorem and in the two error estimates, [Proposition 3.1.A11](../../../../long_paper.md#a-Filling-re_trace_besselS_le) and [Lemma 3.1.A12](../../../../long_paper.md#a-Filling-sum_norm_amplitudeSum_le). The bound (1+φ)/2 comes from Cauchy–Schwarz followed by AM–GM.
+The idea is a second-moment argument. Choose an orthonormal basis (f_y) of F. The dimension of the preimage is controlled by the Hilbert–Schmidt mass H_s = Σ_{ι,y}|⟨f_y, ρ(s)Pe_ι⟩|² of the normalised translate, up to two errors: P is not exactly an isometry, and ρ(s)P has mass outside R. Averaging H_s over 𝖦 turns the problem into the size of a single tensor Σ_s w_s. Its squared norm is |𝖦| times the total energy of the amplitude sums, which the second-moment theorem bounds by (1+9b⁻⁴)𝖽. The arithmetic depth sits in that theorem and in the two error estimates, Propositions [3.1.A11](../../../../long_paper.md#a-Filling-re_trace_besselS_le) and [3.1.A12](../../../../long_paper.md#a-Filling-sum_norm_amplitudeSum_le). The bound (1+φ)/2 comes from Cauchy–Schwarz followed by AM–GM.
 
 **Conventions.** Inner products are linear in the second variable. For ι = (c, β) ∈ ℐ := 𝒞×ℬ we write ι₁ = c and ι₂ = β, and A_s(ι, κ) := A(ι₁, s, κ₁)_{ι₂,κ₂}. Thus D_c = |ℐ|.
 
@@ -16,7 +16,7 @@ We split A = A^Bes + A′. Here A^Bes(c, s, c′) is the amplitude sum over the 
 
 *Second-moment theorem (proved in a later section).* Let Θ : 𝖦 → ℝ_{≥0}, and let vectors u_s (s ∈ 𝖦) in a Hilbert space satisfy ⟨u_a, u_b⟩ = Θ(a⁻¹b). Suppose that for every Ω ⊆ 𝖦, Σ_{s∈Ω}Θ(s) is at most the energy ν⁻²Σ_{c,c′}Σ_{s∈Ω}‖A(c,s,c′)‖²_HS. Then Σ_sΘ(s) ≤ (1 + 9b⁻⁴)·𝖽, where 𝖽 = D_c²/(deg·mass(r)). (We use the case without chosen places, where the extra saving factor equals 1.)
 
-*[Proposition 3.1.A11](../../../../long_paper.md#a-Filling-re_trace_besselS_le) and [Lemma 3.1.A12](../../../../long_paper.md#a-Filling-sum_norm_amplitudeSum_le).* For i ∈ {0,1} and a central idempotent x of ℂ[𝖦ᵢ]:
+*Propositions [3.1.A11](../../../../long_paper.md#a-Filling-re_trace_besselS_le) and [3.1.A12](../../../../long_paper.md#a-Filling-sum_norm_amplitudeSum_le).* For i ∈ {0,1} and a central idempotent x of ℂ[𝖦ᵢ]:
 - ([3.1.A12](../../../../long_paper.md#a-Filling-sum_norm_amplitudeSum_le)) The ℓ²-norms of the rows of the ℐ×ℐ matrix M_x(ι,κ) = Σ_{t∈𝖦ᵢ} x(t)ν⁻¹A′_{t⁻¹}(ι,κ) sum to at most b⁻⁴D_c.
 - ([3.1.A11](../../../../long_paper.md#a-Filling-re_trace_besselS_le)) If moreover Re x(1) ≤ b⁻⁸/2, then Re Σ_{t∈𝖦ᵢ} x(t)ν⁻¹Σ_ι A^Bes_{t⁻¹}(ι,ι) ≤ b⁻⁴D_c.
 
@@ -28,7 +28,7 @@ We split A = A^Bes + A′. Here A^Bes(c, s, c′) is the amplitude sum over the 
 
 *Step 1 (P is nearly an isometry).* Take a = b = 1 in (H) and apply [Lemma 3.1.A2](../../../../long_paper.md#a-Filling-amplitudeSum_besselS_one), which gives A^Bes_1(ι,κ) = ν·δ_{ικ}. This yields ⟨Pe_κ, Pe_ι⟩ = δ_{ικ} + ν⁻¹A′_1(ι, κ). Hence the vector (P\*P − 1)e_ι has κ-coordinate ⟨e_κ, (P\*P−1)e_ι⟩ = ν⁻¹A′_1(ι,κ). In other words, it is the ι-th row of M_1, where 1 is the unit of ℂ[𝖦₀], a central idempotent.
 
-Because ρ(s) is unitary, (ρ(s)P)\*(ρ(s)P) = P\*P. [Lemma 3.1.A12](../../../../long_paper.md#a-Filling-sum_norm_amplitudeSum_le) with i = 0 and x = 1 then gives, for every s ∈ 𝖦,
+Because ρ(s) is unitary, (ρ(s)P)\*(ρ(s)P) = P\*P. [Proposition 3.1.A12](../../../../long_paper.md#a-Filling-sum_norm_amplitudeSum_le) with i = 0 and x = 1 then gives, for every s ∈ 𝖦,
 
   Σ_ι ‖((ρ(s)P)\*(ρ(s)P) − 1)e_ι‖ ≤ b⁻⁴D_c.
 
@@ -54,7 +54,7 @@ Fix i and put x = 1 − g_i ∈ ℂ[𝖦ᵢ]. By [Theorem 3.1.A10](../../../../l
 
   Σ_ι⟨Pe_ι, ρ(h_i)Pe_ι⟩ = Σ_{t∈𝖦ᵢ} x(t)ν⁻¹Σ_ι A^Bes_{t⁻¹}(ι,ι) + Σ_ι M_x(ι,ι).
 
-By [Theorem 3.1.A8](../../../../long_paper.md#a-IsCentralProj-one_sub), x is a central idempotent, and by hypothesis Re x(1) ≤ b⁻⁸/2. [Proposition 3.1.A11](../../../../long_paper.md#a-Filling-re_trace_besselS_le) therefore bounds the real part of the first sum by b⁻⁴D_c. For the second sum, Re M_x(ι,ι) ≤ |M_x(ι,ι)|, which is at most the ℓ²-norm of the ι-th row of M_x. [Lemma 3.1.A12](../../../../long_paper.md#a-Filling-sum_norm_amplitudeSum_le) then bounds its real part by b⁻⁴D_c. Summing over i = 0, 1,
+By [Theorem 3.1.A8](../../../../long_paper.md#a-IsCentralProj-one_sub), x is a central idempotent, and by hypothesis Re x(1) ≤ b⁻⁸/2. [Proposition 3.1.A11](../../../../long_paper.md#a-Filling-re_trace_besselS_le) therefore bounds the real part of the first sum by b⁻⁴D_c. For the second sum, Re M_x(ι,ι) ≤ |M_x(ι,ι)|, which is at most the ℓ²-norm of the ι-th row of M_x. [Proposition 3.1.A12](../../../../long_paper.md#a-Filling-sum_norm_amplitudeSum_le) then bounds its real part by b⁻⁴D_c. Summing over i = 0, 1,
 
   (2)  Σ_ι ‖ρ(1−e)ρ(s)Pe_ι‖² ≤ 4b⁻⁴D_c  for every s ∈ 𝖦.
 

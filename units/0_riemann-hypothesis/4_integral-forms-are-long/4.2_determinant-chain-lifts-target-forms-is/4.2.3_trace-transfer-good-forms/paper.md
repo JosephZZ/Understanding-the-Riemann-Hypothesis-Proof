@@ -1,10 +1,10 @@
-<!-- Theorem 4.2.3 (§4.2.3): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../long_paper.md -->
+<!-- Theorem 4.2.3 (§4.2.3): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../long_paper.md -->
 
 <a id="u-U0-5-2-3"></a>
 
 #### 4.2.3. Trace transfer for good forms
 
-This section proves the following. On two hermitian spaces with rigid labels, every Hecke operator away from the chosen places has the same trace on the good forms of principal level, whatever the signs at the infinite places.
+This section proves the following. Suppose two hermitian spaces with rigid labels each have an adelic frame giving the identity Gram matrix at every finite place and the diagonal Gram matrix of a single sign vector at every infinite place. Suppose also that for each space at every infinite place v, any two entries of ς_v assigned opposite signs by its sign vector differ in absolute value by at least 2r⁸. Then every Hecke operator away from the chosen places has the same trace on the good forms of principal level.
 
 The simple trace formula cannot be applied to the good idempotent e₀ itself, because e₀ has mass on non-elliptic elements of the finite group 𝖦. So we correct e₀ separately on each Hecke eigensystem q. We subtract the projector onto twisted good families. In a twisted family, every label is replaced by one of its three cubic twists, chosen to avoid the at most one primitive label occurring in the q-part of either space. The subtracted projector kills the q-part, so on the q-part nothing changes. The key point is [Proposition 4.2.3.A9](../../../../../long_paper.md#a-exists_labelIdem_eq_off_irreducible), the cubic-twist lemma. It rests on the vanishing of cuspidal characters of GL_r over a finite field away from elements whose characteristic polynomial is a power of an irreducible polynomial. By this lemma, the corrected element X_q is supported on elements of 𝖦 having at least one component with irreducible characteristic polynomial. Lifted to the adelic group, every coset that contributes is then elliptic at a chosen place. The comparison of simple trace formulas for unitary groups that differ only at the real places ([Theorem 4.2.3.A8](../../../../../long_paper.md#a-Space-exists_trace_eq)) then shows that each contribution is the same on both spaces.
 
@@ -14,7 +14,7 @@ The depth lies in [Proposition 4.2.3.A9](../../../../../long_paper.md#a-exists_l
 
 We fix admissible data for parameters (N₀, d) and recall the objects involved.
 
-(a) *Field and groups.* E = K(ζ_{N₁(s)}) is a CM field. All hermitian spaces V considered have rank r over E and are identified with one another at every finite place. They differ only in their sign vectors s_V at the infinite places. Hence they share:
+(a) *Field and groups.* E = K(ζ_{N₁(s)}) is a CM field. All hermitian spaces V considered have rank r over E and are identified with one another at every finite place by adelic frames giving the identity Gram matrix there. At every infinite place the Gram matrix in the frame of V is diagonal with the same sign vector s_V. Hence they share:
 - the group G_f of finite adelic points of the unitary group;
 - its standard maximal compact subgroup K₀, the stabiliser of the standard lattice.
 
@@ -46,8 +46,8 @@ At a split finite place w (w ≠ w̄), the component of G_f is GL_r(E_w), and th
 
 (h) *Occurring labels and rigidity.* For an eigensystem q and a chosen place w, O_V(q, w) is the set of primitive labels c of degree r over k_w such that ρ_V(e_c^{(w)}) y ≠ 0 for some y ∈ M(V)_q. The space V has rigid labels if every O_V(q, w) has at most one element.
 
-**Theorem 4.2.3.** Let V, V' be hermitian spaces of rank r over E with sign vectors s, s'. Suppose that:
-(i) for every infinite place v, the parameter 2ς_v has gap h = 2r⁸ with respect to s_v and with respect to s'_v;
+**Theorem 4.2.3.** Let V, V' be hermitian spaces of rank r over E with sign vectors s, s', respectively, and each equipped with an adelic frame giving the identity Gram matrix at every finite place and the diagonal Gram matrix of its sign vector at every infinite place. Suppose that:
+(i) for every infinite place v, the parameter 2ς_v has gap h = 2r⁸ with respect to s and with respect to s';
 (ii) V and V' have rigid labels.
 Then for every p ∈ 𝓗 the operator p_V preserves M(V)^good, p_{V'} preserves M(V')^good, and
  tr(p_V | M(V)^good) = tr(p_{V'} | M(V')^good).
@@ -163,7 +163,7 @@ since r ≥ x⁵ = e^{5L} implies r⁵ ≥ e^{25L}. So B = h₂ ≥ 16[E:ℚ]\(r
 
 (ζ) *Ellipticity.* By §7, every element of hK(g) has irreducible characteristic polynomial at some finite place.
 <a id="l-5-2-3e"></a>
-Lemma 4.2.3e.10 now gives a number t, depending only on (E, r, K(g), h, l, B, H), such that Σ_i ⟨b_i, R_W(h) b_i⟩ = t for every hermitian space W of rank r whose signs satisfy the hypotheses in (ε), and every orthonormal basis b of M(W). Applied to V and to V', this gives τ_V(h) = t = τ_{V'}(h), which is (5.1).
+Lemma 4.2.3e.10 now gives a number t, depending only on (E, r, K(g), h, l, B, H), such that Σ_i ⟨b_i, R_W(h) b_i⟩ = t for every hermitian space W of rank r with an adelic frame as in §0(a) and a sign vector satisfying the hypotheses in (ε), and every orthonormal basis b of M(W). Applied to V and to V', this gives τ_V(h) = t = τ_{V'}(h), which is (5.1).
 
 By §5 and [Claim 4.2.3b](#l-5-2-3b),
  tr(p_V | M(V)^good) = Σ_{q,γ,k} a_q(k) X_q(γ) τ_V(kγ̃) = Σ_{q,γ,k} a_q(k) X_q(γ) τ_{V'}(kγ̃) = tr(p_{V'} | M(V')^good).

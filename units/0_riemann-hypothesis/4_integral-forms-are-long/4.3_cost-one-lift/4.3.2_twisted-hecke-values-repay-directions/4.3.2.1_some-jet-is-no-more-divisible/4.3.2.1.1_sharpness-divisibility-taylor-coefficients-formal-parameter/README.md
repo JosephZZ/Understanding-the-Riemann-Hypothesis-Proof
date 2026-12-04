@@ -1,36 +1,81 @@
-# 4.3.2.1.1 Sharpness of the divisibility of Taylor coefficients in the formal parameter
+# Theorem 4.3.2.1.1 · Sharpness of the divisibility of Taylor coefficients in the formal parameter
 
-*Theorem 4.3.2.1.1* · `U0.5.3.2.2.1`
+*Why is the divisibility of n!·f_n sharp in every degree?*
 
-**Question.** Why is the divisibility of n!·f_n sharp in every degree?
+`U0.5.3.2.2.1` · Journal tier: **technical**
 
-**Statement.** Sharpness of Katz's divisibility: for every n, some integral power series in the formal parameter φ of the CM curve has n-th Taylor coefficient, times n!, of p-adic absolute value at least p^{(ρ_p − 1/(p−1))n}.
+**Statement:** For every degree n there is an integral power series f in the formal parameter φ̂ of the CM curve whose normalised Taylor coefficient satisfies |n!·f_n| ≥ p^{λn} with λ = ρ_p − 1/(p−1), so the expected divisibility |n!·f_n| ≤ p^{λn} cannot be improved at any single degree.
 
-**Summary (core idea).** The best normalised coefficients c_k = max_{f ∈ 𝔬[[φ̂]]} |k!·f_k| / p^{(ρ_p − 1/(p−1))k} are submultiplicative by the integral addition formula for φ, so if one of them were below 1 they would be summable and tend to 0. Then the integral series in φ̂ attached to a uniformiser above p, rescaled by ϖ with |ϖ| = p^{−ρ_p}, would reduce modulo the maximal ideal to a polynomial P with P − P^q = X for some power q > 1 of p, which is impossible by comparing degrees.
+**Why it is needed:** This step keeps some of the factors in a later product from becoming too small. The parent uses Katz sharpness to find integral series with coefficients large enough for the six-block estimates at split primes and for the unpaired degrees in nonsplit case (B). Without this input, the lower bound for the twelve-block product would be missing the contribution from those degrees.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): The best normalised coefficients c_k = max_{f ∈ 𝔬[[φ̂]]} |k!·f_k| / p^{(ρ_p − 1/(p−1))k} are submultiplicative by the integral addition formula for φ, so if one of them were below 1 they would be summable and tend to 0. Then the integral series in φ̂ attached to a uniformiser above p, rescaled by ϖ with |ϖ| = p^{−ρ_p}, would reduce modulo the maximal ideal to a polynomial P with P − P^q = X for some power q > 1 of p, which is impossible by comparing degrees.
 
-Theorem 5.3.2.1 (§5.3.2.1) needs, in every place σ, some Taylor coefficient of degree n_σ of a rank-12 theta function that is not too small p-adically. It obtains this by bounding from below a product of twelve largest block coefficients. Proposition 5.3.2.1.1 (§5.3.2.1.1) supplies the basic input: a lower bound for the best coefficient in each single degree. At split primes this is the whole argument, used twice through Katz-sharp series. At nonsplit primes it covers the unpaired remainder in Case (B), while in Case (A) the remainder is handled by the explicit series ℓ_x; the paired derivatives along Frobenius partners, organised by the Frobenius packings of the next sibling, handle the rest.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-Write λ = ρ_p − 1/(p−1). Here the weight ρ_p records how p behaves in K = ℚ(√−d): it is 1/(p−1) if p splits, 1/(p²−1) if p is inert, and 1/(2(p−1)) if p = d. For integral series f in the formal parameter φ̂ of the CM curve, the expected divisibility is |n!·f_n| ≤ p^{λn}. The new object is the extremal normalised coefficient c_n, the maximum of |n!·g_n| / p^{λn} over integral series g. It measures how close the best integral series comes to the expected bound in degree n, and the maximum is attained by a single power φ̂^{j(n)}. The proposition asserts c_n ≥ 1 for every n. So the divisibility cannot be improved at any degree, and this holds at every prime: split, inert, the ramified prime p = d, and the nonsplit primes below 13.
+> **The crux** · technique: **Reduction to a polynomial right inverse**
+>
+> The proof hinges on making a strict improvement in one degree control the entire tail of the rescaled Lubin–Tate inverse. Otherwise infinitely many coefficients could survive reduction, leaving no polynomial degree to compare. The integral addition formula makes that one improvement force the normalised bounds to decay. **Reduction to a polynomial right inverse** then erases the tail while preserving the inverse identity, but the composition cannot have degree one because its outer polynomial has degree greater than one.
 
-The proof is by contradiction. The integral addition formula φ̂(u+w) = H(φ̂(u), φ̂(w)), combined with the binomial formula for coefficients, makes the extremal coefficients submultiplicative: c_{n+k} ≤ c_n·c_k. Hence a single c_n < 1 forces Σ c_k to converge, so c_k → 0. This is then applied to the integral ϖ-rescaled Lubin–Tate inverse series S, proved in a separate section, which satisfies S − S^{p^e} = X + πE. All but finitely many coefficients of S would then lie in the maximal ideal 𝔪, so S would reduce to a polynomial P with (X − X^q)∘P = X. That is impossible, because deg(Q∘P) = q·deg P is never 1. Two subtle points deserve attention. First, only the first part of the cited integrality result is used, and that part holds at every prime; the restriction p ≥ 13 at nonsplit primes enters only its second part, which is not needed. Second, the two-variable extremal step is applied to the pair (φ̂(u), φ̂(w)), and the binomial factor (n+k)!/(n!k!) is exactly what converts the bound into the normalisation by n! and k!.
+### Depends on (1)
+
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+Also given to the AI: [Theorem 4.3.2.1.3.1.1 · Normal form of theta series at nonsplit primes](../4.3.2.1.3_paired-derivatives-theta-product-nonsplit-prime/4.3.2.1.3.1_normal-form-theta-products-nonsplit-prime/4.3.2.1.3.1.1_normal-form-theta-series-nonsplit-primes/)
+
+**Lemmas (1)**
+
+1 routine result used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 4.3.2.1.1.A2](../../../../../../../long_paper.md#a-constantCoeff_subst_mv)
+
+[Open Appendix A](../../../../../../../long_paper.md#app-5-3-2-1-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.3.2.2.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.3.2.1.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../long_paper.md#u-U0-5-3-2-2-1))
+- Lean: `CMLattice.katz_divisibility_limit` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 为何 n!·f_n 的整除性在每个次数都无法改进？
+#### 定理 4.3.2.1.1 · 形式参数中 Taylor 系数整除性的精确性
 
-定理 5.3.2.1（§5.3.2.1）需要在每个位 σ 处，找到一个秩 12 theta 函数的某个 n_σ 次 Taylor 系数，且它在 p 进意义下不太小。该定理通过对十二个最大块系数之积给出下界来得到这一点。命题 5.3.2.1.1（§5.3.2.1.1）提供基本输入：对每个单一次数中最佳系数的下界。在分裂素数处，这就是全部论证，并通过 Katz-sharp 级数使用两次。在非分裂素数处，它在情形 (B) 中处理未配对的剩余部分，而在情形 (A) 中剩余部分由显式级数 ℓ_x 处理；其余部分则由沿 Frobenius 伙伴的配对导数处理，这些导数按下一个同级小节中的 Frobenius 配组来组织。
+*为何 n!·f_n 的整除性在每个次数都无法改进？*
 
-记 λ = ρ_p − 1/(p−1)。这里权重 ρ_p 记录 p 在 K = ℚ(√−d) 中的分解方式：若 p 分裂，则为 1/(p−1)；若 p 惰性，则为 1/(p²−1)；若 p = d，则为 1/(2(p−1))。对于 CM 曲线形式参数 φ̂ 的整级数 f，预期的整除性为 |n!·f_n| ≤ p^{λn}。新引入的对象是极值规范化系数 c_n，即 |n!·g_n| / p^{λn} 在所有整级数 g 上的最大值。它衡量在 n 次处最佳整级数与预期界的接近程度，并且该最大值由单个幂 φ̂^{j(n)} 取到。该命题断言对每个 n 都有 c_n ≥ 1。因此该整除性在任何次数上都无法改进，并且这对每个素数都成立：分裂素数、惰性素数、分歧素数 p = d，以及小于 13 的非分裂素数。
+期刊分档：**技术性**
 
-证明采用反证法。整的加法公式 φ̂(u+w) = H(φ̂(u), φ̂(w)) 与系数的二项式公式相结合，使极值系数具有次乘性：c_{n+k} ≤ c_n·c_k。因此只要有一个 c_n < 1，就迫使 Σ c_k 收敛，从而 c_k → 0。随后将此应用于整的 ϖ-重标度 Lubin–Tate 逆级数 S（在另一节中证明），它满足 S − S^{p^e} = X + πE。于是 S 除有限多个系数外都落在 𝔪 中，从而 S 约化为一个多项式 P，满足 (X − X^q)∘P = X。这是不可能的，因为 deg(Q∘P) = q·deg P 永远不等于 1。有两处细节值得注意。第一，所引用的整性结果只用到其第一部分，而这一部分对每个素数都成立；非分裂素数处的限制 p ≥ 13 只出现在其第二部分，而第二部分并不需要。第二，二元极值步骤应用于数对 (φ̂(u), φ̂(w))，而二项式因子 (n+k)!/(n!k!) 恰好把该界转化为按 n! 与 k! 的规范化。
+**陈述：**对每个次数 n，存在 CM 曲线形式参数 φ̂ 的一个整幂级数 f，其规范化 Taylor 系数满足 |n!·f_n| ≥ p^{λn}，其中 λ = ρ_p − 1/(p−1)；因此预期的整除性 |n!·f_n| ≤ p^{λn} 在任何单一次数上都无法改进。
+
+**为什么需要：**这一步防止后面要相乘的一些量过小。上一级利用 Katz 界的尖锐性，选出系数足够大的整系数级数，用于分裂素数处的六块估计，也用于不分裂情形 (B) 中未配对的剩余次数。缺少这一步，十二块乘积的下界就少了这些次数的贡献。
+
+**怎么证** (*AI 测试所用的总结原文*)：最佳归一化系数 c_k = max_{f ∈ 𝔬[[φ̂]]} |k!·f_k| / p^{(ρ_p − 1/(p−1))k} 由 φ 的整加法公式是次可乘的，因此若其中某一个小于 1，则它们可求和且趋于 0。于是，与 p 上方的一个一致化元相伴的 φ̂ 中的整级数，经满足 |ϖ| = p^{−ρ_p} 的 ϖ 重新标度后，模极大理想将约化为一个多项式 P，对 p 的某个幂 q > 1 满足 P − P^q = X，而比较次数可知这是不可能的。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**约化为多项式右逆**
+>
+> 证明的关键是让某一阶整除性的严格改进控制重标度后的 Lubin–Tate 逆级数的整个尾部。否则，约化后仍可能有无穷多个非零系数，无法比较多项式的次数。整加法公式把这一阶的改进传递到高阶，迫使归一化的上界趋于零。**约化为多项式右逆**使尾部消失，同时保留求逆恒等式，但复合中的外层多项式次数大于一，复合结果不可能是一次式。
+
+#### 依赖 (1)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+AI 测试中还提供了：[定理 4.3.2.1.3.1.1 · 非分裂素数处 theta 级数的标准形](../4.3.2.1.3_paired-derivatives-theta-product-nonsplit-prime/4.3.2.1.3.1_normal-form-theta-products-nonsplit-prime/4.3.2.1.3.1.1_normal-form-theta-series-nonsplit-primes/)
+
+**引理 (1)**
+
+本节用到 1 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 4.3.2.1.1.A2](../../../../../../../long_paper.md#a-constantCoeff_subst_mv)
+
+[打开附录 A](../../../../../../../long_paper.md#app-5-3-2-1-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -38,6 +83,6 @@ The proof is by contradiction. The integral addition formula φ̂(u+w) = H(φ̂(
 
 - `CMLattice.katz_divisibility_limit` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.1_some-jet-is-no-more-divisible/4.3.2.1.1_sharpness-divisibility-taylor-coefficients-formal-parameter/Proof.lean:103](Proof.lean#L103)
 
-**Parent:** [Theorem 4.3.2.1: Some jet is no more divisible than predicted: for degrees n_σ near the nominal …](../)
+**Parent:** [Theorem 4.3.2.1 · Some jet is no more divisible than predicted: for degrees n_σ near the nominal …](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.1_some-jet-is-no-more-divisible/4.3.2.1.1_sharpness-divisibility-taylor-coefficients-formal-parameter`.

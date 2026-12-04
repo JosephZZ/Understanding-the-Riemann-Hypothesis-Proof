@@ -1,4 +1,4 @@
-<!-- Theorem 2.3.2 (§2.3.2): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../long_paper.md -->
+<!-- Theorem 2.3.2 (§2.3.2): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../long_paper.md -->
 
 <a id="u-U0-3-3-2-1"></a>
 
@@ -6,7 +6,7 @@
 
 This section proves that translating the j-th lift datum by Hecke double cosets of depth at most 𝔯 at the primes of a marked set Λ multiplies p-adic gauges by at most p^{Σ_{l∈Λ}A_l + 𝔯·Σ_{σ∈ev(Λ)}low_j(σ) − J_p(j,ev(Λ))}. The point is that the jet divisibility J_p of [Theorem 2.3.2.1](2.3.2.1_divisibility-schur-jets-non-split-prime/paper.md) survives the translation: the translation is paid for column by column, at most 𝔯 per column of height ≠ 1 and one unit per column of height one, at the places above Λ.
 
-The argument has four ingredients. First, the Cartan decomposition writes the translating element as integral · diagonal · integral, where the diagonal part has entries p on a set J_l of i_l ≤ 𝔯 indices. Second, the gauge criterion ([Lemma 2.3.2.A6](../../../../../long_paper.md#a-Parameters-mem_raises_of_jet_bound)) reduces the statement to a weighted bound on Schur jets of standard data: the integral factors are harmless and the diagonal factor rescales the jet variables. Third, [Theorem 2.3.2.1](2.3.2.1_divisibility-schur-jets-non-split-prime/paper.md) bounds the Schur jets of theta products, with a carefully chosen charge. Fourth, the balance identity for marked sets ([Proposition 2.3.3.A3](../../../../../long_paper.md#a-Data-IsMarked-sum_inducedPlace_sub_star_eq_zero)) cancels the determinant contribution of the diagonal factor.
+The argument has four ingredients. First, the Cartan decomposition writes the translating element as integral · diagonal · integral, where the diagonal part has entries p on a set J_l of i_l ≤ 𝔯 indices. Second, the gauge criterion ([Proposition 2.3.2.A6](../../../../../long_paper.md#a-Parameters-mem_raises_of_jet_bound)) reduces the statement to a weighted bound on Schur jets of standard data: the integral factors are harmless and the diagonal factor rescales the jet variables. Third, [Theorem 2.3.2.1](2.3.2.1_divisibility-schur-jets-non-split-prime/paper.md) bounds the Schur jets of theta products, with a carefully chosen charge. Fourth, the balance identity for marked sets ([Proposition 2.3.3.A3](../../../../../long_paper.md#a-Data-IsMarked-sum_inducedPlace_sub_star_eq_zero)) cancels the determinant contribution of the diagonal factor.
 
 The depth lies in [Theorem 2.3.2.1](2.3.2.1_divisibility-schur-jets-non-split-prime/paper.md), the divisibility of Schur jets at non-split primes, and in the normal form of theta products that feeds it (both proved in their own sections). What is new here is the choice of charge. It has to make the coupling hypothesis of [Theorem 2.3.2.1](2.3.2.1_divisibility-schur-jets-non-split-prime/paper.md) hold, and the total charge of the boxes has to be offset by the rescaling: exactly at the places above Λ̄, and up to the stated cost at the places above Λ.
 
@@ -28,9 +28,9 @@ Two facts about S_κ are used below. For a power series F in matrix variables z_
 
 **Gauges.** For a finite adelic point h of a unitary group, R(h) denotes the matrix ∏_τ det(h_τ)^{e_τ}·S_κ((h_τ)_τ) of the weight in question. Here h_τ is the image of h under the extension, to the completion at the prime it induces, of the weight embedding φ_τ(x) = ι(τ(x̄)). The gauge of a vector v at h is gauge_h(v) = max_{i′} |(R(h^{−1})·ι(v))_{i′}|.
 
-A theta datum F raises gauges by at most c (from 1 to 1) if gauge_h(k(ω(g₁,h)F)ξ) ≤ max(c,0)·gauge_{g₁}(ξ) for all g₁, h, ξ. Here k(F)ξ is the kernel lift of ξ. Below c is always a power of p, hence positive, so max(c,0) = c.
+A theta datum F raises gauges by at most c (from 1 to 1) if gauge_h(k(ω(g₁,h)F)ξ) ≤ max(c,0)·gauge_{g₁}(ξ) for all g₁, h and all vectors ξ in the source weight space of U(X_j). Here k(F)ξ is the pointwise action of the jet matrix for the datum F on ξ. Below c is always a power of p, hence positive, so max(c,0) = c.
 
-**The lift kernel and standard data.** k is the theta kernel of the j-th lift X_j → X_{j+1}, twisted by ϑ, of scale π̄_G·s, where s is the jet scale. Its kernel lift of ξ is the vector SchurJet(T_{π̄_G s}F)·ξ, where T_a F is the scaled Taylor series of the datum F. The j-th translated datum of x is Φ_{x,j} = ϱ(x_j)θ°, with θ° the normalised vacuum of Hom(X_j, X_{j+1}).
+**The lift kernel and standard data.** k is the theta kernel of the j-th lift X_j → X_{j+1}, twisted by ϑ^{j+1}, of scale π̄_G·s, where s is the jet scale. Its jet matrix for F sends ξ to the vector SchurJet(T_{π̄_G s}F)·ξ, where T_a F is the scaled Taylor series of the datum F. The j-th translated datum of x is Φ_{x,j} = ϱ(x_j)θ°, with θ° the normalised vacuum of Hom(X_j, X_{j+1}).
 
 Standard data for δ ∈ O_K are the elements of the span, over {z ∈ ℂ : |ι(z)| ≤ 1}, of the translates ϱ(y)θ° with δy integral at all places above p.
 
@@ -65,7 +65,7 @@ where m(i′) = Σ_τ Σ_{h<n′} Σ_{columns of height h of i′_τ} Σ_{boxes}
 
 **Step 1 (arithmetic of p).**
 - By [Lemma 2.3.2.A2](../../../../../long_paper.md#a-Data-IsMarked-not_dvd_gProd_mul_N), p ∤ g₀g₁ and p ≠ N.
-- Since Λ is marked, p does not split in K: χ_K(p) ≠ 1. Every prime dividing N₁ splits in K ([Lemma 4.3.2.1.A13](../../../../../long_paper.md#a-Parameters-chiK_eq_one_of_dvd)), so p ∤ N₁, and therefore |ι(s₁)| = 1 for the period factor s₁ ([Lemma 4.3.2.1.A19](../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one)).
+- Since Λ is marked, p does not split in K: χ_K(p) ≠ 1. Every prime dividing N₁ splits in K ([Lemma 4.3.2.1.A13](../../../../../long_paper.md#a-Parameters-chiK_eq_one_of_dvd)), so p ∤ N₁, and therefore |ι(s₁)| = 1 for the period factor s₁ ([Proposition 4.3.2.1.A19](../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one)).
 - For every l ∈ Λ, v_l(p) = 1 ([Lemma 2.3.4.A10](../../../../../long_paper.md#a-Data-IsMarked-valuation_p)), so p is a uniformiser of E_l.
 
 **Step 2 (Cartan decomposition).** Let l ∈ Λ. Since the double coset of depth i_l is non-empty, i_l ≤ n′ ([Theorem 2.3.2.A14](../../../../../long_paper.md#a-le_card_of_mem_basicDoubleCoset)), so we may choose J_l ⊂ {1, …, n′} with #J_l = i_l. Let t_l be the diagonal matrix with entry p at the indices in J_l and 1 elsewhere. Since p is a uniformiser at l, t_l lies in the double coset of depth i_l ([Theorem 2.3.2.A11](../../../../../long_paper.md#a-diagGL_mem_basicDoubleCoset)). That double coset equals GL_{n′}(O_l)·t_l·GL_{n′}(O_l) ([Theorem 2.3.2.A10](../../../../../long_paper.md#a-basicDoubleCoset_eq)). Hence
@@ -93,7 +93,7 @@ Therefore |u_τ(b)| = p^{ε_τ(b)}, where
 
   ε_τ(b) = [l(τ)∈Λ][b∈J_{l(τ)}] − [l̄(τ)∈Λ][b∈J_{l̄(τ)}].
 
-**Step 6 (reduction to a jet bound).** By Step 1, p ∤ levelNorm(ϑ), p ≠ N and p ∤ g₀g₁, so Φ_{x,j} is standard data for δ = 1 ([Lemma 2.3.2.A1](../../../../../long_paper.md#a-Data-IsGoodDatum-translateDatum_mem_standardData)). We apply the gauge criterion ([Lemma 2.3.2.A6](../../../../../long_paper.md#a-Parameters-mem_raises_of_jet_bound)) with x = a, d = t, y = b, which are allowed by Steps 3 and 5. Put
+**Step 6 (reduction to a jet bound).** By Step 1, p ∤ levelNorm(ϑ), p ≠ N and p ∤ g₀g₁, so Φ_{x,j} is standard data for δ = 1 ([Lemma 2.3.2.A1](../../../../../long_paper.md#a-Data-IsGoodDatum-translateDatum_mem_standardData)). We apply the gauge criterion ([Proposition 2.3.2.A6](../../../../../long_paper.md#a-Parameters-mem_raises_of_jet_bound)) with x = a, d = t, y = b, which are allowed by Steps 3 and 5. Put
 
   C = Σ_{l∈Λ}A_l + 𝔯 Σ_{σ∈ev(Λ)}low_j(σ) − J_p(j, ev(Λ)).
 
@@ -109,7 +109,7 @@ The two alternatives exclude each other ([Lemma 2.3.2.A3](../../../../../long_pa
 
   |ι SchurJet_{i′,i}(T_{π̄_G s}F)| ≤ p^{m(i′) − J_p(j, ev(Λ))}.   (∗∗)
 
-The space Hom(X_j, X_{j+1}) is a standard hermitian space ([Theorem 2.3.2.A13](../../../../../long_paper.md#a-instIsStdProdHomStdSpace)), and the (i′,i)-entry of the Schur jet is a linear form on power series. By [Lemma 2.3.2.A7](../../../../../long_paper.md#a-Parameters-norm_jetSeries_le) (with c = π̄_G) it therefore suffices to prove the bound |ι SchurJet_{i′,i}(Θ)| ≤ p^{m(i′) − J_p} for every theta product Θ of scale r = |ι(π̄_G s₁)|.
+The space Hom(X_j, X_{j+1}) is a standard hermitian space ([Theorem 2.3.2.A13](../../../../../long_paper.md#a-instIsStdProdHomStdSpace)), and the (i′,i)-entry of the Schur jet is a linear form on power series. By [Proposition 2.3.2.A7](../../../../../long_paper.md#a-Parameters-norm_jetSeries_le) (with c = π̄_G) it therefore suffices to prove the bound |ι SchurJet_{i′,i}(Θ)| ≤ p^{m(i′) − J_p} for every theta product Θ of scale r = |ι(π̄_G s₁)|.
 
 We have r ≤ 1, because |ι(π̄_G)| ≤ 1 ([Lemma 2.3.2.A4](../../../../../long_paper.md#a-Data-norm_star_piG_le_one)) and |ι(s₁)| = 1 (Step 1). The Schur matrix has integer coefficients, so ι of the Schur jet of a series is the Schur jet of its ι-image. By [Theorem 4.3.2.1.3.1](../../../4_integral-forms-are-long/4.3_cost-one-lift/4.3.2_twisted-hecke-values-repay-directions/4.3.2.1_some-jet-is-no-more-divisible/4.3.2.1.3_paired-derivatives-theta-product-nonsplit-prime/4.3.2.1.3.1_normal-form-theta-products-nonsplit-prime/paper.md) (applicable since χ_K(p) ≠ 1) we obtain ϖ, π with |ϖ| = p^{−ρ_p} and |π| = p^{(χ_K(p)−1)/2}, and Θ is integral on the null cone of the couplings pr_e σ = σ_{−p^e}σ, e ∈ S_B, up to degree B.
 
@@ -167,7 +167,7 @@ and
 
   Σ_τ [l(τ)∈Λ]·𝔯·low_j(τ) = 𝔯 Σ_{σ∈ev(Λ)}low_j(σ).
 
-Summing (†) over τ gives X ≤ C, which is (∗). By [Lemma 2.3.2.A6](../../../../../long_paper.md#a-Parameters-mem_raises_of_jet_bound), ω(1,g)Φ_{x,j} raises gauges by at most max(p^C, 0) = p^C. ∎
+Summing (†) over τ gives X ≤ C, which is (∗). By [Proposition 2.3.2.A6](../../../../../long_paper.md#a-Parameters-mem_raises_of_jet_bound), ω(1,g)Φ_{x,j} raises gauges by at most max(p^C, 0) = p^C. ∎
 
 **3. Remarks**
 

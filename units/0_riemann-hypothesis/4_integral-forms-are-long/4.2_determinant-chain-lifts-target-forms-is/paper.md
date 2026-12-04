@@ -1,4 +1,4 @@
-<!-- Theorem 4.2 (§4.2): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../long_paper.md -->
+<!-- Theorem 4.2 (§4.2): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../long_paper.md -->
 
 <a id="u-U0-5-2"></a>
 
@@ -84,7 +84,7 @@ Recall that a space V has **rigid labels** if this conclusion holds for every p 
 
 Fix an m-fold twist ϑ and 1 ≤ j ≤ m, and put i = j − 1.
 
-**On Y₀.** By [Lemma 4.2.1.A10](../../../../long_paper.md#a-Data-hasSum_inner_triLift) there is a constant C_i, independent of ϑ, such that for x, y ∈ F(Y₀)
+**On Y₀.** By [Proposition 4.2.1.A10](../../../../long_paper.md#a-Data-hasSum_inner_triLift) there is a constant C_i, independent of ϑ, such that for x, y ∈ F(Y₀)
 
   Σ_γ C_i·ρ(γ)⟨x, R(γ)y⟩/#Mat_{ρ_1×ρ_0}(O_E/𝔪(ϑ)) = w_0(ϑ)⟨a x, a y⟩.
 
@@ -149,7 +149,7 @@ By [Theorem 2.3.4.1.3.1.A1](../../../../long_paper.md#a-Function-Injective-of_ke
 
   0 = ⟨ι_ϑ y, ι_ϑ y⟩ = [K₀ : J_m(ϑ)]·d·‖u y‖².
 
-The index is non-zero by [Theorem 2.1.1.A19](../../../../long_paper.md#a-relIndex_ne_zero_of_isLevel), and d ≥ 1. Hence u y = W^{(0)}_m(j_0 y) = 0. [Lemma 4.4.1.A5](../../../../long_paper.md#a-IsTriangle-eq_zero_of_weightedChain), with i = 0 and n = m, gives y = 0.
+The index is non-zero by [Theorem 2.1.1.A19](../../../../long_paper.md#a-relIndex_ne_zero_of_isLevel), and d ≥ 1. Hence u y = W^{(0)}_m(j_0 y) = 0. [Proposition 4.4.1.A5](../../../../long_paper.md#a-IsTriangle-eq_zero_of_weightedChain), with i = 0 and n = m, gives y = 0.
 
 **7. Rigid labels on Y₀ and on W_j**
 
@@ -179,7 +179,7 @@ This is the tame parahoric type (ψ; χ_1, …, χ_m) at x with block-0 action g
 
 **(b) The space W_j.** Fix 1 ≤ j ≤ m, p and a chosen place x. We apply [Theorem 4.2.2](4.2.2_uniqueness-primitive-label-hecke-eigen-part/paper.md) with L = θ_j^\*(1), the j-th single lift for the trivial twist.
 
-*L is injective* by [Lemma 4.3.1.2.A3](../../../../long_paper.md#a-Data-auxLift_injective).
+*L is injective* by [Proposition 4.3.1.2.A3](../../../../long_paper.md#a-Data-auxLift_injective).
 
 *Sphericity.* The trivial twist has empty ramification set. So the level places of the j-th auxiliary pair, closed under conjugation, are exactly the chosen places closed under conjugation. [Lemma 4.1.A9](../../../../long_paper.md#a-Data-lifts_auxLift) therefore applies at every split place w off the level, and shows that θ_j^\*(1)y is spherical at w for every y in the p-part. Its Hecke polynomial is
 

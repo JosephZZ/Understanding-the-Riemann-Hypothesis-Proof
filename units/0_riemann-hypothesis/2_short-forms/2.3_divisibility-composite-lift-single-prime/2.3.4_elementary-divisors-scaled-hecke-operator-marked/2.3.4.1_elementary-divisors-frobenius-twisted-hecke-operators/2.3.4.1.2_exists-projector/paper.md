@@ -1,10 +1,10 @@
-<!-- Theorem 2.3.4.1.2 (§2.3.4.1.2): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../long_paper.md -->
+<!-- Theorem 2.3.4.1.2 (§2.3.4.1.2): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../long_paper.md -->
 
 <a id="u-U0-3-3-3-1-2"></a>
 
 ###### 2.3.4.1.2. An approximate projector modulo w^c
 
-This section constructs, for every level θ and every c ≥ 0, a matrix Z and weights b with three properties:
+For a coordinate index a with 0 ≤ a < k−1 and its successor r = a+1, this section constructs, for every level θ and every c ≥ 0, a matrix Z and weights b with three properties:
 - every vector ZF satisfies the excess condition modulo w^c at level θ;
 - against every vector y that satisfies the excess condition modulo w^c at the lower level θ − (4c+2), the operator diag(b)Z acts as multiplication by p^{(k+k²)o₀N²} modulo w^c;
 - diag(b) intertwines ρ(γᵀ) with ρ(γ)ᵀ.

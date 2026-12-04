@@ -1,15 +1,15 @@
-<!-- Theorem 4.2.1.1.1 (§4.2.1.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../long_paper.md -->
+<!-- Theorem 4.2.1.1.1 (§4.2.1.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-2-1-1-1-1"></a>
 
 ###### 4.2.1.1.1. Exchange for partner data with an implicit constant
 
-This section compares two theta integrals of complementary rank. Let W be a hermitian space of even rank n = b + r, let V have rank r and U rank b, and suppose that W becomes ℍ ⊕ X after adding p ≥ 1 hyperbolic planes. Fix a split tame character 𝔠 with tame set S. We compare the theta integral over [U(V)] of a datum whose component at S is Φ with the theta integral over [U(U)] of a datum whose component at S is Ψ, where (Φ, Ψ) are partners. The two agree up to a constant c that depends only on 𝔠, and C·|c|² is the L-value product Π_𝔠(r − n/2) times the equal-rank ratio of ℍ ⊕ X, with C independent of 𝔠.
+This section compares two theta integrals of complementary rank. Let W be a hermitian space of even rank n = b + r, let V have rank r and U rank b, and suppose that W becomes ℍ ⊕ X after adding p ≥ 1 hyperbolic planes. Equip W, X, U and V with chosen adelic frames as in §1. Fix a split tame character 𝔠 with tame set S. We compare the theta integral over [U(V)] of a datum whose component at S is Φ with the theta integral over [U(U)] of a datum whose component at S is Ψ, where (Φ, Ψ) are partners. The two agree up to a constant c that depends only on 𝔠, and C·|c|² is the L-value product Π_𝔠(r − n/2) times the equal-rank ratio of ℍ ⊕ X, with C independent of 𝔠.
 
 The proof has three moves.
 
 1. For the standard row and column data the identity is a standard exchange. It is produced at the top of a tower ([Theorem 4.2.1.1.1.1](4.2.1.1.1.1_top-tower/paper.md)) and carried down to W by taking zero terms along hyperbolic planes ([Theorem 4.2.1.1.1.2](4.2.1.1.1.2_removing-hyperbolic-planes-from-standard-exchange/paper.md)). In this construction the small side is the opposite space U⁻ rather than U, and its real datum is the flip y^φ of y.
-2. To pass from standard data to all partners, note that the difference of the two theta integrals, viewed as a function of the S-component, is equivariant for GL_n(F_S) ([Lemma 4.2.1.1.1.A15](../../../../../../../long_paper.md#a-exists_isEquivariantLift)). Its kernel is therefore a stable space. [Proposition 4.2.1.1.1.A17](../../../../../../../long_paper.md#a-partner_mem_of_stdColDatum) shows that a stable space containing one standard datum contains every partner.
+2. To pass from standard data to all partners, note that the difference of the two theta integrals, viewed as a function of the S-component, is equivariant for GL_n(F_S) ([Proposition 4.2.1.1.1.A15](../../../../../../../long_paper.md#a-exists_isEquivariantLift)). Its kernel is therefore a stable space. [Proposition 4.2.1.1.1.A17](../../../../../../../long_paper.md#a-partner_mem_of_stdColDatum) shows that a stable space containing one standard datum contains every partner.
 <a id="l-5-2-1-1-1a"></a>3. Lemma 4.2.1.1.1a.21, the flip of the theta kernel, turns the integral over [U(U⁻)] back into an integral over [U(U)]. The flip multiplies the S-coordinates by the unit c₀ of norm −1. The partner law absorbs this unit at the cost of the factor χ(t)^b, which has modulus one.
 
 The depth lies in Theorems [4.2.1.1.1.1](4.2.1.1.1.1_top-tower/paper.md) and [4.2.1.1.1.2](4.2.1.1.1.2_removing-hyperbolic-planes-from-standard-exchange/paper.md), which are proved in their own sections, and in the contraction-and-averaging argument of [Proposition 4.2.1.1.1.A17](../../../../../../../long_paper.md#a-partner_mem_of_stdColDatum). What remains here is the assembly, which has to keep track of splittings, frames and characters exactly.
@@ -21,13 +21,13 @@ The depth lies in Theorems [4.2.1.1.1.1](4.2.1.1.1.1_top-tower/paper.md) and [4.
 - a unit c₀ ∈ Ô^× with c̄₀c₀ = −1 ([Theorem 4.2.1.1.1.A7](../../../../../../../long_paper.md#a-star_normNegOne_mul_self)). This is a unit of Ô and not an element of E: an element of E has norm |τ(c₀)|² > 0 at each complex embedding τ, so it cannot have norm −1;
 - a finite idele α, the scale in which finite coordinates are normalised.
 
-**Hermitian spaces.** A hermitian space Y of rank N is given by a hermitian matrix J_Y and an adelic frame x_Y, and it has a list of signs at the infinite places. We write neg(Y) for the number of negative signs. U(Y) is its unitary group and [U(Y)] = U(Y)(E)\U(Y)(𝔸) carries the quotient measure. The rational points are the g with x_Y g x_Y⁻¹ rational. ℍ denotes the hyperbolic plane, with one positive and one negative sign.
+**Hermitian spaces.** A hermitian space Y of rank N is given by a hermitian matrix J_Y and a chosen adelic frame x_Y, and it has a list of signs at the infinite places. In this frame the Gram matrix is the diagonal matrix of those signs at every infinite place and the identity at every finite place. We write neg(Y) for the number of negative signs. U(Y) is its unitary group and [U(Y)] = U(Y)(E)\U(Y)(𝔸) carries the quotient measure. The rational points are the g with x_Y g x_Y⁻¹ rational. ℍ denotes the hyperbolic plane, with one positive and one negative sign.
 
 **Splittings.** An adapted splitting D of Y over Y′ with p planes is an identification Y ≅ ℍ^p ⊕ Y′ whose adelic frame has orthonormal columns at the infinite places and integral entries at the finite places. Exchanging the two isotropic frames in every plane gives the reverse D^∨, which is again adapted ([Theorem 4.2.1.1.1.A3](../../../../../../../long_paper.md#a-instIsBaseAdaptedSymm)). Splittings of Y over Y′ and of Y′ over Y″ compose to a splitting of Y over Y″, adapted if both are ([Theorem 4.2.1.1.1.A4](../../../../../../../long_paper.md#a-instIsBaseAdaptedSumComp)).
 
 **Data.** For a pair (Y, T) a datum is a function on the adelic matrices of size rk T × rk Y. Given a real datum v, a function Ψ on matrices over F_S = ∏_{w∈S} E_w, and the finite vacuum vac ([Theorem 2.2.1.1.A26](../../../../../../../long_paper.md#a-stdLattice-isVacuum_finVac)), v ⊗ Ψ ⊗ vac denotes the datum with real component v, component Ψ at the places of S, and the vacuum at all other finite places. A real datum is rapidly decreasing (rapid for short) if all its weighted norms ∫(1+|x|²)^k |v(x)|² dμ(x) are finite. Here μ is Lebesgue measure normalised by the Gaussian vacuum ([Theorem 2.1.1.1.1.A18](../../../../../../../long_paper.md#a-isVacuum_realVac)).
 
-**Theta kernels and integrals.** θ^{Y,T}_{a,b}(f)(g, h), for g ∈ U(Y)(𝔸) and h ∈ U(T)(𝔸), is the theta kernel of the datum f with splitting characters a and b. The theta integral of the pair (Y, T) is ∫_{[U(T)]} θ^{Y,T}_{a,b}(f)(g, h) dh. In the kernel, the second character enters only through the factor b⁻¹(det g). Hence, for every character γ,
+**Theta kernels and integrals.** θ^{Y,T}_{a,b}(f)(g, h), for g ∈ U(Y)(𝔸) and h ∈ U(T)(𝔸), is the theta kernel of the datum f with splitting characters a and b. The theta integral of the pair (Y, T) is ∫_{[U(T)]} θ^{Y,T}_{a,b}(f)(g, h) dh. In the kernel, the characters a and b of U(1)(𝔸) enter only through the factor a(det h)·b⁻¹(det g). Hence, for every character γ,
 
 (★)  θ^{Y,T}_{a, bγ⁻¹}(f)(g, h) = γ(det g) · θ^{Y,T}_{a,b}(f)(g, h).
 
@@ -59,13 +59,13 @@ For a real datum y of (U, W), its flip y^φ is the real component of φ^\*(y ⊗
 
 **2. Statement**
 
-**Theorem 4.2.1.1.1.** Assume the following:
+**Theorem 4.2.1.1.1.** Let W, X, U and V have chosen adelic frames as in §1. Assume the following:
 - n = b + r is even, and σ is the ordering above;
 - Y₀ = ℍ ⊕ X, and A is an adapted splitting of Y₀ over W with p ≥ 1 planes;
 - the sign condition 1 + neg(X) = p + neg(V) + neg(U) holds;
 - z is a rapid real datum for (Y₀, Y₀), y is a rapid real datum for (U, W), and μ is a weight.
 
-Then there are C ∈ ℝ and a rapid real datum v for (W, V) with the following property. For every split tame character 𝔠 = (ν, S, χ) of weight μ, put γ = ν⁻¹υ^{n/2}. There is c ∈ ℂ with C|c|² = Π_𝔠(r − n/2)·R_𝔠(Y₀, z) such that, for all partners (Φ, Ψ) for χ with Ψ locally constant and all g ∈ U(W)(𝔸),
+Then there are C ∈ ℝ and a rapid real datum v for (W, V) with the following property. For every split tame character 𝔠 = (ν, S, χ) of weight μ, put γ = ν⁻¹(υ|_{U(1)(𝔸)})^{n/2}, a character of the norm-one ideles U(1)(𝔸). There is c ∈ ℂ with C|c|² = Π_𝔠(r − n/2)·R_𝔠(Y₀, z) such that, for all partners (Φ, Ψ) for χ with Ψ locally constant and all g ∈ U(W)(𝔸),
 
 ∫_{[U(V)]} θ^{W,V}_{γ,1}(v ⊗ Φ ⊗ vac)(g, h) dh = c ∫_{[U(U)]} θ^{U,W}_{γ,γ}(y ⊗ Ψ ⊗ vac)(h, g) dh.
 
@@ -115,7 +115,7 @@ and for every integral b × n matrix ζ, as functions on U(W)(𝔸),
 
 Here Θ_L and Θ_S are the large-side and small-side integrals of the triple (W, V, U⁻). We take v := v₀ and keep this C. Fix now a split tame character 𝔠 of weight μ and write c = c(𝔠).
 
-**Step 4 (from standard data to all partners).** Apply [Lemma 4.2.1.1.1.A15](../../../../../../../long_paper.md#a-exists_isEquivariantLift) to W, V, the small side U⁻, the ordering σ, the rapid data v₀ and y^φ, and the constant c. This gives a space M of Schwartz–Bruhat functions on n × b matrices over F_S and an equivariant lift 𝒟 on M such that, for every partner pair (Φ, Ψ) with Ψ locally constant, Ψ ∈ M and
+**Step 4 (from standard data to all partners).** Apply [Proposition 4.2.1.1.1.A15](../../../../../../../long_paper.md#a-exists_isEquivariantLift) to W, V, the small side U⁻, the ordering σ, the rapid data v₀ and y^φ, and the constant c. This gives a space M of Schwartz–Bruhat functions on n × b matrices over F_S and an equivariant lift 𝒟 on M such that, for every partner pair (Φ, Ψ) with Ψ locally constant, Ψ ∈ M and
 
 𝒟Ψ = Θ_L(v₀, Φ) − c·Θ_S(y^φ, Ψ).
 
@@ -154,7 +154,7 @@ Finally, by [Theorem 4.2.1.1.1.A14](../../../../../../../long_paper.md#a-ReadsAt
 
 *(c) The integrals.* We use two facts.
 - [Lemma 4.2.1.1.1.A19](../../../../../../../long_paper.md#a-isForm_neg_iff_and_integral_neg) applies to W = U and S = U⁻: the signs are opposite, and the frames x_{U⁻} = λx_U differ by the central scalar λ. This scalar cancels in x g x⁻¹, so x_{U⁻} g x_{U⁻}⁻¹ is rational exactly when x_U g x_U⁻¹ is. The rational points therefore correspond under the identity on matrices, and [Lemma 4.2.1.1.1.A19](../../../../../../../long_paper.md#a-isForm_neg_iff_and_integral_neg) gives ∫_{[U(U⁻)]} G(h) dh = ∫_{[U(U)]} G(h) dh for every integrable G.
-- νυ^{n/2} = γ⁻¹υ^n. Moreover, replacing the second character υ^b of the small side by γ⁻¹υ^b multiplies the kernel by γ(det g) by (★). This factor does not depend on the variable of integration and appears on both sides of the comparison.
+- With υ restricted to U(1)(𝔸), νυ^{n/2} = γ⁻¹υ^n. Moreover, replacing the second character υ^b of the small side by γ⁻¹υ^b multiplies the kernel by γ(det g) by (★). This factor does not depend on the variable of integration and appears on both sides of the comparison.
 
 For g ∈ U(W)(𝔸) we compute:
 

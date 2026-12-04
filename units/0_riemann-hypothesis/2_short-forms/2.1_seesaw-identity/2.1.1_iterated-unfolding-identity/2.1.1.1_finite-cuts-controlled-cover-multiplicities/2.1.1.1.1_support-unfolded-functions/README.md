@@ -1,40 +1,95 @@
-# 2.1.1.1.1 Support of the unfolded functions
+# Theorem 2.1.1.1.1 · Support of the unfolded functions
 
-*Theorem 2.1.1.1.1* · `U0.3.1.3.1.1`
+*Where can the stage-k unfolded function P_k be non-zero?*
 
-**Question.** Where can the stage-k unfolded function P_k be non-zero?
+`U0.3.1.3.1.1` · Journal tier: **technical**
 
-**Statement.** Support of the unfolded function: if the stage-k unfolded function of a ramified source form is non-zero at a point x, then the lines of the lattice of x lie within k valuation steps of their reference position at the places of the twist's conductor and its conjugate, and exactly at the reference position at all other finite places.
+**Statement:** Wherever the stage-k unfolded function P_k of a ramified source form is non-zero at g, the string lines of the lattice of g_f sit exactly at their reference position at every finite place outside the conductor places Q ∪ Q̄ of the twist, and within k valuation steps of it at the places of Q ∪ Q̄.
 
-**Summary (core idea).** Induct on k: at stage 0 the Bessel coefficient of φ is supported, up to Bessel translation, on the chosen level, so the lines sit exactly at their reference position; each unfolding step writes P_{k+1} as an integral of P_k against a constant term of the theta datum of the next lift, and because that datum is invariant only under Heisenberg translation by the generator of the twist's conductor, the lines can move by at most one more valuation step at Q ∪ Q̄ and nowhere else. The one remaining freedom, in paired directions at the places above the level prime N, is excluded because φ is ramified: at such a point the central unit at N would act trivially on the even-stage matrix coefficient, which therefore kills ψ − z_wψ.
+**Why it is needed:** This step lets the proof make a finite selection that covers every contribution. The parent chooses centres from bounded string-valuation vectors and uses matching valuations to move each point in the support, by a Bessel element, into one of the translates of K_f. Without this match, the finite cut could miss a Bessel orbit that contributes to the integral.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Start the induction with [Lemma 2.1.1.1.A9](../../../../../../../long_paper.md#a-Filling-Fits-exists_besselFin_mul_mem_of_ne_zero) for Bessel support at the chosen level and [Lemma 2.1.1.1.A10](../../../../../../../long_paper.md#a-Data-spansLattice_gradingY) for the reference lines. A nonzero unfolding integral gives simultaneous nonvanishing of the preceding stage and the theta constant term, and [Proposition 2.1.1.1.1.A5](../../../../../../../long_paper.md#a-Grading-HasNearLines-step) increases tolerance by one on Q ∪ Q̄ and preserves exact agreement elsewhere, using [Proposition 2.1.1.1.1.A6](../../../../../../../long_paper.md#a-Grading-IsAdaptedAt-ideleLogVal_add_rev_nonpos) for the reverse-pair bound and [Lemma 2.1.1.1.1.A17](../../../../../../../long_paper.md#a-isAdmissibleComb_name) for the vacuum expansion whose conjugate-modulus integrality gives Heisenberg invariance. In the exceptional odd-string Bessel configuration, [Proposition 2.1.1.A7](../../../../../../../long_paper.md#a-Data-isGeneric_unfoldStage) removes the unipotent factor up to a nonzero scalar, and resetting unused auxiliary entries lets [Claim 2.1b](../../../paper.md#l-3-1b) give a paired-lift coefficient in which [Lemma 2.1.1.1.1.A16](../../../../../../../long_paper.md#a-chain₂_equivariant) transports the ramifying scalar through unchanged data since the untwisted diagonal action and unramified character factors are trivial, so the stage level absorbs the translation and the ramified difference cancels.
 
-Theorem 3.1.1.1 (§3.1.1.1) builds, at every stage k ≥ 1, a finite cut of cosets out of a compact set of the form Z·K_f. Here Z is a finite set of centres supported on the conductor places Q ∪ Q̄ of the twist, indexed by the box of string-valuation vectors of width k. The construction only works if every point where a stage-k unfolded function is non-zero actually lands in that box. Proposition 3.1.1.1.1 supplies exactly this hitting condition.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new notion is a support condition: the finite part g_f lies near the lines of the stage-k grading, with tolerance k at Q. Take a basis of the lattice of g_f adapted to the flag of the grading. Its string diagonal entries βᵢ are compared in valuation with reference ideles ρᵢ, built from a = α/χ̄ and the lattice scale (a/ā) raised to the stage exponent. The proposition says that wherever the unfolded function Pₖ of a ramified source form is non-zero, these valuations agree exactly with the reference ones at every finite place outside Q ∪ Q̄. At the places of Q ∪ Q̄ they differ by at most k. Each unfolding stage therefore widens the box by one step, and only at the conductor places.
+> **The crux** · technique: **Cancellation by central translation**
+>
+> The induction hinges on ruling out one configuration at the middle line of an odd-length string. The lattice argument leaves the valuation bound for reversed pairs open there, blocking the step that controls the next stage’s support. In **cancellation by central translation**, ramification gives a difference of two forms, and equivariance carries the shift through the paired lifts using the same data. The even-stage formula uses one functional for both coefficients, and the exceptional configuration lets the stage level absorb the shift, so the coefficients cancel.
 
-The functions Pₖ are defined recursively, as integrals of Pₖ₋₁ against constant terms of theta data, so their support cannot be read off the definition. The real depth lies in one hypothesis needed at the new point: a reverse-pair bound requiring that the valuation of β′ᵢ at w plus the valuation of the paired entry at w̄ be non-negative. At the middle line of an odd string this bound can fail. The bad case is when a conjugate of the local compact group attached to X lies in the one attached to Y, at a place w dividing π_N.
+### Depends on (22)
 
-The proof inducts on k. A non-zero value of Pₖ₊₁ forces a non-zero value of Pₖ at a shifted point, together with a non-zero constant term of the theta datum. That datum is invariant under Heisenberg translations by a generator of the modulus times the standard lattice, so a one-step lemma moves the lines by at most one step, and only at Q. The bad configuration is excluded by the ramification of the source form. There, right translation by a central unit is absorbed into the stage level, so Pₖ₊₁ cannot distinguish ψ from z_wψ, and its value on ψ − z_wψ vanishes. This cancellation works only at even stages. It needs the genericity law of Gan–Gross–Prasad and four further facts: a common functional, independence from the last auxiliary point, triviality of a pair character at a split unramified place, and absorption into the level. The parity bookkeeping between the stage exponents and the string lengths is also easy to get wrong.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+Also given to the AI: [Claim 2.1b](../../../paper.md#l-3-1b)
+
+**Propositions (4)**
+
+- [Proposition 2.1.1.A4](../../../../../../../long_paper.md#a-Data-filling_fits) (**given to the AI**) `Global filling fit` — Admissible filling data fit Y₀ and its lattice, with prescribed Bessel types, standard indexing, an idempotent type kernel and the required base-point factorization.
+- [Proposition 2.1.1.A7](../../../../../../../long_paper.md#a-Data-isGeneric_unfoldStage) (**given to the AI**) `Genericity under unfolding` — For 0 ≤ k < m, every twist ϑ and source form φ, and all ξ, y, the unfolded function Pₖ(ξ, y; Yₖ^♮) is generic for the grading Yₖ^♮.
+- [Proposition 2.1.1.1.1.A5](../../../../../../../long_paper.md#a-Grading-HasNearLines-step) (**given to the AI**) `near-lines step` — One step of the lines: if x is near the lines of Y (exponent e, tolerance k) and C_T(ω(x,x′)Θ) ≠ 0, then x′ is near the lines of Y′ with exponent e′ and tolerance k+1.
+- [Proposition 2.1.1.1.1.A6](../../../../../../../long_paper.md#a-Grading-IsAdaptedAt-ideleLogVal_add_rev_nonpos) (**given to the AI**) `reverse-pair bound` — Reverse-pair bound: for an adapted basis (b, β) at a finite point x (with a non-fixing hypothesis when s is odd), ord_w β_i + ord_{w̄} β_{s−1−i} ≥ 0 for all i, w.
+
+**Lemmas (18)**
+
+18 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 2.1.1.1.1.A2](../../../../../../../long_paper.md#a-Data-exists_eq_sub_centralGen) · [Lemma 2.1.1.1.1.A3](../../../../../../../long_paper.md#a-Data-scalarFin_centralGen_mem) · [Lemma 2.1.1.1.1.A4](../../../../../../../long_paper.md#a-Data-valuation_shift_const_eq_ideleA_norm) · [Lemma 2.1.1.1.1.A10](../../../../../../../long_paper.md#a-IsAdmissibleCoeffs-support_subset) · [Lemma 2.1.1.1.1.A16](../../../../../../../long_paper.md#a-chain₂_equivariant) · [Lemma 2.1.1.1.1.A17](../../../../../../../long_paper.md#a-isAdmissibleComb_name) · [Lemma 2.1.1.1.1.A20](../../../../../../../long_paper.md#a-pairWeilFinite_scalarFin) · [Lemma 2.1.1.1.1.A21](../../../../../../../long_paper.md#a-span_piGBar) · [Lemma 2.1.1.1.1.A24](../../../../../../../long_paper.md#a-levelPlaces_not_above_N) · [Lemma 2.1.1.1.A9](../../../../../../../long_paper.md#a-Filling-Fits-exists_besselFin_mul_mem_of_ne_zero) · [Lemma 2.1.1.1.A10](../../../../../../../long_paper.md#a-Data-spansLattice_gradingY) · [Lemma 2.1.1.1.A11](../../../../../../../long_paper.md#a-Data-piIdele_spec) · [Lemma 2.1.1.1.A16](../../../../../../../long_paper.md#a-Grading-hasNearLines_zero) · [Proposition 2.1.1.A4](../../../../../../../long_paper.md#a-Data-filling_fits) (**given to the AI**) · [Proposition 2.1.1.A7](../../../../../../../long_paper.md#a-Data-isGeneric_unfoldStage) (**given to the AI**) · [Lemma 2.1.1.A9](../../../../../../../long_paper.md#a-Data-unfoldStage_update) · [Lemma 2.3.1.A1](../../../../../../../long_paper.md#a-Data-charUnramifiedAt_rankTwist_of_N_mem) · [Lemma 2.3.1.A2](../../../../../../../long_paper.md#a-Data-isSplitLevel_piPlaces)
+
+[Open Appendix A](../../../../../../../long_paper.md#app-3-1-1-1-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.3.1.3.1.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-2.1.1.1.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../long_paper.md#u-U0-3-1-3-1-1))
+- Lean: `Data.hasNearLines_of_unfoldStage_ne_zero` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 第 k 步展开函数 P_k 何处可非零？
+#### 定理 2.1.1.1.1 · 展开函数的支集
 
-定理 3.1.1.1（§3.1.1.1）在每个阶段 k ≥ 1，从形如 Z·K_f 的紧集出发构造一个有限的陪集切分。这里 Z 是一个有限的中心集合，支撑在扭曲的导子位 Q ∪ Q̄ 上，以宽度为 k 的弦赋值向量盒子为指标。只有当阶段 k 的展开函数的每个非零点确实落在这个盒子中时，该构造才成立。命题 3.1.1.1.1 恰好提供了这一命中条件。
+*第 k 步展开函数 P_k 何处可非零？*
 
-新概念是一个支撑条件：有限部分 g_f 位于阶段 k 分次的各条线附近，在 Q 处容差为 k。取 g_f 的格的一组与该分次的旗相适配的基。将其弦对角元 βᵢ 在赋值意义下与参考 idele ρᵢ 作比较，ρᵢ 由 a = α/χ̄ 以及取阶段指数次幂的格尺度 (a/ā) 构造而成。命题断言：凡是分歧源形式的展开函数 Pₖ 非零之处，在 Q ∪ Q̄ 之外的每个有限位上，这些赋值与参考赋值完全相等；在 Q ∪ Q̄ 的各位上，二者相差至多 k。因此，每一个展开阶段都把盒子加宽一步，且仅在导子位处加宽。
+期刊分档：**技术性**
 
-函数 Pₖ 是递归定义的，即 Pₖ₋₁ 对 theta 数据的常数项的积分，因此其支撑无法从定义中直接读出。真正的难点在于新点处所需的一个假设：反向配对界，要求 β′ᵢ 在 w 处的赋值加上与之配对的元素在 w̄ 处的赋值为非负。在奇数长度弦的中间线上，这个界可能不成立。坏情形是：在某个整除 π_N 的位 w 处，附属于 X 的局部紧群的某个共轭包含在附属于 Y 的局部紧群中。
+**陈述：**凡是分歧源形式的阶段 k 展开函数 P_k 在 g 处非零之处，g_f 的格的弦线在扭曲的导子位 Q ∪ Q̄ 之外的每个有限位上恰好位于其参考位置，而在 Q ∪ Q̄ 的各位上与参考位置相差不超过 k 个赋值步长。
 
-证明对 k 归纳。Pₖ₊₁ 的一个非零值迫使 Pₖ 在一个平移后的点处取非零值，同时 theta 数据的某个常数项非零。该数据在以模的一个生成元乘以标准格所给出的 Heisenberg 平移下不变，因此一个单步引理使各条线至多移动一步，且仅在 Q 处移动。坏构形由源形式的分歧性排除。在那里，由中心单位作右平移会被吸收进阶段水平，因此 Pₖ₊₁ 无法区分 ψ 与 z_wψ，其在 ψ − z_wψ 上的值为零。这一抵消仅在偶数阶段成立。它需要 Gan–Gross–Prasad 的一般性（genericity）法则以及另外四个事实：一个公共泛函、与最后一个辅助点无关、配对特征在分裂非分歧位处平凡，以及吸收进水平。阶段指数与弦长之间的奇偶性记账也很容易出错。
+**为什么需要：**这一步使证明能够用有限次选取涵盖所有有贡献的情形。父节点根据有界的弦赋值向量选取中心，并利用赋值相同这一条件，用贝塞尔群元素把支集中的每个点移入 K_f 的某个平移中。缺少这种匹配，有限截集就可能漏掉对积分有贡献的贝塞尔轨道。
+
+**怎么证** (*AI 测试所用的总结原文*)：用 [Filling.Fits.exists_besselFin_mul_mem_of_ne_zero] 给出所选层级处的 Bessel 支集，并用 [Data.spansLattice_gradingY] 给出参考直线，以此开始归纳。非零的展开积分给出前一阶段和 theta 常数项的同时非零性，而 [Grading.HasNearLines.step] 在 Q ∪ Q̄ 上将容差增加一，并在其余各处保持精确一致。这里用 [Grading.IsAdaptedAt.ideleLogVal_add_rev_nonpos] 给出反向对的界，并用 [isAdmissibleComb_name] 给出真空展开，其共轭模数的整性保证 Heisenberg 不变性。在例外的奇串 Bessel 构型中，[Data.isGeneric_unfoldStage] 在相差一个非零标量的意义下消去幺幂因子。重置未使用的辅助条目后，[Data.unfoldStage_even] 给出成对提升系数。由于未扭曲的对角作用和非分歧特征标因子均为平凡的，[chain₂_equivariant] 在数据保持不变的情况下传递引入分歧的标量，从而阶段层级吸收平移，分歧差项抵消。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**利用中心平移抵消**
+>
+> 归纳的关键是排除奇数长度串的中间直线上唯一的例外情形。格的论证在这里无法确立反向配对的赋值界，因此归纳步无法控制下一阶段的支撑。**中心平移消去法**利用分歧把源形式写成两个形式之差，再借助等变性，用同一组数据将平移沿成对提升传递下去。偶数阶段的公式用同一个线性泛函求出两个系数，而例外情形恰好使该阶段的水平子群吸收这次平移，于是两个系数相等并相消。
+
+#### 依赖 (22)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+AI 测试中还提供了：[断言 2.1b](../../../paper.md#l-3-1b)
+
+**命题 (4)**
+
+- [命题 2.1.1.A4](../../../../../../../long_paper.md#a-Data-filling_fits) (**AI 测试中提供**) `Global filling fit` — 容许填充数据与 Y₀ 及其格相容，具有指定的贝塞尔型、标准索引、幂等的型核以及所要求的基点分解。
+- [命题 2.1.1.A7](../../../../../../../long_paper.md#a-Data-isGeneric_unfoldStage) (**AI 测试中提供**) `Genericity under unfolding` — 对 0 ≤ k < m、任意扭曲 ϑ 和源端形式 φ 以及所有 ξ, y，展开函数 Pₖ(ξ, y; Yₖ^♮) 关于分次 Yₖ^♮ 是泛型的。
+- [命题 2.1.1.1.1.A5](../../../../../../../long_paper.md#a-Grading-HasNearLines-step) (**AI 测试中提供**) `near-lines step` — 线的一步：若 x 靠近 Y 的线（指数 e，容差 k）且 C_T(ω(x,x′)Θ) ≠ 0，则 x′ 以指数 e′、容差 k+1 靠近 Y′ 的线。
+- [命题 2.1.1.1.1.A6](../../../../../../../long_paper.md#a-Grading-IsAdaptedAt-ideleLogVal_add_rev_nonpos) (**AI 测试中提供**) `reverse-pair bound` — 反向对界：对有限点 x 处的适配基 (b, β)（s 为奇数时附加非固定假设），对所有 i、w 有 ord_w β_i + ord_{w̄} β_{s−1−i} ≥ 0。
+
+**引理 (18)**
+
+本节用到 18 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 2.1.1.1.1.A2](../../../../../../../long_paper.md#a-Data-exists_eq_sub_centralGen) · [引理 2.1.1.1.1.A3](../../../../../../../long_paper.md#a-Data-scalarFin_centralGen_mem) · [引理 2.1.1.1.1.A4](../../../../../../../long_paper.md#a-Data-valuation_shift_const_eq_ideleA_norm) · [引理 2.1.1.1.1.A10](../../../../../../../long_paper.md#a-IsAdmissibleCoeffs-support_subset) · [引理 2.1.1.1.1.A16](../../../../../../../long_paper.md#a-chain₂_equivariant) · [引理 2.1.1.1.1.A17](../../../../../../../long_paper.md#a-isAdmissibleComb_name) · [引理 2.1.1.1.1.A20](../../../../../../../long_paper.md#a-pairWeilFinite_scalarFin) · [引理 2.1.1.1.1.A21](../../../../../../../long_paper.md#a-span_piGBar) · [引理 2.1.1.1.1.A24](../../../../../../../long_paper.md#a-levelPlaces_not_above_N) · [引理 2.1.1.1.A9](../../../../../../../long_paper.md#a-Filling-Fits-exists_besselFin_mul_mem_of_ne_zero) · [引理 2.1.1.1.A10](../../../../../../../long_paper.md#a-Data-spansLattice_gradingY) · [引理 2.1.1.1.A11](../../../../../../../long_paper.md#a-Data-piIdele_spec) · [引理 2.1.1.1.A16](../../../../../../../long_paper.md#a-Grading-hasNearLines_zero) · [命题 2.1.1.A4](../../../../../../../long_paper.md#a-Data-filling_fits) (**AI 测试中提供**) · [命题 2.1.1.A7](../../../../../../../long_paper.md#a-Data-isGeneric_unfoldStage) (**AI 测试中提供**) · [引理 2.1.1.A9](../../../../../../../long_paper.md#a-Data-unfoldStage_update) · [引理 2.3.1.A1](../../../../../../../long_paper.md#a-Data-charUnramifiedAt_rankTwist_of_N_mem) · [引理 2.3.1.A2](../../../../../../../long_paper.md#a-Data-isSplitLevel_piPlaces)
+
+[打开附录 A](../../../../../../../long_paper.md#app-3-1-1-1-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,6 +97,6 @@ The proof inducts on k. A non-zero value of Pₖ₊₁ forces a non-zero value o
 
 - `Data.hasNearLines_of_unfoldStage_ne_zero` — [units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities/2.1.1.1.1_support-unfolded-functions/Proof.lean:733](Proof.lean#L733)
 
-**Parent:** [Theorem 2.1.1.1: Finite cuts with controlled cover multiplicities](../)
+**Parent:** [Theorem 2.1.1.1 · Finite cuts with controlled cover multiplicities](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity/2.1.1.1_finite-cuts-controlled-cover-multiplicities/2.1.1.1.1_support-unfolded-functions`.

@@ -1,26 +1,67 @@
-# 4.1.3.2.1 Ribet's lemma to first order for congruent blocks and tied auxiliary primes
+# Theorem 4.1.3.2.1 · Ribet's lemma to first order for congruent blocks and tied auxiliary primes
 
-*Theorem 4.1.3.2.1* · `U0.5.1.3.2.1`
+`U0.5.1.3.2.1` · Journal tier: **key idea**
 
-**Statement.** Ribet's lemma to first order, for congruent blocks and tied auxiliary primes: if a family of representations is a block ρ plus characters ξ_0 = 1, ξ_1, …, ξ_{t−1} on a subset 𝓧, then the determinant of a normalised Ribet combination of the u_x(g) − 1 is a Ribet element whose coefficient has valuation at most the cocycle bound for ρ, plus the triangle costs of the characters, plus explicit losses.
+**Statement:** If on a subset 𝓧 every representation u_x is block diagonal, a block ρ_x plus fixed characters ξ_0 = 1, ξ_1, …, ξ_{t−1}, then β(x) = det Σ_g ω_g(u_x(g) − 1) for the normalised combination ω = [γ_π a] − y_π[a] + p₀C·Σ n(g)[g] is a Ribet element at π. Its coefficient c satisfies v(c) ≤ b₀ + Σ_e b_e + t(Σ_w v(o_w(1)) + 2|s|v(C)) + (|J|+1)v(C).
 
-**Summary (core idea).** Elements of the group algebra built from the scalar elements γ_x and from Lagrange interpolation in a separate the block ρ from the characters and the characters from each other, so the module of relations that the rows u(g) − 1 satisfy modulo the trace ideal splits: in the ρ-block its dual modulo p₀ is the cocycle module of ρ_π, so a matrix of relations has determinant of valuation at most b₀, while in each character block the dual modulo p is a module of cocycles for ξ_e with triangle cost b_e, and the ties at the auxiliary primes put a multiple of ∏_{j∈I_e}X_j with small constant term into its Fitting ideal. The coordinates of a finite spanning set s₀ cost nothing: since cocycles of each character that vanish on s are zero, duality modulo p gives relations m_{e,i} in N that are the identity on s₀ under η_e, and correcting w ↦ w + Σ_j(δ_ij − w_j)·m_{e,j} one character at a time yields a single set of rows ν_i with η_e(ν_i)|_{s₀} = e_i for every e, so each character block is presented on s alone. Ribet's Cramer-rule construction turns the resulting block-diagonal matrix of relations into an annihilator f of β in the trace ideal whose coefficient of ∏_j X_j at π is the product of the block determinants and constant terms (by block-triangularity and the Schur complement of the identity s₀-block, det η_e(M) = ∏_w o_w(1)·C^{|s|}·det B_e: the level rows o_w([δ_w])e_w cost ∏_w o_w(1), and the Lagrange weights q_e fall only on the |s| rows of s), and adding up the valuations gives the bound.
+**Why it is needed:** This step turns several separate estimates into one bound the proof can use. After checking the strict inequality for the twisted row, the parent uses the block cocycle bounds and the tie relations at auxiliary primes to obtain a multiplier that puts the Ribet determinant in the trace ideal. The parent then estimates the multiplier’s specified coefficient term by term. Without that coefficient bound, the separate arithmetic estimates would leave the required bound for the Hecke construction unproved.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Add augmentation multiples of the normaliser to the trace-ideal relations to force specialised ρ-cocycles to vanish at γ_π and impose the character coboundary condition, then use determinant–length duality to bound the ρ determinant at π and X=0. Dropping level coordinates forces vanishing at δ_w, so detection on s and duality modulo p give identity rows patched across characters, while [Theorem 4.1.3.2.1.2 · Ties at auxiliary primes arranged in a triangle put F·∏_{j∈I}X_j into the …](4.1.3.2.1.2_exists-mem-fitting-ideal-block/) bounds v(d_e(0)) for reduced character Fitting elements d_e∏_{j∈I_e}X_j modulo earlier-variable colon ideals, with the ordered product absorbing those errors modulo variable squares. Glue the blocks on every lift using scalar and Lagrange elements, extract determinant factors from the level rows and Schur complement, and sum the annihilators from [Theorem 4.1.3.2.1.1 · Ribet's Cramer-rule construction.](4.1.3.2.1.1_ribets-cramer-rule-construction/), which include the trivial-character trace factors, to eliminate proper-divisor coefficients and isolate the bounded full squarefree coefficient, while the trivial character makes β vanish on the lifts.
 
-*What is new.* The relation module N: all vectors μ ∈ Λ[G]^ι whose image V(μ) = Σ_i μ_i([x_i] − 1) lies in the trace ideal 𝔗 plus (ker η_0)·V(ω'), where β(x) = det u_x(V(ω')). Here Λ = O[X_j]. Its elements are relations among the u_x(g) − 1 that hold modulo the trace ideal; they include cocycle relations, tie relations z(τ_ℓ) − X_jε_j([φ_ℓ])z(φ_ℓ), p-multiples and augmentation multiples of ω'. Any square matrix with rows in N produces an annihilator f of β with fβ ∈ 𝒥. The block-diagonal structure lets the determinant of such a matrix factor into a ρ-block part and one part per character. The coefficient of f at the monomial P = ∏_J X_j is the Ribet coefficient c, and the theorem bounds v(c) by a sum of separately computable costs.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-*Problem solved.* The parent result needs a Ribet element at π whose coefficient d has a bounded valuation, and each part of that bound must be payable by a different input. The row block is paid by short Selmer modules together with the crystalline loss above ℓ, the cyclotomic characters by the prime triangle and the Mazur–Wiles bound on odd classes, and the level places by annihilating polynomials of tame generators. This section produces an annihilator of β in the trace ideal whose leading coefficient at ∏_J X_j splits exactly into separate factors: det ψ₀(B₀) for the ρ-block, d_e(0) for each character ξ_e, o_w(1) for each level place, and explicit powers of C. Then v(det ψ₀(B₀)) ≤ b₀ by duality with the cocycle module 𝓒₀, v(d_e(0)) ≤ b_e + (|I_e| + |s|)v(C) by the triangle Fitting lemma, the level rows cost v(o_w(1)) each per character, and the remaining factors are powers of C. These sum to the right-hand side B_O that the parent's Step 9 bounds term by term.
+> **The crux** · technique: **Block assembly and ordered telescoping**
+>
+> The proof hinges on getting the exact multiplier coefficient at the product of all auxiliary variables while making every proper-divisor coefficient vanish. Each character’s weighted sum of reduced block determinants is known only modulo an ideal set by the earlier variables, so its error could spoil the vanishing or invalidate the valuation bound. Assembling the blocks and summing gives a product of these weighted sums, and ordered telescoping multiplies each error by the earlier blocks’ variables, forcing a repeated variable in every error monomial.
 
-*Why it is introduced.* In the Conclusion of the parent proof, after verifying b₀ < v_O(ℓ^{m₀}), the parent invokes this theorem on the block-diagonal integral models u'_x = ψR_x ⊕ 1 ⊕ χ ⊕ … ⊕ χ^{t−1}. The theorem gives the Ribet element at π with coefficient d₀ and v_O(d₀) ≤ B_O. In Step 9 the parent takes B_O, the right-hand side of this theorem's bound, as its budget and proves 3v_ℓ(Mk) + ν_O(B_O) ≤ r'β_ℓ term by term. That is how the bound on the Ribet coefficient reduces to bounds on cocycles of the twisted row, costs of the cyclotomic blocks and orders of tame inertia.
+### Depends on (2)
 
-*Key idea.* Ribet's Cramer-rule construction turns any square matrix with rows in the relation module N into an annihilator f of β with f(x) = det u_x(M)·tr u_x(h). So it suffices to build relation matrices with controlled determinant. An idempotent-like element k, equal to 0 on every ρ_x-block and 1 on every character, glues a duality-built ρ-block matrix B₀ (v(det) ≤ b₀) to character-block matrices; Lagrange elements q_e separate the characters, and each character block is built from triangle-Fitting elements d_e·∏_{I_e}X_j. Summing over all expansion choices and working modulo polynomials with no monomial dividing ∏X_j gives first-order vanishing on 𝓧 with leading coefficient det ψ₀(B₀)·C·a₁^t·∏_e d_e(0).
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
-*Difficulty.* Three points are delicate. First, the coboundary condition required by hypothesis (10) is not formal: it comes from the augmentation multiples ([g] − 1)ω' of the normaliser, and the factor p₀ is what makes u = (1 − y_π) + p₀κ'ϱ invertible. Second, the character blocks are only computed modulo (𝔮 : P_e), with auxiliary indices sorted by the monotone map ty; a telescoping argument (Step 9) shows that the ordered product still has the exact coefficient ∏_e d_e(0) at ∏_J X_j. Third, Step 7 builds rows ν_i that are simultaneously δ-vectors on ι₀ for every character, which allows the Schur complement to eliminate the s₀-coordinates. The tie relations also hold only after applying χ_x, not in the group algebra itself.
+**Sub-theorems (2)**
+
+- [Theorem 4.1.3.2.1.1 · Ribet's Cramer-rule construction.](4.1.3.2.1.1_ribets-cramer-rule-construction/) — *How does Cramer's rule turn row relations into a function in S?* — Ribet's Cramer-rule construction: shows β ∈ S.
+- [Theorem 4.1.3.2.1.2 · Ties at auxiliary primes arranged in a triangle put F·∏_{j∈I}X_j into the …](4.1.3.2.1.2_exists-mem-fitting-ideal-block/) — *How do tied primes force a ∏X_j multiple into the Fitting ideal?* — Triangle Fitting lemma: applied to each character block after the ι₀-coordinates are eliminated, and modulo (𝔮 : P_e), it gives d_e with d_e·∏_{I_e}X_j ∈ Fitt(N_e) and v(d_e(0)) ≤ b_e + (|I_e| + …
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.1.3.2.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.1.3.2.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../long_paper.md#u-U0-5-1-3-2-1))
+- Lean: `ribet_first_order` (see Files below)
+
+<details><summary>中文</summary>
+
+#### 定理 4.1.3.2.1 · Ribet's lemma to first order for congruent blocks and tied auxiliary primes
+
+期刊分档：**关键**
+
+**陈述：**If on a subset 𝓧 every representation u_x is block diagonal, a block ρ_x plus fixed characters ξ_0 = 1, ξ_1, …, ξ_{t−1}, then β(x) = det Σ_g ω_g(u_x(g) − 1) for the normalised combination ω = [γ_π a] − y_π[a] + p₀C·Σ n(g)[g] is a Ribet element at π. Its coefficient c satisfies v(c) ≤ b₀ + Σ_e b_e + t(Σ_w v(o_w(1)) + 2|s|v(C)) + (|J|+1)v(C).
+
+**为什么需要：**这一步把几项分头得到的估计合成证明所需的一个上界。上层定理验证扭曲行块的严格不等式后，利用各块的余循环上界和辅助素位的联结关系，取得一个乘子，使 Ribet 行列式乘上它后落入迹理想。上层定理随后逐项估计这个乘子中指定系数的赋值。缺少这个系数上界，各项算术估计就无法给出构造 Hecke 算子所需的界。
+
+**怎么证** (*AI 测试所用的总结原文*)：将正规化子的增广倍数加入迹理想的关系式，迫使特化后的 ρ-上闭链在 γ_π 处消失，并施加特征标的上边界条件，然后利用行列式–长度对偶性给出 ρ 行列式在 π 及 X=0 处的界。去掉层级坐标迫使这些上闭链在 δ_w 处消失，因此借助在 s 上的检测和模 p 的对偶性得到跨特征标拼接的单位行，而 [exists_mem_fittingIdeal_block] 对模去前序变量的冒号理想后所得的约化特征标 Fitting 元素 d_e∏_{j∈I_e}X_j 给出 v(d_e(0)) 的界，有序乘积在模去变量平方后吸收这些误差。利用标量元素和 Lagrange 元素在每个提升上黏合各块，从层级行和 Schur 补中提取行列式因子，并将 [exists_ribet_element_cramer] 给出的零化元相加，这些零化元包含平凡特征标的迹因子，从而消去真因子对应的系数，分离出有界的全变量无平方单项式的系数，同时平凡特征标使 β 在各提升上消失。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**分块拼合与有序望远镜求和**
+>
+> 证明的难点是精确求出乘子中全体辅助变量乘积项的系数，同时使这个单项式的每个真因子所对应的系数都为零。对每个特征标，约化块行列式的加权和只能在模相应理想的意义下确定，而该理想由先前各块的变量决定，因此误差可能使本应为零的系数出现，也可能使赋值上界失去依据。分块拼接后求和，得到这些加权和的乘积，再按顺序作望远镜展开，使每处误差都乘上先前各块的变量，从而让误差中的每个单项式都含有重复的变量。
+
+#### 依赖 (2)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**子定理 (2)**
+
+- [定理 4.1.3.2.1.1 · Ribet 的 Cramer 法则构造。](4.1.3.2.1.1_ribets-cramer-rule-construction/) — *Cramer 法则如何把行关系化为 S 中的函数？* — Ribet's Cramer-rule construction: shows β ∈ S.
+- [定理 4.1.3.2.1.2 · 三角形排列的辅助素数处绑定将 F·∏_{j∈I}X_j 置于…](4.1.3.2.1.2_exists-mem-fitting-ideal-block/) — *绑定的辅助素数如何把 ∏X_j 的倍元放进 Fitting 理想？* — Triangle Fitting lemma: applied to each character block after the ι₀-coordinates are eliminated, and modulo (𝔮 : P_e), it gives d_e with d_e·∏_{I_e}X_j ∈ Fitt(N_e) and v(d_e(0)) ≤ b_e + (|I_e| + …
+
+</details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -28,11 +69,11 @@
 
 - `ribet_first_order` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.1_ribets-lemma-first-order-congruent-blocks/Proof.lean:84](Proof.lean#L84)
 
-**Parent:** [Theorem 4.1.3.2: Ribet's element for twisted rows](../)
+**Parent:** [Theorem 4.1.3.2 · Ribet's element for twisted rows](../)
 
 **Theorems below it:**
 
-- [Theorem 4.1.3.2.1.1: Ribet's Cramer-rule construction.](4.1.3.2.1.1_ribets-cramer-rule-construction/)
-- [Theorem 4.1.3.2.1.2: Ties at auxiliary primes arranged in a triangle put F·∏_{j∈I}X_j into the …](4.1.3.2.1.2_exists-mem-fitting-ideal-block/)
+- [Theorem 4.1.3.2.1.1 · Ribet's Cramer-rule construction.](4.1.3.2.1.1_ribets-cramer-rule-construction/)
+- [Theorem 4.1.3.2.1.2 · Ties at auxiliary primes arranged in a triangle put F·∏_{j∈I}X_j into the …](4.1.3.2.1.2_exists-mem-fitting-ideal-block/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.1_ribets-lemma-first-order-congruent-blocks`.

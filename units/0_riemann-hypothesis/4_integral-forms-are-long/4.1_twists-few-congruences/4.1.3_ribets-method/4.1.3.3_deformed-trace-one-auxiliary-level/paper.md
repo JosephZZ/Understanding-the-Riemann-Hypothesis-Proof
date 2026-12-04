@@ -1,4 +1,4 @@
-<!-- Theorem 4.1.3.3 (§4.1.3.3): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../long_paper.md -->
+<!-- Theorem 4.1.3.3 (§4.1.3.3): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../long_paper.md -->
 
 <a id="u-U0-5-1-3-3"></a>
 
@@ -14,13 +14,13 @@ The relation then says that a combination of the coefficients f_e of f, weighted
 
 *Coefficients and integral forms.* We fix ι: ℂ ≅ ℚ̄_ℓ and let O ⊂ ℚ̄_ℓ be the valuation ring. We write |·| for the ℓ-adic absolute value. v_ℓ is the ℓ-adic valuation with v_ℓ(ℓ) = 1 and v_ℓ(0) = ∞; with the convention of this text it is truncated at 0 on elements with |x| ≥ 1.
 
-𝒜 is the complex space of automorphic forms of the fixed weight on the unitary group of the standard positive definite hermitian space of dimension n over the CM field E, with its fixed Weil data. 𝒜° ⊂ 𝒜 is the O-module of integral forms. O acts on 𝒜 through ι⁻¹.
+𝒜 is the complex space of automorphic forms of the fixed weight on the unitary group of the standard positive definite hermitian space of dimension n ≥ 1 over the CM field E, with its fixed CM type, Weil data and embedding into ℚ̄. 𝒜° ⊂ 𝒜 is the O-module of integral forms. O acts on 𝒜 through ι⁻¹.
 
-*The base level.* The base level consists of a finite set S of places, a subspace 𝒴 ⊂ 𝒜 and an open level. It comes with a positive integer c that is divisible by the orders of all stabilisers Γ ∩ gK₀g⁻¹.
+*The base level.* The base level consists of a finite set S of places and a subspace 𝒴 ⊂ 𝒜 contained in a character eigenspace for an open subgroup of the finite adelic unitary group acting through the components at S and their conjugates. The subspace 𝒴 is stable under every ℂ-linear endomorphism of 𝒜 commuting with the action of the standard maximal compact K₀ through those components. The base level comes with a natural number c that is divisible by the orders of all stabilisers Γ ∩ gK₀g⁻¹, where Γ is the image of the rational unitary group in the finite adelic unitary group and g ranges over the latter group.
 
-*The auxiliary places.* The Taylor–Wiles places w_j (j ∈ J) are split, pairwise distinct and pairwise non-conjugate. Their norms satisfy q_j ≡ 1 mod ℓ^ν. They are off the base level: w_j, w̄_j ∉ S, w_j ∤ ℓ, and base-level isotypic forms are spherical at w_j with the eigenvalues of their eigensystem. They carry tame inertia generators τ_j and Frobenius elements φ_j.
+*The auxiliary places.* The Taylor–Wiles places w_j (j ∈ J) form a finite family of split, pairwise distinct and pairwise non-conjugate places. Their norms q_j are prime and satisfy q_j ≡ 1 mod ℓ^ν. They are off the base level: w_j, w̄_j ∉ S, w_j ∤ ℓ, and base-level isotypic forms are spherical at w_j with the eigenvalues of their eigensystem. They carry tame inertia generators τ_j and Frobenius elements φ_j.
 
-*Forms and eigensystems.* 𝒜_Q denotes the forms in 𝒴 of principal level at all w_j, and 𝒜_∅ the forms of base level. We have 𝒜_∅ ⊆ 𝒜_Q ([Theorem 4.1.3.A5](../../../../../../long_paper.md#a-BaseLevel-formsOfLevel_base_le)). Y_Q is the finite set of eigensystems (isotypic components meeting 𝒜_Q nontrivially), and Y_∅ ⊆ Y_Q is the subset for 𝒜_∅.
+*Forms and eigensystems.* 𝒜_Q denotes the forms in 𝒴 of principal level at all w_j, and 𝒜_∅ the forms in 𝒴 fixed by K₀ through the components outside S and its conjugates. We have 𝒜_∅ ⊆ 𝒜_Q ([Theorem 4.1.3.A5](../../../../../../long_paper.md#a-BaseLevel-formsOfLevel_base_le)). Y_Q is the finite set of eigensystems (isotypic components meeting 𝒜_Q nontrivially), and Y_∅ ⊆ Y_Q is the subset for 𝒜_∅.
 
 *Diagonal operators and the Hecke algebra.* For a function s: Y_Q → ℚ̄_ℓ, diag(s) is the operator acting on the x-isotypic part by ι⁻¹(s(x)). ℰ is the O-algebra of ℂ-linear endomorphisms of 𝒜_Q preserving 𝒜_Q ∩ 𝒜° (the integral operators). 𝕋 is the O-algebra of those s for which diag(s) restricts to an element h(s) of ℰ. Thus h: 𝕋 → ℰ is a homomorphism of O-algebras.
 
@@ -94,7 +94,7 @@ We have p(b) − p(0) = b·q(b), where q(X) = (p(X) − p(0))/X ∈ O[X]. Hence 
   P^k = (c²A)^k p(b)^k ≡ (p(0)c²)^k A^k  (mod b𝕋).
 Fix η ∈ 𝕋 with η·b = P^k − (p(0)c²)^k A^k.
 
-By [Theorem 4.1.3.3.A2](../../../../../../long_paper.md#a-BaseLevel-exists_higman_operator) fix Ψ ∈ ℰ with Σ_{g∈G}⟨g⁻¹⟩Ψ⟨g⟩ = c. By [Theorem 4.1.3.A5](../../../../../../long_paper.md#a-BaseLevel-formsOfLevel_base_le), l and y lie in 𝒜_Q.
+Using the stabiliser divisibility of c and the off-level condition, fix Ψ ∈ ℰ by [Theorem 4.1.3.3.A2](../../../../../../long_paper.md#a-BaseLevel-exists_higman_operator) with Σ_{g∈G}⟨g⁻¹⟩Ψ⟨g⟩ = c. By [Theorem 4.1.3.A5](../../../../../../long_paper.md#a-BaseLevel-formsOfLevel_base_le), l and y lie in 𝒜_Q.
 
 *Step 4: the cyclic module modulo ℓ^ν.*
 
@@ -112,7 +112,7 @@ As T | s′, the function s′ vanishes wherever p(b) does. Hence (ii) gives h(s
 
 *Step 5: the local ties.*
 
-We apply [Theorem 4.1.3.3.1](4.1.3.3.1_one-prime-tie-taylorwiles-place/paper.md) for each j ∈ J, with T, ε_j and σ from Step 4. Its hypothesis holds: let x ∈ Y_∅ with T(x) ≠ 0. Then A(x) ≠ 0, so x ∉ 𝒩, i.e. x is congruent to π. Also p(b(x)) ≠ 0. So (H1) gives the root string.
+For each j ∈ J, we use the off-level condition at w_j and a(τ_j) = 1 to apply [Theorem 4.1.3.3.1](4.1.3.3.1_one-prime-tie-taylorwiles-place/paper.md) with T, ε_j and σ from Step 4. Its hypothesis holds: let x ∈ Y_∅ with T(x) ≠ 0. Then A(x) ≠ 0, so x ∉ 𝒩, i.e. x is congruent to π. Also p(b(x)) ≠ 0. So (H1) gives the root string.
 
 We obtain F_j ∈ ℒ_j with properties (a) and (b) of [Theorem 4.1.3.3.1](4.1.3.3.1_one-prime-tie-taylorwiles-place/paper.md).
 

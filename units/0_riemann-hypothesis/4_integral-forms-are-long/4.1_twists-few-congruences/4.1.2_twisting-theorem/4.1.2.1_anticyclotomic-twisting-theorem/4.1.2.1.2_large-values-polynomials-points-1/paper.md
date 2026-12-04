@@ -1,4 +1,4 @@
-<!-- Theorem 4.1.2.1.2 (§4.1.2.1.2): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../long_paper.md -->
+<!-- Theorem 4.1.2.1.2 (§4.1.2.1.2): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-1-2-3-4"></a>
 

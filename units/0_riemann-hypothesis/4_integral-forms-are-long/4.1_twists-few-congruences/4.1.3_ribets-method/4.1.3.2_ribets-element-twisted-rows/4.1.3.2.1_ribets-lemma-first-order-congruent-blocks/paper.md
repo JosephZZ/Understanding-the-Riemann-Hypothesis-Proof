@@ -1,4 +1,4 @@
-<!-- Theorem 4.1.3.2.1 (§4.1.3.2.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../long_paper.md -->
+<!-- Theorem 4.1.3.2.1 (§4.1.3.2.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-1-3-2-1"></a>
 
@@ -75,7 +75,7 @@ This notion enters below only through hypothesis (10) and [Theorem 4.1.3.2.1.2](
 
 (4) We are given p ∈ O non-zero, τ, φ : J × {+, −} → G and ε_j ∈ O[X].
 - S contains the functions x ↦ X_j, and the functions x ↦ (coefficients of the characteristic polynomial of u_x(g)).
-- For all g and all ℓ = (j, ±), 𝒥 contains x ↦ p·tr u_x(g) and x ↦ tr((u_x(τ_ℓ) − 1)u_x(g)) − X_j·tr(((X − 1)ε_j)(u_x(φ_ℓ))u_x(g)).
+- For all g, 𝒥 contains x ↦ p·tr u_x(g). For all g and all ℓ = (j, ±), 𝒥 also contains x ↦ tr((u_x(τ_ℓ) − 1)u_x(g)) − X_j·tr(((X − 1)ε_j)(u_x(φ_ℓ))u_x(g)).
 - p | ε_j(ξ_e(φ_ℓ)) − 1 for all e and all ℓ = (j, ±).
 
 (5) a ∈ G and C ∈ O satisfy ∏_{e'≠e}(ξ_e(a) − ξ_{e'}(a)) | C for every e.
@@ -196,7 +196,7 @@ So x ↦ tr(χ_x(r)u_x(g)) is the tie function of (4), which lies in 𝒥, and r
 
 (f) ([g] − 1)ω'. Indeed V(([g] − 1)ω') = ([g] − 1)V(ω'), and [g] − 1 ∈ ker η_0 by (0.2).
 
-(g) pμ for every μ. The trace function of p[1] is x ↦ p·tr u_x(g), which lies in 𝒥 by (4), so p[1] ∈ T₀. Since p is central, V(pμ) = V(μ)·(p[1]) ∈ 𝔗.
+(g) pμ for every μ. The trace function of p[1] is x ↦ p·tr u_x(g), which lies in 𝒥 for every g by (4), so p[1] ∈ T₀. Since p is central, V(pμ) = V(μ)·(p[1]) ∈ 𝔗.
 
 **Step 5 (the block ρ).**
 

@@ -1,4 +1,4 @@
-<!-- Theorem 4.1.3.2.3 (§4.1.3.2.3): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../long_paper.md -->
+<!-- Theorem 4.1.3.2.3 (§4.1.3.2.3): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../long_paper.md -->
 
 <a id="u-U0-5-1-3-2-2-2"></a>
 
@@ -69,7 +69,7 @@ where x = 1 for L = L_∗ and x = t for L = L_c.
 
 **3. Results used**
 
-**Theorem 4.1.3.2.3.1 (tame types; proved in its own section).** Assume j is surjective, and let κ = r²(N'+1)². Let L be a lattice in the class (F, s ↦ K(s⁻¹), U'). Assume:
+**Theorem 4.1.3.2.3.1 (tame types; proved in its own section).** Assume O is a discrete valuation ring finite over ℤ_ℓ and j is surjective, and let κ = r²(N'+1)². Let L be a lattice in the class (F, s ↦ K(s⁻¹), U'). Assume:
 - K(s) is a tame type with parameters (ℓ, r, N') whenever j(s) is in inertia;
 - for fixed η, W, b and a fixed sign ε, every U(γ) lies in the window (η, −ε, b, W) and every U'(γ) in (η, ε, b, W);
 - b + 6(W + η) + κ + 2 < ℓ.
@@ -148,7 +148,7 @@ The thin-place base is also bounded by b₁: b₂ ≤ b₁ by (S9). Together wit
 
 ℓ^{E_T}·Z_f(M) ⊂ M^{⊥(F,K,U)}, where E_T = 3κ + 150(η + W + 1).
 
-*A4 (length).* M is potentially crystalline, since it lies in a class. [Lemma 4.1.3.2.3.A20](../../../../../../../long_paper.md#a-normLength_defect_le) with exponent E_T and S = M^{⊥(F,K,U)} gives def_v(L) ≤ [G_ℓ : j(Γ)]·2E_T·ρ. Since ℓ = g_n divides g₀g₁, v_ℓ(g₀g₁) ≥ 1. Using x ≤ t and dropping λ_ℓ ≥ 0,
+*A4 (length).* M is potentially crystalline, since it lies in a class. [Proposition 4.1.3.2.3.A20](../../../../../../../long_paper.md#a-normLength_defect_le) with exponent E_T and S = M^{⊥(F,K,U)} gives def_v(L) ≤ [G_ℓ : j(Γ)]·2E_T·ρ. Since ℓ = g_n divides g₀g₁, v_ℓ(g₀g₁) ≥ 1. Using x ≤ t and dropping λ_ℓ ≥ 0,
 
 loss_ℓ/x ≥ 10⁶(m/k)b₁/t ≥ 2E_T,
 
@@ -187,7 +187,7 @@ by [Lemma 4.1.3.2.3.A3](../../../../../../../long_paper.md#a-IsCompletionGroup-i
 
 Put s(z) = ε(σ_{g(z)}). Now fix γ, and write g = g_γ, so that γ(ζ_O) = g(ζ_O) =: z.
 
-- *If th(γ) holds,* then T(z) holds with witness g. If ℓ | N, then g(z) induces a b-place, and ε(σ_{g(z)}) = ε(σ_g) by [Lemma 4.1.3.2.3.A23](../../../../../../../long_paper.md#a-cm_sign_on_b_places). If ℓ ∤ N, then g(z)(ζ_O) = z = g(ζ_O), so σ_{g(z)} = σ_g by B2. In both cases ε(γ) = s(z).
+- *If th(γ) holds,* then T(z) holds with witness g. If ℓ | N, then g(z) induces a b-place, and ε(σ_{g(z)}) = ε(σ_g) by [Proposition 4.1.3.2.3.A23](../../../../../../../long_paper.md#a-cm_sign_on_b_places). If ℓ ∤ N, then g(z)(ζ_O) = z = g(ζ_O), so σ_{g(z)} = σ_g by B2. In both cases ε(γ) = s(z).
 - *If kt < ℓ,* then ℓ ∤ N by (B0). If T(z) holds with witness g', then g'(ζ_O) = g(ζ_O), so σ_{g'} = σ_g by B2, and th(γ) holds. Thus th(γ) = T(z). The equality ε(γ) = s(z) follows as in the case ℓ ∤ N above.
 
 *B6 ((C8)).* If ℓ | N, then ℓ ≤ kt = Q by (B0), and s is constant because g(z) does not depend on z. If ℓ ∤ N, the chart is unramified and ℓ ≥ 7 by B2.

@@ -1,11 +1,11 @@
-<!-- Theorem 4.2.1.1 (§4.2.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../long_paper.md -->
+<!-- Theorem 4.2.1.1 (§4.2.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../long_paper.md -->
 
 <a id="u-U0-5-2-1-1"></a>
 
 ##### 4.2.1.1. One square
 
-**Theorem 4.2.1.1.** Let U₁, U₂, A, A′ be hermitian spaces over the CM extension E/F. Put n = rk U₁ + rk U₂ and q = q(U₁) + q(U₂), where q(·) is the number of negative signs. Let I be an index set. For i ∈ I let a_i = (a_i(r))_r and b_i = (b_i(r))_r be families of automorphic characters of U(1) indexed by ranks, 𝔪_i a modulus with residue ring R_i = O_E/𝔪_i, ν_i a Hecke character, and χ_i a character of R_i^×. Assume:
-(a) there are edge families indexed by I for the pairs (U₁, A) with characters a, (U₂, A) with characters b, (A′, U₂) with characters a, and (A′, U₁) with characters b, whose cuspidal types match at the common vertices; let P₁, P₂, P₃, P₄ be their edge polynomials;
+**Theorem 4.2.1.1.** Let U₁, U₂, A, A′ be hermitian spaces over the CM extension E/F, each with a chosen adelic frame in which its Gram matrix is a fixed sign diagonal at every infinite place and the identity at every finite place. Put n = rk U₁ + rk U₂ and q = q(U₁) + q(U₂), where q(·) is the number of negative signs. Let I be an index set. For i ∈ I let a_i = (a_i(r))_r and b_i = (b_i(r))_r be families of automorphic characters of U(1) indexed by ranks, 𝔪_i a modulus prime to its complex conjugate, with residue ring R_i = O_E/𝔪_i, ν_i a Hecke character, and χ_i a character of R_i^×. Assume:
+(a) there are edge families indexed by I for the pairs (U₁, A) with characters a, (U₂, A) with characters b, (A′, U₂) with characters a, and (A′, U₁) with characters b, with one shared pair of mutually conjugate cuspidal kernels at each vertex and with the stated lifts and descents using the same member of that pair at a given vertex; let P₁, P₂, P₃, P₄ be their edge polynomials;
 (b) σ identifies the index set of U₁ ⊕ U₂ with the disjoint union of the index sets of A′ and A (so n = rk A′ + rk A), and q = q(A) + q(A′);
 (c) rk A = rk A′ + 2e;
 (d) 2q + 2 ≤ n and n ≤ 2μ_v + 2q for every archimedean v, for a fixed weight μ;
@@ -15,7 +15,7 @@ For x ∈ M_{rk A × n}(R_i) with column blocks x = (x₁ | x₂) and y ∈ M_{n
 Each map is the theta lift or descent of the corresponding edge, taken with the index-i characters, and 1̃_X is the adelic lift of the indicator of X.
 Then there exist C ∈ ℝ and κ ∈ ℂ with the following property. For every i there is c_i ∈ ℂ, c_i ≠ 0, with |c_i|² = C·Λ_{S_i}(ν_i, e), where S_i is the set of places dividing 𝔪_i. Moreover, for every form f on U₁ of the type of the family and every ℂ-linear functional l on the forms on U₂ of the target type, the functions L(x) = l(u_i(x)f) and L′(y) = l(v_i(y)f) satisfy the square law for χ_i and σ with constant κ/c_i. The constant κ may be 0.
 
-This section proves the square law for one square of theta edges. Four hermitian spaces form a square: two ends U₁, U₂ and two middle corners A, A′ with rk A = rk A′ + 2e. On the top route a form on U₁ is lifted to A and then descended to U₂. On the bottom route it is descended to A′ and then lifted to U₂. On both routes the finite part of each theta datum is the indicator of a single matrix modulo 𝔪.
+This section proves the square law for one square of theta edges. Four hermitian spaces, each with a chosen adelic frame in which its Gram matrix is a fixed sign diagonal at every infinite place and the identity at every finite place, form a square: two ends U₁, U₂ and two middle corners A, A′ with rk A = rk A′ + 2e. On the top route a form on U₁ is lifted to A and then descended to U₂. On the bottom route it is descended to A′ and then lifted to U₂. The four edge families share one pair of mutually conjugate cuspidal kernels at each vertex, with the lifts and descents on these routes using the same member of that pair at a given vertex. On both routes the finite part of each theta datum is the indicator of a single matrix modulo 𝔪, which is prime to its complex conjugate.
 
 We show that, as functions of these matrices, the two routes satisfy the square law. Each route transforms by χ∘det under the general linear group of its middle corner. Their pairings with a partner pair of data agree up to the factor κ/c. Here c is the constant of the exchange theorem, whose absolute square is a fixed multiple of the L-value product Λ(ν, e). The constant κ does not depend on the member of the family.
 
@@ -23,7 +23,7 @@ The approach is as follows. By the seesaw identities, both routes are slices of 
 
 The main obstacle is that the exchange theorem produces a rapidly decreasing Fock vector ξ on the A-side, not the polynomial datum of an edge. We therefore approximate ξ by polynomial vectors. By a theorem of Li, each polynomial lift is a real convolution of the edge lift. By Schur orthogonality, each polynomial then contributes a scalar multiple of the top route, and that scalar does not depend on the member of the family. Passing to the limit inside a one-dimensional space produces κ.
 
-The depth lies in the exchange theorem, which is proved in the following section. The present argument assembles it with the seesaw identities.
+The depth lies in the exchange theorem. It is assembled in part 2 below from the results of the next two sections: the exchange with an implicit constant, and the independence of the equal-rank ratio from the character. The present argument then combines it with the seesaw identities.
 
 **1. Notation.**
 
@@ -52,21 +52,67 @@ The depth lies in the exchange theorem, which is proved in the following section
 
 *L-value product.* Λ_S(ν, e) = (∏_{w∈S} Nw)^{e²}·∏_{z=1}^{e} |L^S(z, ν)|².
 
-**2. The exchange theorem.** We use the following result, proved in the next section.
+**2. The exchange theorem.** We use the following result. It is proved at the end of this part, from the results of the next two sections.
 <a id="l-5-2-1-1a"></a>
-*Claim 4.2.1.1a (exchange theorem).* Let W, V, V′ be hermitian spaces with an identification σ of the index set of W with those of V′ and V, so that rk W = rk V + rk V′. Assume
-- rk V = rk V′ + 2e;
+*Claim 4.2.1.1a (exchange theorem).* Let W, V, V′ be hermitian spaces with a bijection σ from the disjoint union of the basis index sets of V′ and V, in that order, to the basis index set of W, so that rk W = rk V + rk V′. Use σ to select the rows and columns in the partner condition. For each space, fix an adelic frame in which its Gram matrix is the identity at every finite place and a fixed diagonal matrix with entries ±1 at every infinite place. Assume
+- rk V = rk V′ + 2e for a nonnegative integer e;
 - q(W) = q(V) + q(V′);
 - 2q(W) + 2 ≤ rk W ≤ 2μ_v + 2q(W) for all v;
 - v is a rapidly decreasing Fock vector for (V′, W).
 
-Then there are C ∈ ℝ and a rapidly decreasing Fock vector ξ for (W, V) with the following property. Whenever ν is tame for a modulus 𝔪 with weight μ and finite character χ, put γ = ν⁻¹υ^{⌊rk W/2⌋}. Then there is c ≠ 0 with |c|² = C·Λ_{S(𝔪)}(ν, e) such that, for all partners (Φ, Ψ) for χ modulo 𝔪 and all g ∈ U(W)(𝔸),
+Then there are C ∈ ℝ and a rapidly decreasing Fock vector ξ for (W, V) with the following property. Whenever ν is tame with weight μ and finite character χ for a modulus 𝔪 prime to its complex conjugate, put γ = ν⁻¹υ^{⌊rk W/2⌋}. Then there is c ≠ 0 with |c|² = C·Λ_{S(𝔪)}(ν, e) such that, for all partners (Φ, Ψ) for χ modulo 𝔪 and all g ∈ U(W)(𝔸),
 
   ∫_{[U(V)]} θ^{W,V}_{γ,1}[ξ ⊗ Φ̃]\(g,h) dh = c·∫_{[U(V′)]} θ^{V′,W}_{γ,γ}[v ⊗ Ψ̃]\(h,g) dh.   (E)
 
+*Proof of [Claim 4.2.1.1a](#l-5-2-1-1a).* [Claim 4.2.1.1a](#l-5-2-1-1a) is assembled from the results of the next two sections. The first, the exchange with an implicit constant (I1 below), already gives the identity (E), but the size of its constant involves an equal-rank ratio that may depend on the character. The second, the equal-rank value theorem (I2 below), shows that this ratio is one and the same non-zero number for all characters. What remains is to fix the constant C and to pass from data modulo 𝔪 to data at the places dividing 𝔪.
+
+*Conventions.* Write n = rk W, r = rk V, r′ = rk V′ and q = q(W). The integer e is ≥ 0, as in the definition of Λ_S(ν, e). For a finite set S of finite places, O_S = ∏_{w∈S} O_w and F_S = ∏_{w∈S} E_w.
+- A *split tame character* 𝔠 = (ν, S, ψ) of weight μ consists of an automorphic character ν of U(1) of weight μ, with tame part ψ = (ψ_w)_w, such that ψ_w ≠ 1 exactly for w in a non-empty finite set S of finite places, S is disjoint from its complex conjugate, and μ_v > 0 for every v. Its finite character χ_𝔠 on O_S is u ↦ ∏_{w∈S} ψ_w(u mod w) on units and 0 on non-units.
+- Π_𝔠(m) = Λ_S(ν, m) for m ≥ 0 and Π_𝔠(m) = Λ_S(ν, −m)⁻¹ for m < 0.
+- For a function Φ on matrices over F_S and a real datum v, the datum v ⊗ Φ ⊗ vac has real part v, component Φ at S and the vacuum at the other finite places.
+- For a space Y of even rank and a rapidly decreasing Fock vector z for (Y, Y), the equal-rank ratio is R_𝔠(Y, z) = |λ_𝔠(z)|²/Π_𝔠(rk Y/2). Here λ_𝔠(z) is the value at 1 of the theta integral over [U(Y)] of z ⊗ (χ_𝔠⁻¹∘det) ⊗ vac, with both characters ν⁻¹υ^{rk Y/2}.
+- Partners over O_S for χ_𝔠 are defined as in §1, with R replaced by O_S and k ranging over GL_n(O_S).
+
+*Inputs.*
+- (I1) Exchange with an implicit constant (the result of the next section). Let W have even rank n, let V and U have ranks r and b with an identification σ of the index set of W with those of U and V, and let X be a space such that ℍ ⊕ X has an adapted splitting over W with p ≥ 1 planes. Assume 1 + q(X) = p + q(V) + q(U). Let z be a rapidly decreasing Fock vector for (ℍ ⊕ X, ℍ ⊕ X), y one for (U, W), and μ a weight. Then there are C₁ ∈ ℝ and a rapidly decreasing Fock vector ξ for (W, V) with the following property. For every split tame character 𝔠 = (ν, S, ψ) of weight μ, put γ = ν⁻¹υ^{n/2}. There is c ∈ ℂ with C₁·|c|² = Π_𝔠(r − n/2)·R_𝔠(ℍ ⊕ X, z) such that, for all partners (Φ, Ψ) over O_S for χ_𝔠 with Ψ locally constant and all g ∈ U(W)(𝔸),
+  ∫_{[U(V)]} θ^{W,V}_{γ,1}[ξ ⊗ Φ ⊗ vac]\(g,h) dh = c·∫_{[U(U)]} θ^{U,W}_{γ,γ}[y ⊗ Ψ ⊗ vac]\(h,g) dh.
+  Lean: `exchange_of_partners`.
+- (I2) Equal-rank value (the result of the section after it). Let rk W = 2k + 2q(W) with k ≥ 0, and let μ_v ≥ k for every v. Then there are a rapidly decreasing Fock vector z for (ℍ ⊕ W, ℍ ⊕ W) and C₀ ∈ ℝ, C₀ ≠ 0, such that R_𝔠(ℍ ⊕ W, z) = C₀ for every split tame character 𝔠 of weight μ. Lean: `exists_equalRankThetaRatio_value`.
+- (I3) For a split tame character 𝔠 and every integer m, Π_𝔠(m) > 0: the partial Hecke L-values L^S(z, ν), z = 1, …, |m|, do not vanish. Lean: `lValueProdInt_pos`.
+- (I4) The tautological splitting of ℍ ⊕ W over W, with one plane, is adapted. Lean: `instIsBaseAdaptedSumRemovePlanes`.
+- (I5) Lifting partners along a reduction. Let π : O → R be a surjective ring homomorphism such that u is a unit whenever π(u) is, and let χ′(u) = χ(π(u)) for all units u of O. If (Φ, Ψ) are partners for χ over R, then Φ^π and Ψ^π are partners for χ′ over O. Here Φ^π(x) = Φ(π(x)) for matrices x with entries in O and Φ^π(x) = 0 otherwise. (A matrix k ∈ GL_n(R) whose block equals π(x) lifts to a matrix over O containing the block x, which is invertible because its determinant reduces to a unit; and χ(det π(m)) = χ′(det m) for m ∈ GL_n(O).) Lean: `IsPartner.lift_of_reduction`.
+- (I6) An element of O_S is a unit if and only if its residue at every w ∈ S is non-zero (Lean: `isUnit_iff_residueAt_ne_zero`). The reduction map to O_E/𝔪 is surjective (Lean: `Modulus.reduction_surjective`).
+
+*Step 0: numerology.* Since n = r + r′ and r = r′ + 2e, n = 2r′ + 2e is even and r − n/2 = e. Put k = n/2 − q. The hypothesis 2q + 2 ≤ n gives k ≥ 1, and n = 2k + 2q. The hypothesis n ≤ 2μ_v + 2q says exactly μ_v ≥ k. In particular μ_v ≥ 1 > 0 for every v.
+
+*Step 1: the equal-rank ratio is constant.* By Step 0, (I2) applies to W with this k. It gives z and C₀ ≠ 0 with R_𝔠(ℍ ⊕ W, z) = C₀ for every split tame character 𝔠 of weight μ.
+
+*Step 2: exchange with an implicit constant.* Apply (I1) with X = W, p = 1 and the tautological splitting of ℍ ⊕ W over W (adapted by (I4)), with U = V′, V = V, the given σ, the vector z of Step 1 and y = v. The sign condition 1 + q(W) = 1 + q(V) + q(V′) is the hypothesis q(W) = q(V) + q(V′), and n is even by Step 0. This gives C₁ ∈ ℝ and a rapidly decreasing ξ for (W, V). By Step 0 and Step 1, for every split tame character 𝔠 of weight μ the constant c of (I1) satisfies
+
+  C₁·|c|² = Π_𝔠(e)·C₀.   (E1)
+
+C₁ and ξ do not depend on 𝔠. We take this ξ and C = C₀/C₁; Step 4 shows that C₁ ≠ 0 as soon as some ν is tame for some 𝔪 (otherwise the assertion of [Claim 4.2.1.1a](#l-5-2-1-1a) is empty).
+
+*Step 3: the split tame character of (𝔪, ν, χ).* Let ν be tame for 𝔪 with weight μ and finite character χ, and let S = S(𝔪) be the set of places dividing 𝔪. By the definition of tameness, 𝔪 ≠ (1), so S is non-empty, and there is ψ such that ν has weight μ and tame part ψ, ψ_w ≠ 1 exactly for w ∈ S, and χ(x) = ∏_{w∈S} ψ_w(x mod w) on O_E/𝔪. S is finite and disjoint from its complex conjugate ([4.2.1.1.A3](../../../../../../long_paper.md#a-Modulus-disjoint_places_star)), and μ_v > 0 by Step 0. So 𝔠 = (ν, S, ψ) is a split tame character of weight μ. Since e ≥ 0, Π_𝔠(e) = Λ_{S(𝔪)}(ν, e). Since n is even, the γ of [Claim 4.2.1.1a](#l-5-2-1-1a) is ν⁻¹υ^{n/2}, the γ of (I1) for 𝔠.
+
+*Step 4: the constant.* Let c be the constant of Step 2 for this 𝔠. By (I3), Λ_{S(𝔪)}(ν, e) > 0, and C₀ ≠ 0, so the right side of (E1) is non-zero. Hence C₁ ≠ 0 and c ≠ 0, and |c|² = (C₀/C₁)·Λ_{S(𝔪)}(ν, e) = C·Λ_{S(𝔪)}(ν, e).
+
+*Step 5: from data modulo 𝔪 to data at S.* Let π : O_S → O_E/𝔪 be reduction modulo 𝔪, read on the components at S. It has the three properties needed in (I5):
+- π is surjective, by (I6);
+- if π(u) is a unit, then for each w ∈ S the residue of u at w, which is the residue of π(u) at w, is non-zero; so u is a unit by (I6);
+- for a unit u of O_S, χ_𝔠(u) = ∏_{w∈S} ψ_w(u mod w) = χ(π(u)), by the formula for χ in Step 3.
+
+Now let (Φ, Ψ) be partners for χ modulo 𝔪. By (I5), (Φ^π, Ψ^π) are partners over O_S for χ_𝔠. By definition, the adelic lift Φ̃ is the function x ↦ Φ(x mod 𝔪) if x is integral at the places dividing 𝔪, read on those components, and 0 otherwise. So Φ̃ is Φ^π read on the components at S, and the datum ξ ⊗ Φ̃ of (E) is ξ ⊗ Φ^π ⊗ vac. Likewise v ⊗ Ψ̃ = v ⊗ Ψ^π ⊗ vac. The function Ψ^π is locally constant: it is Ψ̃ composed with the continuous embedding of matrices over F_S into finite adelic matrices supported at S, and Ψ̃ is Schwartz–Bruhat ([4.2.1.1.A2](../../../../../../long_paper.md#a-Modulus-isSchwartzBruhat_liftFn)), hence locally constant.
+
+The identity of (I1) for 𝔠 and the partners (Φ^π, Ψ^π) is therefore exactly (E), for every g ∈ U(W)(𝔸), with the constant c of Step 4. This proves [Claim 4.2.1.1a](#l-5-2-1-1a) with the C and ξ of Step 2. ∎
+
+The proof follows the Lean proof step by step: Steps 0–2 are the applications of the two child results, Step 4 is the constant C₀/C₁, and Step 5 is the reduction π built from the components at S.
+
+*Lean:* `exchange_theorem` (units/0_riemann-hypothesis/support/Exchange/ExchangeTheorem.lean).
+
 **3. Statement.** We work in the setting of the precise statement: the hypotheses (a)–(f), the operators u_i(x) and v_i(y), and the edge polynomials P₁, …, P₄.
 
-*Theorem.* There exist C ∈ ℝ and κ ∈ ℂ with the following property. For each i there is c_i ≠ 0 with |c_i|² = C·Λ_{S_i}(ν_i, e). For every form f on U₁ and every linear functional l on forms on U₂, the functions L(x) = l(u_i(x)f) and L′(y) = l(v_i(y)f) satisfy the square law for χ_i, σ with constant κ/c_i.
+*Theorem.* There exist C ∈ ℝ and κ ∈ ℂ with the following property. For each i there is c_i ≠ 0 with |c_i|² = C·Λ_{S_i}(ν_i, e). For every form f on U₁ of the type of the family and every linear functional l on forms on U₂ of the target type, the functions L(x) = l(u_i(x)f) and L′(y) = l(v_i(y)f) satisfy the square law for χ_i, σ with constant κ/c_i.
 
 **4. Proof.**
 
@@ -84,7 +130,7 @@ The two kernels on the right carry the index-i characters of the two edges.
 
 The characters match by (f), applied to rk U₁ + rk U₂ = n and to rk A + rk A′ = n.
 
-*Step 1: applying the exchange theorem.* Apply [Claim 4.2.1.1a](#l-5-2-1-1a) with W = U₁ ⊕ U₂, V = A, V′ = A′, and v = v_{P′}, where P′ = P₄P₃ is the product of the two A′-edge polynomials on the two row blocks. Hypotheses (b), (c), (d) are exactly those of [Claim 4.2.1.1a](#l-5-2-1-1a), and v_{P′} is rapidly decreasing by [4.2.1.1.A1](../../../../../../long_paper.md#a-weightedNorm_polyVector_ne_top). This gives C ∈ ℝ and a rapidly decreasing Fock vector ξ for (W, A); these are the C and the vector used below.
+*Step 1: applying the exchange theorem.* Apply [Claim 4.2.1.1a](#l-5-2-1-1a) with W = U₁ ⊕ U₂, V = A, V′ = A′, and v = v_{P′}, where P′ = P₄P₃ is the product of the two A′-edge polynomials on the two row blocks. Use σ from (b), the chosen frames of A and A′, and the block sum of the chosen frames of U₁ and U₂ as the frame of W. Hypotheses (b), (c), (d) give the rank, signature and weight conditions, with e the nonnegative integer parameter of the L-value product. The vector v_{P′} is rapidly decreasing by [4.2.1.1.A1](../../../../../../long_paper.md#a-weightedNorm_polyVector_ne_top). This gives C ∈ ℝ and a rapidly decreasing Fock vector ξ for (W, A); these are the C and the vector used below.
 
 *Step 2: test integrands and their bounds.* Let J be the set of quadruples j = (f, f′, i, x) where:
 - f is a form on U₁ of the type of the family;
@@ -98,7 +144,7 @@ For j ∈ J and a Fock vector w for (W, A), define on U(U₁)(𝔸) × U(U₂)(�
 
 *Claim 1.* For each j there are M_j and D_j such that, whenever N_{M_j}(w) < ∞, the function F_j(w) is integrable on [U(U₁)] × [U(U₂)] × [U(A)] and satisfies |F_j(w)| ≤ D_j·N_{M_j}(w).
 
-*Proof.* The forms f and f′ are reproduced by conjugate pairs of cuspidal kernels, so they are rapidly decreasing ([4.2.1.A20](../../../../../../long_paper.md#a-IsConjKernelPair-form_mem_rapidFunctions)). The datum 1̃_x is Schwartz–Bruhat ([4.2.1.1.A2](../../../../../../long_paper.md#a-Modulus-isSchwartzBruhat_liftFn)). Since xᵀ has a left inverse, [4.2.1.1.A4](../../../../../../long_paper.md#a-isPrimitiveMatrix_of_liftFn_ne_zero) shows that wherever 1̃_x does not vanish, the transpose of the matrix is primitive at every place dividing 𝔪_i. These places are disjoint from their complex conjugates ([4.2.1.1.A3](../../../../../../long_paper.md#a-Modulus-disjoint_places_star)). The decay estimate [4.2.1.1.A5](../../../../../../long_paper.md#a-pairTheta_decay_of_onto) therefore gives M, B, C′ with
+*Proof.* The forms f and f′ are reproduced by conjugate pairs of cuspidal kernels, so they are rapidly decreasing ([4.2.1.A20](../../../../../../long_paper.md#a-IsConjKernelPair-form_mem_rapidFunctions)). The datum 1̃_x is Schwartz–Bruhat ([4.2.1.1.A2](../../../../../../long_paper.md#a-Modulus-isSchwartzBruhat_liftFn)). Since xᵀ has a left inverse, [4.2.1.1.A4](../../../../../../long_paper.md#a-isPrimitiveMatrix_of_liftFn_ne_zero) shows that wherever 1̃_x does not vanish, the transpose of the matrix is primitive at every place dividing 𝔪_i. These places are disjoint from their complex conjugates by the hypothesis on 𝔪_i ([4.2.1.1.A3](../../../../../../long_paper.md#a-Modulus-disjoint_places_star)). The decay estimate [4.2.1.1.A5](../../../../../../long_paper.md#a-pairTheta_decay_of_onto) therefore gives M, B, C′ with
 
   |θ^{W,A}_{γ_i,1}[w ⊗ 1̃_x]\(g,h)| ≤ C′·N_M(w)·ht(g)^B   whenever N_M(w) < ∞.
 
@@ -132,7 +178,7 @@ By (S) and Fubini's theorem,
 
 where X_P = Θ^{U₁→A}[v_P ⊗ 1̃_{x₁}]f and Y_Q = Θ^{U₂→A}[v_Q ⊗ 1̃_{x₂}]f′. By Li's theorem, X_P = R(α)X and Y_Q = R(β)Y, where X and Y are the corresponding edge lifts.
 
-Let ε be the cuspidal kernel of the A-vertex. The function X̄ is a form of the type of ε, and conj(R(α)X) = R(ᾱ)X̄. Schur orthogonality for the discrete series ([4.2.1.1.A12](../../../../../../long_paper.md#a-Space-IsForm-petersson_realConv_realConv)) gives
+Let ε be the member of the shared pair at A giving the type of the lift from U₂ to A. By (a), X̄ and Y are forms of the type of ε, and conj(R(α)X) = R(ᾱ)X̄. Schur orthogonality for the discrete series ([4.2.1.1.A12](../../../../../../long_paper.md#a-Space-IsForm-petersson_realConv_realConv)) gives
 
   ∫_{[U(A)]} R(α)X·R(β)Y = ⟨R(ᾱ)X̄, R(β)Y⟩ = s(α,β)·⟨X̄, Y⟩ = s(α,β)·∫_{[U(A)]} X·Y,
   s(α,β) = ∫∫ α(s)β(t)·conj ε(s⁻¹t)/ε(1) ds dt.
@@ -149,7 +195,7 @@ Therefore λ(PQ) = s(α_P, α_Q). This depends only on P and Q, not on j. ∎
 
 The constant κ is the same for all f, f′, i and x, and κ = 0 is not excluded.
 
-*Step 6: fixing i.* Fix i. By (e), [Claim 4.2.1.1a](#l-5-2-1-1a) applied to (𝔪_i, ν_i, χ_i) gives c_i ≠ 0 with |c_i|² = C·Λ_{S_i}(ν_i, e) such that (E) holds for all partners modulo 𝔪_i. Here W = U₁ ⊕ U₂, V = A, V′ = A′, γ = γ_i and v = v_{P′}.
+*Step 6: fixing i.* Fix i. By (e) and the hypothesis that 𝔪_i is prime to its complex conjugate, [Claim 4.2.1.1a](#l-5-2-1-1a) applied to (𝔪_i, ν_i, χ_i) gives c_i ≠ 0 with |c_i|² = C·Λ_{S_i}(ν_i, e) such that (E) holds for all partners modulo 𝔪_i. Here W = U₁ ⊕ U₂, V = A, V′ = A′, γ = γ_i and v = v_{P′}.
 
 We also need that γ_i⁻¹ is tame. Since ν_i is tame with weight μ and finite character χ_i:
 - ν_i⁻¹ is tame with weight −μ and finite character χ_i⁻¹ ([4.2.1.1.A13](../../../../../../long_paper.md#a-IsTameFor-inv));

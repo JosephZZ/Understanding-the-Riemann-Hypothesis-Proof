@@ -1,17 +1,17 @@
-<!-- Theorem 4.3.1.1 (§4.3.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../long_paper.md -->
+<!-- Theorem 4.3.1.1 (§4.3.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../long_paper.md -->
 
 <a id="u-U0-5-3-1-1"></a>
 
 ##### 4.3.1.1. The twisted theta forms of one lift lie on one line
 
-**What this section proves.** Fix a lift index j. For each choice i we have a carrier theta form F♮_i on U(W_j). It is built from the carrier form 𝒞, a theta lift of the constant function 1 that does not depend on any twist. For each twist ϑ we also have a twisted coset kernel sum 𝒦_ϑ(w; y), a class sum of theta kernels of the auxiliary pair (W_j, V″) with tame character μ_j⁰ϑ. We show that F♮_i is a single scalar c_ϑ times 𝒦_ϑ(w; y_{ϑ,i}), where the coefficients y_{ϑ,i} are the line multipliers. We also compute |c_ϑ|² up to a twist-independent constant: it is C divided by a product of three partial Hecke L-value factors Γ_j(ϑ).
+**What this section proves.** Fix a lift index j. For each choice i we have a carrier theta form F♮_i on U(W_j). It is built from the carrier form 𝒞, a theta lift of the constant function 1 that does not depend on any twist. For each twist ϑ we also have a twisted coset kernel sum 𝒦_ϑ(w; y), a class sum of theta kernels for (W_j, V″) with V″ of rank r + 9m + 1, using data from the j-th auxiliary pair (W_j, I_{r+t}) with character μ_j⁰ϑ. We show that F♮_i is a single scalar c_ϑ times 𝒦_ϑ(w; y_{ϑ,i}), where the coefficients y_{ϑ,i} are the line multipliers. We also compute |c_ϑ|² up to a twist-independent constant: it is C divided by a product of three partial Hecke L-value factors Γ_j(ϑ).
 
 **Idea.** The proof has three ingredients.
 1. The carrier can be reproduced by twisted data ([Proposition 4.3.1.1.A11](../../../../../../long_paper.md#a-stdClassSum_carrierXi_eq_carrierForm)), which costs the two signed-line L-value factors.
 2. An exchange identity with explicit determinant data ([Proposition 4.3.1.1.A7](../../../../../../long_paper.md#a-explicit_matching)), which costs the main-line factor.
 3. A reduction from the standard level to the level of the row stabilizer of w ([Lemma 4.3.1.1.A12](../../../../../../long_paper.md#a-stdClassSum_rowStabilizer_eq)).
 
-Gluing 1 and 2 ([Lemma 4.3.1.1.A8](../../../../../../long_paper.md#a-explicit_matching_of_sum)) writes F♮_i as a class sum over U(V″) of theta kernels for the space I_{3m} ⊕ 𝒲_j. Ingredient 3, together with the Laplace expansion of the stacked determinants, splits each such kernel into a W_j-part, an I_j⁻-part and an L⁺-part. The last two parts, summed against the carrier coefficients, are by definition the line multipliers.
+Gluing 1 and 2 ([Proposition 4.3.1.1.A8](../../../../../../long_paper.md#a-explicit_matching_of_sum)) writes F♮_i as a class sum over U(V″) of theta kernels for the space I_{3m} ⊕ 𝒲_j. Ingredient 3, together with the Laplace expansion of the stacked determinants, splits each such kernel into a W_j-part, an I_j⁻-part and an L⁺-part. The last two parts, summed against the carrier coefficients, are by definition the line multipliers.
 
 **Where the depth lies.** The depth is in the two exchange inputs, [4.3.1.1.A7](../../../../../../long_paper.md#a-explicit_matching) and [4.3.1.1.A11](../../../../../../long_paper.md#a-stdClassSum_carrierXi_eq_carrierForm). The rest is careful bookkeeping of characters, weights and data.
 
@@ -131,14 +131,14 @@ with y⁺_τ the positive–positive block.
 
 No variable of the I_{3m}-summand occurs, which proves the claim.
 
-**Step 4: gluing.** Apply [Lemma 4.3.1.1.A8](../../../../../../long_paper.md#a-explicit_matching_of_sum) with:
+**Step 4: gluing.** Apply [Proposition 4.3.1.1.A8](../../../../../../long_paper.md#a-explicit_matching_of_sum) with:
 - V = U (so b = 3m) and the second space 𝒲_j;
 - a = υ^m, β = χ_j, β′ = ν_j, so ββ′ = α_j is tame for (𝔪_ϑ, χ̄_j) by Step 0;
 - F = 𝒞 with κ = γ_ϑ and Ξ = Ξ°_{χ_j}, by (1);
 - K(Φ, h, u) := θ^{W,V″}_{α_j,μ}[Φ, 𝒮_i]\((h, g̃), u) with κ′ = c′_ϑ, by (2) and Step 3;
 - 𝔫 = M², which divides 𝔪_ϑ ([Lemma 4.3.1.3.A15](../../../../../../long_paper.md#a-levelModulus_ideal_le)), and f = ψ_{u_i}.
 
-With g̃ = (g, 1, h♭_i), the right side of [Lemma 4.3.1.1.A8](../../../../../../long_paper.md#a-explicit_matching_of_sum) is F♮_i(g). Hence
+With g̃ = (g, 1, h♭_i), the right side of [Proposition 4.3.1.1.A8](../../../../../../long_paper.md#a-explicit_matching_of_sum) is F♮_i(g). Hence
 
 F♮_i(g) = (c′_ϑγ_ϑ/|GL_{3m}(O/M²)|)·Σ_{u∈[U(V″)]} Σ_{h∈[U(I_{3m})]} Ξ°_{χ_j}(h)·θ^{W,V″}_{α_j,μ}[Φ_f, 𝒮_i]\((h, g̃), u).   (3)
 

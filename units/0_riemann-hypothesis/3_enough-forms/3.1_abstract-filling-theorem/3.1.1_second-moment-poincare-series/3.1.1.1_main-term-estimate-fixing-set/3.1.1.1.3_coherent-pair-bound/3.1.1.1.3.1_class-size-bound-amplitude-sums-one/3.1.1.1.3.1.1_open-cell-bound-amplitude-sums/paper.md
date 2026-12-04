@@ -1,10 +1,10 @@
-<!-- Theorem 3.1.1.1.3.1.1 (§3.1.1.1.3.1.1): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../../../../../../long_paper.md -->
+<!-- Theorem 3.1.1.1.3.1.1 (§3.1.1.1.3.1.1): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../../../../../../long_paper.md -->
 
 <a id="u-U0-4-1-1-1-5-1-1"></a>
 
 ###### 3.1.1.1.3.1.1. Open-cell bound for amplitude sums
 
-This section proves that, for a stable set T of terms lying in the open cell (term discriminant 𝗀 ≠ 0), the cut amplitude sum A_T(c, s, c′) is bounded by ν times a sum of class sizes over near class representatives: of each double coset 𝖴⁰_c(g)γ𝖴⁰_{c′}(g) only its chosen representative counts, only if it is near, and it counts with the top-level class size of its discriminant norm ∏_v|𝗀(γ)|_v. The strategy is to unfold the amplitude sum against a new weight that (a) keeps exactly one representative of each double coset 𝖴_c(g)γ𝖴⁰_{c′}(g), chosen to be near whenever possible, and (b) confines the integration variable to a frame box. After this change of weight, non-near representatives contribute nothing, and each near representative contributes an integral that is estimated place by place by the open-cell estimate at a real place ([Theorem 3.1.1.1.3.1.1.1](3.1.1.1.3.1.1.1_open-cell-estimate-one-real-place/paper.md) below, proved in the next section); the local estimates are combined through a product L² bound and a random translate. The analytic depth lies in [Theorem 3.1.1.1.3.1.1.1](3.1.1.1.3.1.1.1_open-cell-estimate-one-real-place/paper.md). The new points here are the freeness of the double-coset action on the open cell, which makes the change of weight legitimate ([Lemma 3.1.1.1.3.1.1a](#l-4-1-1-1-3-1-1a)), the choice of representatives that are near whenever possible (Section 5), and the bookkeeping that converts the product of local cell masses into the class size ([Lemma 3.1.1.1.3.1.1.A1](../../../../../../../../../long_paper.md#a-Filling-IsNear-le_classSize_and_cellMass_le)).
+This section proves that, if E is a CM field containing a primitive 5040th root of unity and the filling datum over E is admissible, then for a stable set T of terms lying in the open cell (term discriminant 𝗀 ≠ 0), the cut amplitude sum A_T(c, s, c′) is bounded by ν times a sum of class sizes over near class representatives: of each double coset 𝖴⁰_c(g)γ𝖴⁰_{c′}(g) only its chosen representative counts, only if it is near, and it counts with the top-level class size of its discriminant norm ∏_v|𝗀(γ)|_v. The strategy is to unfold the amplitude sum against a new weight that (a) keeps exactly one representative of each double coset 𝖴_c(g)γ𝖴⁰_{c′}(g), chosen to be near whenever possible, and (b) confines the integration variable to a frame box. After this change of weight, non-near representatives contribute nothing, and each near representative contributes an integral that is estimated place by place by the open-cell estimate at a real place ([Theorem 3.1.1.1.3.1.1.1](3.1.1.1.3.1.1.1_open-cell-estimate-one-real-place/paper.md) below, proved in the next section); the local estimates are combined through a product L² bound and a random translate. The analytic depth lies in [Theorem 3.1.1.1.3.1.1.1](3.1.1.1.3.1.1.1_open-cell-estimate-one-real-place/paper.md). The new points here are the freeness of the double-coset action on the open cell, which makes the change of weight legitimate ([Lemma 3.1.1.1.3.1.1a](#l-4-1-1-1-3-1-1a)), the choice of representatives that are near whenever possible (Section 5), and the bookkeeping that converts the product of local cell masses into the class size ([Lemma 3.1.1.1.3.1.1.A1](../../../../../../../../../long_paper.md#a-Filling-IsNear-le_classSize_and_cellMass_le)).
 
 **1. Setting and statement**
 
@@ -20,7 +20,7 @@ Let ℬ = ∏_v I_v be the set of Bessel coordinates. For i = (i_v)_v ∈ ℬ pu
 
 For a rational γ put x(γ) = ∏_v |𝗀(γ)|_v and a(γ) = cs_{ϱ+1}(x(γ)), the top-level class size.
 
-**Theorem 3.1.1.1.3.1.1.** Let T be a stable set of rational elements with 𝗀(γ) ≠ 0 for all γ ∈ T. Then for all classes c, c′ and every reduction s,
+**Theorem 3.1.1.1.3.1.1.** Under the standing hypotheses, let T be a stable set of rational elements with 𝗀(γ) ≠ 0 for all γ ∈ T. Then for all classes c, c′ and every reduction s,
 
   ‖A_T(c, s, c′)‖ ≤ Σ_γ ν·a(γ),
 

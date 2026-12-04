@@ -1,44 +1,99 @@
-# 2.3.4.1 Elementary divisors of Frobenius-twisted Hecke operators
+# Theorem 2.3.4.1 · Elementary divisors of Frobenius-twisted Hecke operators
 
-*Theorem 2.3.4.1* · `U0.3.3.3.1`
+*How far from surjective mod p^m is a Frobenius-twisted Hecke operator?*
 
-**Question.** How far from surjective mod p^m is a Frobenius-twisted Hecke operator?
+`U0.3.3.3.1` · Journal tier: **key idea**
 
-**Statement.** Elementary divisors of Frobenius-twisted Hecke operators: an operator which, in coordinates, is a sum over the cosets of a two-block parahoric subgroup of tensor products of symmetric powers of Frobenius-conjugate letters, weighted by p raised to the depth of each monomial, preserves its lattice and is onto modulo p^m up to an index p^{(z + κm + y)·rank}.
+**Statement:** An endomorphism Y presented by a Frobenius-twisted Hecke operator A on O^{X×I} preserves the image lattice 𝒜, and for every m the index of Y(𝒜) + p^m𝒜 in 𝒜 divides p^l with l ≤ (z + κm + y)|X||I|.
 
-**Summary (core idea).** Writing p^{depth} = w^{depth}·w^{depth} with w² = p, and turning the left factor around by a diagonal form that intertwines ρ(γᵀ) with ρ(γ)ᵀ, the operator becomes a transposed product of two depth-weighted translate matrices, each of which is a left-invertible matrix whose columns obey the excess condition times a matrix whose determinant is controlled by the dimensions of the deep forms modulo p. The two left-invertible parts are glued by an approximate projector (an average over generic matrices that acts as a fixed power of p on forms obeying the excess condition), so a pairing argument bounds the failure to be onto modulo p^m by m times the excess of the dimension of excess-free forms modulo p over the rank; the two dimension counts, for excess-free forms (by flags and a cone volume) and for deep forms (by averaging), then give the index p^{(z + κm + y)·rank}.
+**Why it is needed:** This step limits how much the combined operation can leave out. In Step 9, the parent applies this result after putting the scaled Hecke sum in Frobenius-twisted form and checking the coset and size conditions. The coset terms use different changes of coordinates, so the parent needs control of the elementary divisors of the whole sum to bound the index of its image modulo p^s.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Writing p^{depth} = w^{depth}·w^{depth} with w² = p, and turning the left factor around by a diagonal form that intertwines ρ(γᵀ) with ρ(γ)ᵀ, the operator becomes a transposed product of two depth-weighted translate matrices, each of which is a left-invertible matrix whose columns obey the excess condition times a matrix whose determinant is controlled by the dimensions of the deep forms modulo p. The two left-invertible parts are glued by an approximate projector (an average over generic matrices that acts as a fixed power of p on forms obeying the excess condition), so a pairing argument bounds the failure to be onto modulo p^m by m times the excess of the dimension of excess-free forms modulo p over the rank; the two dimension counts, for excess-free forms (by flags and a cone volume) and for deep forms (by averaging), then give the index p^{(z + κm + y)·rank}.
 
-Theorem 3.3.4 (§3.3.4) bounds how far the scaled Hecke operator Y_l = p^{A_l}T_{l,𝔯} is from being surjective on the lattice 𝒜 of integral source forms, modulo p^s. Its first steps rewrite Y_l, in coordinates at class representatives, as a sum over cosets of the two-block parahoric, with p^{A_l} turning the Hecke diagonal into powers p^{depth}. Theorem 3.3.4.1 (§3.3.4.1) is the abstract statement that finishes the job. Once the parent checks the size conditions, this theorem is exactly the asserted elementary-divisor estimate.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new object is the Frobenius-twisted Hecke operator A on vectors indexed by X×I. It sums, over left cosets ω = γ_ω𝒫 of the parahoric 𝒫 ⊂ GL_k(W), the matrices ρ(g)·D·ρ(γ_ω⁻¹). Here ρ(g) = ⊗_s Sym^n(ι_s(g)) and D = diag(p^{depth β}). These matrices are tensored with invertible multiplicity matrices and composed with a source map. The failure of surjectivity is measured by a type (p, 𝒜, m, C): Y preserves 𝒜, and Y(𝒜) + p^m𝒜 has index in 𝒜 dividing p^l with l ≤ C. The theorem gives C = (z + κm + y)|X||I|.
+> **The crux** · sub-problem: **Approximate projector and transpose symmetry** → [Theorem 2.3.4.1.2 · An approximate projector modulo w^c](2.3.4.1.2_exists-projector/)
+>
+> The proof hinges on expressing the Hecke sum as a pairing and controlling the index loss in its middle factor modulo p^m. Even when the extracted factors Q₁ and Q₂ each have a left inverse, their pairing can vanish in some directions, causing a loss beyond that from the depth weights. [Theorem 2.3.4.1.2](2.3.4.1.2_exists-projector/) connects the pairing to the Hecke sum by weighted transposition and gives the pairing lemma a scalar reference that lets it count exceptional elementary divisors using independent excess-free residue forms.
 
-The diagonal powers p^{depth} make the matrix non-invertible over O, so the index must be controlled piece by piece. The proof bounds the exponent by L = Σ + K|X||I| + ml. The determinant contribution Σ is controlled by deep residue forms. The fixed power p^K of a projector contributes (c/2 − 1)|X||I|. The term ml is controlled by excess-free residue forms. Adding these, the ±1 cancel, and c/2 ≤ y gives the bound.
+### Depends on (10)
 
-The trick is to split p^{depth} = w^{depth}·w^{depth} and absorb projector weights b by a change of variables. The operator then becomes 𝒯₂ᵀ(𝒰⊗diag b)𝒯₁. The left half can be written as a transpose because of the symmetry b_αρ(gᵀ)_{αβ} = b_βρ(g)_{βα}. Each translation matrix factors as Q_i·d_i, with Q_i left-invertible. A pairing lemma then handles the middle: the projector makes a pairing congruent to p^K·1 modulo a power of w, and each elementary divisor spoiling this congruence yields an independent excess-free residue form. The subtle points are coset conventions and balanced levels. The convention ρ(γ_ω⁻¹) lets the second translation hit every coset, and a finite injective self-map being bijective supplies surjectivity. The levels must satisfy y ≥ 2c and y − (4c+2) ≥ 2c.
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
-The four subsections supply these ingredients. Proposition 3.3.4.1.1 (§3.3.4.1.1) gives the depth factorization, applied twice, with slices satisfying the excess condition the pairing lemma needs. Theorem 3.3.4.1.2 (§3.3.4.1.2) builds the approximate projector and its transpose symmetry. Theorem 3.3.4.1.3 (§3.3.4.1.3) counts excess-free forms modulo p, yielding the term κm|X||I|. Proposition 3.3.4.1.4 (§3.3.4.1.4) counts deep forms, bounding Σ and yielding the term z|X||I|.
+**Sub-theorems (4)**
+
+- [Theorem 2.3.4.1.1 · Depth factorization of the matrix of translates](2.3.4.1.1_depth-factorization-matrix-translates/) — *How does the matrix of translates factor, isolating its w-adic loss?* — Depth factorisation (Theorem 2.3.4.1.1), applied twice.
+- [Theorem 2.3.4.1.2 · An approximate projector modulo w^c](2.3.4.1.2_exists-projector/) — *How to build an approximate projector onto excess-condition forms modulo w^c?* — Approximate projector (Theorem 2.3.4.1.2) with θ = y.
+- [Theorem 2.3.4.1.3 · Dimension of excess-free forms modulo p: the index of the two-block parahoric …](2.3.4.1.3_dimension-excess-free-forms-modulo-p/) — *How is the dimension of excess-free forms mod p bounded?* — Excess-free count (Theorem 2.3.4.1.3), |𝒢|·dim Exc(0, y) ≤ (1+κ)μ^N.
+- [Theorem 2.3.4.1.4 · Dimension of deep forms modulo p: the sum over d < M of the dimensions of the …](2.3.4.1.4_dimension-deep-forms-modulo-p/) — *How is the total dimension of deep forms bounded?* — Deep-form count (Theorem 2.3.4.1.4), Σ_{t<x₀} dim V̄_t ≤ (1+z)μ^N.
+
+**Propositions (1)**
+
+- [Proposition 2.3.4.1.A7](../../../../../../long_paper.md#a-TwistingData-of_pairing) (**given to the AI**) `of_pairing` — Pairing lemma: under the conductor-slice hypothesis, ΓQ(O^E) + ζO^E has index dividing a^{|E|}ζ^l in O^E for some l with |E| + l ≤ |Ξ|·dim_𝔽 Cond_𝔽(L, 0, 𝔅).
+
+**Lemmas (5)**
+
+5 routine results used here, proved in Appendix A of the Detailed Proof.
+
+[Lemma 2.3.4.1.A2](../../../../../../long_paper.md#a-TwistingData-w_ne_zero) · [Lemma 2.3.4.1.A3](../../../../../../long_paper.md#a-IndexDvd-trans) · [Lemma 2.3.4.1.A4](../../../../../../long_paper.md#a-IndexDvd-map) · [Lemma 2.3.4.1.A5](../../../../../../long_paper.md#a-IndexDvd-comp) · [Lemma 2.3.4.1.A6](../../../../../../long_paper.md#a-IndexDvd-of_det_dvd)
+
+[Open Appendix A](../../../../../../long_paper.md#app-3-3-4-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.3.3.3.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-2.3.4.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../long_paper.md#u-U0-3-3-3-1))
+- Lean: `TwistingData.hasType_twisted_hecke` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** Frobenius 扭曲 Hecke 算子模 p^m 离满射有多远？
+#### 定理 2.3.4.1 · Frobenius 扭 Hecke 算子的初等因子
 
-定理 3.3.4（§3.3.4）估计了缩放 Hecke 算子 Y_l = p^{A_l}T_{l,𝔯} 在整源形式构成的格 𝒜 上、模 p^s 意义下距离满射有多远。其前几步在类代表元处的坐标中，将 Y_l 改写为对两块 parahoric 子群的陪集求和，其中 p^{A_l} 把 Hecke 对角部分变为幂次 p^{depth}。定理 3.3.4.1（§3.3.4.1）是完成这一工作的抽象陈述。一旦母定理验证了尺寸条件，本定理恰好就是所断言的初等因子估计。
+*Frobenius 扭曲 Hecke 算子模 p^m 离满射有多远？*
 
-新对象是作用于以 X×I 为指标的向量上的 Frobenius 扭曲 Hecke 算子 A。它对 parahoric 子群 𝒫 ⊂ GL_k(W) 的左陪集 ω = γ_ω𝒫 求和矩阵 ρ(g)·D·ρ(γ_ω⁻¹)，其中 ρ(g) = ⊗_s Sym^n(ι_s(g))，D = diag(p^{depth β})。这些矩阵与可逆的重数矩阵作张量积，再与一个源映射复合。满射性的缺失由类型 (p, 𝒜, m, C) 来度量：Y 保持 𝒜，且 Y(𝒜) + p^m𝒜 在 𝒜 中的指数整除 p^l，其中 l ≤ C。本定理给出 C = (z + κm + y)|X||I|。
+期刊分档：**关键**
 
-对角线上的幂次 p^{depth} 使矩阵在 O 上不可逆，因此必须逐部分地控制指数。证明将指数界定为 L = Σ + K|X||I| + ml。行列式的贡献 Σ 由深剩余形式控制。投影算子的固定幂次 p^K 贡献 (c/2 − 1)|X||I|。项 ml 由无盈余剩余形式控制。将这些相加，±1 相互抵消，再由 c/2 ≤ y 即得所需的界。
+**陈述：**由 O^{X×I} 上的 Frobenius 扭曲 Hecke 算子 A 所表示的自同态 Y 保持像格 𝒜，并且对每个 m，Y(𝒜) + p^m𝒜 在 𝒜 中的指数整除 p^l，其中 l ≤ (z + κm + y)|X||I|。
 
-技巧在于将 p^{depth} 拆分为 w^{depth}·w^{depth}，并通过变量替换吸收投影算子的权重 b。于是算子变为 𝒯₂ᵀ(𝒰⊗diag b)𝒯₁。左半部分之所以能写成转置，是由于对称性 b_αρ(gᵀ)_{αβ} = b_βρ(g)_{βα}。每个平移矩阵都分解为 Q_i·d_i，其中 Q_i 左可逆。随后由一个配对引理处理中间部分：投影算子使某个配对模 w 的某个幂次同余于 p^K·1，而每个破坏此同余的初等因子都产生一个独立的无盈余剩余形式。微妙之处在于陪集约定和层级的平衡。约定 ρ(γ_ω⁻¹) 使第二次平移能遍及每个陪集，而有限集到自身的单射必为双射这一事实提供了满射性。层级须满足 y ≥ 2c 以及 y − (4c+2) ≥ 2c。
+**为什么需要：**这一步限制了合起来做时最多会漏掉多少。在第 9 步，父节点先把缩放后的 Hecke 和写成 Frobenius 扭曲的形式，核对陪集条件和大小条件，再应用这里的结果。各陪集项采用不同的坐标变换，因此父节点必须控制整个和的初等因子，才能估计其像在模 p^s 意义下的指数。
 
-四个小节分别提供这些要素。命题 3.3.4.1.1（§3.3.4.1.1）给出深度分解，该分解被使用两次，其切片满足配对引理所需的盈余条件。定理 3.3.4.1.2（§3.3.4.1.2）构造近似投影算子及其转置对称性。定理 3.3.4.1.3（§3.3.4.1.3）计数模 p 的无盈余形式，得到项 κm|X||I|。命题 3.3.4.1.4（§3.3.4.1.4）计数深形式，从而界定 Σ 并得到项 z|X||I|。
+**怎么证** (*AI 测试所用的总结原文*)：将 p^{depth} 写成 p^{depth} = w^{depth}·w^{depth}，其中 w² = p，并借助一个缠结 ρ(γᵀ) 与 ρ(γ)ᵀ 的对角形式把左因子翻转过来，该算子就变成两个深度加权平移矩阵的转置乘积，其中每一个都是一个列满足超额条件的左可逆矩阵乘以一个行列式由模 p 的深形式维数控制的矩阵。两个左可逆部分由一个近似投影算子（对一般矩阵的平均，它在满足超额条件的形式上作用为 p 的一个固定幂）粘合在一起，因此一个配对论证将模 p^m 非满射的程度界定为 m 乘以模 p 无超额形式的维数超出秩的部分；然后两个维数计数——对无超额形式（通过旗与锥体积）和对深形式（通过平均）——给出指数 p^{(z + κm + y)·rank}。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 子问题：**近似投影与转置对称性** → [定理 2.3.4.1.2 · 模 w^c 的近似投影算子](2.3.4.1.2_exists-projector/)
+>
+> 证明的关键是把 Hecke 算子的陪集和写成配对，并控制其中间因子模 p^m 时造成的指标损失。即使提取出的两个因子 Q₁ 和 Q₂ 各有左逆，它们的配对仍可能在某些方向上为零，造成深度权重之外的损失。[定理 2.3.4.1.2](2.3.4.1.2_exists-projector/) 通过带权转置把配对与原陪集和联系起来，并为配对引理提供一个标量作为比较基准，使它能用线性无关的无超额剩余形式来计数例外的初等因子。
+
+#### 依赖 (10)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+**子定理 (4)**
+
+- [定理 2.3.4.1.1 · 平移矩阵的深度分解](2.3.4.1.1_depth-factorization-matrix-translates/) — *平移矩阵如何分解以隔离 w-进损失？* — 深度分解（定理 2.3.4.1.1），使用两次。分别取 g_{(x,ω)}ᵀ 和 γ_ω^{-1}，得到 𝒯_i = Q_i d_i，其中 R_iQ_i = 1 且 det d_i | w^Σ。Q_iv 的切片在每个层级 h ≥ 2c 上都模 w^c 满足盈余条件，这正是配对引理所要求的。
+- [定理 2.3.4.1.2 · 模 w^c 的近似投影算子](2.3.4.1.2_exists-projector/) — *如何构造模 w^c 下到满足超额条件的形式上的近似投影算子？* — 近似投影算子（定理 2.3.4.1.2），取 θ = y。它提供 Z 和权重 b，使 ΓM ≡ p^K·1 模 w^{c−1}，并使 Mv 的切片满足盈余条件。其转置对称性在变量替换后的恒等式 𝒮 = A 中把 ρ(g_{(x,ω)}ᵀ) 变为 ρ(g_{(x,ω)})。
+- [定理 2.3.4.1.3 · 模 p 无余量形式的维数：双块 parahoric 的指数…](2.3.4.1.3_dimension-excess-free-forms-modulo-p/) — *模 p 无过剩形式的维数如何得到上界？* — 无盈余形式计数（定理 2.3.4.1.3），|𝒢|·dim Exc(0, y) ≤ (1+κ)μ^N。将其代入配对引理的不等式 |X||I| + l ≤ |H||X||𝒢|·dim Exc_𝔽(0, y)，得到 l ≤ κ|X||I|，从而得到项 κm|X||I|。
+- [定理 2.3.4.1.4 · 模 p 深形式的维数：对 d < M 求和的…维数…](2.3.4.1.4_dimension-deep-forms-modulo-p/) — *深形式的维数总和如何控制？* — 深形式计数（定理 2.3.4.1.4），Σ_{t<x₀} dim V̄_t ≤ (1+z)μ^N。它将 det d_i | w^Σ 中的指数 Σ 界定为 (1+z)|X||I|，从而得到项 z|X||I|。
+
+**命题 (1)**
+
+- [命题 2.3.4.1.A7](../../../../../../long_paper.md#a-TwistingData-of_pairing) (**AI 测试中提供**) `of_pairing` — 配对引理：在导子切片假设下，存在 l 满足 |E| + l ≤ |Ξ|·dim_𝔽 Cond_𝔽(L, 0, 𝔅)，使 ΓQ(O^E) + ζO^E 在 O^E 中的指数整除 a^{|E|}ζ^l。
+
+**引理 (5)**
+
+本节用到 5 个常规结果，在详细证明的附录 A 中证明。
+
+[引理 2.3.4.1.A2](../../../../../../long_paper.md#a-TwistingData-w_ne_zero) · [引理 2.3.4.1.A3](../../../../../../long_paper.md#a-IndexDvd-trans) · [引理 2.3.4.1.A4](../../../../../../long_paper.md#a-IndexDvd-map) · [引理 2.3.4.1.A5](../../../../../../long_paper.md#a-IndexDvd-comp) · [引理 2.3.4.1.A6](../../../../../../long_paper.md#a-IndexDvd-of_det_dvd)
+
+[打开附录 A](../../../../../../long_paper.md#app-3-3-4-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -46,13 +101,13 @@ The four subsections supply these ingredients. Proposition 3.3.4.1.1 (§3.3.4.1.
 
 - `TwistingData.hasType_twisted_hecke` — [units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked/2.3.4.1_elementary-divisors-frobenius-twisted-hecke-operators/Proof.lean:69](Proof.lean#L69)
 
-**Parent:** [Theorem 2.3.4: Elementary divisors of the scaled Hecke operator at a marked prime](../)
+**Parent:** [Theorem 2.3.4 · Elementary divisors of the scaled Hecke operator at a marked prime](../)
 
 **Theorems below it:**
 
-- [Theorem 2.3.4.1.1: Depth factorization of the matrix of translates](2.3.4.1.1_depth-factorization-matrix-translates/)
-- [Theorem 2.3.4.1.2: An approximate projector modulo w^c](2.3.4.1.2_exists-projector/)
-- [Theorem 2.3.4.1.3: Dimension of excess-free forms modulo p: the index of the two-block parahoric …](2.3.4.1.3_dimension-excess-free-forms-modulo-p/)
-- [Theorem 2.3.4.1.4: Dimension of deep forms modulo p: the sum over d < M of the dimensions of the …](2.3.4.1.4_dimension-deep-forms-modulo-p/)
+- [Theorem 2.3.4.1.1 · Depth factorization of the matrix of translates](2.3.4.1.1_depth-factorization-matrix-translates/)
+- [Theorem 2.3.4.1.2 · An approximate projector modulo w^c](2.3.4.1.2_exists-projector/)
+- [Theorem 2.3.4.1.3 · Dimension of excess-free forms modulo p: the index of the two-block parahoric …](2.3.4.1.3_dimension-excess-free-forms-modulo-p/)
+- [Theorem 2.3.4.1.4 · Dimension of deep forms modulo p: the sum over d < M of the dimensions of the …](2.3.4.1.4_dimension-deep-forms-modulo-p/)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/2_short-forms/2.3_divisibility-composite-lift-single-prime/2.3.4_elementary-divisors-scaled-hecke-operator-marked/2.3.4.1_elementary-divisors-frobenius-twisted-hecke-operators`.

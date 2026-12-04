@@ -1,4 +1,4 @@
-<!-- Known result (Behrend 1946): the section of the Full Proof for this theorem; the whole Full Proof is ../../../../long_paper.md -->
+<!-- Known result (Behrend 1946): the section of the Detailed Proof for this theorem; the whole Detailed Proof is ../../../../long_paper.md -->
 
 <a id="u-U0-2-1"></a>
 

@@ -1,40 +1,53 @@
-# 4.1.3.2.1.2 Ties at auxiliary primes arranged in a triangle put F·∏_{j∈I}X_j into the …
+# Theorem 4.1.3.2.1.2 · Ties at auxiliary primes arranged in a triangle put F·∏_{j∈I}X_j into the …
 
-*Theorem 4.1.3.2.1.2* · `U0.5.1.3.2.1.2`
+*How do tied primes force a ∏X_j multiple into the Fitting ideal?*
 
-**Question.** How do tied primes force a ∏X_j multiple into the Fitting ideal?
+`U0.5.1.3.2.1.2` · Journal tier: **technical**
 
-**Statement.** Ties at auxiliary primes arranged in a triangle put F·∏_{j∈I}X_j into the Fitting ideal of a character block, with v(F(0)) at most the triangle cost plus (|I| + |s|)·v(C).
+**Statement:** If the module of forms 𝓕(N) attached to a submodule N ⊆ R^s (R = O[X_j : j ∈ J]) has triangle cost b, then Fitt(N) contains F·∏_{j∈I}X_j for some F ∈ R with v(F(0)) ≤ b + (|I| + |s|)·v(C).
 
-**Summary (core idea).** By duality over O/p, a vector Φ(w) lies in a submodule containing pΦ(O^n) as soon as every form vanishing on its preimage kills w; so first enlarging N to absorb the values on the set L of the triangle cost costs one factor e of valuation at most the length of Z modulo the forms vanishing on L, after which the ordered ties say exactly that C·X_j times the j-th φ-difference lies in the enlarged module plus the earlier φ-differences, and the triangle lemma for Fitting ideals turns this into the factor ∏_{j∈I} C·X_j. Reducing modulo the variables makes every form vanish at the τ's and agree on the φ-pairs, and duality against C-torsion then shows that C·e_g lies in a further enlargement whose Fitting ideal costs at most the length of the remaining forms modulo C-torsion, giving an element with constant term of valuation v(f) + |s|·v(C); the two lengths add up to at most b by the cost half of the triangle cost.
+**Why it is needed:** This step lets the proof bound how much each piece contributes to the final calculation. After the common elimination rows reduce each character block, the parent uses the triangle Fitting lemma to obtain the block factor carrying its assigned auxiliary variables. The parent uses the constant terms of these factors when estimating the specified coefficient of the assembled multiplier. Without this step, the tie relations would leave the character blocks’ contributions to that estimate uncontrolled.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): Use [Theorem 4.1.3.2.1.2.A1](../../../../../../../../long_paper.md#a-fittingIdeal-exists_cost_le_relLength) for two length-bounded enlargements, first absorbing the images on L and later using C-torsion forms to absorb the C-scaled basis after setting the variables to zero. For j ∈ I, the earlier φ-differences in I and the hypothesis X_i·R^s ⊆ N for earlier i outside I give the premises of the ordered ties in [Definition 4.1.3.2.D1](../../../../../../../../long_paper.md#d-HasTriangleCost), so duality via [Theorem 4.1.3.2.1.A6](../../../../../../../../long_paper.md#a-mem_of_forall_form_eq_zero) puts the C-scaled τ-difference and hence C·X_j times the corresponding φ-difference in the current module, letting [Theorem 4.1.3.2.1.2.A2](../../../../../../../../long_paper.md#a-fittingIdeal-triangle) supply the product of the C·X_j factors. The diagonal determinant times the second enlargement factor lifts with the same constant term by [Theorem 4.1.3.2.1.A5](../../../../../../../../long_paper.md#a-fittingIdeal-sup_smul_top_le), and [Definition 4.1.3.2.D1](../../../../../../../../long_paper.md#d-HasTriangleCost) bounds the combined valuation cost of the enlargements because the specialized forms vanish on L and at every τ-point and agree on the adjoined φ-pairs.
 
-The previous section, Proposition 5.1.3.2.1.1 (§5.1.3.2.1.1), supplied the Cramer-rule construction. This section supplies the Fitting-ideal membership that the parent, Theorem 5.1.3.2.1 (§5.1.3.2.1), needs: an explicit element F·∏_{j∈I}X_j of the Fitting ideal with controlled v(F(0)). The parent proves Ribet's lemma to first order for a block ρ together with characters ξ_e. For each character block it needs a factor d_e·∏_{j∈I_e}X_j in the Fitting ideal with v(d_e(0)) controlled. Multiplying these block determinants gives the coefficient at ∏_j X_j of its Ribet element. This is where tied auxiliary primes create that monomial.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-The new notion is the triangle cost b of a module Z of O/p-valued functions on a set G. It is defined relative to points τ_{j,±}, φ_{j,±} and a subset I ⊆ J, and it requires an exceptional set L ⊆ G with two properties. The first is ordered ties: if c ∈ Z vanishes on L, satisfies the τ-ties for all i < j, and satisfies the φ-ties for all i < j in I, then C·c(τ_{j,+}) = C·c(τ_{j,−}). The second is a length bound by b. In effect, b counts the uniformisers one must pay to fill up the Fitting ideal once the forms vanish on L and the variables are killed.
+> **The crux** · technique: **Ordered ties via finite-module duality**
+>
+> Before adjoining each φ-difference, its C·X_j multiple must already lie in the current module T. This lets determinant expansion bring the result with these factors into Fitt(K), then multiplication by e into Fitt(N). The ordered ties use earlier adjoined differences in I and the original variable hypothesis outside I. Finite-module duality puts the scaled τ-difference’s image in T once all O-linear forms to O/p vanishing on Φ⁻¹(T) kill the difference, and the τ–φ relation gives the required multiple.
 
-The input is a submodule N ⊆ R^s, with R = O[X_j : j ∈ J]. It contains the images of pO^n, vectors congruent to standard basis vectors, and tie relations Φ(z(τ_{j,±})) − X_j·Φ(z(φ_{j,±})). Assuming hypotheses (i)–(v) and that the module of forms 𝓕(N) has triangle cost b, the goal is an element F·∏_{j∈I}X_j of Fitt(N), for some F ∈ R, with v(F(0)) ≤ b + (|I| + |s|)·v(C). The difficulty is passing from data about O/p-valued forms, namely ties and lengths, to membership in a Fitting ideal over a polynomial ring. Duality for finite O-modules makes this passage.
+### Links
 
-The proof enlarges N in three installments and records the cost of each. First it passes to a module on which all forms vanish on L, paying an element e with v(e) bounded by the first length. Second, it adjoins φ-differences w_j in the order of J, paying C·X_j each time. Read through duality, the ordered-ties property shows that C·X_j·w_j already lies in the module built so far. Third, it adds 𝔪₀R^s to reach every C·e_g. The delicate step is the second. There, the τ-tie at an index i < j outside I comes from the hypothesis X_i·R^s ⊆ N, not from the intermediate module. The third step forgets everything except constant terms, which is why only v(F(0)) is bounded.
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.1.3.2.1.2>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.1.3.2.1.2)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../../long_paper.md#u-U0-5-1-3-2-1-2))
+- Lean: `exists_mem_fittingIdeal_block` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 绑定的辅助素数如何把 ∏X_j 的倍元放进 Fitting 理想？
+#### 定理 4.1.3.2.1.2 · 三角形排列的辅助素数处绑定将 F·∏_{j∈I}X_j 置于…
 
-上一节命题 5.1.3.2.1.1（§5.1.3.2.1.1）给出了 Cramer 法则构造。本节提供上级定理 5.1.3.2.1（§5.1.3.2.1）所需的 Fitting 理想成员关系：Fitting 理想中的一个显式元素 F·∏_{j∈I}X_j，其 v(F(0)) 受到控制。上级定理对一个块 ρ 连同特征 ξ_e 一阶地证明 Ribet 引理。对每个特征块，它需要 Fitting 理想中的一个因子 d_e·∏_{j∈I_e}X_j，且 v(d_e(0)) 受到控制。将这些块行列式相乘，便得到其 Ribet 元素在 ∏_j X_j 处的系数。正是在这里，捆绑的辅助素数产生了该单项式。
+*绑定的辅助素数如何把 ∏X_j 的倍元放进 Fitting 理想？*
 
-新概念是集合 G 上取值于 O/p 的函数所成模 Z 的三角代价 b。它相对于点 τ_{j,±}、φ_{j,±} 以及子集 I ⊆ J 来定义，并要求存在一个具有两条性质的例外集 L ⊆ G。第一条是有序捆绑：若 c ∈ Z 在 L 上为零，对所有 i < j 满足 τ-捆绑，并对 I 中所有 i < j 满足 φ-捆绑，则 C·c(τ_{j,+}) = C·c(τ_{j,−})。第二条是以 b 为界的长度界。实质上，b 计数的是：一旦形式在 L 上为零且变量被消去后，为填满 Fitting 理想所必须付出的单值化元个数。
+期刊分档：**技术性**
 
-输入是子模 N ⊆ R^s，其中 R = O[X_j : j ∈ J]。它包含 pO^n 的像、与标准基向量同余的向量，以及捆绑关系 Φ(z(τ_{j,±})) − X_j·Φ(z(φ_{j,±}))。在假设 (i)–(v) 下，并假定形式模 𝓕(N) 具有三角代价 b，目标是得到 Fitt(N) 中的一个元素 F·∏_{j∈I}X_j（对某个 F ∈ R），满足 v(F(0)) ≤ b + (|I| + |s|)·v(C)。困难在于从关于 O/p 值形式的数据（即捆绑与长度）过渡到多项式环上 Fitting 理想的成员关系。有限 O-模的对偶性实现了这一过渡。
+**陈述：**若与子模 N ⊆ R^s（R = O[X_j : j ∈ J]）相伴的形式模 𝓕(N) 具有三角代价 b，则 Fitt(N) 包含 F·∏_{j∈I}X_j，其中 F ∈ R 满足 v(F(0)) ≤ b + (|I| + |s|)·v(C)。
 
-证明分三步扩大 N，并记录每一步的代价。第一步，过渡到一个所有形式都在 L 上为零的模，付出一个元素 e，其 v(e) 以第一个长度为界。第二步，按 J 的顺序添加 φ-差 w_j，每次付出 C·X_j。经由对偶性解读，有序捆绑性质表明 C·X_j·w_j 已经属于此前构造的模。第三步，添加 𝔪₀R^s 以得到每个 C·e_g。微妙之处在第二步：在那里，指标 i < j 且不在 I 中时的 τ-捆绑来自假设 X_i·R^s ⊆ N，而非来自中间模。第三步遗忘了常数项以外的一切信息，这就是为什么只有 v(F(0)) 受到界定。
+**为什么需要：**这一步让整个证明能够估计各部分对最终计算的贡献。上层定理用共用的消元行化简各个特征标块后，应用三角 Fitting 引理，得到带有分配给该块的辅助变量的因子。估计拼合后乘子的指定系数时，上层定理要用到这些因子的常数项。缺少这一步，联结关系就无法给出各特征标块在这项估计中所需的界。
+
+**怎么证** (*AI 测试所用的总结原文*)：使用 [fittingIdeal.exists_cost_le_relLength] 进行两次长度受限的扩张，先吸收 L 上的像，随后在将变量置零后，利用 C-挠形式吸收经 C 缩放的基。对 j ∈ I，I 中先前的 φ-差以及关于 I 外先前的 i 的假设 X_i·R^s ⊆ N 给出了 [HasTriangleCost] 中有序关联的前提，因此通过 [mem_of_forall_form_eq_zero] 运用对偶性可知，经 C 缩放的 τ-差属于当前模，进而 C·X_j 乘以相应的 φ-差也属于当前模，从而可用 [fittingIdeal.triangle] 得到各 C·X_j 因子的乘积。由 [fittingIdeal.sup_smul_top_le]，对角行列式与第二次扩张的因子的乘积可以提升，且常数项相同。由于特化后的形式在 L 上和每个 τ-点处均为零，并且在每个添入的 φ-对上取值相同，[HasTriangleCost] 给出了两次扩张的总赋值代价的上界。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**用有限模对偶性处理有序联结**
+>
+> 每添入一个 φ 差向量之前，必须先证明它乘以 C·X_j 后已属于当前模 T。有了这一步，才能通过行列式展开把乘上这些因子的结果带回 Fitt(K)，再乘以 e 回到 Fitt(N)。应用有序等值条件时，I 内的较早指标借助已添入的差向量，I 外的较早指标则借助关于变量的原假设。每个在 Φ⁻¹(T) 上取零、以 O/p 为值的 O-线性形式也在乘以 C 的 τ 差向量上取零，有限模对偶由此推出该差向量的像属于 T，再用 τ 与 φ 之间的关系得到所需的倍数。
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -42,6 +55,6 @@ The proof enlarges N in three installments and records the cost of each. First i
 
 - `exists_mem_fittingIdeal_block` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.1_ribets-lemma-first-order-congruent-blocks/4.1.3.2.1.2_exists-mem-fitting-ideal-block/Proof.lean:63](Proof.lean#L63)
 
-**Parent:** [Theorem 4.1.3.2.1: Ribet's lemma to first order for congruent blocks and tied auxiliary primes](../)
+**Parent:** [Theorem 4.1.3.2.1 · Ribet's lemma to first order for congruent blocks and tied auxiliary primes](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.1_twists-few-congruences/4.1.3_ribets-method/4.1.3.2_ribets-element-twisted-rows/4.1.3.2.1_ribets-lemma-first-order-congruent-blocks/4.1.3.2.1.2_exists-mem-fitting-ideal-block`.

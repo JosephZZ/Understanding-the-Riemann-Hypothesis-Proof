@@ -1,36 +1,91 @@
-# 4.2.1.1.1.1.1.1 Vanishing of an equivariant lift on standard column data
+# Theorem 4.2.1.1.1.1.1.1 · Vanishing of an equivariant lift on standard column data
 
-*Theorem 4.2.1.1.1.1.1.1* · `U0.5.2.1.1.1.1.1.1.1`
+*When does an equivariant lift kill all standard column data?*
 
-**Question.** When does an equivariant lift kill all standard column data?
+`U0.5.2.1.1.1.1.1.1.1` · Journal tier: **key idea**
 
-**Statement.** Vanishing criterion: an equivariant lift vanishes on the standard column data as soon as all centre coefficients of its values on standard column data, along an adapted splitting, vanish.
+**Statement:** An equivariant lift 𝒟 from Schwartz–Bruhat data at the tame places S to automorphic functions on U(X) kills every standard column datum Ψ_z, as soon as the centre coefficients of the single function 𝒟Ψ₀ (Ψ₀ the frame datum) vanish at two kinds of base points: Levi points coming from the unimodular lattice of a fixed hermitian space V′ at index ȷJ′, and invertible indices not represented by the signs of V′ at some real place.
 
-**Summary (core idea).** The kernel of 𝒟 is stable under the general linear group at the tame places, and the Gauss-sum partner relation between standard row and column data writes every standard column datum as a combination of translates of the frame datum Ψ₀. By weak approximation and Fourier expansion along the centre of the unipotent radical, it then suffices that the centre coefficients of 𝒟Ψ₀ vanish at indices primitive at S. Freitag's principle reduces this to indices that are unimodular over the finite integral adeles, and there Landherr's Hasse principle either moves the index to the Gram matrix of V′ (hypothesis (i)) or shows it lies off the real class of V′ (hypothesis (ii)).
+**Why it is needed:** This step lets the proof settle the comparison of the two sides by checking just a few types of terms. In the exchange criterion, the parent subtracts the scaled small-side theta integral from the large-side one and uses this step to reduce the comparison to specified central Fourier coefficients of a single frame datum. Without this reduction, matching the stabilizer periods at the standard index and proving vanishing at the other required indices would still leave the comparison for general column data open.
 
-## Explanation
+**How it is proved** (*the summary given to the AI, verbatim*): With standard row data as partners and kernel stability, [Proposition 4.2.1.1.1.1.1.1.A1](../../../../../../../../../../long_paper.md#a-IntegralFrame-partner_mem_of_unimodular_vanishing) reduces vanishing to shear tests, and weak approximation, Fourier inversion and the shear law reduce those tests to coefficients of 𝒟Ψ₀ at finite adelic points trivial at S with (δ⁻¹T)_S primitive, where Fourier support gives T = ȷβ with β hermitian and primitivity gives invertibility. With the extra plane staged and integral right invariance off S ∪ S̄, [Proposition 4.2.1.1.1.1.1.1.A10](../../../../../../../../../../long_paper.md#a-freitag) reduces to base points whose frame action is γ off S ∪ S̄, with T[γ] primitive there, and the identity elsewhere, using bordered radical invariance from tame equivariance and [Theorem 4.2.1.1.1.1.1.1.A13](../../../../../../../../../../long_paper.md#a-shear_invariant) via the trivial upper-right shear character. Hermitian symmetry extends tame primitivity to S̄, completing finite unimodularity, so for matching signatures t′ in the stably unramified setting, [Theorem 4.2.1.1.1.1.1.1.A16](../../../../../../../../../../long_paper.md#a-exists_orthonormal_Ô) supplies an integral orthonormal basis and [Theorem 4.2.1.1.1.1.1.1.A17](../../../../../../../../../../long_paper.md#a-Space-exists_eq_move) supplies the rational isometry and compatible adelic frames for Levi transport to (i), while a real signature mismatch for β gives (ii).
 
-We are inside the exchange criterion, Theorem 5.2.1.1.1.1.1 (§5.2.1.1.1.1.1). There the large-side theta integral against the standard row datum is compared with c times the small-side theta integral against the standard column datum. Their difference is an equivariant lift, and the parent has to show that it vanishes. This section turns that vanishing into two coefficient conditions that the parent can check directly. At T = J_{V′} the parent computes both coefficients as stabiliser periods and matches them by integrating in stages down to [U(W₁)]. At indices not represented by V′ both coefficients vanish, either by the support hypothesis or by the negative-index vanishing theorem.
+<sub>In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.</sub>
 
-An equivariant lift 𝒟 is a linear map from Schwartz–Bruhat data at the tame places S to automorphic functions on U(X), twisted-equivariant under U(X) at S. The standard column data are Ψ_z(y) = χ^{-1}(det zy) for integral z ∈ M_{b×m}(O). Proposition 5.2.1.1.1.1.1.1 asserts that 𝒟Ψ_z = 0 for all such z once a single function, 𝒟Ψ₀ for the frame datum Ψ₀, has vanishing centre coefficients f_T(g) = ∫ ψ(tr TM) f(z(M)g) dM along the Siegel parabolic of the b hyperbolic planes. These coefficients need to vanish in only two cases. In case (i), T = J′ and the base points are Levi elements m(q,g) with q = κx′Y and Y_f k unitary; these points come from the unimodular lattice of a fixed hermitian space V′. In case (ii), T is invertible and is not of the form c^*diag(t′)c at some infinite place. The result therefore reduces an infinite family of data to one function and finitely many types of coefficient.
+> **The crux** · technique: **Matrix Gauss sum over shears**
+>
+> The proof hinges on getting from vanishing at primitive indices on the frame datum to vanishing for every standard column datum. A single shear only multiplies a test value by a phase, so any nonzero value at an unchecked index survives. The matrix Gauss sum over shears uses determinant character weights so that only primitive indices contribute to the tests. Rescaling the variables in that same sum gives the frame datum times the cutoff needed to reach all the column data.
 
-The first step is a matrix Gauss sum over the residue ring at S, proved in a partner lemma. It shows that it is enough to kill everything annihilated by shear functionals that vanish on Ψ₀ at primitive indices. The centre coefficients of 𝒟Ψ are such functionals, so the task becomes the vanishing of coefficients of 𝒟Ψ₀ at indices T with δ^{-1}T primitive at S. Freitag's principle then reduces to base points γ with T[γ] primitive away from S ∪ S̄. Gluing the two primitivity conditions gives a hermitian matrix Q = T[q₀] that is unimodular at every finite place. The gluing works because integrality at S̄ follows from hermitian symmetry together with integrality at S. Landherr's Hasse principle now applies to Q, with two possible outcomes. Either it moves Q onto V′, which is case (i), or some real place obstructs this, which is case (ii). The paper locates the depth in two ideas: the Gauss-sum combination Φ = Σ η^{-1}(det r)S_{ϖ^{-1}ℓ(r)} in the partner lemma, and Freitag's principle, quoted as an external result. After the rescaling y ↦ −ϖ^{-1}y, Φ becomes 1_𝒜·Ψ_{L′}, and this converts primitive-vanishing into membership of all partners. Next, Proposition 5.2.1.1.1.1.1.2 (§5.2.1.1.1.1.1.2) shows, under sign, dimension and weight hypotheses, that the Fourier coefficients of the theta integral vanish at invertible indices that fail to be negative semidefinite at some infinite place.
+### Depends on (3)
+
+*Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
+
+Also given to the AI: [Theorem 4.2.1.1.1.1.1.1.A13](../../../../../../../../../../long_paper.md#a-shear_invariant)
+
+**Propositions (2)**
+
+- [Proposition 4.2.1.1.1.1.1.1.A1](../../../../../../../../../../long_paper.md#a-IntegralFrame-partner_mem_of_unimodular_vanishing) (**given to the AI**) `partner_mem_of_unimodular_vanishing` — If membership in P holds for all Φ ∈ M killed by every functional with the stated S_w-equivariance, then every locally constant Ψ on M_{m×p}(F) with a partner lies in P.
+- [Proposition 4.2.1.1.1.1.1.1.A10](../../../../../../../../../../long_paper.md#a-freitag) (**given to the AI**) `Adelic Unitary Freitag Principle` — Freitag’s principle. Under (RI) and (Base), the coefficient f^D_T(g) vanishes for every g ∈ U(X)(𝔸_f) supported on Σ′.
+
+**Lemmas (1)**
+
+1 routine result used here, proved in Appendix A of the Detailed Proof.
+
+[Proposition 4.2.1.1.1.1.1.1.A10](../../../../../../../../../../long_paper.md#a-freitag) (**given to the AI**)
+
+[Open Appendix A](../../../../../../../../../../long_paper.md#app-5-2-1-1-1-1-1-1)
+
+### Links
+
+- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.2.1.1.1.1.1.1.1>
+- Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.2.1.1.1.1.1.1)
+- Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../../../../long_paper.md#u-U0-5-2-1-1-1-1-1-1-1))
+- Lean: `IsEquivariantLift.apply_stdColDatum_eq_zero` (see Files below)
 
 <details><summary>中文</summary>
 
-**问题。** 等变提升何时零化全部标准列数据？
+#### 定理 4.2.1.1.1.1.1.1 · 等变提升在标准列数据上的消没
 
-我们处在交换判据，即定理 5.2.1.1.1.1.1（§5.2.1.1.1.1.1）之中。在那里，大侧 theta 积分（针对标准行数据）与 c 乘以小侧 theta 积分（针对标准列数据）相比较。二者之差是一个等变提升，而上级论证需要证明它为零。本节把这一消没转化为上级论证可以直接验证的两个系数条件。在 T = J_{V′} 处，上级论证把两个系数都计算为稳定子周期，并通过逐级积分直到 [U(W₁)] 使二者相匹配。在不被 V′ 表示的指标处，两个系数都为零，这或者来自支集假设，或者来自负指标消没定理。
+*等变提升何时零化全部标准列数据？*
 
-等变提升 𝒟 是从温顺位集 S 处的 Schwartz–Bruhat 数据到 U(X) 上自守函数的线性映射，在 S 处关于 U(X) 是扭等变的。标准列数据为 Ψ_z(y) = χ^{-1}(det zy)，其中 z ∈ M_{b×m}(O) 为整的。命题 5.2.1.1.1.1.1.1 断言：只要单个函数，即框架数据 Ψ₀ 对应的 𝒟Ψ₀，其中心系数 f_T(g) = ∫ ψ(tr TM) f(z(M)g) dM（沿 b 个双曲平面的 Siegel 抛物子群）为零，则对所有这样的 z 都有 𝒟Ψ_z = 0。这些系数只需在两种情形下为零。情形 (i)：T = J′，且基点为 Levi 元 m(q,g)，其中 q = κx′Y 且 Y_f k 为酉的；这些点来自一个固定 hermite 空间 V′ 的幺模格。情形 (ii)：T 可逆，且在某个无穷位处不具有 c^*diag(t′)c 的形式。因此，该结果把无穷多个数据归结为一个函数和有限多种类型的系数。
+期刊分档：**关键**
 
-第一步是 S 处剩余环上的一个矩阵 Gauss 和，在一个配套引理中证明。它表明，只需消去所有被那些在本原指标处于 Ψ₀ 上为零的剪切泛函所零化的对象即可。𝒟Ψ 的中心系数正是这样的泛函，因此任务变为：𝒟Ψ₀ 在满足 δ^{-1}T 在 S 处本原的指标 T 处的系数为零。随后，Freitag 原理把问题归结到使 T[γ] 在 S ∪ S̄ 之外本原的基点 γ。把这两个本原性条件粘合起来，得到一个在每个有限位处都幺模的 hermite 矩阵 Q = T[q₀]。粘合之所以可行，是因为 S̄ 处的整性可由 hermite 对称性加上 S 处的整性推出。此时 Landherr 的 Hasse 原理适用于 Q，并有两种可能的结果：要么它把 Q 移到 V′ 上，即情形 (i)；要么某个实位阻碍了这一点，即情形 (ii)。论文把深刻之处归于两个想法：配套引理中的 Gauss 和组合 Φ = Σ η^{-1}(det r)S_{ϖ^{-1}ℓ(r)}，以及作为外部结果引用的 Freitag 原理。经过重标度 y ↦ −ϖ^{-1}y 后，Φ 变为 1_𝒜·Ψ_{L′}，这就把本原消没转化为对所有配对者的隶属关系。接着，命题 5.2.1.1.1.1.1.2（§5.2.1.1.1.1.1.2）在符号、维数和权的假设下证明：theta 积分的 Fourier 系数在那些于某个无穷位处不是半负定的可逆指标处为零。
+**陈述：**从温顺位集 S 处的 Schwartz–Bruhat 数据到 U(X) 上自守函数的等变提升 𝒟，只要单个函数 𝒟Ψ₀（Ψ₀ 为框架数据）的中心系数在两类基点处为零——即在指标 ȷJ′ 处来自固定 hermite 空间 V′ 的幺模格的 Levi 点，以及在某个实位处不被 V′ 的符号所表示的可逆指标——就会消去每一个标准列数据 Ψ_z。
+
+**为什么需要：**这一步让证明只核对几类项，就能完成两边的比较。在交换判据中，父节点将大侧 theta 积分减去乘有比例常数的小侧 theta 积分，再用这一步把比较归结为单个标架数据的指定中心 Fourier 系数。若没有这一步，即使在标准指标处配好了稳定子周期积分，并证明了其余所需系数消失，也还无法完成对一般列数据的比较。
+
+**怎么证** (*AI 测试所用的总结原文*)：以标准行数据为配对对象并利用核的稳定性，[IntegralFrame.partner_mem_of_unimodular_vanishing] 将消失性归约为剪切检验，而弱逼近、Fourier 反演和剪切变换律将这些检验归约为 𝒟Ψ₀ 在 S 处平凡且满足 (δ⁻¹T)_S 为本原的有限阿代尔点处的系数，其中 Fourier 支撑给出 T = ȷβ 且 β 为厄米矩阵，本原性则给出可逆性。在额外平面已就位且在 S ∪ S̄ 之外具有对整元素右乘的不变性时，[freitag] 将问题归约到其标架作用在 S ∪ S̄ 之外为 γ、且 T[γ] 在这些地方为本原、标架作用在其余地方为恒等的基点。这一步利用温和等变性给出的加边根基不变性，并借助平凡的右上剪切特征标应用 [shear_invariant]。厄米对称性将温和本原性延拓到 S̄，从而确立所有有限处的幺模性。因此，在稳定非分歧情形下，若符号型 t′ 相配，则 [exists_orthonormal_Ô] 给出整的标准正交基，[Space.exists_eq_move] 给出有理等距变换及相容的阿代尔标架，经 Levi 转移得到 (i)，而 β 在实处的符号型不匹配时得到 (ii)。
+
+<sub>接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。</sub>
+
+> **关键** · 技巧：**剪切的矩阵 Gauss 和**
+>
+> 证明的难点在于，怎样从框架数据在本原指标处的测试值为零，推出所有标准列数据的提升都为零。单次剪切只给测试值乘上一个相位因子，因此假设未覆盖的指标一旦有非零值，剪切也消不掉它。对剪切取矩阵高斯和，以行列式特征加权，就能让测试中只有本原指标留下贡献。再对同一个和式作变量缩放，所得恰是框架数据乘上一个截断函数，借此就能把结论推广到所有标准列数据。
+
+#### 依赖 (3)
+
+*标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
+
+AI 测试中还提供了：[定理 4.2.1.1.1.1.1.1.A13](../../../../../../../../../../long_paper.md#a-shear_invariant)
+
+**命题 (2)**
+
+- [命题 4.2.1.1.1.1.1.1.A1](../../../../../../../../../../long_paper.md#a-IntegralFrame-partner_mem_of_unimodular_vanishing) (**AI 测试中提供**) `partner_mem_of_unimodular_vanishing` — 若被所有具指定 S_w-等变性的泛函零化的 Φ ∈ M 都属于 P，则 M_{m×p}(F) 上每个具有伙伴的局部常值 Ψ 都属于 P。
+- [命题 4.2.1.1.1.1.1.1.A10](../../../../../../../../../../long_paper.md#a-freitag) (**AI 测试中提供**) `Adelic Unitary Freitag Principle` — 弗赖塔格原理。在 (RI) 和 (Base) 条件下，对每个支撑于 Σ′ 的 g ∈ U(X)(𝔸_f)，系数 f^D_T(g) 均为零。
+
+**引理 (1)**
+
+本节用到 1 个常规结果，在详细证明的附录 A 中证明。
+
+[命题 4.2.1.1.1.1.1.1.A10](../../../../../../../../../../long_paper.md#a-freitag) (**AI 测试中提供**)
+
+[打开附录 A](../../../../../../../../../../long_paper.md#app-5-2-1-1-1-1-1-1)
 
 </details>
 
 ## Files
 
-- [paper.md](paper.md) — the precise proof of this theorem (its section of the Full Proof; the whole Full Proof is [long_paper.md](../../../../../../../../../../long_paper.md)).
+- [paper.md](paper.md) — the precise proof of this theorem (its section of the Detailed Proof; the whole Detailed Proof is [long_paper.md](../../../../../../../../../../long_paper.md)).
 - [Proof.lean](Proof.lean) — the original Lean code of this theorem's own layer, moved verbatim.
 - [reconstructed/](reconstructed) — this theorem's proof rebuilt in Lean from the text alone (`reconstructed.lean`) and the proof that its statement is equivalent to the original one (`fidelity.lean`); only their imports were re-pointed to this layout. Built by `lake build Reconstructed`.
 
@@ -38,6 +93,6 @@ The first step is a matrix Gauss sum over the residue ring at S, proved in a par
 
 - `IsEquivariantLift.apply_stdColDatum_eq_zero` — [units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.1_top-tower/4.2.1.1.1.1.1_exchange-criterion/4.2.1.1.1.1.1.1_vanishing-equivariant-lift-standard-column-data/Proof.lean:213](Proof.lean#L213)
 
-**Parent:** [Theorem 4.2.1.1.1.1.1: The exchange criterion](../)
+**Parent:** [Theorem 4.2.1.1.1.1.1 · The exchange criterion](../)
 
 Intermediate artifacts for this theorem: see the release asset `rh-unit-artifacts.tar.gz`, folder `units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.1_top-tower/4.2.1.1.1.1.1_exchange-criterion/4.2.1.1.1.1.1.1_vanishing-equivariant-lift-standard-column-data`.
