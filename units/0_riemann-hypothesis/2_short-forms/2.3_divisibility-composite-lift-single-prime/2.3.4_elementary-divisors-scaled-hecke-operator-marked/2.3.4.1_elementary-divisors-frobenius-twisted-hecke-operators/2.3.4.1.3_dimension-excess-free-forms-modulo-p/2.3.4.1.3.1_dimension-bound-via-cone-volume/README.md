@@ -16,7 +16,7 @@
 >
 > The proof hinges on finding a nonzero coefficient whose rescaled exponent satisfies the cone conditions within each block. Excess-freeness controls only the pair across the block boundary, leaving open the possibility that a nonzero input has all its recorded coefficients zero. Iwahori triangularity preserves the minimum weight found among the coset representative translates throughout the Levi orbit, so [Theorem 2.3.4.1.3.1.1](2.3.4.1.3.1.1_root-lemma/) can certify that the chosen coefficient is among those recorded.
 
-### Depends on (7)
+### Depends on (8)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -31,6 +31,12 @@
 [Lemma 2.3.4.1.3.1.A2](../../../../../../../../long_paper.md#a-TwistingData-excessWeight_mem_Icc) · [Lemma 2.3.4.1.3.1.A3](../../../../../../../../long_paper.md#a-TwistingData-frobenius_pow_congr) · [Lemma 2.3.4.1.3.1.A4](../../../../../../../../long_paper.md#a-TwistingData-p_dvd_letterMatrix_of_mem_parahoric) · [Lemma 2.3.4.1.3.1.A5](../../../../../../../../long_paper.md#a-TwistingData-polyAction_polyOfCoeffs) · [Lemma 2.3.4.1.3.1.A6](../../../../../../../../long_paper.md#a-aeval_sub_mem_of_gaussFiltration) · [Lemma 2.3.4.1.3.1.A7](../../../../../../../../long_paper.md#a-isBounded_inter_slab)
 
 [Open Appendix A](../../../../../../../../long_paper.md#app-3-3-4-1-3-1)
+
+**Cited results (1)**
+
+1 result cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.3.4.1.3.1.A1](../../../../../../../../long_paper.md#a-Function-Injective-of_ker) (cited) — Standard linear algebra (if f(x) = f(y) then f(x − y) = 0, so x = y); found in any textbook on linear algebra
 
 ### Links
 
@@ -59,7 +65,7 @@
 >
 > 证明的关键是找到一个非零系数，使其指数缩放后满足锥对各块内部的限制。无超额条件只约束分块边界处的那对相邻指标，仅凭这一点，还无法排除输入非零而读出的系数全为零的情形。Iwahori 子群的三角性保证，在陪集代表的作用下找到的最小权重在整个 Levi 轨道上仍然最小，因而可用[定理 2.3.4.1.3.1.1](2.3.4.1.3.1.1_root-lemma/) 确认选中的系数确实会被读到。
 
-#### 依赖 (7)
+#### 依赖 (8)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -74,6 +80,12 @@
 [引理 2.3.4.1.3.1.A2](../../../../../../../../long_paper.md#a-TwistingData-excessWeight_mem_Icc) · [引理 2.3.4.1.3.1.A3](../../../../../../../../long_paper.md#a-TwistingData-frobenius_pow_congr) · [引理 2.3.4.1.3.1.A4](../../../../../../../../long_paper.md#a-TwistingData-p_dvd_letterMatrix_of_mem_parahoric) · [引理 2.3.4.1.3.1.A5](../../../../../../../../long_paper.md#a-TwistingData-polyAction_polyOfCoeffs) · [引理 2.3.4.1.3.1.A6](../../../../../../../../long_paper.md#a-aeval_sub_mem_of_gaussFiltration) · [引理 2.3.4.1.3.1.A7](../../../../../../../../long_paper.md#a-isBounded_inter_slab)
 
 [打开附录 A](../../../../../../../../long_paper.md#app-3-3-4-1-3-1)
+
+**引用的结果 (1)**
+
+引用了 1 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.3.4.1.3.1.A1](../../../../../../../../long_paper.md#a-Function-Injective-of_ker) (引用) — Standard linear algebra (if f(x) = f(y) then f(x − y) = 0, so x = y); found in any textbook on linear algebra
 
 </details>
 

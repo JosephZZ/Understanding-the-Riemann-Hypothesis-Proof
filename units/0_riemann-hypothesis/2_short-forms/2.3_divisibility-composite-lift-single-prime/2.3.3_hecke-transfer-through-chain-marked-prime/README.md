@@ -16,7 +16,7 @@
 >
 > The proof hinges on keeping the inverse of the chain’s transfer factor p-adically integral when extracting the source Hecke operator. Denominators in the Frobenius values could pass into the inverse series and exceed what the prescribed scaling can clear. Cancellation of character weights at the marked prime resolves this: the weights at infinite places inducing l and l̄ have equal totals and enter with opposite signs. Each Frobenius value is thus a p-adic unit, leaving only the explicit normalization denominator to clear.
 
-### Depends on (17)
+### Depends on (29)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -31,6 +31,23 @@
 [Lemma 2.1.1.1.1.A10](../../../../../long_paper.md#a-IsAdmissibleCoeffs-support_subset) · [Lemma 2.1.1.1.A17](../../../../../long_paper.md#a-Data-levelNorm_mem_and_notMem_of_mem_Q) · [Lemma 2.3.1.A4](../../../../../long_paper.md#a-Data-n_mono) · [Lemma 2.3.1.A6](../../../../../long_paper.md#a-Data-spaceChar_rankTwist) · [Lemma 2.3.2.A2](../../../../../long_paper.md#a-Data-IsMarked-not_dvd_gProd_mul_N) · [Lemma 2.3.3.A4](../../../../../long_paper.md#a-Data-IsMarked-notMem_thick) · [Lemma 2.3.3.A5](../../../../../long_paper.md#a-Data-exists_residue_char_of_order) · [Lemma 2.3.3.A6](../../../../../long_paper.md#a-Data-hasWeight_liftChar) · [Lemma 2.3.3.A7](../../../../../long_paper.md#a-Data-mem_integralAfter) · [Lemma 2.3.3.A8](../../../../../long_paper.md#a-Data-projOn_translateDatum) · [Lemma 2.3.4.A1](../../../../../long_paper.md#a-Data-m_even) · [Lemma 2.3.4.A5](../../../../../long_paper.md#a-Parameters-q_eq_inert) · [Lemma 2.3.4.A7](../../../../../long_paper.md#a-Data-IsServed-m_dvd_orderOf) · [Lemma 2.3.4.A8](../../../../../long_paper.md#a-Data-IsMarked-p_mem) · [Lemma 2.3.4.A10](../../../../../long_paper.md#a-Data-IsMarked-valuation_p) · [Lemma 4.2.A3](../../../../../long_paper.md#a-Data-TameChar-ψ_eq_one)
 
 [Open Appendix A](../../../../../long_paper.md#app-3-3-3)
+
+**Cited results (12)**
+
+12 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.1.A1](../../../../../long_paper.md#a-CharUnramifiedAt-det_maxCompactAt_eq_one) (cited) — Standard fact on unramified characters of local unitary groups (see e.g. Tate, 'Number theoretic background', Corvallis 1979)
+- [Theorem 2.A2](../../../../../long_paper.md#a-norm_p_eq_inv) (cited) — Standard fact about the normalised p-adic absolute value (any text on p-adic numbers, e.g. Koblitz, p-adic Numbers, p-adic Analysis, and Zeta-Functions)
+- [Theorem 2.3.1.A13](../../../../../long_paper.md#a-Kernel-lift_equivariant) (cited) — Standard equivariance of theta lifts (see e.g. S. Kudla, Notes on the local theta correspondence; R. Howe, θ-series and invariant theory)
+- [Theorem 2.3.2.A15](../../../../../long_paper.md#a-placeOfEmb_comp_star) (cited) — Standard: elementary property of places induced by embeddings
+- [Theorem 2.3.3.A1](../../../../../long_paper.md#a-AutChar-HasWeight-charUnramifiedAt) (cited) — Background result on algebraic Hecke characters: a character whose local component is trivial on the local units is unramified (cf. Neukirch, Algebraic Numbe…
+- [Theorem 2.3.3.A2](../../../../../long_paper.md#a-AutChar-HasWeight-norm_padic_eq_prod) (cited) — Weight formula for the p-adic size of algebraic Hecke characters (Shimura–Taniyama type; cf. Schappacher, Periods of Hecke Characters, Ch. 0). Key: the integ…
+- [Theorem 2.3.3.A9](../../../../../long_paper.md#a-FinPlace-natCast_mem_iff_dvd) (cited) — Standard: a prime ideal above p meets ℤ in pℤ (any algebraic number theory text, e.g. Neukirch, Ch. I §8)
+- [Theorem 2.3.3.A10](../../../../../long_paper.md#a-adeleExtension_star) (cited) — Standard: functoriality of completions under the field automorphism x ↦ x̄
+- [Theorem 2.3.3.A11](../../../../../long_paper.md#a-hecke_transfer_of_pairing) (cited) — Unramified theta correspondence for GL_n at a split place (Rallis, Langlands' functoriality and the Weil representation, Amer. J. Math. 1982). Key: Lemma 5, …
+- [Theorem 2.3.3.A12](../../../../../long_paper.md#a-pairWeil_eq_smul_of_projOn_eq) (cited) — Standard: the vacuum spans the line of K-fixed vectors of the unramified Weil representation, on which K acts through the splitting characters (Kudla, Notes …
+- [Theorem 2.3.3.A13](../../../../../long_paper.md#a-sum_coeff_invOfUnit_smul_eq) (cited) — Standard: an identity of polynomials in U with vector coefficients, multiplied by the inverse power series of Q
+- [Theorem 2.3.3.A14](../../../../../long_paper.md#a-v_uniformizer) (cited) — Definition of a uniformiser
 
 ### Links
 
@@ -59,7 +76,7 @@
 >
 > 证明的关键是，提取源空间的 Hecke 算子时，链上转移因子的逆级数必须保持 p 进整性。Frobenius 值若带有 p 进分母，这些分母就可能传到逆级数中，超出预定倍数所能清除的范围。解决办法是在标记素处利用特征权重的抵消：诱导 l 和 l̄ 的两组无穷处权重总和相等，在计算中却以相反的符号出现。因此每个 Frobenius 值都是 p 进单位，只需清除显式归一化带来的分母。
 
-#### 依赖 (17)
+#### 依赖 (29)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -74,6 +91,23 @@
 [引理 2.1.1.1.1.A10](../../../../../long_paper.md#a-IsAdmissibleCoeffs-support_subset) · [引理 2.1.1.1.A17](../../../../../long_paper.md#a-Data-levelNorm_mem_and_notMem_of_mem_Q) · [引理 2.3.1.A4](../../../../../long_paper.md#a-Data-n_mono) · [引理 2.3.1.A6](../../../../../long_paper.md#a-Data-spaceChar_rankTwist) · [引理 2.3.2.A2](../../../../../long_paper.md#a-Data-IsMarked-not_dvd_gProd_mul_N) · [引理 2.3.3.A4](../../../../../long_paper.md#a-Data-IsMarked-notMem_thick) · [引理 2.3.3.A5](../../../../../long_paper.md#a-Data-exists_residue_char_of_order) · [引理 2.3.3.A6](../../../../../long_paper.md#a-Data-hasWeight_liftChar) · [引理 2.3.3.A7](../../../../../long_paper.md#a-Data-mem_integralAfter) · [引理 2.3.3.A8](../../../../../long_paper.md#a-Data-projOn_translateDatum) · [引理 2.3.4.A1](../../../../../long_paper.md#a-Data-m_even) · [引理 2.3.4.A5](../../../../../long_paper.md#a-Parameters-q_eq_inert) · [引理 2.3.4.A7](../../../../../long_paper.md#a-Data-IsServed-m_dvd_orderOf) · [引理 2.3.4.A8](../../../../../long_paper.md#a-Data-IsMarked-p_mem) · [引理 2.3.4.A10](../../../../../long_paper.md#a-Data-IsMarked-valuation_p) · [引理 4.2.A3](../../../../../long_paper.md#a-Data-TameChar-ψ_eq_one)
 
 [打开附录 A](../../../../../long_paper.md#app-3-3-3)
+
+**引用的结果 (12)**
+
+引用了 12 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.1.A1](../../../../../long_paper.md#a-CharUnramifiedAt-det_maxCompactAt_eq_one) (引用) — Standard fact on unramified characters of local unitary groups (see e.g. Tate, 'Number theoretic background', Corvallis 1979)
+- [定理 2.A2](../../../../../long_paper.md#a-norm_p_eq_inv) (引用) — Standard fact about the normalised p-adic absolute value (any text on p-adic numbers, e.g. Koblitz, p-adic Numbers, p-adic Analysis, and Zeta-Functions)
+- [定理 2.3.1.A13](../../../../../long_paper.md#a-Kernel-lift_equivariant) (引用) — Standard equivariance of theta lifts (see e.g. S. Kudla, Notes on the local theta correspondence; R. Howe, θ-series and invariant theory)
+- [定理 2.3.2.A15](../../../../../long_paper.md#a-placeOfEmb_comp_star) (引用) — Standard: elementary property of places induced by embeddings
+- [定理 2.3.3.A1](../../../../../long_paper.md#a-AutChar-HasWeight-charUnramifiedAt) (引用) — Background result on algebraic Hecke characters: a character whose local component is trivial on the local units is unramified (cf. Neukirch, Algebraic Numbe…
+- [定理 2.3.3.A2](../../../../../long_paper.md#a-AutChar-HasWeight-norm_padic_eq_prod) (引用) — Weight formula for the p-adic size of algebraic Hecke characters (Shimura–Taniyama type; cf. Schappacher, Periods of Hecke Characters, Ch. 0). Key: the integ…
+- [定理 2.3.3.A9](../../../../../long_paper.md#a-FinPlace-natCast_mem_iff_dvd) (引用) — Standard: a prime ideal above p meets ℤ in pℤ (any algebraic number theory text, e.g. Neukirch, Ch. I §8)
+- [定理 2.3.3.A10](../../../../../long_paper.md#a-adeleExtension_star) (引用) — Standard: functoriality of completions under the field automorphism x ↦ x̄
+- [定理 2.3.3.A11](../../../../../long_paper.md#a-hecke_transfer_of_pairing) (引用) — Unramified theta correspondence for GL_n at a split place (Rallis, Langlands' functoriality and the Weil representation, Amer. J. Math. 1982). Key: Lemma 5, …
+- [定理 2.3.3.A12](../../../../../long_paper.md#a-pairWeil_eq_smul_of_projOn_eq) (引用) — Standard: the vacuum spans the line of K-fixed vectors of the unramified Weil representation, on which K acts through the splitting characters (Kudla, Notes …
+- [定理 2.3.3.A13](../../../../../long_paper.md#a-sum_coeff_invOfUnit_smul_eq) (引用) — Standard: an identity of polynomials in U with vector coefficients, multiplied by the inverse power series of Q
+- [定理 2.3.3.A14](../../../../../long_paper.md#a-v_uniformizer) (引用) — Definition of a uniformiser
 
 </details>
 

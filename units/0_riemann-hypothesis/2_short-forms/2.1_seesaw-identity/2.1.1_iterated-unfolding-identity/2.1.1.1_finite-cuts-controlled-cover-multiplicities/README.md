@@ -16,7 +16,7 @@
 >
 > Every prime dividing the cover multiplicity must divide n, or the reciprocal weight introduces an unwanted denominator. The local power bound sends elements into a possibly nonnormal subgroup, so applying Cauchy’s theorem to control the index takes another step. The stabilizer’s action on cosets makes the index divide the order of a finite permutation group. The bound applies to every conjugate, so a single power of n makes every permutation the identity, and Cauchy’s theorem rules out primes outside n.
 
-### Depends on (17)
+### Depends on (30)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -36,6 +36,24 @@
 [Lemma 2.1.1.1.A4](../../../../../../long_paper.md#a-Filling-Fits-finiteEquiv_inclX) · [Lemma 2.1.1.1.A5](../../../../../../long_paper.md#a-Filling-Fits-mem_stdPrincipalLevel_iff) · [Lemma 2.1.1.1.A6](../../../../../../long_paper.md#a-Data-columnLevel_zero_eq_comap) · [Lemma 2.1.1.1.A7](../../../../../../long_paper.md#a-Data-levelY_le_chosenLevel) · [Lemma 2.1.1.1.A9](../../../../../../long_paper.md#a-Filling-Fits-exists_besselFin_mul_mem_of_ne_zero) · [Lemma 2.1.1.1.A10](../../../../../../long_paper.md#a-Data-spansLattice_gradingY) · [Lemma 2.1.1.1.A11](../../../../../../long_paper.md#a-Data-piIdele_spec) · [Lemma 2.1.1.1.A12](../../../../../../long_paper.md#a-Grading-inclXFin_mem_Kf) · [Lemma 2.1.1.1.A14](../../../../../../long_paper.md#a-Grading-exists_isAdaptedAt) · [Lemma 2.1.1.1.A15](../../../../../../long_paper.md#a-Grading-IsAdaptedBasis-ideleLogVal_eq) · [Lemma 2.1.1.1.A16](../../../../../../long_paper.md#a-Grading-hasNearLines_zero) · [Lemma 2.1.1.1.A17](../../../../../../long_paper.md#a-Data-levelNorm_mem_and_notMem_of_mem_Q) · [Proposition 2.1.1.A4](../../../../../../long_paper.md#a-Data-filling_fits) (**given to the AI**) · [Lemma 2.1.1.A17](../../../../../../long_paper.md#a-coverMultiplicity_smul)
 
 [Open Appendix A](../../../../../../long_paper.md#app-3-1-1-1)
+
+**Cited results (13)**
+
+13 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.A1](../../../../../../long_paper.md#a-finite_quotient_image_of_isCompact) (cited) — Standard fact of topological groups (the cosets cL, c ∈ C, form an open cover of C); see Bourbaki, General Topology, Ch. III
+- [Theorem 2.1.1.1.A2](../../../../../../long_paper.md#a-IsLevel-isCompact) (cited) — Standard (by definition of a level); see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [Theorem 2.1.1.1.A3](../../../../../../long_paper.md#a-IsCompact-relIndex_ne_zero) (cited) — Standard fact of topological groups; see Bourbaki, General Topology, Ch. III
+- [Theorem 2.1.1.1.A8](../../../../../../long_paper.md#a-Kf_le_localLevel) (cited) — Standard (definition of the maximal compact subgroup); see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [Theorem 2.1.1.1.A13](../../../../../../long_paper.md#a-isCompact_Kf) (cited) — Standard (Tychonoff); see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [Theorem 2.1.1.1.A18](../../../../../../long_paper.md#a-Gf-atPlace_componentOn) (cited) — Standard property of restricted products; see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [Theorem 2.1.1.1.A19](../../../../../../long_paper.md#a-Gf-componentOn_mem_supportedOn) (cited) — Standard property of restricted products; see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [Theorem 2.1.1.1.A20](../../../../../../long_paper.md#a-Gf-atPlace_star_mem_iff) (cited) — Standard (the components at w and w̄ of a unitary point determine each other via the conjugation); see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [Theorem 2.1.1.1.A21](../../../../../../long_paper.md#a-isOpen_Kw) (cited) — Standard; see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [Theorem 2.1.1.1.A22](../../../../../../long_paper.md#a-eventually_localCongruence_subset) (cited) — Standard (the congruence subgroups form a neighbourhood basis of 1); see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [Theorem 2.1.1.1.A23](../../../../../../long_paper.md#a-mem_levelOf) (cited) — V. Platonov, A. Rapinchuk, Algebraic groups and number theory (definition of principal congruence subgroups)
+- [Theorem 2.1.1.1.A24](../../../../../../long_paper.md#a-mem_localCongruence_zero) (cited) — Standard (definition of the congruence subgroups); see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [Theorem 2.1.1.1.A25](../../../../../../long_paper.md#a-pow_pow_mem_localCongruence) (cited) — Standard (binomial expansion: if g = 1 + X with X ≡ 0 mod 𝔭_w^{j+1}, then g^q ≡ 1 mod 𝔭_w^{j+2}); see e.g. Serre, Lie Algebras and Lie Groups, Part II
 
 ### Links
 
@@ -64,7 +82,7 @@
 >
 > 覆盖重数的每个素因子都必须整除 n，否则取倒数作权重时，分母就会引入不整除 n 的素因子。局部同余只能保证元素取幂后落入一个可能不正规的子群，要用柯西定理控制这个指数，还需要一步。稳定子在陪集上的作用使这个指数整除一个有限置换群的阶。幂次界对所有共轭元都成立，因此用 n 的同一个幂作指数，就能把每个置换化为恒等置换，再由柯西定理排除不整除 n 的素因子。
 
-#### 依赖 (17)
+#### 依赖 (30)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -84,6 +102,24 @@
 [引理 2.1.1.1.A4](../../../../../../long_paper.md#a-Filling-Fits-finiteEquiv_inclX) · [引理 2.1.1.1.A5](../../../../../../long_paper.md#a-Filling-Fits-mem_stdPrincipalLevel_iff) · [引理 2.1.1.1.A6](../../../../../../long_paper.md#a-Data-columnLevel_zero_eq_comap) · [引理 2.1.1.1.A7](../../../../../../long_paper.md#a-Data-levelY_le_chosenLevel) · [引理 2.1.1.1.A9](../../../../../../long_paper.md#a-Filling-Fits-exists_besselFin_mul_mem_of_ne_zero) · [引理 2.1.1.1.A10](../../../../../../long_paper.md#a-Data-spansLattice_gradingY) · [引理 2.1.1.1.A11](../../../../../../long_paper.md#a-Data-piIdele_spec) · [引理 2.1.1.1.A12](../../../../../../long_paper.md#a-Grading-inclXFin_mem_Kf) · [引理 2.1.1.1.A14](../../../../../../long_paper.md#a-Grading-exists_isAdaptedAt) · [引理 2.1.1.1.A15](../../../../../../long_paper.md#a-Grading-IsAdaptedBasis-ideleLogVal_eq) · [引理 2.1.1.1.A16](../../../../../../long_paper.md#a-Grading-hasNearLines_zero) · [引理 2.1.1.1.A17](../../../../../../long_paper.md#a-Data-levelNorm_mem_and_notMem_of_mem_Q) · [命题 2.1.1.A4](../../../../../../long_paper.md#a-Data-filling_fits) (**AI 测试中提供**) · [引理 2.1.1.A17](../../../../../../long_paper.md#a-coverMultiplicity_smul)
 
 [打开附录 A](../../../../../../long_paper.md#app-3-1-1-1)
+
+**引用的结果 (13)**
+
+引用了 13 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.A1](../../../../../../long_paper.md#a-finite_quotient_image_of_isCompact) (引用) — Standard fact of topological groups (the cosets cL, c ∈ C, form an open cover of C); see Bourbaki, General Topology, Ch. III
+- [定理 2.1.1.1.A2](../../../../../../long_paper.md#a-IsLevel-isCompact) (引用) — Standard (by definition of a level); see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [定理 2.1.1.1.A3](../../../../../../long_paper.md#a-IsCompact-relIndex_ne_zero) (引用) — Standard fact of topological groups; see Bourbaki, General Topology, Ch. III
+- [定理 2.1.1.1.A8](../../../../../../long_paper.md#a-Kf_le_localLevel) (引用) — Standard (definition of the maximal compact subgroup); see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [定理 2.1.1.1.A13](../../../../../../long_paper.md#a-isCompact_Kf) (引用) — Standard (Tychonoff); see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [定理 2.1.1.1.A18](../../../../../../long_paper.md#a-Gf-atPlace_componentOn) (引用) — Standard property of restricted products; see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [定理 2.1.1.1.A19](../../../../../../long_paper.md#a-Gf-componentOn_mem_supportedOn) (引用) — Standard property of restricted products; see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [定理 2.1.1.1.A20](../../../../../../long_paper.md#a-Gf-atPlace_star_mem_iff) (引用) — Standard (the components at w and w̄ of a unitary point determine each other via the conjugation); see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [定理 2.1.1.1.A21](../../../../../../long_paper.md#a-isOpen_Kw) (引用) — Standard; see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [定理 2.1.1.1.A22](../../../../../../long_paper.md#a-eventually_localCongruence_subset) (引用) — Standard (the congruence subgroups form a neighbourhood basis of 1); see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [定理 2.1.1.1.A23](../../../../../../long_paper.md#a-mem_levelOf) (引用) — V. Platonov, A. Rapinchuk, Algebraic groups and number theory (definition of principal congruence subgroups)
+- [定理 2.1.1.1.A24](../../../../../../long_paper.md#a-mem_localCongruence_zero) (引用) — Standard (definition of the congruence subgroups); see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [定理 2.1.1.1.A25](../../../../../../long_paper.md#a-pow_pow_mem_localCongruence) (引用) — Standard (binomial expansion: if g = 1 + X with X ≡ 0 mod 𝔭_w^{j+1}, then g^q ≡ 1 mod 𝔭_w^{j+2}); see e.g. Serre, Lie Algebras and Lie Groups, Part II
 
 </details>
 

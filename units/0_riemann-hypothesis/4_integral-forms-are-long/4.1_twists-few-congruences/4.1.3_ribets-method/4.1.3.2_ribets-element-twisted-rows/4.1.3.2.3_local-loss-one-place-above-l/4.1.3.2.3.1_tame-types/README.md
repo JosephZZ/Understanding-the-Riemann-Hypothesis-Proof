@@ -16,7 +16,7 @@
 >
 > The cup bound needs a power of p that kills the chart cokernels uniformly in the ramification index. Losing a factor of p at every step of the descent through powers of the chart variable could make the exponent grow with the index. A low-degree polynomial in the tame generator gives multipliers by evaluation at roots with distinct residues modulo p, so its degree bounds the number of costly steps. The bound on the index caps each loss in terms of r alone.
 
-### Depends on (5)
+### Depends on (20)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -33,6 +33,26 @@
 [Proposition 4.1.3.2.3.1.A8](../../../../../../../../long_paper.md#a-Lift-KummerChart-mem_cupOrthogonal_of_scaledCupBounds) (**given to the AI**) · [Lemma 4.1.3.2.3.1.A11](../../../../../../../../long_paper.md#a-Lift-exists_tameChart)
 
 [Open Appendix A](../../../../../../../../long_paper.md#app-5-1-3-2-3-1)
+
+**Cited results (15)**
+
+15 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.3.2.3.1.A1](../../../../../../../../long_paper.md#a-IsAdmissible-mono) (cited) — Standard property of admissibility (Fontaine, Le corps des périodes p-adiques, Astérisque 223, 1994); only cited
+- [Theorem 4.1.3.2.3.1.A2](../../../../../../../../long_paper.md#a-IsLocalGalois-tame_inertia) (cited) — Structure of tame inertia (Serre, Local Fields, Ch. IV); standard, only cited
+- [Theorem 4.1.3.2.3.1.A3](../../../../../../../../long_paper.md#a-IsPotCrys-comp) (cited) — Standard (Fontaine, Représentations p-adiques semi-stables, Astérisque 223, 1994); only cited
+- [Theorem 4.1.3.2.3.1.A4](../../../../../../../../long_paper.md#a-IsPotCrys-eventually_linearFrob_eq_one) (cited) — Standard consequence of potential crystallinity (Fontaine, Astérisque 223, 1994); only cited
+- [Theorem 4.1.3.2.3.1.A5](../../../../../../../../long_paper.md#a-IsPotCrys-isCrystalline_of_inertia_fixes) (cited) — Crystallinity criterion of p-adic Hodge theory (Fontaine, Astérisque 223, 1994); only cited
+- [Theorem 4.1.3.2.3.1.A6](../../../../../../../../long_paper.md#a-IsWeilPair-inv) (cited) — Inertia is a subgroup; standard
+- [Theorem 4.1.3.2.3.1.A10](../../../../../../../../long_paper.md#a-Lift-exists_isKilledBy_tateDual_tensor) (cited) — Linear algebra of tensor products and duals of Dieudonné modules (Fontaine, Astérisque 223, 1994); only cited
+- [Theorem 4.1.3.2.3.1.A12](../../../../../../../../long_paper.md#a-isAdmissible_comp_iff) (cited) — Standard (Fontaine, Astérisque 223, 1994); only cited
+- [Theorem 4.1.3.2.3.1.A13](../../../../../../../../long_paper.md#a-isLocalGalois_padic) (cited) — Standard ramification theory (Serre, Local Fields, Ch. IV)
+- [Theorem 4.1.3.2.3.1.A14](../../../../../../../../long_paper.md#a-isUniformiser_ell) (cited) — Standard
+- [Theorem 4.1.3.2.3.1.A15](../../../../../../../../long_paper.md#a-isWeilPair_zero_iff) (cited) — Immediate from the definition of Weil pairs; standard
+- [Theorem 4.1.3.2.3.1.A16](../../../../../../../../long_paper.md#a-linearFrob_mul) (cited) — Standard property of the Weil–Deligne action on D_pcris (Fontaine, Astérisque 223, 1994)
+- [Theorem 4.1.3.2.3.1.A17](../../../../../../../../long_paper.md#a-linearFrob_pow) (cited) — Standard (Fontaine, Astérisque 223, 1994)
+- [Theorem 4.1.3.2.3.1.A18](../../../../../../../../long_paper.md#a-map_nearOne) (cited) — Standard topological fact about open embeddings of profinite groups
+- [Theorem 4.1.3.2.3.1.A19](../../../../../../../../long_paper.md#a-valuation_natCast_eq_one) (cited) — Standard
 
 ### Links
 
@@ -61,7 +81,7 @@
 >
 > 杯积估计需要用同一个 p 的幂消去 Kummer 坐标下的余核，且所需的幂次不能依赖分歧指数。若沿坐标变量的幂次向下归纳时每一步都要多乘一个 p，所需的幂次就可能随分歧指数增长。对驯惯性生成元施加低次多项式后，各分量上的乘数来自多项式在模 p 互异的单位根处的取值，因此需要多乘 p 的步数至多是多项式的次数。分歧指数的上界又把每一步的损失控制在只依赖 r 的范围内。
 
-#### 依赖 (5)
+#### 依赖 (20)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -78,6 +98,26 @@
 [命题 4.1.3.2.3.1.A8](../../../../../../../../long_paper.md#a-Lift-KummerChart-mem_cupOrthogonal_of_scaledCupBounds) (**AI 测试中提供**) · [引理 4.1.3.2.3.1.A11](../../../../../../../../long_paper.md#a-Lift-exists_tameChart)
 
 [打开附录 A](../../../../../../../../long_paper.md#app-5-1-3-2-3-1)
+
+**引用的结果 (15)**
+
+引用了 15 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.3.2.3.1.A1](../../../../../../../../long_paper.md#a-IsAdmissible-mono) (引用) — Standard property of admissibility (Fontaine, Le corps des périodes p-adiques, Astérisque 223, 1994); only cited
+- [定理 4.1.3.2.3.1.A2](../../../../../../../../long_paper.md#a-IsLocalGalois-tame_inertia) (引用) — Structure of tame inertia (Serre, Local Fields, Ch. IV); standard, only cited
+- [定理 4.1.3.2.3.1.A3](../../../../../../../../long_paper.md#a-IsPotCrys-comp) (引用) — Standard (Fontaine, Représentations p-adiques semi-stables, Astérisque 223, 1994); only cited
+- [定理 4.1.3.2.3.1.A4](../../../../../../../../long_paper.md#a-IsPotCrys-eventually_linearFrob_eq_one) (引用) — Standard consequence of potential crystallinity (Fontaine, Astérisque 223, 1994); only cited
+- [定理 4.1.3.2.3.1.A5](../../../../../../../../long_paper.md#a-IsPotCrys-isCrystalline_of_inertia_fixes) (引用) — Crystallinity criterion of p-adic Hodge theory (Fontaine, Astérisque 223, 1994); only cited
+- [定理 4.1.3.2.3.1.A6](../../../../../../../../long_paper.md#a-IsWeilPair-inv) (引用) — Inertia is a subgroup; standard
+- [定理 4.1.3.2.3.1.A10](../../../../../../../../long_paper.md#a-Lift-exists_isKilledBy_tateDual_tensor) (引用) — Linear algebra of tensor products and duals of Dieudonné modules (Fontaine, Astérisque 223, 1994); only cited
+- [定理 4.1.3.2.3.1.A12](../../../../../../../../long_paper.md#a-isAdmissible_comp_iff) (引用) — Standard (Fontaine, Astérisque 223, 1994); only cited
+- [定理 4.1.3.2.3.1.A13](../../../../../../../../long_paper.md#a-isLocalGalois_padic) (引用) — Standard ramification theory (Serre, Local Fields, Ch. IV)
+- [定理 4.1.3.2.3.1.A14](../../../../../../../../long_paper.md#a-isUniformiser_ell) (引用) — Standard
+- [定理 4.1.3.2.3.1.A15](../../../../../../../../long_paper.md#a-isWeilPair_zero_iff) (引用) — Immediate from the definition of Weil pairs; standard
+- [定理 4.1.3.2.3.1.A16](../../../../../../../../long_paper.md#a-linearFrob_mul) (引用) — Standard property of the Weil–Deligne action on D_pcris (Fontaine, Astérisque 223, 1994)
+- [定理 4.1.3.2.3.1.A17](../../../../../../../../long_paper.md#a-linearFrob_pow) (引用) — Standard (Fontaine, Astérisque 223, 1994)
+- [定理 4.1.3.2.3.1.A18](../../../../../../../../long_paper.md#a-map_nearOne) (引用) — Standard topological fact about open embeddings of profinite groups
+- [定理 4.1.3.2.3.1.A19](../../../../../../../../long_paper.md#a-valuation_natCast_eq_one) (引用) — Standard
 
 </details>
 

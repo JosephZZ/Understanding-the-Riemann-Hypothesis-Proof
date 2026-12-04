@@ -16,7 +16,7 @@
 >
 > Orthogonality hinges on showing that the weighted sum over the largest block cancels against a false lift with the two four-row blocks held fixed. The lift values used as weights hide the individual kernel contributions, and the vanishing argument needs exactly the right conjugation on each kernel weight. Expanding the lift into kernels and swapping the class sums rewrites each inner sum as a theta period, with conjugate-linearity in the first slot of the pairing supplying the required weight.
 
-### Depends on (12)
+### Depends on (24)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -36,6 +36,23 @@
 [Lemma 2.1.1.1.A17](../../../../../../long_paper.md#a-Data-levelNorm_mem_and_notMem_of_mem_Q) · [Proposition 4.1.A29](../../../../../../long_paper.md#a-isApt_rank_one) (**given to the AI**) · [Lemma 4.3.2.2.1.A19](../../../../../../long_paper.md#a-exists_reduceAt_mul_incl_eq) · [Lemma 4.3.2.2.A2](../../../../../../long_paper.md#a-Data-Pair-xiSum_mem) · [Lemma 4.3.2.2.A3](../../../../../../long_paper.md#a-LValueData-fitsParams_auxPair) · [Lemma 4.3.2.2.A4](../../../../../../long_paper.md#a-LValueData-kernelForm_of_jetDeg_eq_zero) · [Lemma 4.3.2.2.A6](../../../../../../long_paper.md#a-exists_int_vector_harmonicPoly_eq) · [Lemma 4.3.2.2.A10](../../../../../../long_paper.md#a-theta_pointForm) · [Lemma 4.3.2.A20](../../../../../../long_paper.md#a-LValueData-theta_eq_inner_kernelForm)
 
 [Open Appendix A](../../../../../../long_paper.md#app-5-3-2-2)
+
+**Cited results (12)**
+
+12 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.1.A18](../../../../../../long_paper.md#a-isVacuum_realVac) (cited) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [Theorem 2.1.1.1.A8](../../../../../../long_paper.md#a-Kf_le_localLevel) (cited) — Standard (definition of the maximal compact subgroup); see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [Theorem 2.1.1.1.A23](../../../../../../long_paper.md#a-mem_levelOf) (cited) — V. Platonov, A. Rapinchuk, Algebraic groups and number theory (definition of principal congruence subgroups)
+- [Theorem 2.3.4.A16](../../../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (cited) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [Theorem 4.1.A17](../../../../../../long_paper.md#a-LevelPlaces-isConjApart_chosenPlace) (cited) — Standard fact about split places in CM extensions: the chosen places divide π̄, where π·π̄ = g₀g₁ with g₀, g₁ split
+- [Theorem 4.1.A26](../../../../../../long_paper.md#a-faithfulChar_injective) (cited) — Standard fact (definition of a faithful character)
+- [Theorem 4.3.1.1.A6](../../../../../../long_paper.md#a-classSum_comm) (cited) — Fubini for finite sums; standard
+- [Theorem 4.3.2.2.A5](../../../../../../long_paper.md#a-LevelPlaces-isOfFinOrder_level_char) (cited) — Background: the level character factors through a finite quotient
+- [Theorem 4.3.2.2.A7](../../../../../../long_paper.md#a-modDatum_factor) (cited) — Background on Schwartz–Bruhat data: a function of residues modulo 𝔪 is the same locally constant function whether read modulo 𝔪 or modulo 𝔪′
+- [Theorem 4.3.2.2.A8](../../../../../../long_paper.md#a-modKernelI_block) (cited) — Standard: the Weil representation of an orthogonal sum is the tensor product of the Weil representations (Kudla's seesaw)
+- [Theorem 4.3.2.2.A9](../../../../../../long_paper.md#a-reflectionSum_mul_labelIdem) (cited) — Background from the representation theory of GL_r over finite fields (Green's theory of cuspidal characters)
+- [Theorem 4.3.2.2.A11](../../../../../../long_paper.md#a-weylGauge_deltaForm_le) (cited) — Background on integral structures of algebraic modular forms (Gross): the values are integral translates of v
 
 ### Links
 
@@ -64,7 +81,7 @@
 >
 > 正交性的关键是，固定两个四行块后，最大块上的加权和与假提升配对时必须恰好抵消为零。作为权重的提升值把各个核的贡献合在了一起，而要用上周期的消失性，每个核权重的共轭都必须恰到好处。将提升展开为核的类和，再交换求和次序，就能把每个内层和改写成一个 theta 周期，所需的核权重恰由配对在第一变量上的共轭线性给出。
 
-#### 依赖 (12)
+#### 依赖 (24)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -84,6 +101,23 @@
 [引理 2.1.1.1.A17](../../../../../../long_paper.md#a-Data-levelNorm_mem_and_notMem_of_mem_Q) · [命题 4.1.A29](../../../../../../long_paper.md#a-isApt_rank_one) (**AI 测试中提供**) · [引理 4.3.2.2.1.A19](../../../../../../long_paper.md#a-exists_reduceAt_mul_incl_eq) · [引理 4.3.2.2.A2](../../../../../../long_paper.md#a-Data-Pair-xiSum_mem) · [引理 4.3.2.2.A3](../../../../../../long_paper.md#a-LValueData-fitsParams_auxPair) · [引理 4.3.2.2.A4](../../../../../../long_paper.md#a-LValueData-kernelForm_of_jetDeg_eq_zero) · [引理 4.3.2.2.A6](../../../../../../long_paper.md#a-exists_int_vector_harmonicPoly_eq) · [引理 4.3.2.2.A10](../../../../../../long_paper.md#a-theta_pointForm) · [引理 4.3.2.A20](../../../../../../long_paper.md#a-LValueData-theta_eq_inner_kernelForm)
 
 [打开附录 A](../../../../../../long_paper.md#app-5-3-2-2)
+
+**引用的结果 (12)**
+
+引用了 12 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.1.A18](../../../../../../long_paper.md#a-isVacuum_realVac) (引用) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [定理 2.1.1.1.A8](../../../../../../long_paper.md#a-Kf_le_localLevel) (引用) — Standard (definition of the maximal compact subgroup); see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [定理 2.1.1.1.A23](../../../../../../long_paper.md#a-mem_levelOf) (引用) — V. Platonov, A. Rapinchuk, Algebraic groups and number theory (definition of principal congruence subgroups)
+- [定理 2.3.4.A16](../../../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (引用) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [定理 4.1.A17](../../../../../../long_paper.md#a-LevelPlaces-isConjApart_chosenPlace) (引用) — Standard fact about split places in CM extensions: the chosen places divide π̄, where π·π̄ = g₀g₁ with g₀, g₁ split
+- [定理 4.1.A26](../../../../../../long_paper.md#a-faithfulChar_injective) (引用) — Standard fact (definition of a faithful character)
+- [定理 4.3.1.1.A6](../../../../../../long_paper.md#a-classSum_comm) (引用) — Fubini for finite sums; standard
+- [定理 4.3.2.2.A5](../../../../../../long_paper.md#a-LevelPlaces-isOfFinOrder_level_char) (引用) — Background: the level character factors through a finite quotient
+- [定理 4.3.2.2.A7](../../../../../../long_paper.md#a-modDatum_factor) (引用) — Background on Schwartz–Bruhat data: a function of residues modulo 𝔪 is the same locally constant function whether read modulo 𝔪 or modulo 𝔪′
+- [定理 4.3.2.2.A8](../../../../../../long_paper.md#a-modKernelI_block) (引用) — Standard: the Weil representation of an orthogonal sum is the tensor product of the Weil representations (Kudla's seesaw)
+- [定理 4.3.2.2.A9](../../../../../../long_paper.md#a-reflectionSum_mul_labelIdem) (引用) — Background from the representation theory of GL_r over finite fields (Green's theory of cuspidal characters)
+- [定理 4.3.2.2.A11](../../../../../../long_paper.md#a-weylGauge_deltaForm_le) (引用) — Background on integral structures of algebraic modular forms (Gross): the values are integral translates of v
 
 </details>
 

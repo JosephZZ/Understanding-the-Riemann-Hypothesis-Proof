@@ -14,7 +14,7 @@
 >
 > At the standard index, the real slice identity must yield a single scalar relating the two Fourier coefficients. The real translate leaves the finite data to be matched, and any determinant factor still depending on the outer variable would prevent taking the scalar outside the integral. The finite-place cutoff uses integral Witt’s theorem to move every contributing finite point into a compact subgroup that fixes the datum. With the real translate, integration in stages exposes the slice period, and the determinant factors cancel down to a constant.
 
-### Depends on (5)
+### Depends on (60)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -36,6 +36,66 @@ Also given to the AI: `thetaTerm_stdDatum_spec` · [Theorem 4.2.1.1.1.1.1.A4](..
 [Lemma 4.2.1.1.1.1.1.A8](../../../../../../../../../long_paper.md#a-IntegralFrame-exists_stdRowDatum_eq_stdDatum) · [Proposition 4.2.1.1.1.A15](../../../../../../../../../long_paper.md#a-exists_isEquivariantLift) (**given to the AI**)
 
 [Open Appendix A](../../../../../../../../../long_paper.md#app-5-2-1-1-1-1-1)
+
+**Cited results (55)**
+
+55 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.1.A15](../../../../../../../../../long_paper.md#a-Space-projOn_vacElem) (cited) — Standard property of the vacuum vector of the Weil representation (Kudla, 'Notes on the local theta correspondence', 1996)
+- [Theorem 2.1.1.1.1.A18](../../../../../../../../../long_paper.md#a-isVacuum_realVac) (cited) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [Theorem 2.1.2.A34](../../../../../../../../../long_paper.md#a-continuous_pairWeil) (cited) — Weil, Sur certains groupes d'opérateurs unitaires
+- [Theorem 3.1.1.1.1.A16](../../../../../../../../../long_paper.md#a-Membership-mem-isIntMatrix) (cited) — Background (Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra)
+- [Theorem 3.1.1.1.3.2.2.A11](../../../../../../../../../long_paper.md#a-Membership-mem-isIntMatrix_inv) (cited) — Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra (standard)
+- [Theorem 3.1.1.1.3.3.A8](../../../../../../../../../long_paper.md#a-det_fromBlocks_zero₂₁-) (cited) — Standard linear algebra
+- [Theorem 3.1.1.1.3.A4](../../../../../../../../../long_paper.md#a-IsIntMatrix-mul) (cited) — Standard; only cited
+- [Theorem 3.1.1.1.3.A5](../../../../../../../../../long_paper.md#a-IsIntMatrix-det_mem) (cited) — Standard; only cited
+- [Theorem 4.2.1.A1](../../../../../../../../../long_paper.md#a-AutChar-HasWeight-inv) (cited) — Standard property of Hecke characters (weights and tame parts are multiplicative); background result
+- [Theorem 4.2.1.1.1.1.1.A1](../../../../../../../../../long_paper.md#a-Space-Splitting-hasIntegrableTerms_integrated_name) (cited) — Background result on the decay of unitary theta kernels for data supported on full-rank maps (cf. Kudla, Seesaw dual reductive pairs, 1984; Harris–Kudla–Swee…
+- [Theorem 4.2.1.1.1.1.1.A2](../../../../../../../../../long_paper.md#a-Space-Splitting-centreCoeff_integral_eq_tsum) (cited) — Unfolding of Fourier coefficients of theta lifts into periods over stabilisers: Rallis, On the Howe duality conjecture, Compositio Math. 51 (1984); P. Walls,…
+- [Theorem 4.2.1.1.1.1.1.A3](../../../../../../../../../long_paper.md#a-Space-Splitting-sourceTerm_radicalElt) (cited) — Standard formula for the action of the unipotent radical in the mixed model of the Weil representation: Weil, Sur certains groupes d'opérateurs unitaires (19…
+- [Theorem 4.2.1.1.1.1.1.A4](../../../../../../../../../long_paper.md#a-Space-Splitting-sourceTerm_levi) (cited) (**given to the AI**) — Standard formula for the action of the Levi factor in the mixed model: Weil, Sur certains groupes d'opérateurs unitaires (1964); Kudla, Splitting metaplectic…
+- [Theorem 4.2.1.1.1.1.1.A5](../../../../../../../../../long_paper.md#a-ReadsAt-sourceTerm_localDatum) (cited) (**given to the AI**) — Background computation of the mixed model of a localised datum (zero term and slices of the Weil representation; cf. Mœglin–Vignéras–Waldspurger, LNM 1291). …
+- [Theorem 4.2.1.1.1.1.1.A6](../../../../../../../../../long_paper.md#a-G-mat_preserves_stdForm) (cited) — Definition of the unitary group in standard coordinates; standard fact
+- [Theorem 4.2.1.1.1.1.1.A7](../../../../../../../../../long_paper.md#a-gram_inv_of_gram_eq) (cited) — Elementary linear algebra: the isometries of a hermitian form form a group
+- [Theorem 4.2.1.1.1.1.1.A9](../../../../../../../../../long_paper.md#a-G-isClosedEmbedding_sum) (cited) — Standard topology of adelic groups (Platonov–Rapinchuk, ch. 5)
+- [Theorem 4.2.1.1.1.1.1.A10](../../../../../../../../../long_paper.md#a-IntegralFrame-blocks_spec) (cited) — Standard property of adapted (orthonormal-integral) frames
+- [Theorem 4.2.1.1.1.1.1.A11](../../../../../../../../../long_paper.md#a-IsIntMatrix-one) (cited) — Standard
+- [Theorem 4.2.1.1.1.1.1.A12](../../../../../../../../../long_paper.md#a-IsTargetBounded-isAutFunction_thetaIntegral) (cited) — Weil, Sur la formule de Siegel dans la théorie des groupes classiques, Acta Math. 113 (1965); Kudla–Rallis (1994)
+- [Theorem 4.2.1.1.1.1.1.A13](../../../../../../../../../long_paper.md#a-Membership-mem-transpose_mem_schwartzBruhat) (cited) — Standard (Weil, Basic Number Theory)
+- [Theorem 4.2.1.1.1.1.1.A14](../../../../../../../../../long_paper.md#a-ReadsAt-isTargetBounded) (cited) — Standard decay of theta kernels (Weil 1965; Kudla, Seesaw dual reductive pairs, 1984)
+- [Theorem 4.2.1.1.1.1.1.A15](../../../../../../../../../long_paper.md#a-Space-Splitting-centreCoeff_eq_integral_stabilizer) (cited) — Walls, The theta correspondence, periods of automorphic forms and special values of standard automorphic L-functions, arXiv 1501.01565, Prop. 2.1.1; Rallis, …
+- [Theorem 4.2.1.1.1.1.1.A16](../../../../../../../../../long_paper.md#a-Space-Splitting-centreCoeff_sub) (cited) — Standard: linearity of integration
+- [Theorem 4.2.1.1.1.1.1.A17](../../../../../../../../../long_paper.md#a-Space-boxProd_name) (cited) — Standard property of tensor products in the Weil representation (Weil, Acta Math. 111 (1964))
+- [Theorem 4.2.1.1.1.1.1.A18](../../../../../../../../../long_paper.md#a-Space-discreteTopology_Gamma) (cited) — Standard: E is discrete in 𝔸 (Weil, Basic Number Theory)
+- [Theorem 4.2.1.1.1.1.1.A19](../../../../../../../../../long_paper.md#a-Space-isUnit_J) (cited) — Standard: hermitian spaces are non-degenerate
+- [Theorem 4.2.1.1.1.1.1.A20](../../../../../../../../../long_paper.md#a-Space-name_boxIndicator) (cited) — Standard: the indicator of the integral lattice is the spherical vector (Weil, Acta Math. 111 (1964))
+- [Theorem 4.2.1.1.1.1.1.A21](../../../../../../../../../long_paper.md#a-Space-sum_ratEmbed) (cited) — Standard: definition of the orthogonal sum
+- [Theorem 4.2.1.1.1.1.1.A22](../../../../../../../../../long_paper.md#a-SplitTameChar-invOnUnits_mul_div_star) (cited) — Standard class-field computation: χ is ν_E read at S, and ν_E is trivial on E^× and on units away from S ∪ S̄
+- [Theorem 4.2.1.1.1.1.1.A23](../../../../../../../../../long_paper.md#a-WeilData-baseChange_upsilonU1) (cited) — Standard: definition of base change
+- [Theorem 4.2.1.1.1.1.1.A24](../../../../../../../../../long_paper.md#a-coe_idelesUnitOff_empty) (cited) — Standard: definition
+- [Theorem 4.2.1.1.1.1.1.A25](../../../../../../../../../long_paper.md#a-exists_integral_stages_eq_mul) (cited) — Standard: Weil's integration formula on quotients (Bourbaki, Intégration VII; Kallenberg 2007)
+- [Theorem 4.2.1.1.1.1.1.A26](../../../../../../../../../long_paper.md#a-gram_map_real) (cited) — Standard: immediate from the definition
+- [Theorem 4.2.1.1.1.1.1.A27](../../../../../../../../../long_paper.md#a-ideleAbs_eq_one_of_mem_unitary) (cited) — Standard: |x|² = |x x̄| = 1
+- [Theorem 4.2.1.1.1.1.1.A28](../../../../../../../../../long_paper.md#a-ideleAbs_nonneg_and_ne_zero) (cited) — Standard
+- [Theorem 4.2.1.1.1.1.1.A29](../../../../../../../../../long_paper.md#a-invOnUnits_mul) (cited) — Standard: χ is a character
+- [Theorem 4.2.1.1.1.1.1.A30](../../../../../../../../../long_paper.md#a-isOpen_Kf) (cited) — Standard (Platonov–Rapinchuk, ch. 5)
+- [Theorem 4.2.1.1.1.1.1.A31](../../../../../../../../../long_paper.md#a-isSchwartzBruhat_boxIndicator) (cited) — Standard
+- [Theorem 4.2.1.1.1.1.1.A32](../../../../../../../../../long_paper.md#a-mem_Kf) (cited) — Standard: definition of K_f
+- [Theorem 4.2.1.1.1.1.1.A33](../../../../../../../../../long_paper.md#a-mem_integralBox) (cited) — Standard: definition
+- [Theorem 4.2.1.1.1.1.1.A34](../../../../../../../../../long_paper.md#a-negCount_neg_add) (cited) — Standard counting
+- [Theorem 4.2.1.1.1.1.1.A35](../../../../../../../../../long_paper.md#a-pairWeil_integrated_right) (cited) — Standard: restricted tensor product structure of the Weil representation
+- [Theorem 4.2.1.1.1.1.1.A36](../../../../../../../../../long_paper.md#a-pairWeil_stdRowDatum_eq_self) (cited) — Standard local computation: at S integral elements act by translation and the character of det; elsewhere the vacuum is fixed (Rallis 1984)
+- [Theorem 4.2.1.1.1.1.1.A37](../../../../../../../../../long_paper.md#a-quotMeasure_bot) (cited) — Bourbaki, Intégration VII; Kallenberg, PTRF 139 (2007)
+- [Theorem 4.2.1.1.1.1.1.A38](../../../../../../../../../long_paper.md#a-rankTwist_eq_mul_of_splitting) (cited) — Standard: ⌊(rk W + 2b)/2⌋ = ⌊rk W/2⌋ + b
+- [Theorem 4.2.1.1.1.1.1.A39](../../../../../../../../../long_paper.md#a-stdRowDatum_mem) (cited) — Standard: locally constant with compact support
+- [Theorem 4.2.1.1.1.1.1.A40](../../../../../../../../../long_paper.md#a-witt_Ohat_of_orthonormal) (cited) — Witt's theorem for unimodular hermitian lattices: First, JPAA 219 (2015), Cor. 4.9; Jacobowitz, Amer. J. Math. 84 (1962)
+- [Theorem 4.2.1.1.1.1.A4](../../../../../../../../../long_paper.md#a-U-mem_range_sum) (cited) — Standard linear algebra of block unitary matrices
+- [Theorem 4.2.1.1.1.1.A8](../../../../../../../../../long_paper.md#a-ideleAbs_eq_prod_of_v_eq_one) (cited) — Standard (product formula conventions for ideles)
+- [Theorem 4.2.1.1.1.A10](../../../../../../../../../long_paper.md#a-isPartner_stdRowDatum_stdColDatum) (cited) — Elementary block-matrix computation from the definitions (block-partner algebra). Cited, not proved
+- [Theorem 4.2.1.1.1.A11](../../../../../../../../../long_paper.md#a-stdColDatum_mem_schwartzBruhat) (cited) — Elementary: it is locally constant and supported on integral matrices. Cited, not proved
+- [Theorem 4.2.1.1.1.A13](../../../../../../../../../long_paper.md#a-ReadsAt-star) (cited) — Elementary bookkeeping of adelic coordinates. Cited, not proved
+- [Theorem 4.2.1.1.1.A14](../../../../../../../../../long_paper.md#a-ReadsAt-isSchwartzBruhat) (cited) — Elementary property of restricted tensor products of Schwartz–Bruhat spaces. Cited, not proved
+- [Theorem 4.2.1.A32](../../../../../../../../../long_paper.md#a-negCount_sumElim) (cited) — Elementary counting; background result
 
 ### Links
 
@@ -62,7 +122,7 @@ Also given to the AI: `thetaTerm_stdDatum_spec` · [Theorem 4.2.1.1.1.1.1.A4](..
 >
 > 在标准指标处，必须从实切片恒等式推出两个傅里叶系数之间有一个统一的比例常数。实处的平移还留下有限处的数据需要匹配，而行列式因子若仍依赖外层积分变量，就无法把比例因子提出积分号。有限处截断借助整环上的 Witt 定理，把有限部分中所有有贡献的点移入固定该数据的紧子群。再配合实处的平移，分步积分便得到切片周期，行列式因子相消后只留下常数。
 
-#### 依赖 (5)
+#### 依赖 (60)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -84,6 +144,66 @@ AI 测试中还提供了：`thetaTerm_stdDatum_spec` · [定理 4.2.1.1.1.1.1.A4
 [引理 4.2.1.1.1.1.1.A8](../../../../../../../../../long_paper.md#a-IntegralFrame-exists_stdRowDatum_eq_stdDatum) · [命题 4.2.1.1.1.A15](../../../../../../../../../long_paper.md#a-exists_isEquivariantLift) (**AI 测试中提供**)
 
 [打开附录 A](../../../../../../../../../long_paper.md#app-5-2-1-1-1-1-1)
+
+**引用的结果 (55)**
+
+引用了 55 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.1.A15](../../../../../../../../../long_paper.md#a-Space-projOn_vacElem) (引用) — Standard property of the vacuum vector of the Weil representation (Kudla, 'Notes on the local theta correspondence', 1996)
+- [定理 2.1.1.1.1.A18](../../../../../../../../../long_paper.md#a-isVacuum_realVac) (引用) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [定理 2.1.2.A34](../../../../../../../../../long_paper.md#a-continuous_pairWeil) (引用) — Weil, Sur certains groupes d'opérateurs unitaires
+- [定理 3.1.1.1.1.A16](../../../../../../../../../long_paper.md#a-Membership-mem-isIntMatrix) (引用) — Background (Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra)
+- [定理 3.1.1.1.3.2.2.A11](../../../../../../../../../long_paper.md#a-Membership-mem-isIntMatrix_inv) (引用) — Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra (standard)
+- [定理 3.1.1.1.3.3.A8](../../../../../../../../../long_paper.md#a-det_fromBlocks_zero₂₁-) (引用) — Standard linear algebra
+- [定理 3.1.1.1.3.A4](../../../../../../../../../long_paper.md#a-IsIntMatrix-mul) (引用) — Standard; only cited
+- [定理 3.1.1.1.3.A5](../../../../../../../../../long_paper.md#a-IsIntMatrix-det_mem) (引用) — Standard; only cited
+- [定理 4.2.1.A1](../../../../../../../../../long_paper.md#a-AutChar-HasWeight-inv) (引用) — Standard property of Hecke characters (weights and tame parts are multiplicative); background result
+- [定理 4.2.1.1.1.1.1.A1](../../../../../../../../../long_paper.md#a-Space-Splitting-hasIntegrableTerms_integrated_name) (引用) — Background result on the decay of unitary theta kernels for data supported on full-rank maps (cf. Kudla, Seesaw dual reductive pairs, 1984; Harris–Kudla–Swee…
+- [定理 4.2.1.1.1.1.1.A2](../../../../../../../../../long_paper.md#a-Space-Splitting-centreCoeff_integral_eq_tsum) (引用) — Unfolding of Fourier coefficients of theta lifts into periods over stabilisers: Rallis, On the Howe duality conjecture, Compositio Math. 51 (1984); P. Walls,…
+- [定理 4.2.1.1.1.1.1.A3](../../../../../../../../../long_paper.md#a-Space-Splitting-sourceTerm_radicalElt) (引用) — Standard formula for the action of the unipotent radical in the mixed model of the Weil representation: Weil, Sur certains groupes d'opérateurs unitaires (19…
+- [定理 4.2.1.1.1.1.1.A4](../../../../../../../../../long_paper.md#a-Space-Splitting-sourceTerm_levi) (引用) (**AI 测试中提供**) — Standard formula for the action of the Levi factor in the mixed model: Weil, Sur certains groupes d'opérateurs unitaires (1964); Kudla, Splitting metaplectic…
+- [定理 4.2.1.1.1.1.1.A5](../../../../../../../../../long_paper.md#a-ReadsAt-sourceTerm_localDatum) (引用) (**AI 测试中提供**) — Background computation of the mixed model of a localised datum (zero term and slices of the Weil representation; cf. Mœglin–Vignéras–Waldspurger, LNM 1291). …
+- [定理 4.2.1.1.1.1.1.A6](../../../../../../../../../long_paper.md#a-G-mat_preserves_stdForm) (引用) — Definition of the unitary group in standard coordinates; standard fact
+- [定理 4.2.1.1.1.1.1.A7](../../../../../../../../../long_paper.md#a-gram_inv_of_gram_eq) (引用) — Elementary linear algebra: the isometries of a hermitian form form a group
+- [定理 4.2.1.1.1.1.1.A9](../../../../../../../../../long_paper.md#a-G-isClosedEmbedding_sum) (引用) — Standard topology of adelic groups (Platonov–Rapinchuk, ch. 5)
+- [定理 4.2.1.1.1.1.1.A10](../../../../../../../../../long_paper.md#a-IntegralFrame-blocks_spec) (引用) — Standard property of adapted (orthonormal-integral) frames
+- [定理 4.2.1.1.1.1.1.A11](../../../../../../../../../long_paper.md#a-IsIntMatrix-one) (引用) — Standard
+- [定理 4.2.1.1.1.1.1.A12](../../../../../../../../../long_paper.md#a-IsTargetBounded-isAutFunction_thetaIntegral) (引用) — Weil, Sur la formule de Siegel dans la théorie des groupes classiques, Acta Math. 113 (1965); Kudla–Rallis (1994)
+- [定理 4.2.1.1.1.1.1.A13](../../../../../../../../../long_paper.md#a-Membership-mem-transpose_mem_schwartzBruhat) (引用) — Standard (Weil, Basic Number Theory)
+- [定理 4.2.1.1.1.1.1.A14](../../../../../../../../../long_paper.md#a-ReadsAt-isTargetBounded) (引用) — Standard decay of theta kernels (Weil 1965; Kudla, Seesaw dual reductive pairs, 1984)
+- [定理 4.2.1.1.1.1.1.A15](../../../../../../../../../long_paper.md#a-Space-Splitting-centreCoeff_eq_integral_stabilizer) (引用) — Walls, The theta correspondence, periods of automorphic forms and special values of standard automorphic L-functions, arXiv 1501.01565, Prop. 2.1.1; Rallis, …
+- [定理 4.2.1.1.1.1.1.A16](../../../../../../../../../long_paper.md#a-Space-Splitting-centreCoeff_sub) (引用) — Standard: linearity of integration
+- [定理 4.2.1.1.1.1.1.A17](../../../../../../../../../long_paper.md#a-Space-boxProd_name) (引用) — Standard property of tensor products in the Weil representation (Weil, Acta Math. 111 (1964))
+- [定理 4.2.1.1.1.1.1.A18](../../../../../../../../../long_paper.md#a-Space-discreteTopology_Gamma) (引用) — Standard: E is discrete in 𝔸 (Weil, Basic Number Theory)
+- [定理 4.2.1.1.1.1.1.A19](../../../../../../../../../long_paper.md#a-Space-isUnit_J) (引用) — Standard: hermitian spaces are non-degenerate
+- [定理 4.2.1.1.1.1.1.A20](../../../../../../../../../long_paper.md#a-Space-name_boxIndicator) (引用) — Standard: the indicator of the integral lattice is the spherical vector (Weil, Acta Math. 111 (1964))
+- [定理 4.2.1.1.1.1.1.A21](../../../../../../../../../long_paper.md#a-Space-sum_ratEmbed) (引用) — Standard: definition of the orthogonal sum
+- [定理 4.2.1.1.1.1.1.A22](../../../../../../../../../long_paper.md#a-SplitTameChar-invOnUnits_mul_div_star) (引用) — Standard class-field computation: χ is ν_E read at S, and ν_E is trivial on E^× and on units away from S ∪ S̄
+- [定理 4.2.1.1.1.1.1.A23](../../../../../../../../../long_paper.md#a-WeilData-baseChange_upsilonU1) (引用) — Standard: definition of base change
+- [定理 4.2.1.1.1.1.1.A24](../../../../../../../../../long_paper.md#a-coe_idelesUnitOff_empty) (引用) — Standard: definition
+- [定理 4.2.1.1.1.1.1.A25](../../../../../../../../../long_paper.md#a-exists_integral_stages_eq_mul) (引用) — Standard: Weil's integration formula on quotients (Bourbaki, Intégration VII; Kallenberg 2007)
+- [定理 4.2.1.1.1.1.1.A26](../../../../../../../../../long_paper.md#a-gram_map_real) (引用) — Standard: immediate from the definition
+- [定理 4.2.1.1.1.1.1.A27](../../../../../../../../../long_paper.md#a-ideleAbs_eq_one_of_mem_unitary) (引用) — Standard: |x|² = |x x̄| = 1
+- [定理 4.2.1.1.1.1.1.A28](../../../../../../../../../long_paper.md#a-ideleAbs_nonneg_and_ne_zero) (引用) — Standard
+- [定理 4.2.1.1.1.1.1.A29](../../../../../../../../../long_paper.md#a-invOnUnits_mul) (引用) — Standard: χ is a character
+- [定理 4.2.1.1.1.1.1.A30](../../../../../../../../../long_paper.md#a-isOpen_Kf) (引用) — Standard (Platonov–Rapinchuk, ch. 5)
+- [定理 4.2.1.1.1.1.1.A31](../../../../../../../../../long_paper.md#a-isSchwartzBruhat_boxIndicator) (引用) — Standard
+- [定理 4.2.1.1.1.1.1.A32](../../../../../../../../../long_paper.md#a-mem_Kf) (引用) — Standard: definition of K_f
+- [定理 4.2.1.1.1.1.1.A33](../../../../../../../../../long_paper.md#a-mem_integralBox) (引用) — Standard: definition
+- [定理 4.2.1.1.1.1.1.A34](../../../../../../../../../long_paper.md#a-negCount_neg_add) (引用) — Standard counting
+- [定理 4.2.1.1.1.1.1.A35](../../../../../../../../../long_paper.md#a-pairWeil_integrated_right) (引用) — Standard: restricted tensor product structure of the Weil representation
+- [定理 4.2.1.1.1.1.1.A36](../../../../../../../../../long_paper.md#a-pairWeil_stdRowDatum_eq_self) (引用) — Standard local computation: at S integral elements act by translation and the character of det; elsewhere the vacuum is fixed (Rallis 1984)
+- [定理 4.2.1.1.1.1.1.A37](../../../../../../../../../long_paper.md#a-quotMeasure_bot) (引用) — Bourbaki, Intégration VII; Kallenberg, PTRF 139 (2007)
+- [定理 4.2.1.1.1.1.1.A38](../../../../../../../../../long_paper.md#a-rankTwist_eq_mul_of_splitting) (引用) — Standard: ⌊(rk W + 2b)/2⌋ = ⌊rk W/2⌋ + b
+- [定理 4.2.1.1.1.1.1.A39](../../../../../../../../../long_paper.md#a-stdRowDatum_mem) (引用) — Standard: locally constant with compact support
+- [定理 4.2.1.1.1.1.1.A40](../../../../../../../../../long_paper.md#a-witt_Ohat_of_orthonormal) (引用) — Witt's theorem for unimodular hermitian lattices: First, JPAA 219 (2015), Cor. 4.9; Jacobowitz, Amer. J. Math. 84 (1962)
+- [定理 4.2.1.1.1.1.A4](../../../../../../../../../long_paper.md#a-U-mem_range_sum) (引用) — Standard linear algebra of block unitary matrices
+- [定理 4.2.1.1.1.1.A8](../../../../../../../../../long_paper.md#a-ideleAbs_eq_prod_of_v_eq_one) (引用) — Standard (product formula conventions for ideles)
+- [定理 4.2.1.1.1.A10](../../../../../../../../../long_paper.md#a-isPartner_stdRowDatum_stdColDatum) (引用) — Elementary block-matrix computation from the definitions (block-partner algebra). Cited, not proved
+- [定理 4.2.1.1.1.A11](../../../../../../../../../long_paper.md#a-stdColDatum_mem_schwartzBruhat) (引用) — Elementary: it is locally constant and supported on integral matrices. Cited, not proved
+- [定理 4.2.1.1.1.A13](../../../../../../../../../long_paper.md#a-ReadsAt-star) (引用) — Elementary bookkeeping of adelic coordinates. Cited, not proved
+- [定理 4.2.1.1.1.A14](../../../../../../../../../long_paper.md#a-ReadsAt-isSchwartzBruhat) (引用) — Elementary property of restricted tensor products of Schwartz–Bruhat spaces. Cited, not proved
+- [定理 4.2.1.A32](../../../../../../../../../long_paper.md#a-negCount_sumElim) (引用) — Elementary counting; background result
 
 </details>
 

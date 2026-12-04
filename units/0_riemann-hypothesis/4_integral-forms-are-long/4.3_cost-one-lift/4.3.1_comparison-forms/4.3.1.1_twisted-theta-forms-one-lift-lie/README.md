@@ -16,7 +16,7 @@
 >
 > The hard step is to make the carrier and lift kernels fit a single exchange identity. The exchange requires a character weight set by the number of stacked determinants, and choosing the wrong rows changes the polynomial in the lift integral. The proof combines carrier reproduction with determinant-data exchange, using a character-weighted average to supply the matching finite data and choosing rows that recover the line polynomial and the prescribed minors. The two identities together account for all three twist-dependent L-value factors.
 
-### Depends on (15)
+### Depends on (20)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -33,6 +33,16 @@
 [Lemma 2.3.4.A1](../../../../../../long_paper.md#a-Data-m_even) · [Lemma 4.3.1.1.A1](../../../../../../long_paper.md#a-Data-card_detIndex_add_bigCharExp) · [Lemma 4.3.1.1.A2](../../../../../../long_paper.md#a-Data-carrierChar_hasWeight) · [Lemma 4.3.1.1.A3](../../../../../../long_paper.md#a-Data-isTameFor_twistedChi) · [Lemma 4.3.1.1.A4](../../../../../../long_paper.md#a-Data-places_modulus_eq_union) · [Lemma 4.3.1.1.A5](../../../../../../long_paper.md#a-Data-stdClassSum_carrierXi_eq_lineMultiplier) · [Proposition 4.3.1.1.A8](../../../../../../long_paper.md#a-explicit_matching_of_sum) (**given to the AI**) · [Lemma 4.3.1.1.A10](../../../../../../long_paper.md#a-realPairWeil_stackedDetProd) · [Lemma 4.3.1.1.A12](../../../../../../long_paper.md#a-stdClassSum_rowStabilizer_eq) · [Lemma 4.3.1.1.A13](../../../../../../long_paper.md#a-block_partners) · [Lemma 4.3.1.1.A14](../../../../../../long_paper.md#a-kernel_of_orthogonal_sum) · [Lemma 4.3.1.3.A15](../../../../../../long_paper.md#a-levelModulus_ideal_le)
 
 [Open Appendix A](../../../../../../long_paper.md#app-5-3-1-1)
+
+**Cited results (5)**
+
+5 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.1.A18](../../../../../../long_paper.md#a-isVacuum_realVac) (cited) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [Theorem 2.3.4.A16](../../../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (cited) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [Theorem 4.2.1.1.A14](../../../../../../long_paper.md#a-IsTameFor-mul) (cited) — Immediate from the definition of tameness; no specific source recorded
+- [Theorem 4.3.1.1.A6](../../../../../../long_paper.md#a-classSum_comm) (cited) — Fubini for finite sums; standard
+- [Theorem 4.3.1.1.A9](../../../../../../long_paper.md#a-modKernel_reindex) (cited) — Standard naturality of the Weil representation under isometries; background result
 
 ### Links
 
@@ -61,7 +71,7 @@
 >
 > 难处在于让载体核与提升核能够一起套用同一个交换恒等式。交换恒等式要求特征标的权重由叠置行列式的个数决定，而选错行就会改变提升积分中的多项式。证明将载体再现与带行列式数据的交换结合起来，用特征标加权平均配齐有限数据，并选取恰当的行来恢复线多项式和指定的子式。两个恒等式合在一起给出全部三个随扭曲变化的 L 值因子。
 
-#### 依赖 (15)
+#### 依赖 (20)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -78,6 +88,16 @@
 [引理 2.3.4.A1](../../../../../../long_paper.md#a-Data-m_even) · [引理 4.3.1.1.A1](../../../../../../long_paper.md#a-Data-card_detIndex_add_bigCharExp) · [引理 4.3.1.1.A2](../../../../../../long_paper.md#a-Data-carrierChar_hasWeight) · [引理 4.3.1.1.A3](../../../../../../long_paper.md#a-Data-isTameFor_twistedChi) · [引理 4.3.1.1.A4](../../../../../../long_paper.md#a-Data-places_modulus_eq_union) · [引理 4.3.1.1.A5](../../../../../../long_paper.md#a-Data-stdClassSum_carrierXi_eq_lineMultiplier) · [命题 4.3.1.1.A8](../../../../../../long_paper.md#a-explicit_matching_of_sum) (**AI 测试中提供**) · [引理 4.3.1.1.A10](../../../../../../long_paper.md#a-realPairWeil_stackedDetProd) · [引理 4.3.1.1.A12](../../../../../../long_paper.md#a-stdClassSum_rowStabilizer_eq) · [引理 4.3.1.1.A13](../../../../../../long_paper.md#a-block_partners) · [引理 4.3.1.1.A14](../../../../../../long_paper.md#a-kernel_of_orthogonal_sum) · [引理 4.3.1.3.A15](../../../../../../long_paper.md#a-levelModulus_ideal_le)
 
 [打开附录 A](../../../../../../long_paper.md#app-5-3-1-1)
+
+**引用的结果 (5)**
+
+引用了 5 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.1.A18](../../../../../../long_paper.md#a-isVacuum_realVac) (引用) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [定理 2.3.4.A16](../../../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (引用) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [定理 4.2.1.1.A14](../../../../../../long_paper.md#a-IsTameFor-mul) (引用) — Immediate from the definition of tameness; no specific source recorded
+- [定理 4.3.1.1.A6](../../../../../../long_paper.md#a-classSum_comm) (引用) — Fubini for finite sums; standard
+- [定理 4.3.1.1.A9](../../../../../../long_paper.md#a-modKernel_reindex) (引用) — Standard naturality of the Weil representation under isometries; background result
 
 </details>
 

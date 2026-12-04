@@ -16,7 +16,7 @@
 >
 > The proof hinges on making the weighted sum of the pulled-back Hermitian forms equal the standard form exactly. Even an overall scale error would change the twisted translation law, putting the product outside the hypotheses of the theta correspondence that constructs F. Matching the forms by a tight frame cancels the cross terms between distinct embeddings, and the prescribed lattice area sets each diagonal coefficient to one. The CM multipliers then combine into the canonical multiplier, and global translates can be computed factor by factor.
 
-### Depends on (3)
+### Depends on (22)
 
 **Lemmas (3)**
 
@@ -25,6 +25,30 @@
 [Lemma 2.2.1.1.1.A7](../../../../../../../long_paper.md#a-Parameters-herm_mem_quadInt) · [Lemma 2.2.1.1.1.A15](../../../../../../../long_paper.md#a-Space-taylor_line_eq_subst_jetSeries) · [Lemma 2.2.1.1.1.A16](../../../../../../../long_paper.md#a-Space-jetSeries_eq_prod)
 
 [Open Appendix A](../../../../../../../long_paper.md#app-3-2-1-1-1)
+
+**Cited results (19)**
+
+19 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.2.A7](../../../../../../../long_paper.md#a-Space-θ_ϱ) (cited) — Basic property of the theta functional and Heisenberg operators (Weil, Sur certains groupes d'opérateurs unitaires)
+- [Theorem 2.2.1.1.1.A1](../../../../../../../long_paper.md#a-CMLattice-differentiable_monomialSection) (cited) — Standard: θ, σ and φθ³ are entire (Silverman, Advanced Topics in the Arithmetic of Elliptic Curves, Ch. I, II)
+- [Theorem 2.2.1.1.1.A2](../../../../../../../long_paper.md#a-CMLattice-multiplier_eq_canonicalMultiplier) (cited) — Silverman, Advanced Topics in the Arithmetic of Elliptic Curves (place confirmed at second hand); compared with Silverman, The Arithmetic of Elliptic Curves
+- [Theorem 2.2.1.1.1.A3](../../../../../../../long_paper.md#a-CMLattice-norm_monomialSection_le) (cited) — Birch, Weber's class invariants (1969); J. Milne, Complex Multiplication (2020) (place confirmed at second hand)
+- [Theorem 2.2.1.1.1.A4](../../../../../../../long_paper.md#a-CMLattice-norm_translate_le_naiveHeight_pow) (cited) — Birch, Weber's class invariants (1969); J. Milne, Complex Multiplication (2020). Key: the integrality (2) rests on it (Step 6)
+- [Theorem 2.2.1.1.1.A5](../../../../../../../long_paper.md#a-sigma_apply_zero) (cited) — Standard (Silverman, The Arithmetic of Elliptic Curves, Ch. VI)
+- [Theorem 2.2.1.1.1.A6](../../../../../../../long_paper.md#a-area_pos) (cited) — Standard fact about lattices in ℂ
+- [Theorem 2.2.1.1.1.A8](../../../../../../../long_paper.md#a-coe_mem_Ô) (cited) — Standard (Neukirch, Algebraic Number Theory, Ch. I)
+- [Theorem 2.2.1.1.1.A9](../../../../../../../long_paper.md#a-thetaShift_of_mem) (cited) — Definition of theta functions (Birkenhake–Lange, Complex Abelian Varieties, Ch. 3)
+- [Theorem 2.2.1.1.1.A10](../../../../../../../long_paper.md#a-thetaShift_prod) (cited) — Immediate from the definition of twisted translation (Birkenhake–Lange, Complex Abelian Varieties, Ch. 3)
+- [Theorem 2.2.1.1.1.A11](../../../../../../../long_paper.md#a-differentiable_thetaShift) (cited) — Standard: a product of an exponential of an affine function with a translate
+- [Theorem 2.2.1.1.1.A12](../../../../../../../long_paper.md#a-Space-exists_entireTheta_eq) (cited) — Dictionary between the Fock model and classical theta functions; cf. Beauville, Theta functions, old and new, Thm 3.5; Mumford, Tata Lectures on Theta I. Key…
+- [Theorem 2.2.1.1.1.A13](../../../../../../../long_paper.md#a-entireTheta_translate_finiteImage) (cited) — Standard compatibility of the Heisenberg action with Fock theta functions (Mumford, Tata Lectures on Theta III)
+- [Theorem 2.2.1.1.1.A14](../../../../../../../long_paper.md#a-exists_forall_mul_mem_Ô) (cited) — Standard (Neukirch, Algebraic Number Theory, Ch. VI)
+- [Theorem 2.2.1.1.A5](../../../../../../../long_paper.md#a-CMLattice-monomialSection_mem) (cited) — Standard theory of theta functions
+- [Theorem 2.2.1.1.A7](../../../../../../../long_paper.md#a-CMLattice-θ_zero) (cited) — Standard normalization (Silverman, Advanced Topics in the Arithmetic of Elliptic Curves)
+- [Theorem 2.2.1.1.A22](../../../../../../../long_paper.md#a-exists_finiteImage_approx) (cited) — Strong approximation combined with local constancy
+- [Theorem 2.2.1.1.A25](../../../../../../../long_paper.md#a-map_star_complex) (cited) — Standard property of CM fields
+- [Theorem 2.2.1.A17](../../../../../../../long_paper.md#a-Space-rho_finVec_mem_finitePart) (cited) — Immediate from the definition of 𝒲_f and the Heisenberg group law (Weil, Acta Math. 1964)
 
 ### Links
 
@@ -53,7 +77,7 @@
 >
 > 证明的关键是让拉回的厄米型的加权和与标准厄米型完全一致。哪怕只差一个整体倍数，扭曲平移的变换律也会改变，使乘积无法满足构造 F 所用的 theta 对应的条件。用紧标架匹配厄米型，可以消去不同嵌入之间的交叉项，而规定的格面积恰好使每个对角系数都等于一。这样，各个 CM 因子的乘子相乘就得到典范乘子，全局平移也可以逐因子计算。
 
-#### 依赖 (3)
+#### 依赖 (22)
 
 **引理 (3)**
 
@@ -62,6 +86,30 @@
 [引理 2.2.1.1.1.A7](../../../../../../../long_paper.md#a-Parameters-herm_mem_quadInt) · [引理 2.2.1.1.1.A15](../../../../../../../long_paper.md#a-Space-taylor_line_eq_subst_jetSeries) · [引理 2.2.1.1.1.A16](../../../../../../../long_paper.md#a-Space-jetSeries_eq_prod)
 
 [打开附录 A](../../../../../../../long_paper.md#app-3-2-1-1-1)
+
+**引用的结果 (19)**
+
+引用了 19 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.2.A7](../../../../../../../long_paper.md#a-Space-θ_ϱ) (引用) — Basic property of the theta functional and Heisenberg operators (Weil, Sur certains groupes d'opérateurs unitaires)
+- [定理 2.2.1.1.1.A1](../../../../../../../long_paper.md#a-CMLattice-differentiable_monomialSection) (引用) — Standard: θ, σ and φθ³ are entire (Silverman, Advanced Topics in the Arithmetic of Elliptic Curves, Ch. I, II)
+- [定理 2.2.1.1.1.A2](../../../../../../../long_paper.md#a-CMLattice-multiplier_eq_canonicalMultiplier) (引用) — Silverman, Advanced Topics in the Arithmetic of Elliptic Curves (place confirmed at second hand); compared with Silverman, The Arithmetic of Elliptic Curves
+- [定理 2.2.1.1.1.A3](../../../../../../../long_paper.md#a-CMLattice-norm_monomialSection_le) (引用) — Birch, Weber's class invariants (1969); J. Milne, Complex Multiplication (2020) (place confirmed at second hand)
+- [定理 2.2.1.1.1.A4](../../../../../../../long_paper.md#a-CMLattice-norm_translate_le_naiveHeight_pow) (引用) — Birch, Weber's class invariants (1969); J. Milne, Complex Multiplication (2020). Key: the integrality (2) rests on it (Step 6)
+- [定理 2.2.1.1.1.A5](../../../../../../../long_paper.md#a-sigma_apply_zero) (引用) — Standard (Silverman, The Arithmetic of Elliptic Curves, Ch. VI)
+- [定理 2.2.1.1.1.A6](../../../../../../../long_paper.md#a-area_pos) (引用) — Standard fact about lattices in ℂ
+- [定理 2.2.1.1.1.A8](../../../../../../../long_paper.md#a-coe_mem_Ô) (引用) — Standard (Neukirch, Algebraic Number Theory, Ch. I)
+- [定理 2.2.1.1.1.A9](../../../../../../../long_paper.md#a-thetaShift_of_mem) (引用) — Definition of theta functions (Birkenhake–Lange, Complex Abelian Varieties, Ch. 3)
+- [定理 2.2.1.1.1.A10](../../../../../../../long_paper.md#a-thetaShift_prod) (引用) — Immediate from the definition of twisted translation (Birkenhake–Lange, Complex Abelian Varieties, Ch. 3)
+- [定理 2.2.1.1.1.A11](../../../../../../../long_paper.md#a-differentiable_thetaShift) (引用) — Standard: a product of an exponential of an affine function with a translate
+- [定理 2.2.1.1.1.A12](../../../../../../../long_paper.md#a-Space-exists_entireTheta_eq) (引用) — Dictionary between the Fock model and classical theta functions; cf. Beauville, Theta functions, old and new, Thm 3.5; Mumford, Tata Lectures on Theta I. Key…
+- [定理 2.2.1.1.1.A13](../../../../../../../long_paper.md#a-entireTheta_translate_finiteImage) (引用) — Standard compatibility of the Heisenberg action with Fock theta functions (Mumford, Tata Lectures on Theta III)
+- [定理 2.2.1.1.1.A14](../../../../../../../long_paper.md#a-exists_forall_mul_mem_Ô) (引用) — Standard (Neukirch, Algebraic Number Theory, Ch. VI)
+- [定理 2.2.1.1.A5](../../../../../../../long_paper.md#a-CMLattice-monomialSection_mem) (引用) — Standard theory of theta functions
+- [定理 2.2.1.1.A7](../../../../../../../long_paper.md#a-CMLattice-θ_zero) (引用) — Standard normalization (Silverman, Advanced Topics in the Arithmetic of Elliptic Curves)
+- [定理 2.2.1.1.A22](../../../../../../../long_paper.md#a-exists_finiteImage_approx) (引用) — Strong approximation combined with local constancy
+- [定理 2.2.1.1.A25](../../../../../../../long_paper.md#a-map_star_complex) (引用) — Standard property of CM fields
+- [定理 2.2.1.A17](../../../../../../../long_paper.md#a-Space-rho_finVec_mem_finitePart) (引用) — Immediate from the definition of 𝒲_f and the Heisenberg group law (Weil, Acta Math. 1964)
 
 </details>
 

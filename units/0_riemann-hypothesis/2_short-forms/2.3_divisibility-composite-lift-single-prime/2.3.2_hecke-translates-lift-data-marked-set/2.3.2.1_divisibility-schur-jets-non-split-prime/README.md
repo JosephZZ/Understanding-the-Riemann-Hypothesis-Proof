@@ -16,13 +16,26 @@
 >
 > The proof hinges on killing the Frobenius couplings while keeping the frame determinants large enough p-adically. A surviving coupling can put the substitution outside the null cone, and dividing by small determinants can erase the divisibility gained from factorials. The proof constructs frames with controlled determinants by imposing congruences on the cheaper side where possible, then applies charge factors to the linear substitution to kill exceptional couplings modulo p. Each frame acts by matrix multiplication inside a minor, so it contributes only its determinant to the final divisor.
 
-### Depends on (1)
+### Depends on (9)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
 **Propositions (1)**
 
 - [Proposition 2.3.2.1.A2](../../../../../../long_paper.md#a-exists_null_coupling_frames) (**given to the AI**) `exists_null_coupling_frames` — There are M_{σ,h} ∈ M_h(𝔬) with ∏|det M_{σ,h}|^{κ_σ(h)} ≥ |θ|^{ΣΣ c(σ, pr_e σ, e)} and coupling sums Σ_a m_a^{p^e} m′_a ∈ p𝔬 + θ𝔬 (outside excluded cases).
+
+**Cited results (8)**
+
+8 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.A2](../../../../../../long_paper.md#a-norm_p_eq_inv) (cited) — Standard fact about the normalised p-adic absolute value (any text on p-adic numbers, e.g. Koblitz, p-adic Numbers, p-adic Analysis, and Zeta-Functions)
+- [Theorem 2.3.2.1.A1](../../../../../../long_paper.md#a-PolyRep-coord_mem_of_coeff_mem) (cited) — Standard fact from the theory of standard bases of Weyl and Schur modules: the standard minor products have distinct leading monomials with coefficient 1, so…
+- [Theorem 2.3.2.1.A3](../../../../../../long_paper.md#a-exists_val_coeff_le_val_eval) (cited) — Standard fact: the Gauss norm is attained at an integral point whose reduction avoids the zero sets of the reduced normalised polynomials; the residue field …
+- [Theorem 2.3.2.1.A4](../../../../../../long_paper.md#a-jet_monomial) (cited) — Standard: direct from P(∂)F(0); cf. N. Alon, 'Combinatorial Nullstellensatz', and S. Ball and O. Serra, 'Punctured combinatorial Nullstellensätze'
+- [Theorem 2.3.2.1.A5](../../../../../../long_paper.md#a-jet_subst_linearSeries) (cited) — Standard chain rule for constant-coefficient differential operators under a linear change of variables; see any text on multivariate Taylor series, e.g. Hörm…
+- [Theorem 2.3.2.1.A6](../../../../../../long_paper.md#a-norm_natCast_eq_inv_pow_padicValNat) (cited) — Standard property of the p-adic absolute value; also recorded in J. Milne, Complex Multiplication (2020), and Birch, 'Weber's class invariants' (1969)
+- [Theorem 2.3.2.1.A7](../../../../../../long_paper.md#a-padicValNat_factorial_mem_Icc) (cited) — Legendre's formula, a standard fact; also recorded in J. Milne, Complex Multiplication (2020), and Birch, 'Weber's class invariants' (1969)
+- [Theorem 2.3.2.1.A8](../../../../../../long_paper.md#a-sum_schur_smul_nablaBasis) (cited) — Standard: the action of z on the tensor product of Weyl modules in the standard basis (straightening of bitableaux); see Désarménien–Kung–Rota (1978), Akin–B…
 
 ### Links
 
@@ -51,13 +64,26 @@
 >
 > 证明的难点在于消去 Frobenius 耦合，同时让标架行列式的 p 进绝对值足够大。残留的耦合可能使代换落在零锥之外，而除以过小的行列式则可能抵消阶乘带来的整除性增益。为控制标架的行列式，构造标架时只要两侧都可施加同余条件，就选代价较小的一侧，再在线性代换中乘入荷数给出的 p 的幂，使例外耦合模 p 消失。每个标架都以矩阵乘法作用在子式内部，因此它只通过自身的行列式影响最终的除数。
 
-#### 依赖 (1)
+#### 依赖 (9)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
 **命题 (1)**
 
 - [命题 2.3.2.1.A2](../../../../../../long_paper.md#a-exists_null_coupling_frames) (**AI 测试中提供**) `exists_null_coupling_frames` — 存在 M_{σ,h} ∈ M_h(𝔬)，使 ∏|det M_{σ,h}|^{κ_σ(h)} ≥ |θ|^{ΣΣ c(σ, pr_e σ, e)}，且（除排除情形外）耦合和 Σ_a m_a^{p^e} m′_a ∈ p𝔬 + θ𝔬。
+
+**引用的结果 (8)**
+
+引用了 8 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.A2](../../../../../../long_paper.md#a-norm_p_eq_inv) (引用) — Standard fact about the normalised p-adic absolute value (any text on p-adic numbers, e.g. Koblitz, p-adic Numbers, p-adic Analysis, and Zeta-Functions)
+- [定理 2.3.2.1.A1](../../../../../../long_paper.md#a-PolyRep-coord_mem_of_coeff_mem) (引用) — Standard fact from the theory of standard bases of Weyl and Schur modules: the standard minor products have distinct leading monomials with coefficient 1, so…
+- [定理 2.3.2.1.A3](../../../../../../long_paper.md#a-exists_val_coeff_le_val_eval) (引用) — Standard fact: the Gauss norm is attained at an integral point whose reduction avoids the zero sets of the reduced normalised polynomials; the residue field …
+- [定理 2.3.2.1.A4](../../../../../../long_paper.md#a-jet_monomial) (引用) — Standard: direct from P(∂)F(0); cf. N. Alon, 'Combinatorial Nullstellensatz', and S. Ball and O. Serra, 'Punctured combinatorial Nullstellensätze'
+- [定理 2.3.2.1.A5](../../../../../../long_paper.md#a-jet_subst_linearSeries) (引用) — Standard chain rule for constant-coefficient differential operators under a linear change of variables; see any text on multivariate Taylor series, e.g. Hörm…
+- [定理 2.3.2.1.A6](../../../../../../long_paper.md#a-norm_natCast_eq_inv_pow_padicValNat) (引用) — Standard property of the p-adic absolute value; also recorded in J. Milne, Complex Multiplication (2020), and Birch, 'Weber's class invariants' (1969)
+- [定理 2.3.2.1.A7](../../../../../../long_paper.md#a-padicValNat_factorial_mem_Icc) (引用) — Legendre's formula, a standard fact; also recorded in J. Milne, Complex Multiplication (2020), and Birch, 'Weber's class invariants' (1969)
+- [定理 2.3.2.1.A8](../../../../../../long_paper.md#a-sum_schur_smul_nablaBasis) (引用) — Standard: the action of z on the tensor product of Weyl modules in the standard basis (straightening of bitableaux); see Désarménien–Kung–Rota (1978), Akin–B…
 
 </details>
 

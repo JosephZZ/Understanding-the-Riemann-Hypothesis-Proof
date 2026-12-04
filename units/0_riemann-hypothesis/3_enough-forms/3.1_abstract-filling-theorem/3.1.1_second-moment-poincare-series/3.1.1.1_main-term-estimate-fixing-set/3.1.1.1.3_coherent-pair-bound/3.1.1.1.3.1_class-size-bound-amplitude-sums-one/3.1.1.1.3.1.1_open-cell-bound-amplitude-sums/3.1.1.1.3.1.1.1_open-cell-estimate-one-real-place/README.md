@@ -16,7 +16,7 @@
 >
 > The proof hinges on bounding the kernel average at a fixed Gram matrix using integrals over the quotient. Those integrals alone can miss a sharp peak at that matrix. A local Sobolev estimate in Gram coordinates bounds the fixed value by nearby integrals, with the chain rule expressing coordinate derivatives in terms of right derivatives of W controlled by the Schur bounds. A lower bound on the discriminant throughout the neighborhood limits the loss from the Jacobian.
 
-### Depends on (17)
+### Depends on (32)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -34,6 +34,26 @@ Also given to the AI: [Theorem 3.1.1.1.3.1.1.1.A15](../../../../../../../../../.
 [Lemma 3.1.1.1.3.1.1.1.A16](../../../../../../../../../../long_paper.md#a-IsCutPair-lintegral_sq_full_eq) · [Lemma 3.1.1.1.3.1.1.1.A17](../../../../../../../../../../long_paper.md#a-norm_frameVector_le) · [Lemma 3.1.1.1.3.1.1.1.A18](../../../../../../../../../../long_paper.md#a-norm_realFrameGram_le_mul) · [Lemma 3.1.1.1.3.1.1.1.A19](../../../../../../../../../../long_paper.md#a-realFrameGram_eq_frameMatrix_mul) · [Lemma 3.1.1.1.3.1.1.1.A20](../../../../../../../../../../long_paper.md#a-gramDiscReal_eq) · [Lemma 3.1.1.1.3.1.1.1.A21](../../../../../../../../../../long_paper.md#a-mem_openCell_iff) · [Lemma 3.1.1.1.3.1.1.1.A22](../../../../../../../../../../long_paper.md#a-mem_openCell_and_bounds_of_near) · [Lemma 3.1.1.1.3.1.1.1.A23](../../../../../../../../../../long_paper.md#a-realFrameGram_gramSection) · [Lemma 3.1.1.1.3.1.1.1.A25](../../../../../../../../../../long_paper.md#a-besselSize_besselS_mul) · [Lemma 3.1.1.1.3.1.1.1.A26](../../../../../../../../../../long_paper.md#a-exists_norm_le_of_besselSize_le) · [Lemma 3.1.1.1.3.1.1.1.A27](../../../../../../../../../../long_paper.md#a-norm_le_of_mem_frameBox) · [Lemma 3.1.1.1.3.1.1.1.A28](../../../../../../../../../../long_paper.md#a-lintegral_mul_le_of_frameMatrix_le) · [Lemma 3.1.1.1.3.1.1.A15](../../../../../../../../../../long_paper.md#a-frameVector_mul) · [Lemma 3.1.1.1.3.1.A5](../../../../../../../../../../long_paper.md#a-Filling-frameDisc_frameGram_besselU_mul) · [Lemma 3.1.1.1.A10](../../../../../../../../../../long_paper.md#a-Shape-openCellConst_pos)
 
 [Open Appendix A](../../../../../../../../../../long_paper.md#app-4-1-1-1-3-1-1-1)
+
+**Cited results (15)**
+
+15 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 3.1.1.1.3.1.1.1.A1](../../../../../../../../../../long_paper.md#a-det_eq_one_of_unitriangular) (cited) — Standard fact (the determinant of a triangular matrix is the product of its diagonal entries)
+- [Theorem 3.1.1.1.3.1.1.1.A2](../../../../../../../../../../long_paper.md#a-norm_apply_le_l2_opNorm) (cited) — Standard fact: |M_{ab}| = |⟨e_a, M e_b⟩| ≤ ‖M‖
+- [Theorem 3.1.1.1.3.1.1.1.A3](../../../../../../../../../../long_paper.md#a-l2_opNorm_le_of_apply) (cited) — Standard fact (Schur test, or comparison with the Hilbert–Schmidt norm)
+- [Theorem 3.1.1.1.3.1.1.1.A4](../../../../../../../../../../long_paper.md#a-norm_det_le_norm_pow) (cited) — Standard fact: |det Z| is the product of the singular values, each at most ‖Z‖
+- [Theorem 3.1.1.1.3.1.1.1.A5](../../../../../../../../../../long_paper.md#a-U-norm_inv) (cited) — Standard fact: J is a signed permutation matrix, so it is Euclidean unitary, and ‖gᴴ‖ = ‖g‖
+- [Theorem 3.1.1.1.3.1.1.1.A6](../../../../../../../../../../long_paper.md#a-norm_embedH_mul) (cited) — Standard fact: such elements are unitary for the Euclidean structure
+- [Theorem 3.1.1.1.3.1.1.1.A7](../../../../../../../../../../long_paper.md#a-isProbabilityMeasure_haarU) (cited) — Standard fact (normalised Haar measure of a compact group)
+- [Theorem 3.1.1.1.3.1.1.1.A8](../../../../../../../../../../long_paper.md#a-isUnimodularHaar_besselHaar₀) (cited) — Standard fact about unipotent groups (they are unimodular, and Lebesgue measure in exponential-type coordinates is Haar measure); the cutoff exists because 𝖴…
+- [Theorem 3.1.1.1.3.1.1.1.A9](../../../../../../../../../../long_paper.md#a-IsBoundedMeasurable-integrable_smul) (cited) — Standard fact of measure theory
+- [Theorem 3.1.1.1.3.1.1.1.A10](../../../../../../../../../../long_paper.md#a-besselU0_sup_besselH_le_besselS) (cited) — Standard fact about Bessel subgroups (A. Borel, Introduction to automorphic forms; W. T. Gan, B. Gross, D. Prasad, Astérisque 346 (2012))
+- [Theorem 3.1.1.1.3.1.1.1.A11](../../../../../../../../../../long_paper.md#a-IsBesselFunction-enorm_besselS_mul) (cited) — Standard: W(s·) is W multiplied by a unitary matrix (a unimodular character on 𝖴 and a unitary representation on 𝖧)
+- [Theorem 3.1.1.1.3.1.1.1.A12](../../../../../../../../../../long_paper.md#a-IsBesselFunction-enorm_integral_besselS_mul) (cited) — Standard: W(s·) = U(s)W(·) with U(s) a unitary matrix independent of the variable, and U(s) commutes with the integral
+- [Theorem 3.1.1.1.3.1.1.1.A13](../../../../../../../../../../long_paper.md#a-frameMatrix_unitriangular) (cited) — Immediate from the definition of 𝖴 as block upper unitriangular for the decomposition ℂe₁,…,ℂe_ϱ, X₀⊕ℂz, ℂe*_ϱ,…,ℂe*₁
+- [Theorem 3.1.1.1.3.1.1.1.A14](../../../../../../../../../../long_paper.md#a-submatrix_mul_besselFrame) (cited) — Standard block-matrix multiplication
+- [Theorem 3.1.1.1.3.1.1.1.A15](../../../../../../../../../../long_paper.md#a-exists_tube) (cited) (**given to the AI**) — Background result on measures on the real Bessel unipotent groups, classed as known (a covering argument for a dilated ball in 𝖴⁰); no specific source is rec…
 
 ### Links
 
@@ -62,7 +82,7 @@ Also given to the AI: [Theorem 3.1.1.1.3.1.1.1.A15](../../../../../../../../../.
 >
 > 证明的关键是用商空间上的积分控制固定格拉姆矩阵处的核平均值。单靠这些积分，可能捕捉不到该点的尖峰。格拉姆坐标下的局部 Sobolev 估计用邻域上的积分控制该点的值，而链式法则把坐标导数写成由 Schur 界控制的 W 的右导数的线性组合。整个邻域内判别式的下界限制了换元时雅可比因子带来的损失。
 
-#### 依赖 (17)
+#### 依赖 (32)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -80,6 +100,26 @@ AI 测试中还提供了：[定理 3.1.1.1.3.1.1.1.A15](../../../../../../../../
 [引理 3.1.1.1.3.1.1.1.A16](../../../../../../../../../../long_paper.md#a-IsCutPair-lintegral_sq_full_eq) · [引理 3.1.1.1.3.1.1.1.A17](../../../../../../../../../../long_paper.md#a-norm_frameVector_le) · [引理 3.1.1.1.3.1.1.1.A18](../../../../../../../../../../long_paper.md#a-norm_realFrameGram_le_mul) · [引理 3.1.1.1.3.1.1.1.A19](../../../../../../../../../../long_paper.md#a-realFrameGram_eq_frameMatrix_mul) · [引理 3.1.1.1.3.1.1.1.A20](../../../../../../../../../../long_paper.md#a-gramDiscReal_eq) · [引理 3.1.1.1.3.1.1.1.A21](../../../../../../../../../../long_paper.md#a-mem_openCell_iff) · [引理 3.1.1.1.3.1.1.1.A22](../../../../../../../../../../long_paper.md#a-mem_openCell_and_bounds_of_near) · [引理 3.1.1.1.3.1.1.1.A23](../../../../../../../../../../long_paper.md#a-realFrameGram_gramSection) · [引理 3.1.1.1.3.1.1.1.A25](../../../../../../../../../../long_paper.md#a-besselSize_besselS_mul) · [引理 3.1.1.1.3.1.1.1.A26](../../../../../../../../../../long_paper.md#a-exists_norm_le_of_besselSize_le) · [引理 3.1.1.1.3.1.1.1.A27](../../../../../../../../../../long_paper.md#a-norm_le_of_mem_frameBox) · [引理 3.1.1.1.3.1.1.1.A28](../../../../../../../../../../long_paper.md#a-lintegral_mul_le_of_frameMatrix_le) · [引理 3.1.1.1.3.1.1.A15](../../../../../../../../../../long_paper.md#a-frameVector_mul) · [引理 3.1.1.1.3.1.A5](../../../../../../../../../../long_paper.md#a-Filling-frameDisc_frameGram_besselU_mul) · [引理 3.1.1.1.A10](../../../../../../../../../../long_paper.md#a-Shape-openCellConst_pos)
 
 [打开附录 A](../../../../../../../../../../long_paper.md#app-4-1-1-1-3-1-1-1)
+
+**引用的结果 (15)**
+
+引用了 15 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 3.1.1.1.3.1.1.1.A1](../../../../../../../../../../long_paper.md#a-det_eq_one_of_unitriangular) (引用) — Standard fact (the determinant of a triangular matrix is the product of its diagonal entries)
+- [定理 3.1.1.1.3.1.1.1.A2](../../../../../../../../../../long_paper.md#a-norm_apply_le_l2_opNorm) (引用) — Standard fact: |M_{ab}| = |⟨e_a, M e_b⟩| ≤ ‖M‖
+- [定理 3.1.1.1.3.1.1.1.A3](../../../../../../../../../../long_paper.md#a-l2_opNorm_le_of_apply) (引用) — Standard fact (Schur test, or comparison with the Hilbert–Schmidt norm)
+- [定理 3.1.1.1.3.1.1.1.A4](../../../../../../../../../../long_paper.md#a-norm_det_le_norm_pow) (引用) — Standard fact: |det Z| is the product of the singular values, each at most ‖Z‖
+- [定理 3.1.1.1.3.1.1.1.A5](../../../../../../../../../../long_paper.md#a-U-norm_inv) (引用) — Standard fact: J is a signed permutation matrix, so it is Euclidean unitary, and ‖gᴴ‖ = ‖g‖
+- [定理 3.1.1.1.3.1.1.1.A6](../../../../../../../../../../long_paper.md#a-norm_embedH_mul) (引用) — Standard fact: such elements are unitary for the Euclidean structure
+- [定理 3.1.1.1.3.1.1.1.A7](../../../../../../../../../../long_paper.md#a-isProbabilityMeasure_haarU) (引用) — Standard fact (normalised Haar measure of a compact group)
+- [定理 3.1.1.1.3.1.1.1.A8](../../../../../../../../../../long_paper.md#a-isUnimodularHaar_besselHaar₀) (引用) — Standard fact about unipotent groups (they are unimodular, and Lebesgue measure in exponential-type coordinates is Haar measure); the cutoff exists because 𝖴…
+- [定理 3.1.1.1.3.1.1.1.A9](../../../../../../../../../../long_paper.md#a-IsBoundedMeasurable-integrable_smul) (引用) — Standard fact of measure theory
+- [定理 3.1.1.1.3.1.1.1.A10](../../../../../../../../../../long_paper.md#a-besselU0_sup_besselH_le_besselS) (引用) — Standard fact about Bessel subgroups (A. Borel, Introduction to automorphic forms; W. T. Gan, B. Gross, D. Prasad, Astérisque 346 (2012))
+- [定理 3.1.1.1.3.1.1.1.A11](../../../../../../../../../../long_paper.md#a-IsBesselFunction-enorm_besselS_mul) (引用) — Standard: W(s·) is W multiplied by a unitary matrix (a unimodular character on 𝖴 and a unitary representation on 𝖧)
+- [定理 3.1.1.1.3.1.1.1.A12](../../../../../../../../../../long_paper.md#a-IsBesselFunction-enorm_integral_besselS_mul) (引用) — Standard: W(s·) = U(s)W(·) with U(s) a unitary matrix independent of the variable, and U(s) commutes with the integral
+- [定理 3.1.1.1.3.1.1.1.A13](../../../../../../../../../../long_paper.md#a-frameMatrix_unitriangular) (引用) — Immediate from the definition of 𝖴 as block upper unitriangular for the decomposition ℂe₁,…,ℂe_ϱ, X₀⊕ℂz, ℂe*_ϱ,…,ℂe*₁
+- [定理 3.1.1.1.3.1.1.1.A14](../../../../../../../../../../long_paper.md#a-submatrix_mul_besselFrame) (引用) — Standard block-matrix multiplication
+- [定理 3.1.1.1.3.1.1.1.A15](../../../../../../../../../../long_paper.md#a-exists_tube) (引用) (**AI 测试中提供**) — Background result on measures on the real Bessel unipotent groups, classed as known (a covering argument for a dilated ball in 𝖴⁰); no specific source is rec…
 
 </details>
 

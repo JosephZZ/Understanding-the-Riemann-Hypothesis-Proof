@@ -16,7 +16,7 @@
 >
 > For each Hecke eigensystem, the same correction must preserve the good projector’s action on both spaces and leave only elliptic cosets. Simply dropping cosets the trace formula cannot compare could change the trace on good forms. Correction by cubic twists subtracts projectors with primitive labels absent from both eigenspaces. On matrices with reducible characteristic polynomial, cuspidal characters contribute only when the determinant is a cube, so the twist preserves those local coefficients and the subtraction cancels terms that are reducible at every chosen place.
 
-### Depends on (10)
+### Depends on (12)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -33,6 +33,13 @@ Also given to the AI: [Theorem 4.2.3.A8](../../../../../long_paper.md#a-Space-ex
 [Lemma 4.1.A2](../../../../../long_paper.md#a-Data-finite_eigenPart) · [Lemma 4.1.A7](../../../../../long_paper.md#a-Data-isCentralProj_e₀) · [Lemma 4.2.3.A1](../../../../../long_paper.md#a-Data-dvd_card_resField_sub_one) · [Lemma 4.2.3.A2](../../../../../long_paper.md#a-Data-exists_hecke_proj_eigenPart) · [Lemma 4.2.3.A3](../../../../../long_paper.md#a-Data-iSup_eigenPart) · [Lemma 4.2.3.A4](../../../../../long_paper.md#a-Data-isCuspKernel_paramW) · [Lemma 4.2.3.A5](../../../../../long_paper.md#a-Data-m_pow) · [Lemma 4.2.3.A6](../../../../../long_paper.md#a-Data-r_pow) · [Lemma 4.2.3.A7](../../../../../long_paper.md#a-Parameters-card_infinitePlace_E)
 
 [Open Appendix A](../../../../../long_paper.md#app-5-2-3)
+
+**Cited results (2)**
+
+2 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.A27](../../../../../long_paper.md#a-finrank_eq_two_mul_card_infinitePlace) (cited) — Standard fact (Neukirch, Algebraic Number Theory, Ch. I §5)
+- [Theorem 4.2.3.A8](../../../../../long_paper.md#a-Space-exists_trace_eq) (cited) (**given to the AI**) — Labesse, Changement de base CM et séries discrètes (2011), Thms 5.4–5.5; Arthur and Clozel, Simple algebras, base change, and the advanced theory of the trac…
 
 ### Links
 
@@ -61,7 +68,7 @@ Also given to the AI: [Theorem 4.2.3.A8](../../../../../long_paper.md#a-Space-ex
 >
 > 对每组 Hecke 本征值，必须用同一个修正保持好形式投影在两个空间中的作用，同时让迹的展开只剩椭圆陪集。直接删去迹公式无法比较的陪集，可能改变好形式上的迹。三次扭转修正法减去带有本原标签的投影，这些标签在两边相应的本征空间中都不出现。对于特征多项式可约的矩阵，尖点特征标只有在行列式为立方时才可能非零，因此扭转保持这些局部系数，相减后便消去了在所有选定处特征多项式都可约的项。
 
-#### 依赖 (10)
+#### 依赖 (12)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -78,6 +85,13 @@ AI 测试中还提供了：[定理 4.2.3.A8](../../../../../long_paper.md#a-Spac
 [引理 4.1.A2](../../../../../long_paper.md#a-Data-finite_eigenPart) · [引理 4.1.A7](../../../../../long_paper.md#a-Data-isCentralProj_e₀) · [引理 4.2.3.A1](../../../../../long_paper.md#a-Data-dvd_card_resField_sub_one) · [引理 4.2.3.A2](../../../../../long_paper.md#a-Data-exists_hecke_proj_eigenPart) · [引理 4.2.3.A3](../../../../../long_paper.md#a-Data-iSup_eigenPart) · [引理 4.2.3.A4](../../../../../long_paper.md#a-Data-isCuspKernel_paramW) · [引理 4.2.3.A5](../../../../../long_paper.md#a-Data-m_pow) · [引理 4.2.3.A6](../../../../../long_paper.md#a-Data-r_pow) · [引理 4.2.3.A7](../../../../../long_paper.md#a-Parameters-card_infinitePlace_E)
 
 [打开附录 A](../../../../../long_paper.md#app-5-2-3)
+
+**引用的结果 (2)**
+
+引用了 2 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.A27](../../../../../long_paper.md#a-finrank_eq_two_mul_card_infinitePlace) (引用) — Standard fact (Neukirch, Algebraic Number Theory, Ch. I §5)
+- [定理 4.2.3.A8](../../../../../long_paper.md#a-Space-exists_trace_eq) (引用) (**AI 测试中提供**) — Labesse, Changement de base CM et séries discrètes (2011), Thms 5.4–5.5; Arthur and Clozel, Simple algebras, base change, and the advanced theory of the trac…
 
 </details>
 

@@ -16,7 +16,7 @@
 >
 > The proof hinges on showing that Θ + Θ* − (1 + W*W) is positive semidefinite. The indefinite form hides the sign that the determinant lower bound depends on. To apply Ostrowski–Taussky, the proof cancels the frame coordinates and uses an exact identity to turn the remaining indefinite term into a Euclidean Gram matrix. The difference then splits into a square from the negative line and a term whose positivity follows from Bessel’s inequality and the norm bound on the translated base point.
 
-### Depends on (4)
+### Depends on (12)
 
 **Lemmas (4)**
 
@@ -25,6 +25,19 @@
 [Lemma 3.1.1.1.3.1.1.1.A26](../../../../../../../../../../long_paper.md#a-exists_norm_le_of_besselSize_le) · [Lemma 3.1.1.1.3.1.2.1.A2](../../../../../../../../../../long_paper.md#a-frameVector_eq_sum) · [Lemma 3.1.1.1.3.1.2.1.A3](../../../../../../../../../../long_paper.md#a-frameVolume_pos) · [Lemma 3.1.1.1.3.1.2.1.A6](../../../../../../../../../../long_paper.md#a-norm_inclMatrix_le_one)
 
 [Open Appendix A](../../../../../../../../../../long_paper.md#app-4-1-1-1-3-1-2-1)
+
+**Cited results (8)**
+
+8 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 3.1.1.1.3.1.1.1.A1](../../../../../../../../../../long_paper.md#a-det_eq_one_of_unitriangular) (cited) — Standard fact (the determinant of a triangular matrix is the product of its diagonal entries)
+- [Theorem 3.1.1.1.3.1.1.1.A5](../../../../../../../../../../long_paper.md#a-U-norm_inv) (cited) — Standard fact: J is a signed permutation matrix, so it is Euclidean unitary, and ‖gᴴ‖ = ‖g‖
+- [Theorem 3.1.1.1.3.1.1.1.A13](../../../../../../../../../../long_paper.md#a-frameMatrix_unitriangular) (cited) — Immediate from the definition of 𝖴 as block upper unitriangular for the decomposition ℂe₁,…,ℂe_ϱ, X₀⊕ℂz, ℂe*_ϱ,…,ℂe*₁
+- [Theorem 3.1.1.1.3.1.2.1.A1](../../../../../../../../../../long_paper.md#a-J₁_eq) (cited) — Standard fact: the coordinate description of the chosen Witt decomposition of the hermitian space (hyperbolic planes, definite part, negative line). Cited, n…
+- [Theorem 3.1.1.1.3.1.2.1.A4](../../../../../../../../../../long_paper.md#a-hua_integral_le) (cited) — Literature: Hua, Harmonic Analysis of Functions of Several Complex Variables in the Classical Domains (1963). Key external result: the core idea names Hua's …
+- [Theorem 3.1.1.1.3.1.2.1.A5](../../../../../../../../../../long_paper.md#a-norm_det_le_norm_det_of_posSemidef) (cited) — Standard fact: monotonicity of the determinant on positive semidefinite matrices (e.g. Horn–Johnson, Matrix Analysis)
+- [Theorem 3.1.1.1.3.1.2.1.A7](../../../../../../../../../../long_paper.md#a-ostrowski_taussky) (cited) — Literature: A. Ostrowski, O. Taussky, On the variation of the determinant of a positive definite matrix (1951). There, |det Θ| ≥ det((Θ + Θ*)/2) when the her…
+- [Theorem 3.1.1.1.3.1.2.1.A8](../../../../../../../../../../long_paper.md#a-posSemidef_bessel) (cited) — Standard fact (matrix form of Bessel's inequality): ‖E‖ ≤ 1 means EE* ⪯ 1, and congruence by X preserves positive semidefiniteness
 
 ### Links
 
@@ -53,7 +66,7 @@
 >
 > 证明的关键是说明 Θ + Θ* − (1 + W*W) 为半正定。原来的型是不定的，难以直接看出这个差矩阵的符号，而行列式下界的推导恰恰依赖这一点。为应用 Ostrowski–Taussky 不等式，证明先消去标架坐标，再用一个恒等式把余下的不定项化为欧氏内积的 Gram 矩阵。这样，差矩阵就分成两项：一项是负定直线贡献的平方项，另一项的半正定性则由平移后基点的范数界和贝塞尔不等式保证。
 
-#### 依赖 (4)
+#### 依赖 (12)
 
 **引理 (4)**
 
@@ -62,6 +75,19 @@
 [引理 3.1.1.1.3.1.1.1.A26](../../../../../../../../../../long_paper.md#a-exists_norm_le_of_besselSize_le) · [引理 3.1.1.1.3.1.2.1.A2](../../../../../../../../../../long_paper.md#a-frameVector_eq_sum) · [引理 3.1.1.1.3.1.2.1.A3](../../../../../../../../../../long_paper.md#a-frameVolume_pos) · [引理 3.1.1.1.3.1.2.1.A6](../../../../../../../../../../long_paper.md#a-norm_inclMatrix_le_one)
 
 [打开附录 A](../../../../../../../../../../long_paper.md#app-4-1-1-1-3-1-2-1)
+
+**引用的结果 (8)**
+
+引用了 8 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 3.1.1.1.3.1.1.1.A1](../../../../../../../../../../long_paper.md#a-det_eq_one_of_unitriangular) (引用) — Standard fact (the determinant of a triangular matrix is the product of its diagonal entries)
+- [定理 3.1.1.1.3.1.1.1.A5](../../../../../../../../../../long_paper.md#a-U-norm_inv) (引用) — Standard fact: J is a signed permutation matrix, so it is Euclidean unitary, and ‖gᴴ‖ = ‖g‖
+- [定理 3.1.1.1.3.1.1.1.A13](../../../../../../../../../../long_paper.md#a-frameMatrix_unitriangular) (引用) — Immediate from the definition of 𝖴 as block upper unitriangular for the decomposition ℂe₁,…,ℂe_ϱ, X₀⊕ℂz, ℂe*_ϱ,…,ℂe*₁
+- [定理 3.1.1.1.3.1.2.1.A1](../../../../../../../../../../long_paper.md#a-J₁_eq) (引用) — Standard fact: the coordinate description of the chosen Witt decomposition of the hermitian space (hyperbolic planes, definite part, negative line). Cited, n…
+- [定理 3.1.1.1.3.1.2.1.A4](../../../../../../../../../../long_paper.md#a-hua_integral_le) (引用) — Literature: Hua, Harmonic Analysis of Functions of Several Complex Variables in the Classical Domains (1963). Key external result: the core idea names Hua's …
+- [定理 3.1.1.1.3.1.2.1.A5](../../../../../../../../../../long_paper.md#a-norm_det_le_norm_det_of_posSemidef) (引用) — Standard fact: monotonicity of the determinant on positive semidefinite matrices (e.g. Horn–Johnson, Matrix Analysis)
+- [定理 3.1.1.1.3.1.2.1.A7](../../../../../../../../../../long_paper.md#a-ostrowski_taussky) (引用) — Literature: A. Ostrowski, O. Taussky, On the variation of the determinant of a positive definite matrix (1951). There, |det Θ| ≥ det((Θ + Θ*)/2) when the her…
+- [定理 3.1.1.1.3.1.2.1.A8](../../../../../../../../../../long_paper.md#a-posSemidef_bessel) (引用) — Standard fact (matrix form of Bessel's inequality): ‖E‖ ≤ 1 means EE* ⪯ 1, and congruence by X preserves positive semidefiniteness
 
 </details>
 

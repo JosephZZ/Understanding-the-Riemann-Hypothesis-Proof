@@ -16,7 +16,7 @@
 >
 > The proof hinges on ruling out a nonzero shared vector whose coefficients in the translated frame vanish from the least normal-form index onward. The leading-minor and adjugate arguments each give a single relation, leaving open whether all later flag steps fit the same normal form. [Theorem 3.1.1.1.2.1](3.1.1.1.2.1_propagation-shared-flag-vectors-along-coherent/) lets the proof use that one relation to start normal form earlier, contradicting minimality.
 
-### Depends on (7)
+### Depends on (8)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -31,6 +31,12 @@
 [Lemma 3.1.1.1.2.A1](../../../../../../../long_paper.md#a-Filling-frameProducts_mulVec_of_frameImage_eq) · [Lemma 3.1.1.1.2.A2](../../../../../../../long_paper.md#a-Filling-star_mul_last_eq_of_frameImage_eq) · [Lemma 3.1.1.1.2.A3](../../../../../../../long_paper.md#a-Filling-norm_sq_middle_part_eq) · [Lemma 3.1.1.1.2.A4](../../../../../../../long_paper.md#a-IsNormalForm-inv) · [Lemma 3.1.1.1.2.A5](../../../../../../../long_paper.md#a-Filling-exists_frameImage_eq_of_isNormalForm) · [Lemma 3.1.1.1.2.A6](../../../../../../../long_paper.md#a-Filling-det_paddedLeading)
 
 [Open Appendix A](../../../../../../../long_paper.md#app-4-1-1-1-2)
+
+**Cited results (1)**
+
+1 result cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 3.1.1.1.2.A7](../../../../../../../long_paper.md#a-exists_mulVec_eq_single_det) (cited) — Standard linear algebra (adjugate identity Z·adj(Z) = det(Z)·I; take y the last column of adj(Z), whose last entry is the cofactor D_ϱ(Z)); see e.g. Horn–Joh…
 
 ### Links
 
@@ -59,7 +65,7 @@
 >
 > 证明的关键是排除这样一种非零公共向量，其在变换后的标架中从正规形的最小起始指标起系数全为零。顺序主子式和伴随矩阵的论证各只给出一个关系，单凭这一关系，还无法确定后续各级旗标能否满足同一正规形的要求。借助[定理 3.1.1.1.2.1](3.1.1.1.2.1_propagation-shared-flag-vectors-along-coherent/)，仅凭这一关系就能把正规形的起点提前，与所选指标的最小性矛盾。
 
-#### 依赖 (7)
+#### 依赖 (8)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -74,6 +80,12 @@
 [引理 3.1.1.1.2.A1](../../../../../../../long_paper.md#a-Filling-frameProducts_mulVec_of_frameImage_eq) · [引理 3.1.1.1.2.A2](../../../../../../../long_paper.md#a-Filling-star_mul_last_eq_of_frameImage_eq) · [引理 3.1.1.1.2.A3](../../../../../../../long_paper.md#a-Filling-norm_sq_middle_part_eq) · [引理 3.1.1.1.2.A4](../../../../../../../long_paper.md#a-IsNormalForm-inv) · [引理 3.1.1.1.2.A5](../../../../../../../long_paper.md#a-Filling-exists_frameImage_eq_of_isNormalForm) · [引理 3.1.1.1.2.A6](../../../../../../../long_paper.md#a-Filling-det_paddedLeading)
 
 [打开附录 A](../../../../../../../long_paper.md#app-4-1-1-1-2)
+
+**引用的结果 (1)**
+
+引用了 1 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 3.1.1.1.2.A7](../../../../../../../long_paper.md#a-exists_mulVec_eq_single_det) (引用) — Standard linear algebra (adjugate identity Z·adj(Z) = det(Z)·I; take y the last column of adj(Z), whose last entry is the cofactor D_ϱ(Z)); see e.g. Horn–Joh…
 
 </details>
 

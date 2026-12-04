@@ -16,7 +16,7 @@
 >
 > The bound on the conjugated jets has to track each weight row separately so the nominal row costs fit within the jet terms in the height. A single factorial for the total derivative order would inflate even the nominal costs, leaving a gap the estimate for the extra boxes cannot cover. The Gaussian estimate for Schur jets bounds the polynomial by a product of row powers, then uses the exponential series to extract each row’s factorial while keeping enough Gaussian decay for the integral to converge.
 
-### Depends on (15)
+### Depends on (17)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -38,6 +38,13 @@ Also given to the AI: [Lemma 2.1.1.1a](../2.1_seesaw-identity/2.1.1_iterated-unf
 [Lemma 2.2.A1](../../../../long_paper.md#a-Data-diagramWeight_le_by_index) · [Lemma 2.2.A2](../../../../long_paper.md#a-Data-exists_chain_eq_sum) · [Lemma 2.2.A3](../../../../long_paper.md#a-Data-isLiftWeight_kappa) · [Lemma 2.2.A4](../../../../long_paper.md#a-Data-jetSize_le_add) · [Lemma 2.2.A5](../../../../long_paper.md#a-Data-le_branchExp) · [Lemma 2.2.A6](../../../../long_paper.md#a-Data-norm_map_star_piG_sq) · [Lemma 2.2.A7](../../../../long_paper.md#a-Data-principalLevel_le_columnLevel) · [Proposition 2.2.A8](../../../../long_paper.md#a-Data-weylNormSq_restrictToY_le) (**given to the AI**) · [Lemma 2.2.A9](../../../../long_paper.md#a-IsAdmissibleCoeffs-size_le) · [Proposition 4.3.1.3.A3](../../../../long_paper.md#a-Data-card_stdClasses_le_exp) (**given to the AI**) · [Lemma 4.3.2.1.A15](../../../../long_paper.md#a-Parameters-exists_algEquiv_norm_eq) · [Lemma 4.3.2.A18](../../../../long_paper.md#a-Data-primeSum_eq_sum_localAsk)
 
 [Open Appendix A](../../../../long_paper.md#app-3-2)
+
+**Cited results (2)**
+
+2 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.2.A10](../../../../long_paper.md#a-sqrt_weylNormSq_sum_le) (cited) — Standard: the triangle inequality for a norm, together with additivity of σ
+- [Theorem 2.A6](../../../../long_paper.md#a-weylNormSq_comp_smul) (cited) — Standard property of a Hermitian norm (any linear algebra text)
 
 ### Links
 
@@ -66,7 +73,7 @@ Also given to the AI: [Lemma 2.1.1.1a](../2.1_seesaw-identity/2.1.1_iterated-unf
 >
 > 要让基准行的代价落在高度中射流项给出的额度内，共轭射流的估计就必须逐行保留权重信息。若对总求导阶数统一取阶乘，光是基准行的代价就会被抬高，而对多出格子的估计无法弥补这一差额。Schur 射流的高斯估计先把多项式控制为按行取幂的乘积，再用指数级数提取各行的阶乘，同时保留足够的高斯衰减以保证积分收敛。
 
-#### 依赖 (15)
+#### 依赖 (17)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -88,6 +95,13 @@ AI 测试中还提供了：[引理 2.1.1.1a](../2.1_seesaw-identity/2.1.1_iterat
 [引理 2.2.A1](../../../../long_paper.md#a-Data-diagramWeight_le_by_index) · [引理 2.2.A2](../../../../long_paper.md#a-Data-exists_chain_eq_sum) · [引理 2.2.A3](../../../../long_paper.md#a-Data-isLiftWeight_kappa) · [引理 2.2.A4](../../../../long_paper.md#a-Data-jetSize_le_add) · [引理 2.2.A5](../../../../long_paper.md#a-Data-le_branchExp) · [引理 2.2.A6](../../../../long_paper.md#a-Data-norm_map_star_piG_sq) · [引理 2.2.A7](../../../../long_paper.md#a-Data-principalLevel_le_columnLevel) · [命题 2.2.A8](../../../../long_paper.md#a-Data-weylNormSq_restrictToY_le) (**AI 测试中提供**) · [引理 2.2.A9](../../../../long_paper.md#a-IsAdmissibleCoeffs-size_le) · [命题 4.3.1.3.A3](../../../../long_paper.md#a-Data-card_stdClasses_le_exp) (**AI 测试中提供**) · [引理 4.3.2.1.A15](../../../../long_paper.md#a-Parameters-exists_algEquiv_norm_eq) · [引理 4.3.2.A18](../../../../long_paper.md#a-Data-primeSum_eq_sum_localAsk)
 
 [打开附录 A](../../../../long_paper.md#app-3-2)
+
+**引用的结果 (2)**
+
+引用了 2 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.2.A10](../../../../long_paper.md#a-sqrt_weylNormSq_sum_le) (引用) — Standard: the triangle inequality for a norm, together with additivity of σ
+- [定理 2.A6](../../../../long_paper.md#a-weylNormSq_comp_smul) (引用) — Standard property of a Hermitian norm (any linear algebra text)
 
 </details>
 

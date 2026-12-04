@@ -16,7 +16,7 @@
 >
 > The proof hinges on controlling the average mass that the translates place in an arbitrary subspace F. The available energy bound measures overlaps between translates, so the difficulty is turning it into a limit on how much they can all concentrate in F. Tensor averaging of captured mass pairs each vector with its complex conjugate, letting the same tensors encode both kinds of overlap. Cauchy–Schwarz then bounds the average in terms of the energy and the square root of the dimension of F.
 
-### Depends on (9)
+### Depends on (14)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -36,6 +36,16 @@
 [Lemma 3.1.A1](../../../../long_paper.md#a-Filling-unipCovolume_pos) · [Lemma 3.1.A2](../../../../long_paper.md#a-Filling-amplitudeSum_besselS_one) · [Lemma 3.1.A3](../../../../long_paper.md#a-inner_sum_sum_eq_card_mul) · [Lemma 3.1.A4](../../../../long_paper.md#a-inner_dyadSum) · [Lemma 3.1.A5](../../../../long_paper.md#a-finrank_sub_le_re_inner_dyadSum) · [Proposition 3.1.A12](../../../../long_paper.md#a-Filling-sum_norm_amplitudeSum_le) (**given to the AI**)
 
 [Open Appendix A](../../../../long_paper.md#app-4-1)
+
+**Cited results (5)**
+
+5 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 3.1.A6](../../../../long_paper.md#a-IsCentralProj-self_adjoint) (cited) — Standard representation theory of finite groups: central idempotents are sums of the self-adjoint primitive central idempotents (χ(1)/|G|)Σ_s \overline{χ(s)}…
+- [Theorem 3.1.A7](../../../../long_paper.md#a-IsClassFunction-commute) (cited) — Standard fact about group algebras (e.g. Serre, Linear Representations of Finite Groups, §2.5)
+- [Theorem 3.1.A8](../../../../long_paper.md#a-IsCentralProj-one_sub) (cited) — Standard algebra: (1−e)² = 1 − 2e + e² = 1 − e, and 1 − e has a class-function coefficient function whenever e does
+- [Theorem 3.1.A9](../../../../long_paper.md#a-IsCentralProj-piTensorElem) (cited) — Standard algebra: ℂ[∏G_i] ≅ ⊗ℂ[G_i], and the tensor product of idempotents with class-function coefficients is an idempotent whose coefficient function, a pr…
+- [Theorem 3.1.A10](../../../../long_paper.md#a-asAlgebraHom_piTensorElem_mulSingle) (cited) — Standard: the pure tensor is the image of x under the inclusion ℂ[G_i] → ℂ[∏G_j] induced by the i-th factor inclusion
 
 ### Links
 
@@ -64,7 +74,7 @@
 >
 > 证明的关键是控制各个平移落入任意子空间 F 的平均质量。已有的能量界衡量的是平移之间的重叠，难点在于怎样用它限制这些平移在同一个 F 中的集中程度。捕获质量的张量平均法将每个向量与其复共轭作张量积，使同一组张量能同时表示两种重叠。再用柯西–施瓦茨不等式，就能用能量和 F 的维数的平方根来控制这个平均值。
 
-#### 依赖 (9)
+#### 依赖 (14)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -84,6 +94,16 @@
 [引理 3.1.A1](../../../../long_paper.md#a-Filling-unipCovolume_pos) · [引理 3.1.A2](../../../../long_paper.md#a-Filling-amplitudeSum_besselS_one) · [引理 3.1.A3](../../../../long_paper.md#a-inner_sum_sum_eq_card_mul) · [引理 3.1.A4](../../../../long_paper.md#a-inner_dyadSum) · [引理 3.1.A5](../../../../long_paper.md#a-finrank_sub_le_re_inner_dyadSum) · [命题 3.1.A12](../../../../long_paper.md#a-Filling-sum_norm_amplitudeSum_le) (**AI 测试中提供**)
 
 [打开附录 A](../../../../long_paper.md#app-4-1)
+
+**引用的结果 (5)**
+
+引用了 5 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 3.1.A6](../../../../long_paper.md#a-IsCentralProj-self_adjoint) (引用) — Standard representation theory of finite groups: central idempotents are sums of the self-adjoint primitive central idempotents (χ(1)/|G|)Σ_s \overline{χ(s)}…
+- [定理 3.1.A7](../../../../long_paper.md#a-IsClassFunction-commute) (引用) — Standard fact about group algebras (e.g. Serre, Linear Representations of Finite Groups, §2.5)
+- [定理 3.1.A8](../../../../long_paper.md#a-IsCentralProj-one_sub) (引用) — Standard algebra: (1−e)² = 1 − 2e + e² = 1 − e, and 1 − e has a class-function coefficient function whenever e does
+- [定理 3.1.A9](../../../../long_paper.md#a-IsCentralProj-piTensorElem) (引用) — Standard algebra: ℂ[∏G_i] ≅ ⊗ℂ[G_i], and the tensor product of idempotents with class-function coefficients is an idempotent whose coefficient function, a pr…
+- [定理 3.1.A10](../../../../long_paper.md#a-asAlgebraHom_piTensorElem_mulSingle) (引用) — Standard: the pure tensor is the image of x under the inclusion ℂ[G_i] → ℂ[∏G_j] induced by the i-th factor inclusion
 
 </details>
 

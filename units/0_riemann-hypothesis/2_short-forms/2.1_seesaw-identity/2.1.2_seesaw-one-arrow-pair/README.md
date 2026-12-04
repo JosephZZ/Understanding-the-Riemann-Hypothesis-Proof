@@ -16,7 +16,7 @@
 >
 > The outer unfolding hinges on reducing the unipotent dependence to exactly the periodic coordinates averaged by the second zero term. Extra coordinates or a residual Heisenberg phase would prevent that identification. Decomposing the stacked translation by degree lets the first zero term absorb the positive-degree part, while parity and the arrow-pair condition put the degree-zero part in the isotropic directions of the hyperbolic planes, with only selected degree-one entries as coordinates. Isotropy of the stacked map and orthogonality of the two parts eliminate the two phases, respectively.
 
-### Depends on (6)
+### Depends on (47)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -29,6 +29,52 @@ Also given to the AI: [Theorem 2.1.2.A6](../../../../../long_paper.md#a-theta_ar
 [Lemma 2.1.2.A1](../../../../../long_paper.md#a-ArrowPair-zeroTerm_splitting_tripleWeil) · [Lemma 2.1.2.A2](../../../../../long_paper.md#a-inclX_mul_stringMap_mul_inclX_inv) · [Lemma 2.1.2.A3](../../../../../long_paper.md#a-GradeZeroPart-incl_eq_zero) · [Lemma 2.1.2.A4](../../../../../long_paper.md#a-GradeZeroPart-mem_range_index) · [Lemma 2.1.2.A45](../../../../../long_paper.md#a-string_map_adjoint_identities) · [Lemma 2.1.2.A46](../../../../../long_paper.md#a-arrow_product_of_Weil_operators)
 
 [Open Appendix A](../../../../../long_paper.md#app-3-1-2)
+
+**Cited results (41)**
+
+41 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.1.A9](../../../../../long_paper.md#a-Grading-hasDegreeGe_two_of_odd) (cited) — Standard property of the grading by the isotropic flag (Gan–Gross–Prasad, Astérisque 346 (2012), §12)
+- [Theorem 2.1.2.A5](../../../../../long_paper.md#a-Grading-integral_besselMeasure_eq_of_mean) (cited) — Unfolding of Bessel (Fourier–Jacobi) periods along the grade-raising unipotent group; cf. B. Wang Peng Jun, Global theta lifting and automorphic periods asso…
+- [Theorem 2.1.2.A6](../../../../../long_paper.md#a-theta_arrowProduct) (cited) (**given to the AI**) — Seesaw factorisation of theta functionals for two arrows; standard (Kudla's seesaw, Weil, Sur certains groupes d'opérateurs unitaires). Key: the core idea tu…
+- [Theorem 2.1.2.A7](../../../../../long_paper.md#a-Space-θ_ϱ) (cited) — Basic property of the theta functional and Heisenberg operators (Weil, Sur certains groupes d'opérateurs unitaires)
+- [Theorem 2.1.2.A8](../../../../../long_paper.md#a-homHeisOp_arrowProduct) (cited) — Compatibility of Heisenberg operators with the arrow product; background on the Weil representation (Weil, Sur certains groupes d'opérateurs unitaires)
+- [Theorem 2.1.2.A9](../../../../../long_paper.md#a-pairWeil_homHeisOp) (cited) — Standard conjugation formula for the Weil representation (Weil, Sur certains groupes d'opérateurs unitaires)
+- [Theorem 2.1.2.A10](../../../../../long_paper.md#a-Space-Splitting-zeroTerm_comp) (cited) — Background result on mixed models (zero terms in stages)
+- [Theorem 2.1.2.A11](../../../../../long_paper.md#a-Space-Splitting-zeroTerm_rho_iAdelic) (cited) — Background result on mixed models
+- [Theorem 2.1.2.A12](../../../../../long_paper.md#a-Space-Splitting-zeroTerm_rho_kAdelic) (cited) — Background result on mixed models
+- [Theorem 2.1.2.A13](../../../../../long_paper.md#a-Space-Splitting-beta_eq_coords) (cited) — Background result on the Heisenberg group (Weil, Sur certains groupes d'opérateurs unitaires)
+- [Theorem 2.1.2.A14](../../../../../long_paper.md#a-Heisenberg-β_zero_right) (cited) — Standard property of the Heisenberg cocycle
+- [Theorem 2.1.2.A15](../../../../../long_paper.md#a-Space-homBicharacter_eq) (cited) — Standard formula for the Heisenberg group of a Hom-space
+- [Theorem 2.1.2.A16](../../../../../long_paper.md#a-Space-Splitting-isContPeriodic_along_k) (cited) — Standard property of Schwartz–Bruhat functions
+- [Theorem 2.1.2.A17](../../../../../long_paper.md#a-quotMean_quotMean) (cited) — Standard Fubini property of Haar probability measures on compact groups
+- [Theorem 2.1.2.A18](../../../../../long_paper.md#a-quotMean_const) (cited) — Standard
+- [Theorem 2.1.2.A19](../../../../../long_paper.md#a-isCovolOneLattice_ratVectors) (cited) — Standard (Tate's thesis; Weil, Basic Number Theory)
+- [Theorem 2.1.2.A20](../../../../../long_paper.md#a-Grading-IsGeneric-unipotent_mul_constTerm) (cited) — B. Wang Peng Jun, Global theta lifting and automorphic periods associated to nilpotent orbits
+- [Theorem 2.1.2.A21](../../../../../long_paper.md#a-Grading-constTerm_mul) (cited) (**given to the AI**) — B. Wang Peng Jun, Global theta lifting and automorphic periods associated to nilpotent orbits
+- [Theorem 2.1.2.A22](../../../../../long_paper.md#a-Grading-constTermAtT_rat_mul) (cited) — B. Wang Peng Jun, Global theta lifting and automorphic periods associated to nilpotent orbits
+- [Theorem 2.1.2.A23](../../../../../long_paper.md#a-Grading-hasDegreeGe_neg_one_stringMap) (cited) — Immediate from the definition of the string map
+- [Theorem 2.1.2.A24](../../../../../long_paper.md#a-HasDegreeGe-mul) (cited) — Standard
+- [Theorem 2.1.2.A25](../../../../../long_paper.md#a-Grading-mem_unipotent) (cited) — Definition of the grade-raising unipotent group
+- [Theorem 2.1.2.A26](../../../../../long_paper.md#a-Grading-gradeOf_stringReversal) (cited) — Immediate from the definition of the grades
+- [Theorem 2.1.2.A27](../../../../../long_paper.md#a-Grading-formAdjoint_apply) (cited) — Direct computation
+- [Theorem 2.1.2.A28](../../../../../long_paper.md#a-Space-formAdjoint_formAdjoint) (cited) — Standard
+- [Theorem 2.1.2.A29](../../../../../long_paper.md#a-Space-formAdjoint_ratCoordMatrix_mul) (cited) — Standard
+- [Theorem 2.1.2.A30](../../../../../long_paper.md#a-star_toAdele) (cited) — Standard
+- [Theorem 2.1.2.A31](../../../../../long_paper.md#a-kAdelic_mulVec) (cited) — Coordinate identity of frames; standard
+- [Theorem 2.1.2.A32](../../../../../long_paper.md#a-x_inv_mulVec_matToVec) (cited) — Coordinate identity of frames; standard
+- [Theorem 2.1.2.A33](../../../../../long_paper.md#a-theta_tripleWeil_rat_mul) (cited) — Automorphy of theta functions (Weil, Sur certains groupes d'opérateurs unitaires)
+- [Theorem 2.1.2.A34](../../../../../long_paper.md#a-continuous_pairWeil) (cited) — Weil, Sur certains groupes d'opérateurs unitaires
+- [Theorem 2.1.2.A35](../../../../../long_paper.md#a-Space-continuous_ω) (cited) — Weil, Sur certains groupes d'opérateurs unitaires
+- [Theorem 2.1.2.A36](../../../../../long_paper.md#a-G-continuous_det) (cited) — Weil, Sur certains groupes d'opérateurs unitaires
+- [Theorem 2.1.2.A37](../../../../../long_paper.md#a-G-continuous_onHom) (cited) — Weil, Sur certains groupes d'opérateurs unitaires
+- [Theorem 2.1.2.A38](../../../../../long_paper.md#a-Grading-continuous_inclX) (cited) — Standard
+- [Theorem 2.1.2.A39](../../../../../long_paper.md#a-Grading-isCocompact_ratBessel) (cited) — Standard reduction theory (Borel, Some finiteness properties of adele groups over number fields)
+- [Theorem 2.1.2.A40](../../../../../long_paper.md#a-Space-exists_isCompact_of_definite) (cited) — Godement compactness criterion; Borel, Some finiteness properties of adele groups over number fields
+- [Theorem 2.1.2.A41](../../../../../long_paper.md#a-cocompact_prod) (cited) — Standard
+- [Theorem 2.1.2.A42](../../../../../long_paper.md#a-Grading-isFiniteMeasure_besselMeasure) (cited) — Standard reduction theory
+- [Theorem 2.1.2.A43](../../../../../long_paper.md#a-Space-isFiniteMeasure_quotMeasure) (cited) — A. Borel, Some finiteness properties of adele groups over number fields, Publ. IHES 16 (1963); A. Weil, Sur la formule de Siegel dans la théorie des groupes …
+- [Theorem 2.1.2.A44](../../../../../long_paper.md#a-integrable_of_cocompact) (cited) — Standard
 
 ### Links
 
@@ -57,7 +103,7 @@ Also given to the AI: [Theorem 2.1.2.A6](../../../../../long_paper.md#a-theta_ar
 >
 > 外层积分能否展开，关键在于幺幂变量的影响能否恰好归结为第二次取零项时所平均的周期坐标。只要还依赖别的坐标，或残留海森堡相位，就无法把外层平均认作这个零项。将叠合平移按次数分解后，第一次取零项吸收正次数部分，而奇偶性和箭头对条件把零次部分限制在双曲平面的各向同性方向上，其坐标仅由选定的一次矩阵元给出。叠合映射的各向同性与这两部分的正交性分别消去两个相位。
 
-#### 依赖 (6)
+#### 依赖 (47)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -70,6 +116,52 @@ AI 测试中还提供了：[定理 2.1.2.A6](../../../../../long_paper.md#a-thet
 [引理 2.1.2.A1](../../../../../long_paper.md#a-ArrowPair-zeroTerm_splitting_tripleWeil) · [引理 2.1.2.A2](../../../../../long_paper.md#a-inclX_mul_stringMap_mul_inclX_inv) · [引理 2.1.2.A3](../../../../../long_paper.md#a-GradeZeroPart-incl_eq_zero) · [引理 2.1.2.A4](../../../../../long_paper.md#a-GradeZeroPart-mem_range_index) · [引理 2.1.2.A45](../../../../../long_paper.md#a-string_map_adjoint_identities) · [引理 2.1.2.A46](../../../../../long_paper.md#a-arrow_product_of_Weil_operators)
 
 [打开附录 A](../../../../../long_paper.md#app-3-1-2)
+
+**引用的结果 (41)**
+
+引用了 41 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.1.A9](../../../../../long_paper.md#a-Grading-hasDegreeGe_two_of_odd) (引用) — Standard property of the grading by the isotropic flag (Gan–Gross–Prasad, Astérisque 346 (2012), §12)
+- [定理 2.1.2.A5](../../../../../long_paper.md#a-Grading-integral_besselMeasure_eq_of_mean) (引用) — Unfolding of Bessel (Fourier–Jacobi) periods along the grade-raising unipotent group; cf. B. Wang Peng Jun, Global theta lifting and automorphic periods asso…
+- [定理 2.1.2.A6](../../../../../long_paper.md#a-theta_arrowProduct) (引用) (**AI 测试中提供**) — Seesaw factorisation of theta functionals for two arrows; standard (Kudla's seesaw, Weil, Sur certains groupes d'opérateurs unitaires). Key: the core idea tu…
+- [定理 2.1.2.A7](../../../../../long_paper.md#a-Space-θ_ϱ) (引用) — Basic property of the theta functional and Heisenberg operators (Weil, Sur certains groupes d'opérateurs unitaires)
+- [定理 2.1.2.A8](../../../../../long_paper.md#a-homHeisOp_arrowProduct) (引用) — Compatibility of Heisenberg operators with the arrow product; background on the Weil representation (Weil, Sur certains groupes d'opérateurs unitaires)
+- [定理 2.1.2.A9](../../../../../long_paper.md#a-pairWeil_homHeisOp) (引用) — Standard conjugation formula for the Weil representation (Weil, Sur certains groupes d'opérateurs unitaires)
+- [定理 2.1.2.A10](../../../../../long_paper.md#a-Space-Splitting-zeroTerm_comp) (引用) — Background result on mixed models (zero terms in stages)
+- [定理 2.1.2.A11](../../../../../long_paper.md#a-Space-Splitting-zeroTerm_rho_iAdelic) (引用) — Background result on mixed models
+- [定理 2.1.2.A12](../../../../../long_paper.md#a-Space-Splitting-zeroTerm_rho_kAdelic) (引用) — Background result on mixed models
+- [定理 2.1.2.A13](../../../../../long_paper.md#a-Space-Splitting-beta_eq_coords) (引用) — Background result on the Heisenberg group (Weil, Sur certains groupes d'opérateurs unitaires)
+- [定理 2.1.2.A14](../../../../../long_paper.md#a-Heisenberg-β_zero_right) (引用) — Standard property of the Heisenberg cocycle
+- [定理 2.1.2.A15](../../../../../long_paper.md#a-Space-homBicharacter_eq) (引用) — Standard formula for the Heisenberg group of a Hom-space
+- [定理 2.1.2.A16](../../../../../long_paper.md#a-Space-Splitting-isContPeriodic_along_k) (引用) — Standard property of Schwartz–Bruhat functions
+- [定理 2.1.2.A17](../../../../../long_paper.md#a-quotMean_quotMean) (引用) — Standard Fubini property of Haar probability measures on compact groups
+- [定理 2.1.2.A18](../../../../../long_paper.md#a-quotMean_const) (引用) — Standard
+- [定理 2.1.2.A19](../../../../../long_paper.md#a-isCovolOneLattice_ratVectors) (引用) — Standard (Tate's thesis; Weil, Basic Number Theory)
+- [定理 2.1.2.A20](../../../../../long_paper.md#a-Grading-IsGeneric-unipotent_mul_constTerm) (引用) — B. Wang Peng Jun, Global theta lifting and automorphic periods associated to nilpotent orbits
+- [定理 2.1.2.A21](../../../../../long_paper.md#a-Grading-constTerm_mul) (引用) (**AI 测试中提供**) — B. Wang Peng Jun, Global theta lifting and automorphic periods associated to nilpotent orbits
+- [定理 2.1.2.A22](../../../../../long_paper.md#a-Grading-constTermAtT_rat_mul) (引用) — B. Wang Peng Jun, Global theta lifting and automorphic periods associated to nilpotent orbits
+- [定理 2.1.2.A23](../../../../../long_paper.md#a-Grading-hasDegreeGe_neg_one_stringMap) (引用) — Immediate from the definition of the string map
+- [定理 2.1.2.A24](../../../../../long_paper.md#a-HasDegreeGe-mul) (引用) — Standard
+- [定理 2.1.2.A25](../../../../../long_paper.md#a-Grading-mem_unipotent) (引用) — Definition of the grade-raising unipotent group
+- [定理 2.1.2.A26](../../../../../long_paper.md#a-Grading-gradeOf_stringReversal) (引用) — Immediate from the definition of the grades
+- [定理 2.1.2.A27](../../../../../long_paper.md#a-Grading-formAdjoint_apply) (引用) — Direct computation
+- [定理 2.1.2.A28](../../../../../long_paper.md#a-Space-formAdjoint_formAdjoint) (引用) — Standard
+- [定理 2.1.2.A29](../../../../../long_paper.md#a-Space-formAdjoint_ratCoordMatrix_mul) (引用) — Standard
+- [定理 2.1.2.A30](../../../../../long_paper.md#a-star_toAdele) (引用) — Standard
+- [定理 2.1.2.A31](../../../../../long_paper.md#a-kAdelic_mulVec) (引用) — Coordinate identity of frames; standard
+- [定理 2.1.2.A32](../../../../../long_paper.md#a-x_inv_mulVec_matToVec) (引用) — Coordinate identity of frames; standard
+- [定理 2.1.2.A33](../../../../../long_paper.md#a-theta_tripleWeil_rat_mul) (引用) — Automorphy of theta functions (Weil, Sur certains groupes d'opérateurs unitaires)
+- [定理 2.1.2.A34](../../../../../long_paper.md#a-continuous_pairWeil) (引用) — Weil, Sur certains groupes d'opérateurs unitaires
+- [定理 2.1.2.A35](../../../../../long_paper.md#a-Space-continuous_ω) (引用) — Weil, Sur certains groupes d'opérateurs unitaires
+- [定理 2.1.2.A36](../../../../../long_paper.md#a-G-continuous_det) (引用) — Weil, Sur certains groupes d'opérateurs unitaires
+- [定理 2.1.2.A37](../../../../../long_paper.md#a-G-continuous_onHom) (引用) — Weil, Sur certains groupes d'opérateurs unitaires
+- [定理 2.1.2.A38](../../../../../long_paper.md#a-Grading-continuous_inclX) (引用) — Standard
+- [定理 2.1.2.A39](../../../../../long_paper.md#a-Grading-isCocompact_ratBessel) (引用) — Standard reduction theory (Borel, Some finiteness properties of adele groups over number fields)
+- [定理 2.1.2.A40](../../../../../long_paper.md#a-Space-exists_isCompact_of_definite) (引用) — Godement compactness criterion; Borel, Some finiteness properties of adele groups over number fields
+- [定理 2.1.2.A41](../../../../../long_paper.md#a-cocompact_prod) (引用) — Standard
+- [定理 2.1.2.A42](../../../../../long_paper.md#a-Grading-isFiniteMeasure_besselMeasure) (引用) — Standard reduction theory
+- [定理 2.1.2.A43](../../../../../long_paper.md#a-Space-isFiniteMeasure_quotMeasure) (引用) — A. Borel, Some finiteness properties of adele groups over number fields, Publ. IHES 16 (1963); A. Weil, Sur la formule de Siegel dans la théorie des groupes …
+- [定理 2.1.2.A44](../../../../../long_paper.md#a-integrable_of_cocompact) (引用) — Standard
 
 </details>
 

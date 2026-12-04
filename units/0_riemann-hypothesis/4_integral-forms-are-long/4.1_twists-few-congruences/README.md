@@ -16,7 +16,7 @@
 >
 > The determinant comparison hinges on controlling congruences and inverse L-value ratios at successive powers of a single twist. Choosing twists separately could give bounds for pieces of different chains, leaving gaps in the estimate for any one determinant. [Theorem 4.1.2](4.1.2_twisting-theorem/) chooses the auxiliary places jointly for the entire finite list of rows.
 
-### Depends on (41)
+### Depends on (58)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -46,6 +46,28 @@ Also given to the AI: [Claim 4.1a](paper.md#l-5-1a)
 
 [Open Appendix A](../../../../long_paper.md#app-5-1)
 
+**Cited results (17)**
+
+17 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.1.A19](../../../../long_paper.md#a-maxCompactAt_le_levelOf) (cited) — Immediate from the definition of principal-type level groups; standard (Bump, Automorphic Forms and Representations, §3.2)
+- [Theorem 2.3.4.A27](../../../../long_paper.md#a-levelSpace_anti) (cited) — Immediate from the definitions
+- [Theorem 4.1.A1](../../../../long_paper.md#a-Attached-tendsto_charpoly_coeff) (cited) — Literature (formalised background): approximation over valued fields (Kaplansky, The Weierstrass theorem in fields with valuations; Prolla; Dieudonné 1944) t…
+- [Theorem 4.1.A13](../../../../long_paper.md#a-HasParahoricType-hasProductLabel) (cited) — Literature (formalised background): local theory of parahoric types and Deligne–Lusztig labels for GL_r over finite fields
+- [Theorem 4.1.A15](../../../../long_paper.md#a-IsHCParam-eq_hcParameter) (cited) — Standard fact (Harish-Chandra parametrisation for compact unitary groups; e.g. Knapp, Representation Theory of Semisimple Groups)
+- [Theorem 4.1.A17](../../../../long_paper.md#a-LevelPlaces-isConjApart_chosenPlace) (cited) — Standard fact about split places in CM extensions: the chosen places divide π̄, where π·π̄ = g₀g₁ with g₀, g₁ split
+- [Theorem 4.1.A18](../../../../long_paper.md#a-Space-toAlgForm_formRep) (cited) — Standard fact (Gross, Algebraic modular forms, Israel J. Math. 113 (1999))
+- [Theorem 4.1.A19](../../../../long_paper.md#a-abs_discr_eq_rootDiscr_pow) (cited) — Standard fact (definition of the root discriminant)
+- [Theorem 4.1.A20](../../../../long_paper.md#a-apply_liftResidue_eq) (cited) — Standard fact: the principal congruence subgroup is the kernel of reduction and fixes such forms
+- [Theorem 4.1.A21](../../../../long_paper.md#a-classNumber_le) (cited) — Standard fact (Minkowski's bound; Neukirch, Algebraic Number Theory, Ch. I §6)
+- [Theorem 4.1.A22](../../../../long_paper.md#a-coeff_heckePoly) (cited) — Standard fact (Satake isomorphism for GL_n)
+- [Theorem 4.1.A25](../../../../long_paper.md#a-exists_length_shaOdd_le) (cited) — Literature: B. Mazur, A. Wiles, Class fields of abelian extensions of Q; C. Greither, Class groups of abelian fields, and the main conjecture, Ann. Inst. Fou…
+- [Theorem 4.1.A26](../../../../long_paper.md#a-faithfulChar_injective) (cited) — Standard fact (definition of a faithful character)
+- [Theorem 4.1.A27](../../../../long_paper.md#a-finrank_eq_two_mul_card_infinitePlace) (cited) — Standard fact (Neukirch, Algebraic Number Theory, Ch. I §5)
+- [Theorem 4.1.A30](../../../../long_paper.md#a-isFiniteTypeAt_char) (cited) — Literature: B. Conrad, Lifting global representations with local properties
+- [Theorem 4.1.A33](../../../../long_paper.md#a-map_heckeSplit) (cited) — Standard fact (Gross, Algebraic modular forms)
+- [Theorem 4.1.A34](../../../../long_paper.md#a-sphericalCompat_std) (cited) — Literature: Chenevier–Harris, Construction of automorphic Galois representations II, Camb. J. Math. 1 (2013), Thm 3.2.3; Labesse, Changement de base CM et sé…
+
 ### Links
 
 - Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.1>
@@ -73,7 +95,7 @@ Also given to the AI: [Claim 4.1a](paper.md#l-5-1a)
 >
 > 行列式比较的关键，是在同一个扭曲的连续各次幂上同时控制同余和 L 值比的倒数。若逐项选取扭曲，所得的界可能分属不同的链，无法拼成对同一个行列式的完整估计。[定理 4.1.2](4.1.2_twisting-theorem/) 把有限多个行放在一起，为它们统一选取辅助素位。
 
-#### 依赖 (41)
+#### 依赖 (58)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -102,6 +124,28 @@ AI 测试中还提供了：[断言 4.1a](paper.md#l-5-1a)
 [引理 2.3.3.A6](../../../../long_paper.md#a-Data-hasWeight_liftChar) · [命题 4.1.1.A26](../../../../long_paper.md#a-isChosen_chosenPlace) · [引理 4.1.A2](../../../../long_paper.md#a-Data-finite_eigenPart) · [引理 4.1.2.A10](../../../../long_paper.md#a-Data-IsChosen-not_star) · [引理 4.1.A3](../../../../long_paper.md#a-Data-finite_pair) · [引理 4.1.3.2.A2](../../../../long_paper.md#a-Data-algebraMap_mem_cycloField) · [引理 4.1.3.A16](../../../../long_paper.md#a-chiOneInv_spec) · [命题 4.1.A4](../../../../long_paper.md#a-Data-goodForms_inf_eigenPart_eq_bot) (**AI 测试中提供**) · [命题 4.1.A5](../../../../long_paper.md#a-Data-hasRigidLabels_spaceW) (**AI 测试中提供**) · [引理 4.1.A6](../../../../long_paper.md#a-Data-instIsStdERowIndexSpaceWM) · [引理 4.1.A7](../../../../long_paper.md#a-Data-isCentralProj_e₀) · [引理 4.1.A8](../../../../long_paper.md#a-Data-isEigenform_of_hasHeckePolyAt) · [引理 4.1.A9](../../../../long_paper.md#a-Data-lifts_auxLift) · [引理 4.1.A10](../../../../long_paper.md#a-Data-r_odd) · [引理 4.1.A11](../../../../long_paper.md#a-Data-range_goodLift_le) · [引理 4.1.A12](../../../../long_paper.md#a-Data-range_tupleIdem_le) · [引理 4.1.A14](../../../../long_paper.md#a-HeightLe-of_le) · [引理 4.1.A16](../../../../long_paper.md#a-LValueData-auxPair_lifts_trivialLift) · [引理 4.1.A23](../../../../long_paper.md#a-coprime_q_of_isAuxiliary) · [引理 4.1.A24](../../../../long_paper.md#a-exists_isHCParam_of_hasGap) · [引理 4.1.A28](../../../../long_paper.md#a-isApt_auxPair) · [命题 4.1.A29](../../../../long_paper.md#a-isApt_rank_one) (**AI 测试中提供**) · [命题 4.1.A31](../../../../long_paper.md#a-isLabelledColumn_of_hasProductLabel) (**AI 测试中提供**) · [引理 4.1.A32](../../../../long_paper.md#a-isRowType_auxPair) · [引理 4.1.A35](../../../../long_paper.md#a-trivialLift_mem_range_tupleProj_rank_one) · [引理 4.1.A37](../../../../long_paper.md#a-avatar_conjGal_mul) · [引理 4.1.A38](../../../../long_paper.md#a-isLabelledAt_avatar) · [引理 4.1.A39](../../../../long_paper.md#a-cycInv_eq_of_isFrob) · [引理 4.1.A40](../../../../long_paper.md#a-continuous_cycInv) · [引理 4.2.1.A13](../../../../long_paper.md#a-Data-omega_eq_one_of_not_isChosen) · [命题 4.4.1.1.A4](../../../../long_paper.md#a-Data-hasLogBound_rootDisc) (**AI 测试中提供**)
 
 [打开附录 A](../../../../long_paper.md#app-5-1)
+
+**引用的结果 (17)**
+
+引用了 17 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.1.A19](../../../../long_paper.md#a-maxCompactAt_le_levelOf) (引用) — Immediate from the definition of principal-type level groups; standard (Bump, Automorphic Forms and Representations, §3.2)
+- [定理 2.3.4.A27](../../../../long_paper.md#a-levelSpace_anti) (引用) — Immediate from the definitions
+- [定理 4.1.A1](../../../../long_paper.md#a-Attached-tendsto_charpoly_coeff) (引用) — Literature (formalised background): approximation over valued fields (Kaplansky, The Weierstrass theorem in fields with valuations; Prolla; Dieudonné 1944) t…
+- [定理 4.1.A13](../../../../long_paper.md#a-HasParahoricType-hasProductLabel) (引用) — Literature (formalised background): local theory of parahoric types and Deligne–Lusztig labels for GL_r over finite fields
+- [定理 4.1.A15](../../../../long_paper.md#a-IsHCParam-eq_hcParameter) (引用) — Standard fact (Harish-Chandra parametrisation for compact unitary groups; e.g. Knapp, Representation Theory of Semisimple Groups)
+- [定理 4.1.A17](../../../../long_paper.md#a-LevelPlaces-isConjApart_chosenPlace) (引用) — Standard fact about split places in CM extensions: the chosen places divide π̄, where π·π̄ = g₀g₁ with g₀, g₁ split
+- [定理 4.1.A18](../../../../long_paper.md#a-Space-toAlgForm_formRep) (引用) — Standard fact (Gross, Algebraic modular forms, Israel J. Math. 113 (1999))
+- [定理 4.1.A19](../../../../long_paper.md#a-abs_discr_eq_rootDiscr_pow) (引用) — Standard fact (definition of the root discriminant)
+- [定理 4.1.A20](../../../../long_paper.md#a-apply_liftResidue_eq) (引用) — Standard fact: the principal congruence subgroup is the kernel of reduction and fixes such forms
+- [定理 4.1.A21](../../../../long_paper.md#a-classNumber_le) (引用) — Standard fact (Minkowski's bound; Neukirch, Algebraic Number Theory, Ch. I §6)
+- [定理 4.1.A22](../../../../long_paper.md#a-coeff_heckePoly) (引用) — Standard fact (Satake isomorphism for GL_n)
+- [定理 4.1.A25](../../../../long_paper.md#a-exists_length_shaOdd_le) (引用) — Literature: B. Mazur, A. Wiles, Class fields of abelian extensions of Q; C. Greither, Class groups of abelian fields, and the main conjecture, Ann. Inst. Fou…
+- [定理 4.1.A26](../../../../long_paper.md#a-faithfulChar_injective) (引用) — Standard fact (definition of a faithful character)
+- [定理 4.1.A27](../../../../long_paper.md#a-finrank_eq_two_mul_card_infinitePlace) (引用) — Standard fact (Neukirch, Algebraic Number Theory, Ch. I §5)
+- [定理 4.1.A30](../../../../long_paper.md#a-isFiniteTypeAt_char) (引用) — Literature: B. Conrad, Lifting global representations with local properties
+- [定理 4.1.A33](../../../../long_paper.md#a-map_heckeSplit) (引用) — Standard fact (Gross, Algebraic modular forms)
+- [定理 4.1.A34](../../../../long_paper.md#a-sphericalCompat_std) (引用) — Literature: Chenevier–Harris, Construction of automorphic Galois representations II, Camb. J. Math. 1 (2013), Thm 3.2.3; Labesse, Changement de base CM et sé…
 
 </details>
 

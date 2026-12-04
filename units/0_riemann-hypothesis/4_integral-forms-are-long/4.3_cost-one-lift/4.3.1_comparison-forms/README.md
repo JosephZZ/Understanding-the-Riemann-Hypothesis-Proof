@@ -16,7 +16,7 @@
 >
 > The proof hinges on extracting the same nonzero factor from every term of the unfolded pairing for a given twist, while making the common map reach every good form. A zero factor would prevent normalization, and a proper image would make the determinant vanish. [Theorem 4.3.1.1](4.3.1.1_twisted-theta-forms-one-lift-lie/) lets the unfolding use fixed carriers across twists, and [Theorem 4.3.1.2](4.3.1.2_products-theta-forms-detect-good-forms/) rules out both failures because either would leave a nonzero good form whose pairings with all carrier products vanish.
 
-### Depends on (40)
+### Depends on (42)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -40,6 +40,13 @@ Also given to the AI: [Proposition 4.2.1.1.1.1a](../../4.2_determinant-chain-lif
 [Lemma 2.1.1.1.A17](../../../../../long_paper.md#a-Data-levelNorm_mem_and_notMem_of_mem_Q) · [Lemma 3.1.1.1.3.2.1.A6](../../../../../long_paper.md#a-Filling-encard_integral_le) · [Lemma 4.1.1.A3](../../../../../long_paper.md#a-Data-q_eq_g) · [Lemma 4.1.3.A6](../../../../../long_paper.md#a-Data-card_classAut_dvd_chosenGroupOrder) · [Lemma 4.1.A7](../../../../../long_paper.md#a-Data-isCentralProj_e₀) · [Lemma 4.2.A6](../../../../../long_paper.md#a-Data-auxLift_principalRep) · [Lemma 4.2.A11](../../../../../long_paper.md#a-Data-omega_zpow_mul_pow_eq_one) · [Lemma 4.3.1.A1](../../../../../long_paper.md#a-DividedSplitting-genResidue_smul_eq_iff) · [Lemma 4.3.1.1.A1](../../../../../long_paper.md#a-Data-card_detIndex_add_bigCharExp) · [Lemma 4.3.1.2.A6](../../../../../long_paper.md#a-Data-exists_theta_to_principalForms) · [Lemma 4.3.1.2.A7](../../../../../long_paper.md#a-Data-fitsParams_auxPair) · [Lemma 4.3.1.3.A2](../../../../../long_paper.md#a-Data-card_detIndex) · [Lemma 4.3.1.3.A8](../../../../../long_paper.md#a-Modulus-card_resRing_le) · [Lemma 4.3.1.A4](../../../../../long_paper.md#a-DividedSplitting-theta_stdClassSum_productForm) · [Lemma 4.3.1.A5](../../../../../long_paper.md#a-Data-hasLogBound_f) · [Lemma 4.3.1.A6](../../../../../long_paper.md#a-Data-prod_q_chosenPlace) · [Lemma 4.3.1.A7](../../../../../long_paper.md#a-Data-ideal_untwistedModulus_eq_span) · [Lemma 4.3.1.A8](../../../../../long_paper.md#a-Data-rank_bounds_card_bigIndex) · [Lemma 4.3.1.A9](../../../../../long_paper.md#a-Data-two_mul_card_detIndex_add_le) · [Lemma 4.3.1.A10](../../../../../long_paper.md#a-Data-card_stdClasses_le_exp_mul_log) · [Lemma 4.3.1.A11](../../../../../long_paper.md#a-Space-card_classes_le) · [Lemma 4.3.1.A12](../../../../../long_paper.md#a-classAut_rowFixingLevel_eq_bot) · [Lemma 4.3.1.A13](../../../../../long_paper.md#a-Data-inner_auxLift) · [Lemma 4.3.1.A14](../../../../../long_paper.md#a-DividedSplitting-reduceAt_liftMod_congruenceGroup) · [Lemma 4.3.1.A15](../../../../../long_paper.md#a-AuxPair-innerAt_groupAlgAction) · [Lemma 4.3.1.A16](../../../../../long_paper.md#a-Data-groupAlgAction_auxLift) · [Lemma 4.3.1.A17](../../../../../long_paper.md#a-Data-reflectionSum_mul_e₀) · [Lemma 4.3.1.A18](../../../../../long_paper.md#a-Data-liftTamePart_eq_of_mem_Q) · [Lemma 4.3.1.A19](../../../../../long_paper.md#a-DividedLattice-reduceAt_conj_eq_one) · [Lemma 4.3.1.A20](../../../../../long_paper.md#a-DividedSplitting-stdClassSum_inner_productForm_eq_zero) · [Lemma 4.3.1.A21](../../../../../long_paper.md#a-DividedSplitting-norm_schur_inv_cols_le_weylGauge) · [Lemma 4.3.1.A22](../../../../../long_paper.md#a-DividedSplitting-weylGauge_cartanProduct_le) · [Lemma 4.3.2.2.A10](../../../../../long_paper.md#a-theta_pointForm) · [Lemma 4.3.2.A12](../../../../../long_paper.md#a-Data-classAut_eq_bot_of_le_chosenLevel) · [Lemma 4.4.A10](../../../../../long_paper.md#a-Parameters-cycloConductor_mem_different)
 
 [Open Appendix A](../../../../../long_paper.md#app-5-3-1)
+
+**Cited results (2)**
+
+2 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.3.4.A16](../../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (cited) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [Theorem 4.2.1.1.1.1.1.A28](../../../../../long_paper.md#a-ideleAbs_nonneg_and_ne_zero) (cited) — Standard
 
 ### Links
 
@@ -68,7 +75,7 @@ Also given to the AI: [Proposition 4.2.1.1.1.1a](../../4.2_determinant-chain-lif
 >
 > 证明的关键是，对每个扭曲，都要从展开后的配对各项中提出同一个非零因子，同时让公共映射覆盖整个好形式空间。因子为零就无法归一化，而映射的像若是真子空间，行列式就会为零。[定理 4.3.1.1](4.3.1.1_twisted-theta-forms-one-lift-lie/) 让不同扭曲下的展开式都能用固定的载体来写，[定理 4.3.1.2](4.3.1.2_products-theta-forms-detect-good-forms/) 则排除了这两种情形，因为无论哪一种都会出现一个非零好形式，它与所有载体乘积的配对都为零。
 
-#### 依赖 (40)
+#### 依赖 (42)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -92,6 +99,13 @@ AI 测试中还提供了：[命题 4.2.1.1.1.1a](../../4.2_determinant-chain-lif
 [引理 2.1.1.1.A17](../../../../../long_paper.md#a-Data-levelNorm_mem_and_notMem_of_mem_Q) · [引理 3.1.1.1.3.2.1.A6](../../../../../long_paper.md#a-Filling-encard_integral_le) · [引理 4.1.1.A3](../../../../../long_paper.md#a-Data-q_eq_g) · [引理 4.1.3.A6](../../../../../long_paper.md#a-Data-card_classAut_dvd_chosenGroupOrder) · [引理 4.1.A7](../../../../../long_paper.md#a-Data-isCentralProj_e₀) · [引理 4.2.A6](../../../../../long_paper.md#a-Data-auxLift_principalRep) · [引理 4.2.A11](../../../../../long_paper.md#a-Data-omega_zpow_mul_pow_eq_one) · [引理 4.3.1.A1](../../../../../long_paper.md#a-DividedSplitting-genResidue_smul_eq_iff) · [引理 4.3.1.1.A1](../../../../../long_paper.md#a-Data-card_detIndex_add_bigCharExp) · [引理 4.3.1.2.A6](../../../../../long_paper.md#a-Data-exists_theta_to_principalForms) · [引理 4.3.1.2.A7](../../../../../long_paper.md#a-Data-fitsParams_auxPair) · [引理 4.3.1.3.A2](../../../../../long_paper.md#a-Data-card_detIndex) · [引理 4.3.1.3.A8](../../../../../long_paper.md#a-Modulus-card_resRing_le) · [引理 4.3.1.A4](../../../../../long_paper.md#a-DividedSplitting-theta_stdClassSum_productForm) · [引理 4.3.1.A5](../../../../../long_paper.md#a-Data-hasLogBound_f) · [引理 4.3.1.A6](../../../../../long_paper.md#a-Data-prod_q_chosenPlace) · [引理 4.3.1.A7](../../../../../long_paper.md#a-Data-ideal_untwistedModulus_eq_span) · [引理 4.3.1.A8](../../../../../long_paper.md#a-Data-rank_bounds_card_bigIndex) · [引理 4.3.1.A9](../../../../../long_paper.md#a-Data-two_mul_card_detIndex_add_le) · [引理 4.3.1.A10](../../../../../long_paper.md#a-Data-card_stdClasses_le_exp_mul_log) · [引理 4.3.1.A11](../../../../../long_paper.md#a-Space-card_classes_le) · [引理 4.3.1.A12](../../../../../long_paper.md#a-classAut_rowFixingLevel_eq_bot) · [引理 4.3.1.A13](../../../../../long_paper.md#a-Data-inner_auxLift) · [引理 4.3.1.A14](../../../../../long_paper.md#a-DividedSplitting-reduceAt_liftMod_congruenceGroup) · [引理 4.3.1.A15](../../../../../long_paper.md#a-AuxPair-innerAt_groupAlgAction) · [引理 4.3.1.A16](../../../../../long_paper.md#a-Data-groupAlgAction_auxLift) · [引理 4.3.1.A17](../../../../../long_paper.md#a-Data-reflectionSum_mul_e₀) · [引理 4.3.1.A18](../../../../../long_paper.md#a-Data-liftTamePart_eq_of_mem_Q) · [引理 4.3.1.A19](../../../../../long_paper.md#a-DividedLattice-reduceAt_conj_eq_one) · [引理 4.3.1.A20](../../../../../long_paper.md#a-DividedSplitting-stdClassSum_inner_productForm_eq_zero) · [引理 4.3.1.A21](../../../../../long_paper.md#a-DividedSplitting-norm_schur_inv_cols_le_weylGauge) · [引理 4.3.1.A22](../../../../../long_paper.md#a-DividedSplitting-weylGauge_cartanProduct_le) · [引理 4.3.2.2.A10](../../../../../long_paper.md#a-theta_pointForm) · [引理 4.3.2.A12](../../../../../long_paper.md#a-Data-classAut_eq_bot_of_le_chosenLevel) · [引理 4.4.A10](../../../../../long_paper.md#a-Parameters-cycloConductor_mem_different)
 
 [打开附录 A](../../../../../long_paper.md#app-5-3-1)
+
+**引用的结果 (2)**
+
+引用了 2 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.3.4.A16](../../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (引用) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [定理 4.2.1.1.1.1.1.A28](../../../../../long_paper.md#a-ideleAbs_nonneg_and_ne_zero) (引用) — Standard
 
 </details>
 

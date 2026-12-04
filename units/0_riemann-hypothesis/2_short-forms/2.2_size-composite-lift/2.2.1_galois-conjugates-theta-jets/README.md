@@ -16,7 +16,7 @@
 >
 > The proof hinges on bounding the transformed vacuum uniformly as the evaluation point and finite Weil operator vary. The operator changes which lattice points contribute, and a cluster near the origin could make the sum large because each of those points carries nearly full weight. Unitarity removes the translations from the estimate, leaving a Gaussian lattice sum. Clearing denominators gives a uniform lower bound on the spacing, so volume packing controls how many points can lie within each radius.
 
-### Depends on (5)
+### Depends on (30)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -31,6 +31,36 @@
 [Lemma 2.2.1.A2](../../../../../long_paper.md#a-Parameters-N₁_mul_α_mem) · [Lemma 2.2.1.A3](../../../../../long_paper.md#a-Parameters-norm_dataInner_le) · [Lemma 2.2.1.A10](../../../../../long_paper.md#a-Space-eq_zero_of_jetSeries_eq_zero) · [Lemma 4.2.3.A7](../../../../../long_paper.md#a-Parameters-card_infinitePlace_E)
 
 [Open Appendix A](../../../../../long_paper.md#app-3-2-1)
+
+**Cited results (25)**
+
+25 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.2.A7](../../../../../long_paper.md#a-Space-θ_ϱ) (cited) — Basic property of the theta functional and Heisenberg operators (Weil, Sur certains groupes d'opérateurs unitaires)
+- [Theorem 2.2.1.A1](../../../../../long_paper.md#a-AutChar-HasWeight-norm_map_eq_one) (cited) — Standard property of algebraic Hecke characters (type A₀): on finite points their values are roots of unity times algebraic numbers all of whose conjugates h…
+- [Theorem 2.2.1.A4](../../../../../long_paper.md#a-Space-constantCoeff_jetSeries) (cited) — Basic property of the Fock model: the monomial 1 corresponds to the archimedean vacuum (Weil, Sur certains groupes d'opérateurs unitaires, Acta Math. 1964; B…
+- [Theorem 2.2.1.A5](../../../../../long_paper.md#a-Space-dataInner_omega) (cited) — Standard property of the Weil representation (Weil, Acta Math. 1964)
+- [Theorem 2.2.1.A6](../../../../../long_paper.md#a-Space-dataInner_omega_left) (cited) — Standard consequence of unitarity of the Weil representation (Weil, Acta Math. 1964)
+- [Theorem 2.2.1.A7](../../../../../long_paper.md#a-Space-dataInner_rho) (cited) — Standard property of the Schrödinger representation of the Heisenberg group (Weil, Acta Math. 1964)
+- [Theorem 2.2.1.A8](../../../../../long_paper.md#a-Space-dataInner_rho_of_vacElem) (cited) — Explicit Gaussian matrix coefficient of the vacuum in the Schrödinger model (Weil, Acta Math. 1964; Mumford, Tata Lectures on Theta III)
+- [Theorem 2.2.1.A9](../../../../../long_paper.md#a-Space-dataInner_vacElem_vacElem) (cited) — Normalisation of the vacuum in the Schrödinger model (Weil, Acta Math. 1964)
+- [Theorem 2.2.1.A11](../../../../../long_paper.md#a-Space-firstMinimum_le) (cited) — Immediate from the definition of the first minimum (Cassels, An Introduction to the Geometry of Numbers)
+- [Theorem 2.2.1.A12](../../../../../long_paper.md#a-Space-hasSum_dataInner) (cited) — Unfolding of the theta pairing (Poisson summation; Weil, Acta Math. 1964)
+- [Theorem 2.2.1.A13](../../../../../long_paper.md#a-Space-isLocallyConstant_rho_finVec) (cited) — Smoothness of finite-part vectors of the Weil representation (Weil, Acta Math. 1964)
+- [Theorem 2.2.1.A14](../../../../../long_paper.md#a-Space-one_le_firstMinimum) (cited) — Standard consequence of the product formula for definite hermitian lattices (Cassels, An Introduction to the Geometry of Numbers)
+- [Theorem 2.2.1.A15](../../../../../long_paper.md#a-Space-projReal_of_mem_finitePart) (cited) — Basic property of the finite part in the Schrödinger model (Weil, Acta Math. 1964)
+- [Theorem 2.2.1.A16](../../../../../long_paper.md#a-Space-rho_finVec) (cited) — Heisenberg group law (Weil, Acta Math. 1964)
+- [Theorem 2.2.1.A17](../../../../../long_paper.md#a-Space-rho_finVec_mem_finitePart) (cited) — Immediate from the definition of 𝒲_f and the Heisenberg group law (Weil, Acta Math. 1964)
+- [Theorem 2.2.1.A18](../../../../../long_paper.md#a-Space-semilinear_intertwines_weil) (cited) — Shimura, Theta functions with complex multiplication, Duke Math. J. 43 (1976) 673–696. It is the key external input of Step 6: the section's core idea names it
+- [Theorem 2.2.1.A19](../../../../../long_paper.md#a-Space-vacElem_apply_eq_prod_lineTheta) (cited) — Tensor-product structure of the vacuum (Weil, Acta Math. 1964)
+- [Theorem 2.2.1.A20](../../../../../long_paper.md#a-Space-vacElem_mem_finitePart) (cited) — Immediate from the definition of 𝒲_f (ϱ(0) is the identity)
+- [Theorem 2.2.1.A21](../../../../../long_paper.md#a-Space-ω_ϱ) (cited) — Defining property of the Weil representation (Weil, Acta Math. 1964)
+- [Theorem 2.2.1.A22](../../../../../long_paper.md#a-Space-ϱ_swap) (cited) — Heisenberg group law (Weil, Acta Math. 1964)
+- [Theorem 2.2.1.A23](../../../../../long_paper.md#a-WeilData-upsilonU1_hasWeight) (cited) — Standard construction of splitting characters (Harris–Kudla–Sweet, Theta dichotomy for unitary groups, JAMS 1996)
+- [Theorem 2.2.1.A24](../../../../../long_paper.md#a-exists_natCast_smul_mem_of_isCompact) (cited) — Standard topology of the finite adeles: N! → 0 in the profinite integers (Cassels–Fröhlich, Algebraic Number Theory)
+- [Theorem 2.2.1.A25](../../../../../long_paper.md#a-isUnit_natCast_finAdele) (cited) — Standard: it is a unit at almost every place and nonzero at all places (Cassels–Fröhlich, Algebraic Number Theory)
+- [Theorem 2.2.1.A26](../../../../../long_paper.md#a-multiplierRatio_sq) (cited) — Shimura, Theta functions with complex multiplication, Duke Math. J. 43 (1976) 673–696
+- [Theorem 2.2.1.A27](../../../../../long_paper.md#a-tsum_le_of_separated) (cited) — Standard volume-packing argument in the geometry of numbers (Cassels, An Introduction to the Geometry of Numbers)
 
 ### Links
 
@@ -59,7 +89,7 @@
 >
 > 证明的关键是，无论求值点和有限 Weil 算子如何变化，都要对变换后的真空给出统一的逐点上界。算子会改变参与求和的格点，若原点附近聚集了太多格点，每个点的权重又都接近一，总和就可能很大。利用酉性消去估计中的平移，剩下的是一个高斯格点和。清除分母后可得到统一的格点间距下界，再用体积装填控制每个半径内的格点数。
 
-#### 依赖 (5)
+#### 依赖 (30)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -74,6 +104,36 @@
 [引理 2.2.1.A2](../../../../../long_paper.md#a-Parameters-N₁_mul_α_mem) · [引理 2.2.1.A3](../../../../../long_paper.md#a-Parameters-norm_dataInner_le) · [引理 2.2.1.A10](../../../../../long_paper.md#a-Space-eq_zero_of_jetSeries_eq_zero) · [引理 4.2.3.A7](../../../../../long_paper.md#a-Parameters-card_infinitePlace_E)
 
 [打开附录 A](../../../../../long_paper.md#app-3-2-1)
+
+**引用的结果 (25)**
+
+引用了 25 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.2.A7](../../../../../long_paper.md#a-Space-θ_ϱ) (引用) — Basic property of the theta functional and Heisenberg operators (Weil, Sur certains groupes d'opérateurs unitaires)
+- [定理 2.2.1.A1](../../../../../long_paper.md#a-AutChar-HasWeight-norm_map_eq_one) (引用) — Standard property of algebraic Hecke characters (type A₀): on finite points their values are roots of unity times algebraic numbers all of whose conjugates h…
+- [定理 2.2.1.A4](../../../../../long_paper.md#a-Space-constantCoeff_jetSeries) (引用) — Basic property of the Fock model: the monomial 1 corresponds to the archimedean vacuum (Weil, Sur certains groupes d'opérateurs unitaires, Acta Math. 1964; B…
+- [定理 2.2.1.A5](../../../../../long_paper.md#a-Space-dataInner_omega) (引用) — Standard property of the Weil representation (Weil, Acta Math. 1964)
+- [定理 2.2.1.A6](../../../../../long_paper.md#a-Space-dataInner_omega_left) (引用) — Standard consequence of unitarity of the Weil representation (Weil, Acta Math. 1964)
+- [定理 2.2.1.A7](../../../../../long_paper.md#a-Space-dataInner_rho) (引用) — Standard property of the Schrödinger representation of the Heisenberg group (Weil, Acta Math. 1964)
+- [定理 2.2.1.A8](../../../../../long_paper.md#a-Space-dataInner_rho_of_vacElem) (引用) — Explicit Gaussian matrix coefficient of the vacuum in the Schrödinger model (Weil, Acta Math. 1964; Mumford, Tata Lectures on Theta III)
+- [定理 2.2.1.A9](../../../../../long_paper.md#a-Space-dataInner_vacElem_vacElem) (引用) — Normalisation of the vacuum in the Schrödinger model (Weil, Acta Math. 1964)
+- [定理 2.2.1.A11](../../../../../long_paper.md#a-Space-firstMinimum_le) (引用) — Immediate from the definition of the first minimum (Cassels, An Introduction to the Geometry of Numbers)
+- [定理 2.2.1.A12](../../../../../long_paper.md#a-Space-hasSum_dataInner) (引用) — Unfolding of the theta pairing (Poisson summation; Weil, Acta Math. 1964)
+- [定理 2.2.1.A13](../../../../../long_paper.md#a-Space-isLocallyConstant_rho_finVec) (引用) — Smoothness of finite-part vectors of the Weil representation (Weil, Acta Math. 1964)
+- [定理 2.2.1.A14](../../../../../long_paper.md#a-Space-one_le_firstMinimum) (引用) — Standard consequence of the product formula for definite hermitian lattices (Cassels, An Introduction to the Geometry of Numbers)
+- [定理 2.2.1.A15](../../../../../long_paper.md#a-Space-projReal_of_mem_finitePart) (引用) — Basic property of the finite part in the Schrödinger model (Weil, Acta Math. 1964)
+- [定理 2.2.1.A16](../../../../../long_paper.md#a-Space-rho_finVec) (引用) — Heisenberg group law (Weil, Acta Math. 1964)
+- [定理 2.2.1.A17](../../../../../long_paper.md#a-Space-rho_finVec_mem_finitePart) (引用) — Immediate from the definition of 𝒲_f and the Heisenberg group law (Weil, Acta Math. 1964)
+- [定理 2.2.1.A18](../../../../../long_paper.md#a-Space-semilinear_intertwines_weil) (引用) — Shimura, Theta functions with complex multiplication, Duke Math. J. 43 (1976) 673–696. It is the key external input of Step 6: the section's core idea names it
+- [定理 2.2.1.A19](../../../../../long_paper.md#a-Space-vacElem_apply_eq_prod_lineTheta) (引用) — Tensor-product structure of the vacuum (Weil, Acta Math. 1964)
+- [定理 2.2.1.A20](../../../../../long_paper.md#a-Space-vacElem_mem_finitePart) (引用) — Immediate from the definition of 𝒲_f (ϱ(0) is the identity)
+- [定理 2.2.1.A21](../../../../../long_paper.md#a-Space-ω_ϱ) (引用) — Defining property of the Weil representation (Weil, Acta Math. 1964)
+- [定理 2.2.1.A22](../../../../../long_paper.md#a-Space-ϱ_swap) (引用) — Heisenberg group law (Weil, Acta Math. 1964)
+- [定理 2.2.1.A23](../../../../../long_paper.md#a-WeilData-upsilonU1_hasWeight) (引用) — Standard construction of splitting characters (Harris–Kudla–Sweet, Theta dichotomy for unitary groups, JAMS 1996)
+- [定理 2.2.1.A24](../../../../../long_paper.md#a-exists_natCast_smul_mem_of_isCompact) (引用) — Standard topology of the finite adeles: N! → 0 in the profinite integers (Cassels–Fröhlich, Algebraic Number Theory)
+- [定理 2.2.1.A25](../../../../../long_paper.md#a-isUnit_natCast_finAdele) (引用) — Standard: it is a unit at almost every place and nonzero at all places (Cassels–Fröhlich, Algebraic Number Theory)
+- [定理 2.2.1.A26](../../../../../long_paper.md#a-multiplierRatio_sq) (引用) — Shimura, Theta functions with complex multiplication, Duke Math. J. 43 (1976) 673–696
+- [定理 2.2.1.A27](../../../../../long_paper.md#a-tsum_le_of_separated) (引用) — Standard volume-packing argument in the geometry of numbers (Cassels, An Introduction to the Geometry of Numbers)
 
 </details>
 

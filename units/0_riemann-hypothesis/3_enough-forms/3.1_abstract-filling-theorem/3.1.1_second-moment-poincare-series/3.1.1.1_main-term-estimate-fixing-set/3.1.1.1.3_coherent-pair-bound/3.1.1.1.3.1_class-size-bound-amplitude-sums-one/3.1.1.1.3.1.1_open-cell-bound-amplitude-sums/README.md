@@ -16,7 +16,7 @@
 >
 > Each surviving integral needs a weight-preserving translate confining the weighted cut integrand to A, with the nonzero cut kernel and weight giving box membership and frame preservation transferring it back. Loose bounds multiply across real places and could exhaust the class-size allowance before adding the cutoff error. [Theorem 3.1.1.1.3.1.1.1](3.1.1.1.3.1.1.1_open-cell-estimate-one-real-place/) supplies local bounds and a full-measure set of admissible choices, [Theorem 3.1.1.1.3.1.1](./).A13 bounds the average squared norm of the weighted full-kernel integral over A, and we choose from the intersection with the positive-measure set at or below that average.
 
-### Depends on (17)
+### Depends on (20)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -35,6 +35,14 @@
 [Lemma 3.1.A1](../../../../../../../../../long_paper.md#a-Filling-unipCovolume_pos) · [Lemma 3.1.1.1.3.1.A1](../../../../../../../../../long_paper.md#a-Filling-IsNear-mul_of_mem_besselU0) · [Lemma 3.1.1.1.3.1.1.A1](../../../../../../../../../long_paper.md#a-Filling-IsNear-le_classSize_and_cellMass_le) · [Lemma 3.1.1.1.3.1.1.A2](../../../../../../../../../long_paper.md#a-Filling-exists_classUnip_mul_mem_boxedPoints) · [Lemma 3.1.1.1.3.1.1.A3](../../../../../../../../../long_paper.md#a-Filling-frameImage_mul) · [Lemma 3.1.1.1.3.1.1.A4](../../../../../../../../../long_paper.md#a-Filling-frameImage_mul_of_mem_besselU0) · [Lemma 3.1.1.1.3.1.1.A5](../../../../../../../../../long_paper.md#a-Filling-gramDiscReal_realFrameGram_ratToInf) · [Lemma 3.1.1.1.3.1.1.A6](../../../../../../../../../long_paper.md#a-Filling-hasLevel_last) · [Lemma 3.1.1.1.3.1.1.A7](../../../../../../../../../long_paper.md#a-Filling-hasSum_amplitudeSum_change_of_weight) · [Lemma 3.1.1.1.3.1.1.A8](../../../../../../../../../long_paper.md#a-Filling-inCut_of_besselKernel_ne_zero) · [Lemma 3.1.1.1.3.1.1.A10](../../../../../../../../../long_paper.md#a-Filling-isIntegral_frameProducts) · [Lemma 3.1.1.1.3.1.1.A11](../../../../../../../../../long_paper.md#a-Filling-one_le_b) · [Lemma 3.1.1.1.3.1.1.A12](../../../../../../../../../long_paper.md#a-Filling-ϱ_le) · [Lemma 3.1.1.1.3.1.1.A15](../../../../../../../../../long_paper.md#a-frameVector_mul) · [Lemma 3.1.1.1.A9](../../../../../../../../../long_paper.md#a-Filling-frameScaleSq_pos)
 
 [Open Appendix A](../../../../../../../../../long_paper.md#app-4-1-1-1-3-1-1)
+
+**Cited results (3)**
+
+3 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 3.1.1.1.3.1.1.A13](../../../../../../../../../long_paper.md#a-IsL2Contraction-pi) (cited) — Standard background: Fubini–Tonelli together with the tensor product of bounded integral operators; no specific citation
+- [Theorem 3.1.1.1.3.1.1.A14](../../../../../../../../../long_paper.md#a-eq_one_of_mem_besselU_of_fix) (cited) — Standard linear algebra on the unipotent group 𝖴, from the background library; no specific citation
+- [Theorem 3.1.1.1.3.1.1.A16](../../../../../../../../../long_paper.md#a-one_le_prod_norm_Φ) (cited) — Standard background: the norm of a nonzero algebraic integer is a nonzero rational integer; no specific citation
 
 ### Links
 
@@ -63,7 +71,7 @@
 >
 > 对每个仍有贡献的积分，都要选一个保持权重的平移，使带权截断被积函数只在 A 内非零。截断核和权重非零保证平移后的点入盒，再由标架不变推出积分变量也在盒内。各实处的上界相乘，估计一旦过松，就可能在计入截断误差前用尽类大小所允许的余量。[定理 3.1.1.1.3.1.1.1](3.1.1.1.3.1.1.1_open-cell-estimate-one-real-place/) 给出局部估计，并保证满足所有局部条件的选择构成满测度集；[定理 3.1.1.1.3.1.1](./).A13 控制 A 上带权完整核积分的范数平方的平均值，而范数平方不超过该平均值的选择构成正测度集，因此可从两集合的交集中选定平移。
 
-#### 依赖 (17)
+#### 依赖 (20)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -82,6 +90,14 @@
 [引理 3.1.A1](../../../../../../../../../long_paper.md#a-Filling-unipCovolume_pos) · [引理 3.1.1.1.3.1.A1](../../../../../../../../../long_paper.md#a-Filling-IsNear-mul_of_mem_besselU0) · [引理 3.1.1.1.3.1.1.A1](../../../../../../../../../long_paper.md#a-Filling-IsNear-le_classSize_and_cellMass_le) · [引理 3.1.1.1.3.1.1.A2](../../../../../../../../../long_paper.md#a-Filling-exists_classUnip_mul_mem_boxedPoints) · [引理 3.1.1.1.3.1.1.A3](../../../../../../../../../long_paper.md#a-Filling-frameImage_mul) · [引理 3.1.1.1.3.1.1.A4](../../../../../../../../../long_paper.md#a-Filling-frameImage_mul_of_mem_besselU0) · [引理 3.1.1.1.3.1.1.A5](../../../../../../../../../long_paper.md#a-Filling-gramDiscReal_realFrameGram_ratToInf) · [引理 3.1.1.1.3.1.1.A6](../../../../../../../../../long_paper.md#a-Filling-hasLevel_last) · [引理 3.1.1.1.3.1.1.A7](../../../../../../../../../long_paper.md#a-Filling-hasSum_amplitudeSum_change_of_weight) · [引理 3.1.1.1.3.1.1.A8](../../../../../../../../../long_paper.md#a-Filling-inCut_of_besselKernel_ne_zero) · [引理 3.1.1.1.3.1.1.A10](../../../../../../../../../long_paper.md#a-Filling-isIntegral_frameProducts) · [引理 3.1.1.1.3.1.1.A11](../../../../../../../../../long_paper.md#a-Filling-one_le_b) · [引理 3.1.1.1.3.1.1.A12](../../../../../../../../../long_paper.md#a-Filling-ϱ_le) · [引理 3.1.1.1.3.1.1.A15](../../../../../../../../../long_paper.md#a-frameVector_mul) · [引理 3.1.1.1.A9](../../../../../../../../../long_paper.md#a-Filling-frameScaleSq_pos)
 
 [打开附录 A](../../../../../../../../../long_paper.md#app-4-1-1-1-3-1-1)
+
+**引用的结果 (3)**
+
+引用了 3 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 3.1.1.1.3.1.1.A13](../../../../../../../../../long_paper.md#a-IsL2Contraction-pi) (引用) — Standard background: Fubini–Tonelli together with the tensor product of bounded integral operators; no specific citation
+- [定理 3.1.1.1.3.1.1.A14](../../../../../../../../../long_paper.md#a-eq_one_of_mem_besselU_of_fix) (引用) — Standard linear algebra on the unipotent group 𝖴, from the background library; no specific citation
+- [定理 3.1.1.1.3.1.1.A16](../../../../../../../../../long_paper.md#a-one_le_prod_norm_Φ) (引用) — Standard background: the norm of a nonzero algebraic integer is a nonzero rational integer; no specific citation
 
 </details>
 

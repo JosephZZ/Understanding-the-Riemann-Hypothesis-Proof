@@ -16,7 +16,7 @@
 >
 > For each h, the period identity needs a single block-diagonal correction that works for every basis B. If the transport varied with B, that correction could leave the product datum twisted and prevent the theta term from factoring. Witt transport using normalized frames makes the transport depend only on the column space wherever a slice contributes. Because unitary transport preserves the Gram matrix, the cutoff keeps each contributing Gram matrix in the region where the smooth extension gives the actual inverse.
 
-### Depends on (6)
+### Depends on (19)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -36,6 +36,24 @@
 [Lemma 4.2.1.1.1.1.A7](../../../../../../../../long_paper.md#a-exists_contDiff_witt) · [Lemma 4.2.1.1.1.1.A11](../../../../../../../../long_paper.md#a-thetaOnRealData_boxProd_eq_mul) · [Lemma 4.2.1.1.1.A5](../../../../../../../../long_paper.md#a-exists_rapid_with_realSlice)
 
 [Open Appendix A](../../../../../../../../long_paper.md#app-5-2-1-1-1-1)
+
+**Cited results (13)**
+
+13 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.1.A18](../../../../../../../../long_paper.md#a-isVacuum_realVac) (cited) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [Theorem 4.2.1.1.1.1.A1](../../../../../../../../long_paper.md#a-AutChar-HasWeight-baseChange_apply_inf) (cited) — Background result: the infinity type of the base change of a character of U(1) of given weight. Standard; no specific citation recorded
+- [Theorem 4.2.1.1.1.1.A2](../../../../../../../../long_paper.md#a-IsCompact-image_auto) (cited) — Standard topology
+- [Theorem 4.2.1.1.1.1.A3](../../../../../../../../long_paper.md#a-MixedModel-exists_section) (cited) — Background result of the mixed-model theory of the Weil representation, proved earlier in the development; cited without proof
+- [Theorem 4.2.1.1.1.1.A4](../../../../../../../../long_paper.md#a-U-mem_range_sum) (cited) — Standard linear algebra of block unitary matrices
+- [Theorem 4.2.1.1.1.1.A5](../../../../../../../../long_paper.md#a-U-norm_det) (cited) — Standard
+- [Theorem 4.2.1.1.1.1.A6](../../../../../../../../long_paper.md#a-exists_contDiff_eventuallyEq) (cited) — Standard analysis (multiply by a bump function)
+- [Theorem 4.2.1.1.1.1.A8](../../../../../../../../long_paper.md#a-ideleAbs_eq_prod_of_v_eq_one) (cited) — Standard (product formula conventions for ideles)
+- [Theorem 4.2.1.1.1.1.A9](../../../../../../../../long_paper.md#a-isRapidDatum_vacVector) (cited) — Standard (Gaussian moments are finite)
+- [Theorem 4.2.1.1.1.1.A10](../../../../../../../../long_paper.md#a-lintegral_weightedNorm_smul_le) (cited) — Routine integral estimate from the definition of weighted norms; background result
+- [Theorem 4.2.1.1.1.1.A12](../../../../../../../../long_paper.md#a-weightedNorm_integral_le) (cited) — Standard (Minkowski's integral inequality)
+- [Theorem 4.2.1.1.1.1.A13](../../../../../../../../long_paper.md#a-weightedNorm_realHeisOp_le) (cited) — Routine estimate (change of variables and the triangle inequality); background result
+- [Theorem 4.2.1.1.1.A3](../../../../../../../../long_paper.md#a-instIsBaseAdaptedSymm) (cited) — Elementary property of adapted Witt decompositions (Kudla–Rallis). Cited, not proved
 
 ### Links
 
@@ -64,7 +82,7 @@
 >
 > 对每个 h，周期恒等式都要求同一个分块对角校正适用于所有基底 B。若输运随 B 改变，固定的校正就可能无法还原乘积数据，使 theta 项无法按所需方式分解。用归一化标架作 Witt 输运，就能让有贡献的切片上的输运只依赖于列空间。由于酉输运保持 Gram 矩阵，截断保证这些矩阵都落在光滑延拓确实给出矩阵逆的区域内。
 
-#### 依赖 (6)
+#### 依赖 (19)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -84,6 +102,24 @@
 [引理 4.2.1.1.1.1.A7](../../../../../../../../long_paper.md#a-exists_contDiff_witt) · [引理 4.2.1.1.1.1.A11](../../../../../../../../long_paper.md#a-thetaOnRealData_boxProd_eq_mul) · [引理 4.2.1.1.1.A5](../../../../../../../../long_paper.md#a-exists_rapid_with_realSlice)
 
 [打开附录 A](../../../../../../../../long_paper.md#app-5-2-1-1-1-1)
+
+**引用的结果 (13)**
+
+引用了 13 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.1.A18](../../../../../../../../long_paper.md#a-isVacuum_realVac) (引用) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [定理 4.2.1.1.1.1.A1](../../../../../../../../long_paper.md#a-AutChar-HasWeight-baseChange_apply_inf) (引用) — Background result: the infinity type of the base change of a character of U(1) of given weight. Standard; no specific citation recorded
+- [定理 4.2.1.1.1.1.A2](../../../../../../../../long_paper.md#a-IsCompact-image_auto) (引用) — Standard topology
+- [定理 4.2.1.1.1.1.A3](../../../../../../../../long_paper.md#a-MixedModel-exists_section) (引用) — Background result of the mixed-model theory of the Weil representation, proved earlier in the development; cited without proof
+- [定理 4.2.1.1.1.1.A4](../../../../../../../../long_paper.md#a-U-mem_range_sum) (引用) — Standard linear algebra of block unitary matrices
+- [定理 4.2.1.1.1.1.A5](../../../../../../../../long_paper.md#a-U-norm_det) (引用) — Standard
+- [定理 4.2.1.1.1.1.A6](../../../../../../../../long_paper.md#a-exists_contDiff_eventuallyEq) (引用) — Standard analysis (multiply by a bump function)
+- [定理 4.2.1.1.1.1.A8](../../../../../../../../long_paper.md#a-ideleAbs_eq_prod_of_v_eq_one) (引用) — Standard (product formula conventions for ideles)
+- [定理 4.2.1.1.1.1.A9](../../../../../../../../long_paper.md#a-isRapidDatum_vacVector) (引用) — Standard (Gaussian moments are finite)
+- [定理 4.2.1.1.1.1.A10](../../../../../../../../long_paper.md#a-lintegral_weightedNorm_smul_le) (引用) — Routine integral estimate from the definition of weighted norms; background result
+- [定理 4.2.1.1.1.1.A12](../../../../../../../../long_paper.md#a-weightedNorm_integral_le) (引用) — Standard (Minkowski's integral inequality)
+- [定理 4.2.1.1.1.1.A13](../../../../../../../../long_paper.md#a-weightedNorm_realHeisOp_le) (引用) — Routine estimate (change of variables and the triangle inequality); background result
+- [定理 4.2.1.1.1.A3](../../../../../../../../long_paper.md#a-instIsBaseAdaptedSymm) (引用) — Elementary property of adapted Witt decompositions (Kudla–Rallis). Cited, not proved
 
 </details>
 

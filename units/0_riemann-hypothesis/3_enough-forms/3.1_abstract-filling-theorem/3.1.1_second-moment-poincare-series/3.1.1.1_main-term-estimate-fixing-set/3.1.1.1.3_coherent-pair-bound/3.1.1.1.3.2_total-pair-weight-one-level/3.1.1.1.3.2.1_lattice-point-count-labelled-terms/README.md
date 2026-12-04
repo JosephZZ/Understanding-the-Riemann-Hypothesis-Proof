@@ -16,7 +16,7 @@
 >
 > The proof hinges on finding an integral skew-Hermitian parameter that closes the remaining gap in the e-coordinates exactly. At lower levels, the padded rows introduce extra terms into the adjugate calculation that would spoil the match. The Eichler–Siegel correction uses short shared vectors and a large modulus to put the relevant scaled algebraic integers below one in absolute value at every embedding. This forces the extra terms to vanish, so the skew relation from unitarity gives the required parameter.
 
-### Depends on (23)
+### Depends on (41)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -32,6 +32,29 @@
 [Lemma 3.1.1.1.A1](../../../../../../../../../long_paper.md#a-Filling-levelPrime_prime) · [Lemma 3.1.1.1.2.A6](../../../../../../../../../long_paper.md#a-Filling-det_paddedLeading) · [Lemma 3.1.1.1.3.1.1.A3](../../../../../../../../../long_paper.md#a-Filling-frameImage_mul) · [Lemma 3.1.1.1.3.1.1.A10](../../../../../../../../../long_paper.md#a-Filling-isIntegral_frameProducts) · [Lemma 3.1.1.1.3.2.1.A2](../../../../../../../../../long_paper.md#a-Filling-HasLevel-norm_shared_vector_lt) · [Lemma 3.1.1.1.3.2.1.A3](../../../../../../../../../long_paper.md#a-Filling-IsLabelledTerm-eq_of_frameImage_eq) · [Lemma 3.1.1.1.3.2.1.A4](../../../../../../../../../long_paper.md#a-Filling-IsNear-norm_frameProducts_le) · [Lemma 3.1.1.1.3.2.1.A5](../../../../../../../../../long_paper.md#a-Filling-IsNear-norm_map_leadingMinor_le) · [Lemma 3.1.1.1.3.2.1.A6](../../../../../../../../../long_paper.md#a-Filling-encard_integral_le) · [Lemma 3.1.1.1.3.2.1.A7](../../../../../../../../../long_paper.md#a-Filling-exists_mem_classUnip) · [Lemma 3.1.1.1.3.2.1.A8](../../../../../../../../../long_paper.md#a-Filling-g_le_b_pow) · [Lemma 3.1.1.1.3.2.1.A9](../../../../../../../../../long_paper.md#a-Filling-submoduleIndex_smul_ne_zero) · [Lemma 3.1.1.1.3.2.1.A10](../../../../../../../../../long_paper.md#a-Filling-termsOver-isIntMatrix_termPosition) · [Lemma 3.1.1.1.3.2.1.A12](../../../../../../../../../long_paper.md#a-Filling-tsum_le_of_colouring) · [Lemma 3.1.1.1.3.2.1.A13](../../../../../../../../../long_paper.md#a-Filling-tsum_le_of_encard_range_le) · [Lemma 3.1.1.1.3.A6](../../../../../../../../../long_paper.md#a-Filling-submoduleIndex_smul_intVectors) · [Lemma 3.1.1.1.3.A11](../../../../../../../../../long_paper.md#a-Filling-termsOver-mul) · [Lemma 3.1.1.1.3.A14](../../../../../../../../../long_paper.md#a-Filling-isUnimodular_latMiddle) · [Lemma 3.1.1.1.3.A16](../../../../../../../../../long_paper.md#a-Filling-gram_classCoordX₀) · [Lemma 3.1.1.1.A18](../../../../../../../../../long_paper.md#a-Filling-frameGram_termPosition) · [Lemma 3.1.1.A2](../../../../../../../../../long_paper.md#a-Filling-levelPrime_le)
 
 [Open Appendix A](../../../../../../../../../long_paper.md#app-4-1-1-1-3-2-1)
+
+**Cited results (18)**
+
+18 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.2.1.1.A25](../../../../../../../../../long_paper.md#a-map_star_complex) (cited) — Standard property of CM fields
+- [Theorem 3.1.1.1.3.A1](../../../../../../../../../long_paper.md#a-abs_norm_eq_prod_norm_sq) (cited) — Standard fact (the norm is the product over all embeddings, which come in conjugate pairs); only cited
+- [Theorem 3.1.1.1.3.1.A8](../../../../../../../../../long_paper.md#a-col_mem_colLattice) (cited) — Background fact on lattices; cf. Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra
+- [Theorem 3.1.1.1.3.2.1.A14](../../../../../../../../../long_paper.md#a-IsIntMatrix-adjugate) (cited) — Standard linear algebra over commutative rings (e.g. Lang, Algebra, Ch. XIII)
+- [Theorem 3.1.1.1.3.2.1.A15](../../../../../../../../../long_paper.md#a-IsIntMatrix-smul) (cited) — Standard: Ô is a ring
+- [Theorem 3.1.1.1.3.2.1.A16](../../../../../../../../../long_paper.md#a-IsIntMatrix-sub) (cited) — Standard: Ô is a ring
+- [Theorem 3.1.1.1.3.2.1.A17](../../../../../../../../../long_paper.md#a-IsPrimitiveMatrix-mul_iff) (cited) — Standard fact on primitive matrices over Ô (e.g. Newman, Integral Matrices)
+- [Theorem 3.1.1.1.3.2.1.A18](../../../../../../../../../long_paper.md#a-algebraMap_mem_Ô) (cited) — Standard algebraic number theory (Neukirch, Ch. I–II)
+- [Theorem 3.1.1.1.3.2.1.A19](../../../../../../../../../long_paper.md#a-eq_zero_of_norm_Φ) (cited) — V. Platonov, A. Rapinchuk, Algebraic groups and number theory. Its norm is an integer of absolute value less than 1
+- [Theorem 3.1.1.1.3.2.1.A20](../../../../../../../../../long_paper.md#a-genIndex_algebraMap) (cited) — Standard algebraic number theory (product formula; Neukirch, Ch. III)
+- [Theorem 3.1.1.1.3.2.1.A21](../../../../../../../../../long_paper.md#a-genIndex_pos) (cited) — Standard: the module of a Haar measure is positive (Weil, Basic Number Theory)
+- [Theorem 3.1.1.1.3.2.1.A22](../../../../../../../../../long_paper.md#a-isPrimitiveMatrix_iff) (cited) — Standard characterisation of primitive matrices over Ô
+- [Theorem 3.1.1.1.3.2.1.A23](../../../../../../../../../long_paper.md#a-star_algebraMap_finAdele) (cited) — Standard: conjugation extends continuously to 𝔸_f
+- [Theorem 3.1.1.1.3.2.1.A24](../../../../../../../../../long_paper.md#a-star_mem_Ô) (cited) — Standard: conjugation permutes the finite places and their rings of integers
+- [Theorem 3.1.1.1.3.2.A4](../../../../../../../../../long_paper.md#a-Filling-submoduleIndex_dvd_of_le) (cited) — Standard group theory: K′/(K′ ∩ K) embeds in (P(M) + K)/K, which is a quotient of M/(M ∩ D) (e.g. Lang, Algebra, Ch. I)
+- [Theorem 3.1.1.1.3.2.A6](../../../../../../../../../long_paper.md#a-IsIntMatrix-mulVec) (cited) — Standard: Ô is a ring
+- [Theorem 3.1.1.1.3.A4](../../../../../../../../../long_paper.md#a-IsIntMatrix-mul) (cited) — Standard; only cited
+- [Theorem 3.1.1.1.3.A5](../../../../../../../../../long_paper.md#a-IsIntMatrix-det_mem) (cited) — Standard; only cited
 
 ### Links
 
@@ -60,7 +83,7 @@
 >
 > 证明的关键在于找到一个整的斜厄米参数，恰好消去 e 坐标上剩余的差值。在较低层级，补入的行会在伴随矩阵的计算中产生多余项，使校正后的坐标无法精确吻合。在 Eichler–Siegel 校正中，模 d 同余保证相关条目经缩放后是代数整数，而公共向量足够短、模数足够大，使这些整数在每个嵌入下的绝对值都小于一。这样一来，多余项必为零，再利用酉性给出的斜厄米关系，就能构造出所需的参数。
 
-#### 依赖 (23)
+#### 依赖 (41)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -76,6 +99,29 @@
 [引理 3.1.1.1.A1](../../../../../../../../../long_paper.md#a-Filling-levelPrime_prime) · [引理 3.1.1.1.2.A6](../../../../../../../../../long_paper.md#a-Filling-det_paddedLeading) · [引理 3.1.1.1.3.1.1.A3](../../../../../../../../../long_paper.md#a-Filling-frameImage_mul) · [引理 3.1.1.1.3.1.1.A10](../../../../../../../../../long_paper.md#a-Filling-isIntegral_frameProducts) · [引理 3.1.1.1.3.2.1.A2](../../../../../../../../../long_paper.md#a-Filling-HasLevel-norm_shared_vector_lt) · [引理 3.1.1.1.3.2.1.A3](../../../../../../../../../long_paper.md#a-Filling-IsLabelledTerm-eq_of_frameImage_eq) · [引理 3.1.1.1.3.2.1.A4](../../../../../../../../../long_paper.md#a-Filling-IsNear-norm_frameProducts_le) · [引理 3.1.1.1.3.2.1.A5](../../../../../../../../../long_paper.md#a-Filling-IsNear-norm_map_leadingMinor_le) · [引理 3.1.1.1.3.2.1.A6](../../../../../../../../../long_paper.md#a-Filling-encard_integral_le) · [引理 3.1.1.1.3.2.1.A7](../../../../../../../../../long_paper.md#a-Filling-exists_mem_classUnip) · [引理 3.1.1.1.3.2.1.A8](../../../../../../../../../long_paper.md#a-Filling-g_le_b_pow) · [引理 3.1.1.1.3.2.1.A9](../../../../../../../../../long_paper.md#a-Filling-submoduleIndex_smul_ne_zero) · [引理 3.1.1.1.3.2.1.A10](../../../../../../../../../long_paper.md#a-Filling-termsOver-isIntMatrix_termPosition) · [引理 3.1.1.1.3.2.1.A12](../../../../../../../../../long_paper.md#a-Filling-tsum_le_of_colouring) · [引理 3.1.1.1.3.2.1.A13](../../../../../../../../../long_paper.md#a-Filling-tsum_le_of_encard_range_le) · [引理 3.1.1.1.3.A6](../../../../../../../../../long_paper.md#a-Filling-submoduleIndex_smul_intVectors) · [引理 3.1.1.1.3.A11](../../../../../../../../../long_paper.md#a-Filling-termsOver-mul) · [引理 3.1.1.1.3.A14](../../../../../../../../../long_paper.md#a-Filling-isUnimodular_latMiddle) · [引理 3.1.1.1.3.A16](../../../../../../../../../long_paper.md#a-Filling-gram_classCoordX₀) · [引理 3.1.1.1.A18](../../../../../../../../../long_paper.md#a-Filling-frameGram_termPosition) · [引理 3.1.1.A2](../../../../../../../../../long_paper.md#a-Filling-levelPrime_le)
 
 [打开附录 A](../../../../../../../../../long_paper.md#app-4-1-1-1-3-2-1)
+
+**引用的结果 (18)**
+
+引用了 18 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.2.1.1.A25](../../../../../../../../../long_paper.md#a-map_star_complex) (引用) — Standard property of CM fields
+- [定理 3.1.1.1.3.A1](../../../../../../../../../long_paper.md#a-abs_norm_eq_prod_norm_sq) (引用) — Standard fact (the norm is the product over all embeddings, which come in conjugate pairs); only cited
+- [定理 3.1.1.1.3.1.A8](../../../../../../../../../long_paper.md#a-col_mem_colLattice) (引用) — Background fact on lattices; cf. Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra
+- [定理 3.1.1.1.3.2.1.A14](../../../../../../../../../long_paper.md#a-IsIntMatrix-adjugate) (引用) — Standard linear algebra over commutative rings (e.g. Lang, Algebra, Ch. XIII)
+- [定理 3.1.1.1.3.2.1.A15](../../../../../../../../../long_paper.md#a-IsIntMatrix-smul) (引用) — Standard: Ô is a ring
+- [定理 3.1.1.1.3.2.1.A16](../../../../../../../../../long_paper.md#a-IsIntMatrix-sub) (引用) — Standard: Ô is a ring
+- [定理 3.1.1.1.3.2.1.A17](../../../../../../../../../long_paper.md#a-IsPrimitiveMatrix-mul_iff) (引用) — Standard fact on primitive matrices over Ô (e.g. Newman, Integral Matrices)
+- [定理 3.1.1.1.3.2.1.A18](../../../../../../../../../long_paper.md#a-algebraMap_mem_Ô) (引用) — Standard algebraic number theory (Neukirch, Ch. I–II)
+- [定理 3.1.1.1.3.2.1.A19](../../../../../../../../../long_paper.md#a-eq_zero_of_norm_Φ) (引用) — V. Platonov, A. Rapinchuk, Algebraic groups and number theory. Its norm is an integer of absolute value less than 1
+- [定理 3.1.1.1.3.2.1.A20](../../../../../../../../../long_paper.md#a-genIndex_algebraMap) (引用) — Standard algebraic number theory (product formula; Neukirch, Ch. III)
+- [定理 3.1.1.1.3.2.1.A21](../../../../../../../../../long_paper.md#a-genIndex_pos) (引用) — Standard: the module of a Haar measure is positive (Weil, Basic Number Theory)
+- [定理 3.1.1.1.3.2.1.A22](../../../../../../../../../long_paper.md#a-isPrimitiveMatrix_iff) (引用) — Standard characterisation of primitive matrices over Ô
+- [定理 3.1.1.1.3.2.1.A23](../../../../../../../../../long_paper.md#a-star_algebraMap_finAdele) (引用) — Standard: conjugation extends continuously to 𝔸_f
+- [定理 3.1.1.1.3.2.1.A24](../../../../../../../../../long_paper.md#a-star_mem_Ô) (引用) — Standard: conjugation permutes the finite places and their rings of integers
+- [定理 3.1.1.1.3.2.A4](../../../../../../../../../long_paper.md#a-Filling-submoduleIndex_dvd_of_le) (引用) — Standard group theory: K′/(K′ ∩ K) embeds in (P(M) + K)/K, which is a quotient of M/(M ∩ D) (e.g. Lang, Algebra, Ch. I)
+- [定理 3.1.1.1.3.2.A6](../../../../../../../../../long_paper.md#a-IsIntMatrix-mulVec) (引用) — Standard: Ô is a ring
+- [定理 3.1.1.1.3.A4](../../../../../../../../../long_paper.md#a-IsIntMatrix-mul) (引用) — Standard; only cited
+- [定理 3.1.1.1.3.A5](../../../../../../../../../long_paper.md#a-IsIntMatrix-det_mem) (引用) — Standard; only cited
 
 </details>
 

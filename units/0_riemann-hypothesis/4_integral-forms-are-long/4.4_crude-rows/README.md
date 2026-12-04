@@ -16,7 +16,7 @@
 >
 > The proof hinges on using the estimates on the last path while keeping a single normalization for the whole lift. If the transfer factor varied with the coordinate test, clearing the end-period denominators could still leave denominators in the lift after a common rescaling. [Theorem 4.4.2](4.4.2_climbing-grid/) lets the twist alone determine the factor, so the proof can rescale the lift before choosing which coordinate to test.
 
-### Depends on (40)
+### Depends on (55)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -47,6 +47,26 @@ Also given to the AI: [Lemma 4.3.2.1a](../4.3_cost-one-lift/4.3.2_twisted-hecke-
 
 [Open Appendix A](../../../../long_paper.md#app-5-4)
 
+**Cited results (15)**
+
+15 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.A19](../../../../long_paper.md#a-relIndex_ne_zero_of_isLevel) (cited) — Standard: K₀ is compact and the subgroup is open. See V. Platonov, A. Rapinchuk, Algebraic groups and number theory
+- [Theorem 2.3.4.A16](../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (cited) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [Theorem 2.3.4.A27](../../../../long_paper.md#a-levelSpace_anti) (cited) — Immediate from the definitions
+- [Theorem 2.3.4.A28](../../../../long_paper.md#a-levelSpace_smoothFormRep_apply) (cited) — Definition of algebraic modular forms (Gross 1999, §4; cf. Goodman–Wallach 2009)
+- [Theorem 3.1.1.1.3.2.2.A12](../../../../long_paper.md#a-classIntegral_eq_classSum) (cited) — G. Shimura, Introduction to the Arithmetic Theory of Automorphic Functions (1971); Greenberg–Voight, Lattice methods for algebraic modular forms on classical…
+- [Theorem 4.1.3.A35](../../../../long_paper.md#a-weylGauge_le_one_of_integralAbove) (cited) — Definition of the gauge; background
+- [Theorem 4.3.2.2.A11](../../../../long_paper.md#a-weylGauge_deltaForm_le) (cited) — Background on integral structures of algebraic modular forms (Gross): the values are integral translates of v
+- [Theorem 4.3.A5](../../../../long_paper.md#a-hookNumber_ne_zero) (cited) — Standard: the hook number is the squared Fock norm ⟨f, f⟩ of a non-zero integral polynomial, hence a positive integer
+- [Theorem 4.4.A11](../../../../long_paper.md#a-Space-integral_mul_eq_classIntegral) (cited) — Standard: Schur orthogonality on the compact real group; Gross, Algebraic modular forms (1999)
+- [Theorem 4.4.A12](../../../../long_paper.md#a-Space-isAutomorphic_algFormCoeff) (cited) — Standard; Gross, Algebraic modular forms (1999)
+- [Theorem 4.4.A13](../../../../long_paper.md#a-classSum_deltaForm) (cited) — Standard; Goodman–Wallach, Symmetry, Representations, and Invariants (2009)
+- [Theorem 4.4.A14](../../../../long_paper.md#a-exists_dual_pairing_of_isHCParam) (cited) (**given to the AI**) — Highest-weight theory of Schur modules; Jantzen, Representations of Algebraic Groups (2003), II.2. Key: Steps 4, 7 and 8 read coordinates and norms through A…
+- [Theorem 4.4.A15](../../../../long_paper.md#a-hookNumber_le) (cited) — Standard estimate for the Fock norm of a product of minors
+- [Theorem 4.4.A16](../../../../long_paper.md#a-hookNumber_pos) (cited) — Standard: it is the squared Fock norm of a nonzero integral polynomial
+- [Theorem 4.4.A18](../../../../long_paper.md#a-weylNormSq_deltaForm_le) (cited) — Standard property of delta forms; Gross (1999)
+
 ### Links
 
 - Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.4.1>
@@ -74,7 +94,7 @@ Also given to the AI: [Lemma 4.3.2.1a](../4.3_cost-one-lift/4.3.2_twisted-hecke-
 >
 > 证明的关键是既能用上最后一条路径上的估计，又能让整个提升共用一个归一化因子。若转移因子随坐标测试而变，即使清除了末端周期的分母，统一缩放后的提升仍可能有坐标不整。借助[定理 4.4.2](4.4.2_climbing-grid/)，归一化因子只由扭转决定，因此在选定要测试的坐标之前就能对整个提升作统一缩放。
 
-#### 依赖 (40)
+#### 依赖 (55)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -104,6 +124,26 @@ AI 测试中还提供了：[引理 4.3.2.1a](../4.3_cost-one-lift/4.3.2_twisted-
 [引理 2.1.1.1.1.A17](../../../../long_paper.md#a-isAdmissibleComb_name) · [引理 2.1.1.1.A7](../../../../long_paper.md#a-Data-levelY_le_chosenLevel) · [引理 2.2.1.A2](../../../../long_paper.md#a-Parameters-N₁_mul_α_mem) · [命题 2.3.2.A6](../../../../long_paper.md#a-Parameters-mem_raises_of_jet_bound) · [命题 2.3.2.A7](../../../../long_paper.md#a-Parameters-norm_jetSeries_le) · [命题 2.3.A22](../../../../long_paper.md#a-Parameters-mem_raises_of_standardData) · [命题 2.3.A24](../../../../long_paper.md#a-CMLattice-jet_theta_prod_integral) · [引理 4.1.A24](../../../../long_paper.md#a-exists_isHCParam_of_hasGap) · [引理 4.2.1.A9](../../../../long_paper.md#a-Data-gridChar_hasWeight) · [引理 4.3.1.3.A5](../../../../long_paper.md#a-Data-norm_mul_gProd_pow_mem_modulus) · [引理 4.3.1.A5](../../../../long_paper.md#a-Data-hasLogBound_f) · [引理 4.3.2.1.2.A11](../../../../long_paper.md#a-Data-c_ge) · [引理 4.3.2.1.A21](../../../../long_paper.md#a-Parameters-norm_periodFactor_mul_conj_le_one) · [引理 4.3.2.A12](../../../../long_paper.md#a-Data-classAut_eq_bot_of_le_chosenLevel) · [引理 4.4.A1](../../../../long_paper.md#a-Data-boxes_endWeightData_le) · [引理 4.4.A2](../../../../long_paper.md#a-Data-endLevel_le_principalLevel) · [命题 4.4.A3](../../../../long_paper.md#a-Data-endPeriod_le) (**AI 测试中提供**) · [命题 4.4.A4](../../../../long_paper.md#a-Data-gridPeriod_eq_endPeriod) (**AI 测试中提供**) · [引理 4.4.A5](../../../../long_paper.md#a-Data-isHCParam_Y) · [引理 4.4.A6](../../../../long_paper.md#a-Data-isStd_gridSpace) · [引理 4.4.A7](../../../../long_paper.md#a-Data-isStd_spaceY) · [引理 4.4.A8](../../../../long_paper.md#a-Data-piGBar_dvd_gridLevelGen) · [引理 4.4.A9](../../../../long_paper.md#a-Data-principalLevel_le_chosenLevel) · [引理 4.4.A10](../../../../long_paper.md#a-Parameters-cycloConductor_mem_different) · [命题 4.4.A17](../../../../long_paper.md#a-span_isShort_eq_top) (**AI 测试中提供**) · [引理 4.4.A19](../../../../long_paper.md#a-Parameters-inv_α_mem) · [引理 4.4.A20](../../../../long_paper.md#a-Data-instHasLogBoundCastRealNMHAddHMulOfScientificTrueLogXIteEqBoolOfNat) · [引理 4.4.A22](../../../../long_paper.md#a-Parameters-smul_vacuumDatum_mem_standardData) · [引理 4.4.A23](../../../../long_paper.md#a-Parameters-mem_raises_of_dvd)
 
 [打开附录 A](../../../../long_paper.md#app-5-4)
+
+**引用的结果 (15)**
+
+引用了 15 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.A19](../../../../long_paper.md#a-relIndex_ne_zero_of_isLevel) (引用) — Standard: K₀ is compact and the subgroup is open. See V. Platonov, A. Rapinchuk, Algebraic groups and number theory
+- [定理 2.3.4.A16](../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (引用) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [定理 2.3.4.A27](../../../../long_paper.md#a-levelSpace_anti) (引用) — Immediate from the definitions
+- [定理 2.3.4.A28](../../../../long_paper.md#a-levelSpace_smoothFormRep_apply) (引用) — Definition of algebraic modular forms (Gross 1999, §4; cf. Goodman–Wallach 2009)
+- [定理 3.1.1.1.3.2.2.A12](../../../../long_paper.md#a-classIntegral_eq_classSum) (引用) — G. Shimura, Introduction to the Arithmetic Theory of Automorphic Functions (1971); Greenberg–Voight, Lattice methods for algebraic modular forms on classical…
+- [定理 4.1.3.A35](../../../../long_paper.md#a-weylGauge_le_one_of_integralAbove) (引用) — Definition of the gauge; background
+- [定理 4.3.2.2.A11](../../../../long_paper.md#a-weylGauge_deltaForm_le) (引用) — Background on integral structures of algebraic modular forms (Gross): the values are integral translates of v
+- [定理 4.3.A5](../../../../long_paper.md#a-hookNumber_ne_zero) (引用) — Standard: the hook number is the squared Fock norm ⟨f, f⟩ of a non-zero integral polynomial, hence a positive integer
+- [定理 4.4.A11](../../../../long_paper.md#a-Space-integral_mul_eq_classIntegral) (引用) — Standard: Schur orthogonality on the compact real group; Gross, Algebraic modular forms (1999)
+- [定理 4.4.A12](../../../../long_paper.md#a-Space-isAutomorphic_algFormCoeff) (引用) — Standard; Gross, Algebraic modular forms (1999)
+- [定理 4.4.A13](../../../../long_paper.md#a-classSum_deltaForm) (引用) — Standard; Goodman–Wallach, Symmetry, Representations, and Invariants (2009)
+- [定理 4.4.A14](../../../../long_paper.md#a-exists_dual_pairing_of_isHCParam) (引用) (**AI 测试中提供**) — Highest-weight theory of Schur modules; Jantzen, Representations of Algebraic Groups (2003), II.2. Key: Steps 4, 7 and 8 read coordinates and norms through A…
+- [定理 4.4.A15](../../../../long_paper.md#a-hookNumber_le) (引用) — Standard estimate for the Fock norm of a product of minors
+- [定理 4.4.A16](../../../../long_paper.md#a-hookNumber_pos) (引用) — Standard: it is the squared Fock norm of a nonzero integral polynomial
+- [定理 4.4.A18](../../../../long_paper.md#a-weylNormSq_deltaForm_le) (引用) — Standard property of delta forms; Gross (1999)
 
 </details>
 

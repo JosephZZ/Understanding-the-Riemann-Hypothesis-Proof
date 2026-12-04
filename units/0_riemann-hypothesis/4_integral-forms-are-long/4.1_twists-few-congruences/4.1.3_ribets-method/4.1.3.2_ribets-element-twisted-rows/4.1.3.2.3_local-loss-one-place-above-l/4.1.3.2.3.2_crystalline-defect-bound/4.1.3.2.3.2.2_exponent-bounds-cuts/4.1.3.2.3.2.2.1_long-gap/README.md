@@ -16,7 +16,7 @@
 >
 > The proof hinges on recovering a lift from the frame expansion while keeping the exponent bound and Galois invariance to depth A. Division by E can lower the bound, and correcting a shallower projection error could spoil the depth. **E-adic digit extraction** uses constant digits to preserve invariance and raises surviving positive bounds to A by induction. By monicity, the N-th digit projects to ℓ^{4δ}c_i up to an error of depth A, so multiplying by ℓ^κ and subtracting the lifted error gives the required lift.
 
-### Depends on (16)
+### Depends on (21)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -34,6 +34,16 @@
 [Proposition 4.1.3.2.3.2.2.1.A6](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_stdExponent_iff) (**given to the AI**) · [Lemma 4.1.3.2.3.2.2.1.A7](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-letterProj_mem_of_valueFieldPoints) · [Lemma 4.1.3.2.3.2.2.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-letterProj_mem_constantsModE) · [Lemma 4.1.3.2.3.2.2.1.A9](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-constantAt_mem_locLetterPart) · [Lemma 4.1.3.2.3.2.2.1.A10](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_mem_liftIdeal_iff) · [Lemma 4.1.3.2.3.2.2.1.A11](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-coordRetract) · [Proposition 4.1.3.2.3.2.2.1.A12](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_lift_of_mem_liftIdeal) (**given to the AI**) · [Lemma 4.1.3.2.3.2.3.1.1.A3](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-frobEUnit_zpow_mem_withExponents) · [Lemma 4.1.3.2.3.2.3.1.1.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-frobEUnit_zpow_smul_mem_kisinLoc) · [Lemma 4.1.3.2.3.2.3.1.1.A6](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-smul_sub_mem_withExponents) · [Lemma 4.1.3.2.3.2.3.1.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_le) · [Proposition 4.1.3.2.3.2.3.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) (**given to the AI**)
 
 [Open Appendix A](../../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-2-1)
+
+**Cited results (5)**
+
+5 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.3.2.3.2.2.1.A1](../../../../../../../../../../long_paper.md#a-Lift-Chart-exists_dvd_sub_sum_z_pow) (cited) — Weierstrass division in Λ[[z]] by the distinguished polynomial φ^n(E), which has degree ℓ^n e (Weierstrass preparation; e.g. Lang, Cyclotomic Fields, Ch. 5)
+- [Theorem 4.1.3.2.3.2.2.1.A2](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-phi_pow_smul_z) (cited) — Part of the Breuil–Kisin set-up: the Frobenius on 𝔖 extends Frobenius on Λ and raises z to the ℓ-th power (Kisin, Crystalline representations and F-crystals,…
+- [Theorem 4.1.3.2.3.2.2.1.A3](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-frame_theorem) (cited) — Kisin, Crystalline representations and F-crystals (2006), with the integral comparison of A_inf-lattices. The core idea of this section names it: it supplies…
+- [Theorem 4.1.3.2.3.2.2.1.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-Hom-wittMap_mem_frobKisinAinf) (cited) — Functoriality of the Breuil–Kisin module (Kisin 2006)
+- [Theorem 4.1.3.2.3.2.2.1.A5](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-Hom-comp_wittMap_mem_forms) (cited) — Equivariance of F; part of the standard set-up of forms on Breuil–Kisin lattices
 
 ### Links
 
@@ -62,7 +72,7 @@
 >
 > 证明的关口在于从标架展开中得到一个提升，同时保住指数下界和模深度 A 的伽罗瓦不变性。除以 E 可能降低指数下界，而投影误差若达不到深度 A，校正时就可能破坏这一深度。**E 进数位提取**用常数数位保持不变性，并通过归纳把仍为正的指数下界提高到 A。由于多项式首一，第 N 位的投影与 ℓ^{4δ}c_i 只相差一个深度至少为 A 的误差，因此乘以 ℓ^κ 后减去相应的误差提升，就得到所需的提升。
 
-#### 依赖 (16)
+#### 依赖 (21)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -80,6 +90,16 @@
 [命题 4.1.3.2.3.2.2.1.A6](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_stdExponent_iff) (**AI 测试中提供**) · [引理 4.1.3.2.3.2.2.1.A7](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-letterProj_mem_of_valueFieldPoints) · [引理 4.1.3.2.3.2.2.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-letterProj_mem_constantsModE) · [引理 4.1.3.2.3.2.2.1.A9](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-constantAt_mem_locLetterPart) · [引理 4.1.3.2.3.2.2.1.A10](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_mem_liftIdeal_iff) · [引理 4.1.3.2.3.2.2.1.A11](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-coordRetract) · [命题 4.1.3.2.3.2.2.1.A12](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_lift_of_mem_liftIdeal) (**AI 测试中提供**) · [引理 4.1.3.2.3.2.3.1.1.A3](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-frobEUnit_zpow_mem_withExponents) · [引理 4.1.3.2.3.2.3.1.1.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-frobEUnit_zpow_smul_mem_kisinLoc) · [引理 4.1.3.2.3.2.3.1.1.A6](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-smul_sub_mem_withExponents) · [引理 4.1.3.2.3.2.3.1.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_le) · [命题 4.1.3.2.3.2.3.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) (**AI 测试中提供**)
 
 [打开附录 A](../../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-2-1)
+
+**引用的结果 (5)**
+
+引用了 5 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.3.2.3.2.2.1.A1](../../../../../../../../../../long_paper.md#a-Lift-Chart-exists_dvd_sub_sum_z_pow) (引用) — Weierstrass division in Λ[[z]] by the distinguished polynomial φ^n(E), which has degree ℓ^n e (Weierstrass preparation; e.g. Lang, Cyclotomic Fields, Ch. 5)
+- [定理 4.1.3.2.3.2.2.1.A2](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-phi_pow_smul_z) (引用) — Part of the Breuil–Kisin set-up: the Frobenius on 𝔖 extends Frobenius on Λ and raises z to the ℓ-th power (Kisin, Crystalline representations and F-crystals,…
+- [定理 4.1.3.2.3.2.2.1.A3](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-frame_theorem) (引用) — Kisin, Crystalline representations and F-crystals (2006), with the integral comparison of A_inf-lattices. The core idea of this section names it: it supplies…
+- [定理 4.1.3.2.3.2.2.1.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-Hom-wittMap_mem_frobKisinAinf) (引用) — Functoriality of the Breuil–Kisin module (Kisin 2006)
+- [定理 4.1.3.2.3.2.2.1.A5](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-Hom-comp_wittMap_mem_forms) (引用) — Equivariance of F; part of the standard set-up of forms on Breuil–Kisin lattices
 
 </details>
 

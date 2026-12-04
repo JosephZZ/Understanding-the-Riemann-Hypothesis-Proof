@@ -16,7 +16,7 @@
 >
 > For each spanning lift, the same Hecke operator must clear denominators on projected tested forms after a fixed scaling and keep the valuation of its eigenvalue on that lift under control. If the eigenvalue is too divisible by ℓ, dividing it out in the determinant estimate puts back more denominator than the bound allows. [Theorem 4.1.3.2](4.1.3.2_ribets-element-twisted-rows/) encodes the Selmer length bound through the Ribet determinant, and [Theorem 4.1.3.3](4.1.3.3_deformed-trace-one-auxiliary-level/) uses the deformed trace to preserve that bound while enforcing integrality.
 
-### Depends on (23)
+### Depends on (47)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -39,6 +39,35 @@
 [Lemma 4.1.3.A1](../../../../../long_paper.md#a-AuxPair-heckePolyOnForms_comm) · [Lemma 4.1.3.A2](../../../../../long_paper.md#a-AuxPair-heckePolyOnForms_eq_smul) · [Lemma 4.1.3.2.A2](../../../../../long_paper.md#a-Data-algebraMap_mem_cycloField) · [Lemma 4.1.3.3.A1](../../../../../long_paper.md#a-BaseLevel-charpoly_mem_heckeAlgebra) · [Lemma 4.1.3.A6](../../../../../long_paper.md#a-Data-card_classAut_dvd_chosenGroupOrder) · [Lemma 4.1.3.A7](../../../../../long_paper.md#a-IsApt-card_le) · [Lemma 4.1.3.A8](../../../../../long_paper.md#a-IsApt-isSymmetric_tupleProj) · [Lemma 4.1.3.A9](../../../../../long_paper.md#a-IsApt-range_tupleProj_mem_invtSubmodule) · [Lemma 4.1.3.A10](../../../../../long_paper.md#a-IsApt-tupleProj_eq_self_of_mem_range) · [Lemma 4.1.3.A16](../../../../../long_paper.md#a-chiOneInv_spec) · [Lemma 4.1.3.A21](../../../../../long_paper.md#a-eventually_heckePoly_eq_string_mul) · [Proposition 4.1.3.A24](../../../../../long_paper.md#a-exists_baseLevel) (**given to the AI**) · [Lemma 4.1.3.A25](../../../../../long_paper.md#a-exists_cycChar_pow_sub_one_dvd) · [Lemma 4.1.3.A26](../../../../../long_paper.md#a-exists_eventually_no_eigenvalue_one) (**given to the AI**) · [Lemma 4.1.3.A27](../../../../../long_paper.md#a-frequently_isSplit_notMem_places) · [Lemma 4.1.3.A31](../../../../../long_paper.md#a-le_of_isotypic_mem) · [Lemma 4.1.3.A33](../../../../../long_paper.md#a-orthogonal_mem_invtSubmodule_hecke)
 
 [Open Appendix A](../../../../../long_paper.md#app-5-1-3)
+
+**Cited results (24)**
+
+24 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.3.4.A32](../../../../../long_paper.md#a-weylGauge_le_one_iff) (cited) — Unwinding the definition of the gauge: Schur matrices of integral invertible matrices are integral and invertible (Fulton, Young Tableaux, §8)
+- [Theorem 4.1.2.1.A8](../../../../../long_paper.md#a-norm_eq_one_of_continuous) (cited) — Standard: the image under |·| is a compact subgroup of ℝ_{>0}, hence trivial; cf. S. W. Shin, Galois representations arising from some compact Shimura varieties
+- [Theorem 4.1.2.A3](../../../../../long_paper.md#a-AlgHeckeChar-continuous_avatar) (cited) — Standard (Serre, Abelian ℓ-adic representations and elliptic curves)
+- [Theorem 4.1.2.A9](../../../../../long_paper.md#a-CoeffRing-norm_le_one) (cited) — Standard: O is the valuation ring of a finite extension of ℚ_ℓ
+- [Theorem 4.1.2.A13](../../../../../long_paper.md#a-IsFromU1-eq_one_of_mem_inertiaAbove) (cited) — Local–global compatibility of class field theory (Neukirch, Algebraic Number Theory, Ch. VI)
+- [Theorem 4.1.2.A22](../../../../../long_paper.md#a-cycChar_eq_one_of_mem_inertiaAbove) (cited) — Standard
+- [Theorem 4.1.3.A3](../../../../../long_paper.md#a-BaseLevel-diagOp_apply) (cited) — Background on Hecke algebras of finite level (the Hecke algebra of a finite level is the algebra of functions on its eigensystems)
+- [Theorem 4.1.3.A4](../../../../../long_paper.md#a-BaseLevel-eventually_isOffLevel) (cited) — Standard: an open compact level is maximal at all but finitely many places
+- [Theorem 4.1.3.A5](../../../../../long_paper.md#a-BaseLevel-formsOfLevel_base_le) (cited) — Background on levels: auxiliary levels are obtained by shrinking the base level at added places
+- [Theorem 4.1.3.A11](../../../../../long_paper.md#a-IsLatticeIn-charpoly_eq_map) (cited) — Standard linear algebra (base change of characteristic polynomials)
+- [Theorem 4.1.3.A12](../../../../../long_paper.md#a-Isotypic-attached_galRep) (cited) — Existence of Galois representations for automorphic forms on definite unitary groups (S. W. Shin; G. Chenevier–M. Harris)
+- [Theorem 4.1.3.A13](../../../../../long_paper.md#a-Isotypic-isEigenform) (cited) — Definition of isotypic components; background
+- [Theorem 4.1.3.A14](../../../../../long_paper.md#a-LevelPlaces-LevelForm-norm_inner_le_one) (cited) — Background on definite forms: the Petersson product is a finite sum over classes weighted by inverse stabiliser orders
+- [Theorem 4.1.3.A15](../../../../../long_paper.md#a-charpoly_eq_mul_of_trace_pow_add) (cited) — Standard algebra (Newton's identities)
+- [Theorem 4.1.3.A17](../../../../../long_paper.md#a-dvd_iff_ellVal_le) (cited) — Standard property of valuation rings
+- [Theorem 4.1.3.A18](../../../../../long_paper.md#a-ellVal_le_iff) (cited) — Normalisation |x| = ℓ^{−v_ℓ(x)}; standard
+- [Theorem 4.1.3.A19](../../../../../long_paper.md#a-eval_heckePoly) (cited) — Definition of the standard Hecke polynomial (Satake normalisation); background
+- [Theorem 4.1.3.A20](../../../../../long_paper.md#a-eventually_exists_isLatticeIn) (cited) — Standard (compactness and Baire category; e.g. Skinner, A note on the p-adic Galois representations attached to Hilbert modular forms)
+- [Theorem 4.1.3.A22](../../../../../long_paper.md#a-eventually_mostFrobenii) (cited) — J. S. Milne, Class Field Theory (Chebotarev density theorem)
+- [Theorem 4.1.3.A23](../../../../../long_paper.md#a-eventually_notMem_star_notMem) (cited) — Consequence of the definition of the Frobenius filter (finitely many places excluded); standard
+- [Theorem 4.1.3.A28](../../../../../long_paper.md#a-hasHeckePolyAt_of_mem_eigenformsAt) (cited) — Background on spherical Hecke algebras (Satake)
+- [Theorem 4.1.3.A30](../../../../../long_paper.md#a-isSphericalWith_of_heckeSplit) (cited) — Background on spherical Hecke algebras (Satake)
+- [Theorem 4.1.3.A34](../../../../../long_paper.md#a-tupleIdem_orthogonal) (cited) — Background on idempotents of labels (orthogonality of central idempotents of distinct types)
+- [Theorem 4.1.3.A35](../../../../../long_paper.md#a-weylGauge_le_one_of_integralAbove) (cited) — Definition of the gauge; background
 
 ### Links
 
@@ -67,7 +96,7 @@
 >
 > 对每个参与张成的提升，同一个 Hecke 算子既要在乘上固定因子后消去受检形式投影的分母，又要控制它在该提升上的特征值的赋值。若这个特征值被过高次的 ℓ 幂整除，估计行列式时除以它，就会重新引入超出限度的分母。[定理 4.1.3.2](4.1.3.2_ribets-element-twisted-rows/) 借助 Ribet 行列式把 Selmer 模的长度上界转化为赋值控制，[定理 4.1.3.3](4.1.3.3_deformed-trace-one-auxiliary-level/) 则用变形迹在满足整性要求的同时保住这一界。
 
-#### 依赖 (23)
+#### 依赖 (47)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -90,6 +119,35 @@
 [引理 4.1.3.A1](../../../../../long_paper.md#a-AuxPair-heckePolyOnForms_comm) · [引理 4.1.3.A2](../../../../../long_paper.md#a-AuxPair-heckePolyOnForms_eq_smul) · [引理 4.1.3.2.A2](../../../../../long_paper.md#a-Data-algebraMap_mem_cycloField) · [引理 4.1.3.3.A1](../../../../../long_paper.md#a-BaseLevel-charpoly_mem_heckeAlgebra) · [引理 4.1.3.A6](../../../../../long_paper.md#a-Data-card_classAut_dvd_chosenGroupOrder) · [引理 4.1.3.A7](../../../../../long_paper.md#a-IsApt-card_le) · [引理 4.1.3.A8](../../../../../long_paper.md#a-IsApt-isSymmetric_tupleProj) · [引理 4.1.3.A9](../../../../../long_paper.md#a-IsApt-range_tupleProj_mem_invtSubmodule) · [引理 4.1.3.A10](../../../../../long_paper.md#a-IsApt-tupleProj_eq_self_of_mem_range) · [引理 4.1.3.A16](../../../../../long_paper.md#a-chiOneInv_spec) · [引理 4.1.3.A21](../../../../../long_paper.md#a-eventually_heckePoly_eq_string_mul) · [命题 4.1.3.A24](../../../../../long_paper.md#a-exists_baseLevel) (**AI 测试中提供**) · [引理 4.1.3.A25](../../../../../long_paper.md#a-exists_cycChar_pow_sub_one_dvd) · [引理 4.1.3.A26](../../../../../long_paper.md#a-exists_eventually_no_eigenvalue_one) (**AI 测试中提供**) · [引理 4.1.3.A27](../../../../../long_paper.md#a-frequently_isSplit_notMem_places) · [引理 4.1.3.A31](../../../../../long_paper.md#a-le_of_isotypic_mem) · [引理 4.1.3.A33](../../../../../long_paper.md#a-orthogonal_mem_invtSubmodule_hecke)
 
 [打开附录 A](../../../../../long_paper.md#app-5-1-3)
+
+**引用的结果 (24)**
+
+引用了 24 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.3.4.A32](../../../../../long_paper.md#a-weylGauge_le_one_iff) (引用) — Unwinding the definition of the gauge: Schur matrices of integral invertible matrices are integral and invertible (Fulton, Young Tableaux, §8)
+- [定理 4.1.2.1.A8](../../../../../long_paper.md#a-norm_eq_one_of_continuous) (引用) — Standard: the image under |·| is a compact subgroup of ℝ_{>0}, hence trivial; cf. S. W. Shin, Galois representations arising from some compact Shimura varieties
+- [定理 4.1.2.A3](../../../../../long_paper.md#a-AlgHeckeChar-continuous_avatar) (引用) — Standard (Serre, Abelian ℓ-adic representations and elliptic curves)
+- [定理 4.1.2.A9](../../../../../long_paper.md#a-CoeffRing-norm_le_one) (引用) — Standard: O is the valuation ring of a finite extension of ℚ_ℓ
+- [定理 4.1.2.A13](../../../../../long_paper.md#a-IsFromU1-eq_one_of_mem_inertiaAbove) (引用) — Local–global compatibility of class field theory (Neukirch, Algebraic Number Theory, Ch. VI)
+- [定理 4.1.2.A22](../../../../../long_paper.md#a-cycChar_eq_one_of_mem_inertiaAbove) (引用) — Standard
+- [定理 4.1.3.A3](../../../../../long_paper.md#a-BaseLevel-diagOp_apply) (引用) — Background on Hecke algebras of finite level (the Hecke algebra of a finite level is the algebra of functions on its eigensystems)
+- [定理 4.1.3.A4](../../../../../long_paper.md#a-BaseLevel-eventually_isOffLevel) (引用) — Standard: an open compact level is maximal at all but finitely many places
+- [定理 4.1.3.A5](../../../../../long_paper.md#a-BaseLevel-formsOfLevel_base_le) (引用) — Background on levels: auxiliary levels are obtained by shrinking the base level at added places
+- [定理 4.1.3.A11](../../../../../long_paper.md#a-IsLatticeIn-charpoly_eq_map) (引用) — Standard linear algebra (base change of characteristic polynomials)
+- [定理 4.1.3.A12](../../../../../long_paper.md#a-Isotypic-attached_galRep) (引用) — Existence of Galois representations for automorphic forms on definite unitary groups (S. W. Shin; G. Chenevier–M. Harris)
+- [定理 4.1.3.A13](../../../../../long_paper.md#a-Isotypic-isEigenform) (引用) — Definition of isotypic components; background
+- [定理 4.1.3.A14](../../../../../long_paper.md#a-LevelPlaces-LevelForm-norm_inner_le_one) (引用) — Background on definite forms: the Petersson product is a finite sum over classes weighted by inverse stabiliser orders
+- [定理 4.1.3.A15](../../../../../long_paper.md#a-charpoly_eq_mul_of_trace_pow_add) (引用) — Standard algebra (Newton's identities)
+- [定理 4.1.3.A17](../../../../../long_paper.md#a-dvd_iff_ellVal_le) (引用) — Standard property of valuation rings
+- [定理 4.1.3.A18](../../../../../long_paper.md#a-ellVal_le_iff) (引用) — Normalisation |x| = ℓ^{−v_ℓ(x)}; standard
+- [定理 4.1.3.A19](../../../../../long_paper.md#a-eval_heckePoly) (引用) — Definition of the standard Hecke polynomial (Satake normalisation); background
+- [定理 4.1.3.A20](../../../../../long_paper.md#a-eventually_exists_isLatticeIn) (引用) — Standard (compactness and Baire category; e.g. Skinner, A note on the p-adic Galois representations attached to Hilbert modular forms)
+- [定理 4.1.3.A22](../../../../../long_paper.md#a-eventually_mostFrobenii) (引用) — J. S. Milne, Class Field Theory (Chebotarev density theorem)
+- [定理 4.1.3.A23](../../../../../long_paper.md#a-eventually_notMem_star_notMem) (引用) — Consequence of the definition of the Frobenius filter (finitely many places excluded); standard
+- [定理 4.1.3.A28](../../../../../long_paper.md#a-hasHeckePolyAt_of_mem_eigenformsAt) (引用) — Background on spherical Hecke algebras (Satake)
+- [定理 4.1.3.A30](../../../../../long_paper.md#a-isSphericalWith_of_heckeSplit) (引用) — Background on spherical Hecke algebras (Satake)
+- [定理 4.1.3.A34](../../../../../long_paper.md#a-tupleIdem_orthogonal) (引用) — Background on idempotents of labels (orthogonality of central idempotents of distinct types)
+- [定理 4.1.3.A35](../../../../../long_paper.md#a-weylGauge_le_one_of_integralAbove) (引用) — Definition of the gauge; background
 
 </details>
 

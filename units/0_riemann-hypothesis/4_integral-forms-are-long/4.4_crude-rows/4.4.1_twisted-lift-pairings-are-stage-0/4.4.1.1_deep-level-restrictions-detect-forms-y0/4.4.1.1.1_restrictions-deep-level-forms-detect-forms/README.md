@@ -16,7 +16,7 @@
 >
 > Away from the cusp, the proof hinges on isolating the subgroup convolution in a period that vanishes by orthogonality. If too many cosets contribute at comparable distances, their combined error can swamp the branching-weighted value of \(y(x)\) after averaging. Congruence separation and packing use the deep level and the lower bound on the shortest lattice vector to separate the images of the added basis vector at the real places, then count them by distance so that rapid decay controls the entire tail.
 
-### Depends on (4)
+### Depends on (23)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -33,6 +33,30 @@ Also given to the AI: [Theorem 4.4.1.1.1.A2](../../../../../../../long_paper.md#
 [Lemma 4.4.A8](../../../../../../../long_paper.md#a-Data-piGBar_dvd_gridLevelGen) · [Lemma 4.4.A9](../../../../../../../long_paper.md#a-Data-principalLevel_le_chosenLevel) · [Lemma 4.4.A10](../../../../../../../long_paper.md#a-Parameters-cycloConductor_mem_different)
 
 [Open Appendix A](../../../../../../../long_paper.md#app-5-4-1-1-1)
+
+**Cited results (19)**
+
+19 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.2.1.A25](../../../../../../../long_paper.md#a-Space-conj_petersson) (cited) — Standard; Godement, The spectral decomposition of cusp forms, PSPM 9 (1966); Borel, Automorphic forms on reductive groups
+- [Theorem 4.4.1.1.1.A1](../../../../../../../long_paper.md#a-Space-IsForm-isBoundedMeasurable) (cited) — Background result: A. Borel, Some finiteness properties of adele groups over number fields, Publ. IHES 16 (1963); A. Weil, Sur la formule de Siegel dans la t…
+- [Theorem 4.4.1.1.1.A2](../../../../../../../long_paper.md#a-Space-IsForm-norm_le_of_firstMinimum_lt) (cited) (**given to the AI**) — Siegel's reduction-theoretic estimate near the cusp (standard background; no specific citation recorded). Key: it is what keeps the maximum of |y| away from …
+- [Theorem 4.4.1.1.1.A3](../../../../../../../long_paper.md#a-Space-IsForm-realConv_translate) (cited) — Rank-one property of discrete series kernels: Godement, The spectral decomposition of cusp forms, PSPM 9 (1966) 225–234; Satake, Caractérisation de l'espace …
+- [Theorem 4.4.1.1.1.A4](../../../../../../../long_paper.md#a-Space-exists_kernel_form) (cited) — Poincaré series of an integrable discrete-series kernel (Godement, Série de Poincaré et Spitzenformen, Sém. Cartan 10). Key: it produces, in §4.1, the test f…
+- [Theorem 4.4.1.1.1.A5](../../../../../../../long_paper.md#a-dsCoeff_one) (cited) — Standard: this is the normalisation of a matrix coefficient of a unit vector
+- [Theorem 4.4.1.1.1.A6](../../../../../../../long_paper.md#a-formalDegree_pos) (cited) — Standard property of the formal degree of a discrete series (Harish-Chandra)
+- [Theorem 4.4.1.1.1.A7](../../../../../../../long_paper.md#a-integral_mul_realConv) (cited) — Fubini's theorem (standard)
+- [Theorem 4.4.1.1.1.A8](../../../../../../../long_paper.md#a-integral_tail_le) (cited) (**given to the AI**) — Background result: explicit bounds for the formal degree and for the Haar measure of norm shells (Harish-Chandra's formula and the Cartan decomposition)
+- [Theorem 4.4.1.1.1.A9](../../../../../../../long_paper.md#a-isCuspKernel_typeKernel) (cited) — Background result: integrability and reproducing property of discrete series of large parameter (Harish-Chandra; Miller–Schmid)
+- [Theorem 4.4.1.1.1.A10](../../../../../../../long_paper.md#a-le_of_halving) (cited) — Elementary property of the supremum: apply the hypothesis with M = sup f
+- [Theorem 4.4.1.1.1.A11](../../../../../../../long_paper.md#a-le_prod_opNorm) (cited) — Standard: if ‖u‖ < 1 for some u ∈ U(p,q), then also ‖u⁻¹‖ = ‖u‖ < 1, contradicting 1 = ‖u·u⁻¹‖ ≤ ‖u‖‖u⁻¹‖
+- [Theorem 4.4.1.1.1.A12](../../../../../../../long_paper.md#a-measure_ball_ne_top_of_isProperMap) (cited) — Standard: the preimage of a compact set under a proper map is compact, and Haar measure is finite on compact sets
+- [Theorem 4.4.1.1.1.A13](../../../../../../../long_paper.md#a-measure_sublevel_ne_zero) (cited) — Standard: the set contains the open neighbourhood {f < r} of 1
+- [Theorem 4.4.1.1.1.A14](../../../../../../../long_paper.md#a-norm_dsCoeff_le_pow) (cited) (**given to the AI**) — Background result: decay of discrete series coefficients of large parameter (Flensted-Jensen's realisation)
+- [Theorem 4.4.1.1.1.A15](../../../../../../../long_paper.md#a-norm_dsCoeff_sub_le) (cited) (**given to the AI**) — Background result: Lipschitz bound for discrete series coefficients, via the derivative of the representation on the lowest K-type
+- [Theorem 4.4.1.1.1.A17](../../../../../../../long_paper.md#a-one_le_cuspConst) (cited) — Immediate from the definition of the cusp constant, a background constant from reduction theory
+- [Theorem 4.4.1.1.A7](../../../../../../../long_paper.md#a-IsProperMap-monoidHom_id) (cited) — Standard topology
+- [Theorem 4.4.1.1.A12](../../../../../../../long_paper.md#a-norm_fromBlocks) (cited) — Standard linear algebra
 
 ### Links
 
@@ -61,7 +85,7 @@ Also given to the AI: [Theorem 4.4.1.1.1.A2](../../../../../../../long_paper.md#
 >
 > 远离尖点时，证明的关键是从因正交性而消失的周期积分中分离出子群对应的卷积项。如果距离相近的陪集太多，它们的累积误差就可能在取平均后淹没由分支积分的乘积加权的 \(y(x)\)。同余分离与堆积估计利用深层同余条件和最短格向量长度的下界，使新增基向量的不同像在无穷处彼此分开，再按距离计数，从而用快速衰减控制其余各项的总和。
 
-#### 依赖 (4)
+#### 依赖 (23)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -78,6 +102,30 @@ AI 测试中还提供了：[定理 4.4.1.1.1.A2](../../../../../../../long_paper
 [引理 4.4.A8](../../../../../../../long_paper.md#a-Data-piGBar_dvd_gridLevelGen) · [引理 4.4.A9](../../../../../../../long_paper.md#a-Data-principalLevel_le_chosenLevel) · [引理 4.4.A10](../../../../../../../long_paper.md#a-Parameters-cycloConductor_mem_different)
 
 [打开附录 A](../../../../../../../long_paper.md#app-5-4-1-1-1)
+
+**引用的结果 (19)**
+
+引用了 19 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.2.1.A25](../../../../../../../long_paper.md#a-Space-conj_petersson) (引用) — Standard; Godement, The spectral decomposition of cusp forms, PSPM 9 (1966); Borel, Automorphic forms on reductive groups
+- [定理 4.4.1.1.1.A1](../../../../../../../long_paper.md#a-Space-IsForm-isBoundedMeasurable) (引用) — Background result: A. Borel, Some finiteness properties of adele groups over number fields, Publ. IHES 16 (1963); A. Weil, Sur la formule de Siegel dans la t…
+- [定理 4.4.1.1.1.A2](../../../../../../../long_paper.md#a-Space-IsForm-norm_le_of_firstMinimum_lt) (引用) (**AI 测试中提供**) — Siegel's reduction-theoretic estimate near the cusp (standard background; no specific citation recorded). Key: it is what keeps the maximum of |y| away from …
+- [定理 4.4.1.1.1.A3](../../../../../../../long_paper.md#a-Space-IsForm-realConv_translate) (引用) — Rank-one property of discrete series kernels: Godement, The spectral decomposition of cusp forms, PSPM 9 (1966) 225–234; Satake, Caractérisation de l'espace …
+- [定理 4.4.1.1.1.A4](../../../../../../../long_paper.md#a-Space-exists_kernel_form) (引用) — Poincaré series of an integrable discrete-series kernel (Godement, Série de Poincaré et Spitzenformen, Sém. Cartan 10). Key: it produces, in §4.1, the test f…
+- [定理 4.4.1.1.1.A5](../../../../../../../long_paper.md#a-dsCoeff_one) (引用) — Standard: this is the normalisation of a matrix coefficient of a unit vector
+- [定理 4.4.1.1.1.A6](../../../../../../../long_paper.md#a-formalDegree_pos) (引用) — Standard property of the formal degree of a discrete series (Harish-Chandra)
+- [定理 4.4.1.1.1.A7](../../../../../../../long_paper.md#a-integral_mul_realConv) (引用) — Fubini's theorem (standard)
+- [定理 4.4.1.1.1.A8](../../../../../../../long_paper.md#a-integral_tail_le) (引用) (**AI 测试中提供**) — Background result: explicit bounds for the formal degree and for the Haar measure of norm shells (Harish-Chandra's formula and the Cartan decomposition)
+- [定理 4.4.1.1.1.A9](../../../../../../../long_paper.md#a-isCuspKernel_typeKernel) (引用) — Background result: integrability and reproducing property of discrete series of large parameter (Harish-Chandra; Miller–Schmid)
+- [定理 4.4.1.1.1.A10](../../../../../../../long_paper.md#a-le_of_halving) (引用) — Elementary property of the supremum: apply the hypothesis with M = sup f
+- [定理 4.4.1.1.1.A11](../../../../../../../long_paper.md#a-le_prod_opNorm) (引用) — Standard: if ‖u‖ < 1 for some u ∈ U(p,q), then also ‖u⁻¹‖ = ‖u‖ < 1, contradicting 1 = ‖u·u⁻¹‖ ≤ ‖u‖‖u⁻¹‖
+- [定理 4.4.1.1.1.A12](../../../../../../../long_paper.md#a-measure_ball_ne_top_of_isProperMap) (引用) — Standard: the preimage of a compact set under a proper map is compact, and Haar measure is finite on compact sets
+- [定理 4.4.1.1.1.A13](../../../../../../../long_paper.md#a-measure_sublevel_ne_zero) (引用) — Standard: the set contains the open neighbourhood {f < r} of 1
+- [定理 4.4.1.1.1.A14](../../../../../../../long_paper.md#a-norm_dsCoeff_le_pow) (引用) (**AI 测试中提供**) — Background result: decay of discrete series coefficients of large parameter (Flensted-Jensen's realisation)
+- [定理 4.4.1.1.1.A15](../../../../../../../long_paper.md#a-norm_dsCoeff_sub_le) (引用) (**AI 测试中提供**) — Background result: Lipschitz bound for discrete series coefficients, via the derivative of the representation on the lowest K-type
+- [定理 4.4.1.1.1.A17](../../../../../../../long_paper.md#a-one_le_cuspConst) (引用) — Immediate from the definition of the cusp constant, a background constant from reduction theory
+- [定理 4.4.1.1.A7](../../../../../../../long_paper.md#a-IsProperMap-monoidHom_id) (引用) — Standard topology
+- [定理 4.4.1.1.A12](../../../../../../../long_paper.md#a-norm_fromBlocks) (引用) — Standard linear algebra
 
 </details>
 

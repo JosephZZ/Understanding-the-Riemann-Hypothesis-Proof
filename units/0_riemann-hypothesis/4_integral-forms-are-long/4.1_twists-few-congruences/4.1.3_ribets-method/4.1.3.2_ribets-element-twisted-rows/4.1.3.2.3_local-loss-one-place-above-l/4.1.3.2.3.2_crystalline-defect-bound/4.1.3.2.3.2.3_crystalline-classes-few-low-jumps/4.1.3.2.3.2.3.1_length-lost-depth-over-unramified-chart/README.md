@@ -16,7 +16,7 @@
 >
 > The proof hinges on bringing the lifts themselves to the required filtration depth on the low jump lines at E. A linear relation raises the exponent on the current line from zero to one, which can still leave it far short of the target. Since the Galois differences already reach the required depth, the lift gives an invariant class modulo that depth, and the Galois-invariants argument upgrades the positive exponent to full depth by forcing that class to vanish.
 
-### Depends on (11)
+### Depends on (16)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -38,6 +38,16 @@
 [Lemma 4.1.3.2.3.2.3.1.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_le) · [Lemma 4.1.3.2.3.2.3.1.A5](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_deep) · [Lemma 4.1.3.2.3.2.3.1.A6](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-cost_le_of_isUnramified) · [Proposition 4.1.3.2.3.2.3.1.A7](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-killsCokernel_of_isUnramified) (**given to the AI**) · [Proposition 4.1.3.2.3.2.3.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) (**given to the AI**) · [Proposition 4.1.3.2.3.2.3.1.A9](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_noMultipleNear) (**given to the AI**)
 
 [Open Appendix A](../../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-3-1)
+
+**Cited results (5)**
+
+5 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.2.1.1.A10](../../../../../../../../../../long_paper.md#a-relLength_eq_zero) (cited) — Standard: a module of length zero is zero
+- [Theorem 4.1.3.2.2.A3](../../../../../../../../../../long_paper.md#a-relLength_comap) (cited) — Standard: second isomorphism theorem (e.g. Atiyah–Macdonald, Ch. 2 and 6)
+- [Theorem 4.1.3.2.3.2.3.1.A1](../../../../../../../../../../long_paper.md#a-Lift-relLength_trans) (cited) — Standard additivity of length along a filtration, as in any commutative algebra text
+- [Theorem 4.1.3.2.3.2.3.1.A2](../../../../../../../../../../long_paper.md#a-Lift-relLength_le_of_relations) (cited) — Standard length estimate over a discrete valuation ring. The successive quotients of L/(L∩L′) by powers of ℓ are F_ℓ-spaces of dimension at most m, and there…
+- [Theorem 4.1.3.2.3.2.3.1.A3](../../../../../../../../../../long_paper.md#a-jump_extension_le) (cited) — Standard p-adic Hodge theory: Hodge–Tate multiplicities are additive in short exact sequences, and the trivial representation has only the jump 0 (Fontaine)
 
 ### Links
 
@@ -66,7 +76,7 @@
 >
 > 证明的关键是让提升元本身在 E 处的低跳跃线上达到所需的滤过深度。一个线性关系把当前线上的指数从零提高到一，此时离目标深度可能仍有很大差距。由于伽罗瓦差已达到所需深度，提升元在模去该深度后给出一个不变类，而伽罗瓦不变量论证表明，指数一旦为正，这个不变类就必为零，提升元也就达到了所需深度。
 
-#### 依赖 (11)
+#### 依赖 (16)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -88,6 +98,16 @@
 [引理 4.1.3.2.3.2.3.1.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_le) · [引理 4.1.3.2.3.2.3.1.A5](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_deep) · [引理 4.1.3.2.3.2.3.1.A6](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-cost_le_of_isUnramified) · [命题 4.1.3.2.3.2.3.1.A7](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-killsCokernel_of_isUnramified) (**AI 测试中提供**) · [命题 4.1.3.2.3.2.3.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) (**AI 测试中提供**) · [命题 4.1.3.2.3.2.3.1.A9](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_noMultipleNear) (**AI 测试中提供**)
 
 [打开附录 A](../../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-3-1)
+
+**引用的结果 (5)**
+
+引用了 5 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.2.1.1.A10](../../../../../../../../../../long_paper.md#a-relLength_eq_zero) (引用) — Standard: a module of length zero is zero
+- [定理 4.1.3.2.2.A3](../../../../../../../../../../long_paper.md#a-relLength_comap) (引用) — Standard: second isomorphism theorem (e.g. Atiyah–Macdonald, Ch. 2 and 6)
+- [定理 4.1.3.2.3.2.3.1.A1](../../../../../../../../../../long_paper.md#a-Lift-relLength_trans) (引用) — Standard additivity of length along a filtration, as in any commutative algebra text
+- [定理 4.1.3.2.3.2.3.1.A2](../../../../../../../../../../long_paper.md#a-Lift-relLength_le_of_relations) (引用) — Standard length estimate over a discrete valuation ring. The successive quotients of L/(L∩L′) by powers of ℓ are F_ℓ-spaces of dimension at most m, and there…
+- [定理 4.1.3.2.3.2.3.1.A3](../../../../../../../../../../long_paper.md#a-jump_extension_le) (引用) — Standard p-adic Hodge theory: Hodge–Tate multiplicities are additive in short exact sequences, and the trivial representation has only the jump 0 (Fontaine)
 
 </details>
 

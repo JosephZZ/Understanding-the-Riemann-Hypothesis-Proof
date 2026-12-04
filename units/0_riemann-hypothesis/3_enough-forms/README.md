@@ -16,7 +16,7 @@
 >
 > The proof hinges on reaching the required span within the budget for translates. Each translate has the same cost, even as the guaranteed gain in dimension shrinks. Greedy selection with a logarithmic potential gives each new dimension more weight as the uncovered share shrinks, so every step lowers the potential by at least the cost of one translate until the span is large enough.
 
-### Depends on (16)
+### Depends on (21)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -40,6 +40,16 @@ Also given to the AI: [Lemma 2.3.4.1.3.1.1a](../2_short-forms/2.3_divisibility-c
 [Proposition 2.1.1.A4](../../../long_paper.md#a-Data-filling_fits) (**given to the AI**) · [Lemma 2.1.1.A21](../../../long_paper.md#a-Data-hasGap_signsY_paramW) · [Proposition 2.3.4.A12](../../../long_paper.md#a-Data-classAut_columnLevel_eq_bot) (**given to the AI**) · [Lemma 3.A2](../../../long_paper.md#a-Data-ramifyingOp_finrank_comap_and_short) · [Lemma 3.A3](../../../long_paper.md#a-Filling-Fits-petersson_poincare) · [Lemma 3.A4](../../../long_paper.md#a-bad_share_le) · [Lemma 3.A10](../../../long_paper.md#a-Data-isConjApart_chosen) · [Lemma 4.1.2.A10](../../../long_paper.md#a-Data-IsChosen-not_star) · [Lemma 4.1.A6](../../../long_paper.md#a-Data-instIsStdERowIndexSpaceWM) · [Lemma 4.1.A24](../../../long_paper.md#a-exists_isHCParam_of_hasGap) · [Lemma 4.4.1.1.A3](../../../long_paper.md#a-Data-hasGap_gridParam)
 
 [Open Appendix A](../../../long_paper.md#app-4)
+
+**Cited results (5)**
+
+5 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.3.4.A16](../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (cited) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [Theorem 3.A6](../../../long_paper.md#a-finite_levelSpace_smoothFormRep) (cited) — Standard fact (Gross, Algebraic modular forms, 1999; finite-dimensional invariants as in Goodman–Wallach, Symmetry, Representations, and Invariants, 2009)
+- [Theorem 3.A7](../../../long_paper.md#a-Space-inner_formRep) (cited) — Standard fact: invariance of Haar measure on U(F)\U(𝔸) (Borel, Automorphic forms on reductive groups, Park City; Satake, Sém. Cartan 10, exp. 9 bis)
+- [Theorem 3.A8](../../../long_paper.md#a-isCentralProj_sum_tupleIdem) (cited) — Standard fact: the label idempotents are the central idempotents of Green's irreducible characters (Green, The characters of the finite general linear groups…
+- [Theorem 3.A9](../../../long_paper.md#a-measureReal_pos_of_isLevel) (cited) — Standard fact: Haar measure is positive on non-empty open sets (any text on Haar measure, e.g. Folland, A Course in Abstract Harmonic Analysis, §2.2)
 
 ### Links
 
@@ -68,7 +78,7 @@ Also given to the AI: [Lemma 2.3.4.1.3.1.1a](../2_short-forms/2.3_divisibility-c
 >
 > 证明的关键是在给定的平移次数上限内，把张成空间扩展到所需维数。每次平移的代价相同，但随着张成空间扩大，每一步能保证增加的维数越来越少。带对数势函数的贪心选取让未覆盖的比例越小，新增的每一维权重越大，因此在达到所需维数之前，每一步的势函数降幅都足以抵付一次平移的代价。
 
-#### 依赖 (16)
+#### 依赖 (21)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -92,6 +102,16 @@ AI 测试中还提供了：[引理 2.3.4.1.3.1.1a](../2_short-forms/2.3_divisibi
 [命题 2.1.1.A4](../../../long_paper.md#a-Data-filling_fits) (**AI 测试中提供**) · [引理 2.1.1.A21](../../../long_paper.md#a-Data-hasGap_signsY_paramW) · [命题 2.3.4.A12](../../../long_paper.md#a-Data-classAut_columnLevel_eq_bot) (**AI 测试中提供**) · [引理 3.A2](../../../long_paper.md#a-Data-ramifyingOp_finrank_comap_and_short) · [引理 3.A3](../../../long_paper.md#a-Filling-Fits-petersson_poincare) · [引理 3.A4](../../../long_paper.md#a-bad_share_le) · [引理 3.A10](../../../long_paper.md#a-Data-isConjApart_chosen) · [引理 4.1.2.A10](../../../long_paper.md#a-Data-IsChosen-not_star) · [引理 4.1.A6](../../../long_paper.md#a-Data-instIsStdERowIndexSpaceWM) · [引理 4.1.A24](../../../long_paper.md#a-exists_isHCParam_of_hasGap) · [引理 4.4.1.1.A3](../../../long_paper.md#a-Data-hasGap_gridParam)
 
 [打开附录 A](../../../long_paper.md#app-4)
+
+**引用的结果 (5)**
+
+引用了 5 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.3.4.A16](../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (引用) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [定理 3.A6](../../../long_paper.md#a-finite_levelSpace_smoothFormRep) (引用) — Standard fact (Gross, Algebraic modular forms, 1999; finite-dimensional invariants as in Goodman–Wallach, Symmetry, Representations, and Invariants, 2009)
+- [定理 3.A7](../../../long_paper.md#a-Space-inner_formRep) (引用) — Standard fact: invariance of Haar measure on U(F)\U(𝔸) (Borel, Automorphic forms on reductive groups, Park City; Satake, Sém. Cartan 10, exp. 9 bis)
+- [定理 3.A8](../../../long_paper.md#a-isCentralProj_sum_tupleIdem) (引用) — Standard fact: the label idempotents are the central idempotents of Green's irreducible characters (Green, The characters of the finite general linear groups…
+- [定理 3.A9](../../../long_paper.md#a-measureReal_pos_of_isLevel) (引用) — Standard fact: Haar measure is positive on non-empty open sets (any text on Haar measure, e.g. Folland, A Course in Abstract Harmonic Analysis, §2.2)
 
 </details>
 

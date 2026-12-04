@@ -16,7 +16,7 @@
 >
 > The proof hinges on carrying the vector theta kernel’s integrality bound back from the translated point to the original point, where the p-adic gauge uses a different frame. A leftover determinant factor could introduce a p-adic denominator even when every coordinate at the translated point is integral. Determinant cancellation under translation works because at each embedding the character weight is the negative of the number of stacked determinants. After complex conjugation, the remaining Schur matrix gives exactly the change of frame required by the gauge.
 
-### Depends on (23)
+### Depends on (46)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -37,6 +37,34 @@
 [Lemma 2.3.3.A6](../../../../../../long_paper.md#a-Data-hasWeight_liftChar) · [Lemma 4.1.3.A6](../../../../../../long_paper.md#a-Data-card_classAut_dvd_chosenGroupOrder) · [Lemma 4.3.1.3.A2](../../../../../../long_paper.md#a-Data-card_detIndex) · [Proposition 4.3.1.3.A3](../../../../../../long_paper.md#a-Data-card_stdClasses_le_exp) (**given to the AI**) · [Proposition 4.3.1.3.A4](../../../../../../long_paper.md#a-Data-exists_denom_linePolyCoords) (**given to the AI**) · [Lemma 4.3.1.3.A5](../../../../../../long_paper.md#a-Data-norm_mul_gProd_pow_mem_modulus) · [Lemma 4.3.1.3.A6](../../../../../../long_paper.md#a-Data-twistedChi_hasWeight) · [Proposition 4.3.1.3.A7](../../../../../../long_paper.md#a-Data-weylNormSq_linePolyCoords_le) (**given to the AI**) · [Lemma 4.3.1.3.A8](../../../../../../long_paper.md#a-Modulus-card_resRing_le) · [Proposition 4.3.1.3.A13](../../../../../../long_paper.md#a-exists_modKernel_integral_bound) (**given to the AI**) · [Lemma 4.3.1.3.A15](../../../../../../long_paper.md#a-levelModulus_ideal_le) · [Proposition 4.3.1.3.A17](../../../../../../long_paper.md#a-modKernel_embFin_mul) (**given to the AI**) · [Lemma 4.3.1.3.A22](../../../../../../long_paper.md#a-sum_mem_integralAbove) · [Proposition 4.3.1.3.A23](../../../../../../long_paper.md#a-twoSidedSubst_firstColsCoord) (**given to the AI**) · [Lemma 4.3.1.3.A24](../../../../../../long_paper.md#a-twoSidedSubst_stackedDetProd) (**given to the AI**) · [Lemma 4.4.A10](../../../../../../long_paper.md#a-Parameters-cycloConductor_mem_different)
 
 [Open Appendix A](../../../../../../long_paper.md#app-5-3-1-3)
+
+**Cited results (23)**
+
+23 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.2.1.1.A25](../../../../../../long_paper.md#a-map_star_complex) (cited) — Standard property of CM fields
+- [Theorem 2.3.4.A16](../../../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (cited) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [Theorem 2.3.4.A22](../../../../../../long_paper.md#a-exists_mul_mem_integralAbove) (cited) — Weak approximation for connected reductive groups (Platonov–Rapinchuk, Algebraic Groups and Number Theory, §7.3)
+- [Theorem 2.3.4.A32](../../../../../../long_paper.md#a-weylGauge_le_one_iff) (cited) — Unwinding the definition of the gauge: Schur matrices of integral invertible matrices are integral and invertible (Fulton, Young Tableaux, §8)
+- [Theorem 2.A6](../../../../../../long_paper.md#a-weylNormSq_comp_smul) (cited) — Standard property of a Hermitian norm (any linear algebra text)
+- [Theorem 2.A8](../../../../../../long_paper.md#a-weylGauge_smul) (cited) — Standard: the sup-norm of coordinates over a valued field is absolutely homogeneous (any text on non-archimedean normed spaces)
+- [Theorem 3.1.1.1.1.A16](../../../../../../long_paper.md#a-Membership-mem-isIntMatrix) (cited) — Background (Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra)
+- [Theorem 3.1.1.1.3.3.A8](../../../../../../long_paper.md#a-det_fromBlocks_zero₂₁-) (cited) — Standard linear algebra
+- [Theorem 3.1.1.1.3.A4](../../../../../../long_paper.md#a-IsIntMatrix-mul) (cited) — Standard; only cited
+- [Theorem 4.2.1.A1](../../../../../../long_paper.md#a-AutChar-HasWeight-inv) (cited) — Standard property of Hecke characters (weights and tame parts are multiplicative); background result
+- [Theorem 4.2.1.A3](../../../../../../long_paper.md#a-AutChar-HasWeight-mul_upsilonU1_pow) (cited) — Standard consequence of multiplicativity of weights and the triviality of the tame part of υ; background result
+- [Theorem 4.3.1.3.A1](../../../../../../long_paper.md#a-AutChar-HasWeight-one) (cited) — Immediate standard fact; cited
+- [Theorem 4.3.1.3.A9](../../../../../../long_paper.md#a-Space-exists_short_basis_stdSpace) (cited) — Background result on short bases of hermitian lattices (mass formula/transference background); cited
+- [Theorem 4.3.1.3.A10](../../../../../../long_paper.md#a-adeleExtension_algebraMap) (cited) — Standard; cited
+- [Theorem 4.3.1.3.A11](../../../../../../long_paper.md#a-adeleExtension_mem_intGL) (cited) — Standard; cited
+- [Theorem 4.3.1.3.A12](../../../../../../long_paper.md#a-card_GL_le) (cited) — Standard; see Platonov–Rapinchuk, Algebraic groups and number theory
+- [Theorem 4.3.1.3.A14](../../../../../../long_paper.md#a-exists_modKernel_neg_left) (cited) — Background property of the Weil representation under sign change of a hermitian space; cited
+- [Theorem 4.3.1.3.A16](../../../../../../long_paper.md#a-map_weightRep) (cited) — Standard: the entries of S_κ(z) are integer polynomials in the entries of z; cited
+- [Theorem 4.3.1.3.A18](../../../../../../long_paper.md#a-norm_adeleExtension_le_one) (cited) — Standard; cited
+- [Theorem 4.3.1.3.A19](../../../../../../long_paper.md#a-principalLevel_le_Kf) (cited) — Standard; see Platonov–Rapinchuk, Algebraic groups and number theory
+- [Theorem 4.3.1.3.A20](../../../../../../long_paper.md#a-sqrt_weylNormSq_classSum_le) (cited) — Triangle inequality with weights 1/#Γ_c ≤ 1; cited
+- [Theorem 4.3.1.3.A21](../../../../../../long_paper.md#a-sqrt_weylNormSq_le_of_dual) (cited) — Standard duality of a hermitian norm; cited
+- [Theorem 4.3.1.3.A25](../../../../../../long_paper.md#a-weylGauge_classSum_le_one) (cited) — Ultrametric inequality with integer coefficients N/#Γ_c; cited
 
 ### Links
 
@@ -65,7 +93,7 @@
 >
 > 证明的关节在于把向量 theta 核的整性界从平移后的点传回平移前的点 h，因为两处的 p 进度量采用不同的坐标系。即使平移后的每个坐标都是整的，未消去的行列式因子仍可能引入 p 进分母。平移时的行列式因子之所以能抵消，是因为在每个嵌入下，特征标的权恰好是堆叠行列式个数的相反数。剩下的 Schur 矩阵经复共轭后，恰好给出该度量所需的坐标变换。
 
-#### 依赖 (23)
+#### 依赖 (46)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -86,6 +114,34 @@
 [引理 2.3.3.A6](../../../../../../long_paper.md#a-Data-hasWeight_liftChar) · [引理 4.1.3.A6](../../../../../../long_paper.md#a-Data-card_classAut_dvd_chosenGroupOrder) · [引理 4.3.1.3.A2](../../../../../../long_paper.md#a-Data-card_detIndex) · [命题 4.3.1.3.A3](../../../../../../long_paper.md#a-Data-card_stdClasses_le_exp) (**AI 测试中提供**) · [命题 4.3.1.3.A4](../../../../../../long_paper.md#a-Data-exists_denom_linePolyCoords) (**AI 测试中提供**) · [引理 4.3.1.3.A5](../../../../../../long_paper.md#a-Data-norm_mul_gProd_pow_mem_modulus) · [引理 4.3.1.3.A6](../../../../../../long_paper.md#a-Data-twistedChi_hasWeight) · [命题 4.3.1.3.A7](../../../../../../long_paper.md#a-Data-weylNormSq_linePolyCoords_le) (**AI 测试中提供**) · [引理 4.3.1.3.A8](../../../../../../long_paper.md#a-Modulus-card_resRing_le) · [命题 4.3.1.3.A13](../../../../../../long_paper.md#a-exists_modKernel_integral_bound) (**AI 测试中提供**) · [引理 4.3.1.3.A15](../../../../../../long_paper.md#a-levelModulus_ideal_le) · [命题 4.3.1.3.A17](../../../../../../long_paper.md#a-modKernel_embFin_mul) (**AI 测试中提供**) · [引理 4.3.1.3.A22](../../../../../../long_paper.md#a-sum_mem_integralAbove) · [命题 4.3.1.3.A23](../../../../../../long_paper.md#a-twoSidedSubst_firstColsCoord) (**AI 测试中提供**) · [引理 4.3.1.3.A24](../../../../../../long_paper.md#a-twoSidedSubst_stackedDetProd) (**AI 测试中提供**) · [引理 4.4.A10](../../../../../../long_paper.md#a-Parameters-cycloConductor_mem_different)
 
 [打开附录 A](../../../../../../long_paper.md#app-5-3-1-3)
+
+**引用的结果 (23)**
+
+引用了 23 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.2.1.1.A25](../../../../../../long_paper.md#a-map_star_complex) (引用) — Standard property of CM fields
+- [定理 2.3.4.A16](../../../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (引用) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [定理 2.3.4.A22](../../../../../../long_paper.md#a-exists_mul_mem_integralAbove) (引用) — Weak approximation for connected reductive groups (Platonov–Rapinchuk, Algebraic Groups and Number Theory, §7.3)
+- [定理 2.3.4.A32](../../../../../../long_paper.md#a-weylGauge_le_one_iff) (引用) — Unwinding the definition of the gauge: Schur matrices of integral invertible matrices are integral and invertible (Fulton, Young Tableaux, §8)
+- [定理 2.A6](../../../../../../long_paper.md#a-weylNormSq_comp_smul) (引用) — Standard property of a Hermitian norm (any linear algebra text)
+- [定理 2.A8](../../../../../../long_paper.md#a-weylGauge_smul) (引用) — Standard: the sup-norm of coordinates over a valued field is absolutely homogeneous (any text on non-archimedean normed spaces)
+- [定理 3.1.1.1.1.A16](../../../../../../long_paper.md#a-Membership-mem-isIntMatrix) (引用) — Background (Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra)
+- [定理 3.1.1.1.3.3.A8](../../../../../../long_paper.md#a-det_fromBlocks_zero₂₁-) (引用) — Standard linear algebra
+- [定理 3.1.1.1.3.A4](../../../../../../long_paper.md#a-IsIntMatrix-mul) (引用) — Standard; only cited
+- [定理 4.2.1.A1](../../../../../../long_paper.md#a-AutChar-HasWeight-inv) (引用) — Standard property of Hecke characters (weights and tame parts are multiplicative); background result
+- [定理 4.2.1.A3](../../../../../../long_paper.md#a-AutChar-HasWeight-mul_upsilonU1_pow) (引用) — Standard consequence of multiplicativity of weights and the triviality of the tame part of υ; background result
+- [定理 4.3.1.3.A1](../../../../../../long_paper.md#a-AutChar-HasWeight-one) (引用) — Immediate standard fact; cited
+- [定理 4.3.1.3.A9](../../../../../../long_paper.md#a-Space-exists_short_basis_stdSpace) (引用) — Background result on short bases of hermitian lattices (mass formula/transference background); cited
+- [定理 4.3.1.3.A10](../../../../../../long_paper.md#a-adeleExtension_algebraMap) (引用) — Standard; cited
+- [定理 4.3.1.3.A11](../../../../../../long_paper.md#a-adeleExtension_mem_intGL) (引用) — Standard; cited
+- [定理 4.3.1.3.A12](../../../../../../long_paper.md#a-card_GL_le) (引用) — Standard; see Platonov–Rapinchuk, Algebraic groups and number theory
+- [定理 4.3.1.3.A14](../../../../../../long_paper.md#a-exists_modKernel_neg_left) (引用) — Background property of the Weil representation under sign change of a hermitian space; cited
+- [定理 4.3.1.3.A16](../../../../../../long_paper.md#a-map_weightRep) (引用) — Standard: the entries of S_κ(z) are integer polynomials in the entries of z; cited
+- [定理 4.3.1.3.A18](../../../../../../long_paper.md#a-norm_adeleExtension_le_one) (引用) — Standard; cited
+- [定理 4.3.1.3.A19](../../../../../../long_paper.md#a-principalLevel_le_Kf) (引用) — Standard; see Platonov–Rapinchuk, Algebraic groups and number theory
+- [定理 4.3.1.3.A20](../../../../../../long_paper.md#a-sqrt_weylNormSq_classSum_le) (引用) — Triangle inequality with weights 1/#Γ_c ≤ 1; cited
+- [定理 4.3.1.3.A21](../../../../../../long_paper.md#a-sqrt_weylNormSq_le_of_dual) (引用) — Standard duality of a hermitian norm; cited
+- [定理 4.3.1.3.A25](../../../../../../long_paper.md#a-weylGauge_classSum_le_one) (引用) — Ultrametric inequality with integer coefficients N/#Γ_c; cited
 
 </details>
 

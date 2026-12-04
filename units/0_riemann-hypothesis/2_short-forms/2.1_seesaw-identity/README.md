@@ -16,7 +16,7 @@
 >
 > The proof hinges on recovering a matrix coefficient of the definite lifts after each pair of unfolding steps. The induction gives that description of the previous function only on a translate of the definite subgroup, while the Bessel integral samples it along a different subgroup. [Theorem 2.1.2](2.1.2_seesaw-one-arrow-pair/) lets the proof use the previous coefficient in an integral where the theta kernel factors, so two applications of the theta lift formula give the next matrix coefficient.
 
-### Depends on (46)
+### Depends on (47)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -47,6 +47,12 @@ Also given to the AI: [Claim 2.1a](paper.md#l-3-1a) · [Claim 2.1b](paper.md#l-3
 
 [Open Appendix A](../../../../long_paper.md#app-3-1)
 
+**Cited results (1)**
+
+1 result cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.A6](../../../../long_paper.md#a-Space-IsForm-conj) (cited) — Standard background on automorphic forms (Borel, Automorphic forms on reductive groups; Godement, The spectral decomposition of cusp forms, PSPM 9 (1966)); c…
+
 ### Links
 
 - Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.3.1>
@@ -74,7 +80,7 @@ Also given to the AI: [Claim 2.1a](paper.md#l-3-1a) · [Claim 2.1b](paper.md#l-3
 >
 > 证明的关键是每展开两步，都要把所得函数写成定号空间上 θ 提升的矩阵系数。归纳假设只在定号子群的一个平移上给出上一阶段函数的矩阵系数表达，而贝塞尔积分沿另一个子群取值。借助[定理 2.1.2](2.1.2_seesaw-one-arrow-pair/)，可以在 θ 核能够分解的积分中代入上一阶段的矩阵系数，再连续两次应用 θ 提升公式，就得到下一阶段的矩阵系数。
 
-#### 依赖 (46)
+#### 依赖 (47)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -104,6 +110,12 @@ AI 测试中还提供了：[断言 2.1a](paper.md#l-3-1a) · [断言 2.1b](paper
 [引理 2.1.A1](../../../../long_paper.md#a-ArrowPair-finEval_inclXFin) · [引理 2.1.1.1.1.A17](../../../../long_paper.md#a-isAdmissibleComb_name) · [引理 2.1.1.1.A5](../../../../long_paper.md#a-Filling-Fits-mem_stdPrincipalLevel_iff) · [引理 2.1.1.1.A10](../../../../long_paper.md#a-Data-spansLattice_gradingY) · [引理 2.1.1.A14](../../../../long_paper.md#a-IsAdmissibleComb-of_eq_isOfFinOrder_smul) · [引理 2.1.1.A18](../../../../long_paper.md#a-div_mem_integralAway) · [命题 2.1.A2](../../../../long_paper.md#a-Data-exists_isGoodDatum_of_invariant) (**AI 测试中提供**) · [命题 2.1.A3](../../../../long_paper.md#a-Data-exists_last_stage_map) (**AI 测试中提供**) · [引理 2.1.A4](../../../../long_paper.md#a-IsAdmissibleComb-bind) · [引理 2.1.A5](../../../../long_paper.md#a-IsAdmissibleComb-normUnit_smul) · [引理 2.1.A7](../../../../long_paper.md#a-IsAdmissibleComb-map) · [引理 2.1.A8](../../../../long_paper.md#a-IsAdmissibleComb-single) · [引理 2.1.A9](../../../../long_paper.md#a-IsAdmissibleComb-smul) · [引理 2.1.A10](../../../../long_paper.md#a-IsAdmissibleComb-map_bilinear) · [引理 2.1.A11](../../../../long_paper.md#a-IsAdmissibleComb-pure) · [引理 2.1.A12](../../../../long_paper.md#a-isAdmissibleComb_weil_vacElem) · [引理 2.1.A13](../../../../long_paper.md#a-localLevel_le_integralAbove_of_coprime) · [引理 2.1.A14](../../../../long_paper.md#a-Parameters-norm_finMultiplier_eq_one) · [引理 2.1.A15](../../../../long_paper.md#a-AutChar-HasWeight-norm_padic_det) · [引理 2.1.A16](../../../../long_paper.md#a-star_mem_weightedTranslations) · [引理 2.1.A17](../../../../long_paper.md#a-mulVec_mem_weightedTranslations) · [引理 2.1.A18](../../../../long_paper.md#a-inv_xFin_mulVec_mem_of_spansLattice) · [引理 2.1.A19](../../../../long_paper.md#a-zeroTermFin_spec) · [引理 2.1.A21](../../../../long_paper.md#a-IsSplitLevel-exists_sub_residueOverN_mem_iff) · [引理 2.1.A25](../../../../long_paper.md#a-ArrowPair-arrowTensor_finEval) · [引理 2.1.A26](../../../../long_paper.md#a-Filling-Fits-poincare_rat_mul) · [引理 2.1.A28](../../../../long_paper.md#a-besselU_dense) · [引理 2.1.A29](../../../../long_paper.md#a-Filling-exists_besselU_approx) · [引理 2.1.A30](../../../../long_paper.md#a-Filling-unipotentChar_eq_of_mem_principalLevel) · [引理 2.1.A31](../../../../long_paper.md#a-Filling-besselFn_adelicToInf_mul) · [引理 2.1.A32](../../../../long_paper.md#a-Filling-Fits-tsum_cutBessel_classUnip) · [引理 2.2.A3](../../../../long_paper.md#a-Data-isLiftWeight_kappa) · [引理 2.3.3.A6](../../../../long_paper.md#a-Data-hasWeight_liftChar) · [引理 3.1.1.1.3.2.2.A1](../../../../long_paper.md#a-Filling-IsAdmissible-columnLevel_eq) · [引理 3.1.1.1.3.A13](../../../../long_paper.md#a-Filling-principalLevel_eq_unitaryLevel)
 
 [打开附录 A](../../../../long_paper.md#app-3-1)
+
+**引用的结果 (1)**
+
+引用了 1 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.A6](../../../../long_paper.md#a-Space-IsForm-conj) (引用) — Standard background on automorphic forms (Borel, Automorphic forms on reductive groups; Godement, The spectral decomposition of cusp forms, PSPM 9 (1966)); c…
 
 </details>
 

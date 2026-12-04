@@ -16,7 +16,7 @@
 >
 > The proof hinges on choosing coordinate powers of cost below one that together recover all the residue-field entries of the translating matrices. If the powers lose information, different entry tuples could give the same point, and if they cost too much, the resulting relations fall outside the weighted Nullstellensatz’s hypotheses. Frobenius shifts bring the entries into a common embedding within the cost limit, and a triangular specialization to zeros and ones shows that the coefficient matrix is invertible.
 
-### Depends on (6)
+### Depends on (7)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -31,6 +31,12 @@
 [Lemma 2.3.4.1.2.2.A3](../../../../../../../long_paper.md#a-TwistingData-one_lt_P) · [Lemma 2.3.4.1.3.1.A3](../../../../../../../long_paper.md#a-TwistingData-frobenius_pow_congr) · [Lemma 2.3.4.1.3.1.A5](../../../../../../../long_paper.md#a-TwistingData-polyAction_polyOfCoeffs) · [Lemma 2.3.4.1.4.A1](../../../../../../../long_paper.md#a-TwistingData-card_residueField) · [Lemma 2.3.4.1.4.A2](../../../../../../../long_paper.md#a-TwistingData-sum_deepIndicator)
 
 [Open Appendix A](../../../../../../../long_paper.md#app-3-3-4-1-4)
+
+**Cited results (1)**
+
+1 result cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.3.4.1.3.1.A1](../../../../../../../long_paper.md#a-Function-Injective-of_ker) (cited) — Standard linear algebra (if f(x) = f(y) then f(x − y) = 0, so x = y); found in any textbook on linear algebra
 
 ### Links
 
@@ -59,7 +65,7 @@
 >
 > 证明的难点在于选出一组代价都小于 1 的坐标幂，同时能从中恢复平移矩阵在剩余域中的全部条目。若这些幂丢失了信息，不同的条目组合就可能给出同一个点；若代价过高，得到的幂关系就不满足加权组合零点定理的假设。弗罗贝尼乌斯移位在代价限制内把各条目的嵌入统一起来，再把系数中的变量特化为 0 或 1，使系数矩阵呈三角形，由此证明原矩阵可逆。
 
-#### 依赖 (6)
+#### 依赖 (7)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -74,6 +80,12 @@
 [引理 2.3.4.1.2.2.A3](../../../../../../../long_paper.md#a-TwistingData-one_lt_P) · [引理 2.3.4.1.3.1.A3](../../../../../../../long_paper.md#a-TwistingData-frobenius_pow_congr) · [引理 2.3.4.1.3.1.A5](../../../../../../../long_paper.md#a-TwistingData-polyAction_polyOfCoeffs) · [引理 2.3.4.1.4.A1](../../../../../../../long_paper.md#a-TwistingData-card_residueField) · [引理 2.3.4.1.4.A2](../../../../../../../long_paper.md#a-TwistingData-sum_deepIndicator)
 
 [打开附录 A](../../../../../../../long_paper.md#app-3-3-4-1-4)
+
+**引用的结果 (1)**
+
+引用了 1 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.3.4.1.3.1.A1](../../../../../../../long_paper.md#a-Function-Injective-of_ker) (引用) — Standard linear algebra (if f(x) = f(y) then f(x − y) = 0, so x = y); found in any textbook on linear algebra
 
 </details>
 

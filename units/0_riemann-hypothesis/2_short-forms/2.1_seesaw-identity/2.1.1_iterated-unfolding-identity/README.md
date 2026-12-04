@@ -16,7 +16,7 @@
 >
 > The induction hinges on turning the remaining integral into a finite sum without losing control of its coefficients or its level symmetry. An overlap count can introduce a denominator at a prime outside the conductor, and for an unramified twist too many classes can push the sum past its size bound. [Theorem 2.1.1.1](2.1.1.1_finite-cuts-controlled-cover-multiplicities/) lets the proof fix the scalar before choosing the twist and absorb the sum into a new data function whose column-level symmetry follows by reindexing.
 
-### Depends on (41)
+### Depends on (46)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -40,6 +40,16 @@
 [Lemma 2.1.1.A1](../../../../../long_paper.md#a-Data-absNorm_piGBar) · [Lemma 2.1.1.1.A6](../../../../../long_paper.md#a-Data-columnLevel_zero_eq_comap) · [Lemma 2.1.1.1.A11](../../../../../long_paper.md#a-Data-piIdele_spec) · [Lemma 2.1.1.A2](../../../../../long_paper.md#a-Data-card_Y_le) · [Lemma 2.1.1.A3](../../../../../long_paper.md#a-Data-chosenLevel_inf_trivialOn_le) · [Proposition 2.1.1.A4](../../../../../long_paper.md#a-Data-filling_fits) (**given to the AI**) · [Lemma 2.1.1.A5](../../../../../long_paper.md#a-Data-instIsAdmissibleEFilling) · [Proposition 2.1.1.A6](../../../../../long_paper.md#a-Data-isArrow_datumY) (**given to the AI**) · [Proposition 2.1.1.A7](../../../../../long_paper.md#a-Data-isGeneric_unfoldStage) (**given to the AI**) · [Lemma 2.1.1.A8](../../../../../long_paper.md#a-Data-piGBar_ne_zero) · [Lemma 2.1.1.A9](../../../../../long_paper.md#a-Data-unfoldStage_update) · [Lemma 2.1.1.A10](../../../../../long_paper.md#a-Filling-Fits-integral_poincare) · [Lemma 2.1.1.A14](../../../../../long_paper.md#a-IsAdmissibleComb-of_eq_isOfFinOrder_smul) · [Lemma 2.1.1.A15](../../../../../long_paper.md#a-IsAdmissibleComb-of_sum) · [Lemma 2.1.1.A17](../../../../../long_paper.md#a-coverMultiplicity_smul) · [Lemma 2.1.1.A18](../../../../../long_paper.md#a-div_mem_integralAway) · [Lemma 2.1.1.A21](../../../../../long_paper.md#a-Data-hasGap_signsY_paramW) · [Lemma 2.1.1.A22](../../../../../long_paper.md#a-Data-exists_spaceY) · [Lemma 2.1.1.A23](../../../../../long_paper.md#a-Filling-Fits-reduction_finiteEquiv_iff) · [Lemma 2.1.1.A24](../../../../../long_paper.md#a-Data-log_filling_besselDegree_mem_Icc) · [Lemma 2.1.1.A25](../../../../../long_paper.md#a-Data-card_besselCoord_mul_factorial_le) · [Lemma 2.1.1.A26](../../../../../long_paper.md#a-Data-relIndex_latStabilizer) · [Lemma 2.1.1.A27](../../../../../long_paper.md#a-Data-card_classes_filling) · [Lemma 2.1.A4](../../../../../long_paper.md#a-IsAdmissibleComb-bind) · [Lemma 2.3.1.A2](../../../../../long_paper.md#a-Data-isSplitLevel_piPlaces) · [Proposition 2.3.4.A12](../../../../../long_paper.md#a-Data-classAut_columnLevel_eq_bot) · [Lemma 3.1.1.1.1.A12](../../../../../long_paper.md#a-Filling-card_reducedImage_besselS) · [Lemma 3.1.1.1.3.2.2.A5](../../../../../long_paper.md#a-Filling-inclHFin_mem_latStabilizer) · [Lemma 4.1.2.A10](../../../../../long_paper.md#a-Data-IsChosen-not_star) · [Lemma 4.2.3.A4](../../../../../long_paper.md#a-Data-isCuspKernel_paramW) · [Lemma 4.3.2.A16](../../../../../long_paper.md#a-Data-nominalWeight_le_w_sub) · [Lemma 4.3.2.A17](../../../../../long_paper.md#a-Data-w_le_nominalWeight_add) · [Lemma 4.4.1.1.A3](../../../../../long_paper.md#a-Data-hasGap_gridParam) · [Lemma 4.4.A9](../../../../../long_paper.md#a-Data-principalLevel_le_chosenLevel)
 
 [Open Appendix A](../../../../../long_paper.md#app-3-1-1)
+
+**Cited results (5)**
+
+5 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.A12](../../../../../long_paper.md#a-Grading-inclX_mem_besselGroup) (cited) — Standard property of Bessel (Gan–Gross–Prasad) subgroups: U(X) is the Levi part fixing the string. See W.T. Gan, B. Gross, D. Prasad, Astérisque 346 (2012)
+- [Theorem 2.1.1.A13](../../../../../long_paper.md#a-Grading-integral_besselGroup_unfold) (cited) — B. Wang, Global theta lifting and automorphic periods associated to nilpotent orbits, J. Number Theory 271 (2025), Prop. 3.2; cf. W.T. Gomez–C.-B. Zhu, GAFA …
+- [Theorem 2.1.1.A16](../../../../../long_paper.md#a-IsArrow-integral_mul_formLift_swap) (cited) — Standard adjointness of theta lifts, obtained by Fubini's theorem applied to the theta kernel; see e.g. S. Kudla, Notes on the local theta correspondence, an…
+- [Theorem 2.1.1.A19](../../../../../long_paper.md#a-relIndex_ne_zero_of_isLevel) (cited) — Standard: K₀ is compact and the subgroup is open. See V. Platonov, A. Rapinchuk, Algebraic groups and number theory
+- [Theorem 2.1.1.A20](../../../../../long_paper.md#a-relIndex_principalLevel_le) (cited) — Standard: the quotient embeds in GL_n(O_E/𝔞). See V. Platonov, A. Rapinchuk, Algebraic groups and number theory
 
 ### Links
 
@@ -68,7 +78,7 @@
 >
 > 归纳的关键是把剩下的积分化为有限和，同时控制系数并保住水平不变性。覆盖重数一旦取倒数，就可能在分母里引入不整除导子的素因子；对无分歧扭曲，类数过多又会使总大小超出上界。借助[定理 2.1.1.1](2.1.1.1_finite-cuts-controlled-cover-multiplicities/)，证明可以在选定扭曲之前固定标量，再把有限和并入新的数据函数，并通过重排求和指标得到所需的列水平不变性。
 
-#### 依赖 (41)
+#### 依赖 (46)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -92,6 +102,16 @@
 [引理 2.1.1.A1](../../../../../long_paper.md#a-Data-absNorm_piGBar) · [引理 2.1.1.1.A6](../../../../../long_paper.md#a-Data-columnLevel_zero_eq_comap) · [引理 2.1.1.1.A11](../../../../../long_paper.md#a-Data-piIdele_spec) · [引理 2.1.1.A2](../../../../../long_paper.md#a-Data-card_Y_le) · [引理 2.1.1.A3](../../../../../long_paper.md#a-Data-chosenLevel_inf_trivialOn_le) · [命题 2.1.1.A4](../../../../../long_paper.md#a-Data-filling_fits) (**AI 测试中提供**) · [引理 2.1.1.A5](../../../../../long_paper.md#a-Data-instIsAdmissibleEFilling) · [命题 2.1.1.A6](../../../../../long_paper.md#a-Data-isArrow_datumY) (**AI 测试中提供**) · [命题 2.1.1.A7](../../../../../long_paper.md#a-Data-isGeneric_unfoldStage) (**AI 测试中提供**) · [引理 2.1.1.A8](../../../../../long_paper.md#a-Data-piGBar_ne_zero) · [引理 2.1.1.A9](../../../../../long_paper.md#a-Data-unfoldStage_update) · [引理 2.1.1.A10](../../../../../long_paper.md#a-Filling-Fits-integral_poincare) · [引理 2.1.1.A14](../../../../../long_paper.md#a-IsAdmissibleComb-of_eq_isOfFinOrder_smul) · [引理 2.1.1.A15](../../../../../long_paper.md#a-IsAdmissibleComb-of_sum) · [引理 2.1.1.A17](../../../../../long_paper.md#a-coverMultiplicity_smul) · [引理 2.1.1.A18](../../../../../long_paper.md#a-div_mem_integralAway) · [引理 2.1.1.A21](../../../../../long_paper.md#a-Data-hasGap_signsY_paramW) · [引理 2.1.1.A22](../../../../../long_paper.md#a-Data-exists_spaceY) · [引理 2.1.1.A23](../../../../../long_paper.md#a-Filling-Fits-reduction_finiteEquiv_iff) · [引理 2.1.1.A24](../../../../../long_paper.md#a-Data-log_filling_besselDegree_mem_Icc) · [引理 2.1.1.A25](../../../../../long_paper.md#a-Data-card_besselCoord_mul_factorial_le) · [引理 2.1.1.A26](../../../../../long_paper.md#a-Data-relIndex_latStabilizer) · [引理 2.1.1.A27](../../../../../long_paper.md#a-Data-card_classes_filling) · [引理 2.1.A4](../../../../../long_paper.md#a-IsAdmissibleComb-bind) · [引理 2.3.1.A2](../../../../../long_paper.md#a-Data-isSplitLevel_piPlaces) · [命题 2.3.4.A12](../../../../../long_paper.md#a-Data-classAut_columnLevel_eq_bot) · [引理 3.1.1.1.1.A12](../../../../../long_paper.md#a-Filling-card_reducedImage_besselS) · [引理 3.1.1.1.3.2.2.A5](../../../../../long_paper.md#a-Filling-inclHFin_mem_latStabilizer) · [引理 4.1.2.A10](../../../../../long_paper.md#a-Data-IsChosen-not_star) · [引理 4.2.3.A4](../../../../../long_paper.md#a-Data-isCuspKernel_paramW) · [引理 4.3.2.A16](../../../../../long_paper.md#a-Data-nominalWeight_le_w_sub) · [引理 4.3.2.A17](../../../../../long_paper.md#a-Data-w_le_nominalWeight_add) · [引理 4.4.1.1.A3](../../../../../long_paper.md#a-Data-hasGap_gridParam) · [引理 4.4.A9](../../../../../long_paper.md#a-Data-principalLevel_le_chosenLevel)
 
 [打开附录 A](../../../../../long_paper.md#app-3-1-1)
+
+**引用的结果 (5)**
+
+引用了 5 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.A12](../../../../../long_paper.md#a-Grading-inclX_mem_besselGroup) (引用) — Standard property of Bessel (Gan–Gross–Prasad) subgroups: U(X) is the Levi part fixing the string. See W.T. Gan, B. Gross, D. Prasad, Astérisque 346 (2012)
+- [定理 2.1.1.A13](../../../../../long_paper.md#a-Grading-integral_besselGroup_unfold) (引用) — B. Wang, Global theta lifting and automorphic periods associated to nilpotent orbits, J. Number Theory 271 (2025), Prop. 3.2; cf. W.T. Gomez–C.-B. Zhu, GAFA …
+- [定理 2.1.1.A16](../../../../../long_paper.md#a-IsArrow-integral_mul_formLift_swap) (引用) — Standard adjointness of theta lifts, obtained by Fubini's theorem applied to the theta kernel; see e.g. S. Kudla, Notes on the local theta correspondence, an…
+- [定理 2.1.1.A19](../../../../../long_paper.md#a-relIndex_ne_zero_of_isLevel) (引用) — Standard: K₀ is compact and the subgroup is open. See V. Platonov, A. Rapinchuk, Algebraic groups and number theory
+- [定理 2.1.1.A20](../../../../../long_paper.md#a-relIndex_principalLevel_le) (引用) — Standard: the quotient embeds in GL_n(O_E/𝔞). See V. Platonov, A. Rapinchuk, Algebraic groups and number theory
 
 </details>
 

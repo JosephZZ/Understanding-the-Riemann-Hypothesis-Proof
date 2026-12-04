@@ -16,7 +16,7 @@
 >
 > The proof hinges on making the comparison of the two paths through one square carry over to the next while controlling the scalar’s cost. If the scalar varied with the matrix data, it would stay inside the sums, blocking a comparison of the two composite maps by a single factor. The recursion matches the descent data across neighboring squares, and [Theorem 4.2.1.1](4.2.1.1_one-square/) lets the scalar be pulled out in both summations, with equal middle ranks removing the L-value contribution in the adjoint law.
 
-### Depends on (27)
+### Depends on (46)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -40,6 +40,30 @@
 [Lemma 4.1.3.2.3.A1](../../../../../long_paper.md#a-Data-t_odd) · [Lemma 4.2.A1](../../../../../long_paper.md#a-Data-CostsSquares-mul) · [Lemma 4.2.1.A4](../../../../../long_paper.md#a-Data-CostsSquares-one) · [Lemma 4.2.1.A5](../../../../../long_paper.md#a-Data-card_gridIndex) · [Lemma 4.2.1.A6](../../../../../long_paper.md#a-Data-card_neg_gridSigns_eq_sum) · [Lemma 4.2.1.A7](../../../../../long_paper.md#a-Data-chi_hasWeight) · [Proposition 4.2.1.A8](../../../../../long_paper.md#a-Data-exists_isTameFor_costsSquares_one) (**given to the AI**) · [Lemma 4.2.1.A9](../../../../../long_paper.md#a-Data-gridChar_hasWeight) · [Proposition 4.2.1.A10](../../../../../long_paper.md#a-Data-hasSum_inner_triLift) (**given to the AI**) · [Lemma 4.2.1.A11](../../../../../long_paper.md#a-Data-isPrimitiveMulChar_of_isTameFor) · [Lemma 4.2.1.A12](../../../../../long_paper.md#a-Data-k_add_t_add_one_le_h₂) · [Lemma 4.2.1.A13](../../../../../long_paper.md#a-Data-omega_eq_one_of_not_isChosen) · [Proposition 4.2.1.A14](../../../../../long_paper.md#a-Data-paramsCorrespond_first_arrow) (**given to the AI**) · [Lemma 4.2.1.A15](../../../../../long_paper.md#a-Data-paramsCorrespond_grid) · [Lemma 4.2.1.A16](../../../../../long_paper.md#a-Data-r_add_six_le_t) · [Proposition 4.2.1.A21](../../../../../long_paper.md#a-IsEdgeFamily-exists_adjoint_first_arrow) (**given to the AI**) · [Proposition 4.2.1.A26](../../../../../long_paper.md#a-SquareLaw-sum_eq_nextDatum) (**given to the AI**) · [Proposition 4.2.1.A27](../../../../../long_paper.md#a-SquareLaw-sum_fourier_eq_nextDatum) (**given to the AI**) · [Lemma 4.2.A2](../../../../../long_paper.md#a-Data-CostsSquares-of_norm_sq_eq_mul_card_zpow) · [Lemma 4.2.A12](../../../../../long_paper.md#a-Data-omega_zpow_ne_one)
 
 [Open Appendix A](../../../../../long_paper.md#app-5-2-1)
+
+**Cited results (19)**
+
+19 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.1.A18](../../../../../long_paper.md#a-isVacuum_realVac) (cited) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [Theorem 3.A7](../../../../../long_paper.md#a-Space-inner_formRep) (cited) — Standard fact: invariance of Haar measure on U(F)\U(𝔸) (Borel, Automorphic forms on reductive groups, Park City; Satake, Sém. Cartan 10, exp. 9 bis)
+- [Theorem 4.1.2.A6](../../../../../long_paper.md#a-AutChar-HasWeight-zpow) (cited) — Immediate from the definition of the weight; standard
+- [Theorem 4.2.1.A1](../../../../../long_paper.md#a-AutChar-HasWeight-inv) (cited) — Standard property of Hecke characters (weights and tame parts are multiplicative); background result
+- [Theorem 4.2.1.A2](../../../../../long_paper.md#a-AutChar-HasWeight-mul) (cited) — Standard property of Hecke characters; background result
+- [Theorem 4.2.1.A3](../../../../../long_paper.md#a-AutChar-HasWeight-mul_upsilonU1_pow) (cited) — Standard consequence of multiplicativity of weights and the triviality of the tame part of υ; background result
+- [Theorem 4.2.1.A17](../../../../../long_paper.md#a-G-onHom_scalarFin) (cited) — Standard property of the Weil representation (action of the centre); background result
+- [Theorem 4.2.1.A18](../../../../../long_paper.md#a-IsArrow-formRep_formLift_of_eq_smul) (cited) — Standard equivariance of theta lifts; background result
+- [Theorem 4.2.1.A19](../../../../../long_paper.md#a-IsArrow-inner_formLift_adjoint) (cited) — Standard (Fubini for the theta integral); background result
+- [Theorem 4.2.1.A20](../../../../../long_paper.md#a-IsConjKernelPair-form_mem_rapidFunctions) (cited) — J.-S. Li, Crelle 428 (1992)
+- [Theorem 4.2.1.A22](../../../../../long_paper.md#a-IsEdgeFamily-isArrow_modDatum) (cited) — J.-S. Li, Crelle 428 (1992)
+- [Theorem 4.2.1.A23](../../../../../long_paper.md#a-IsEdgeFamily-petersson_descent_eq) (cited) — J.-S. Li, Crelle 428 (1992)
+- [Theorem 4.2.1.A24](../../../../../long_paper.md#a-Modulus-isPrimitive_primAddChar) (cited) — Standard (the trace form is nondegenerate on O_E/𝔪 via the different); background result
+- [Theorem 4.2.1.A25](../../../../../long_paper.md#a-Space-conj_petersson) (cited) — Standard; Godement, The spectral decomposition of cusp forms, PSPM 9 (1966); Borel, Automorphic forms on reductive groups
+- [Theorem 4.2.1.A28](../../../../../long_paper.md#a-ThetaKernel-lift_omega_left) (cited) — Standard equivariance of the theta kernel; background result
+- [Theorem 4.2.1.A29](../../../../../long_paper.md#a-WeilData-hasWeight_upsilonU1_pow) (cited) — Standard property of the splitting character; background result
+- [Theorem 4.2.1.A30](../../../../../long_paper.md#a-exists_conj_modKernel_eq_swap) (cited) — J.-S. Li, Crelle 428 (1992)
+- [Theorem 4.2.1.A31](../../../../../long_paper.md#a-isEdgeFamily_of_paramsCorrespond) (cited) — J.-S. Li, Crelle 428 (1992)
+- [Theorem 4.2.1.A32](../../../../../long_paper.md#a-negCount_sumElim) (cited) — Elementary counting; background result
 
 ### Links
 
@@ -68,7 +92,7 @@
 >
 > 证明的关口在于让一个方块中两条路径的比较能接到下一个方块，同时控制比例因子的代价。若比例因子随矩阵数据而变，它就会留在求和号内，无法通过提取一个共同因子来比较两个复合映射。递推使相邻方块的下降数据衔接起来，而[定理 4.2.1.1](4.2.1.1_one-square/) 使比例因子在两种求和中都能提出，其中伴随律的计算利用两个中间秩相等，消去了 L 值的贡献。
 
-#### 依赖 (27)
+#### 依赖 (46)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -92,6 +116,30 @@
 [引理 4.1.3.2.3.A1](../../../../../long_paper.md#a-Data-t_odd) · [引理 4.2.A1](../../../../../long_paper.md#a-Data-CostsSquares-mul) · [引理 4.2.1.A4](../../../../../long_paper.md#a-Data-CostsSquares-one) · [引理 4.2.1.A5](../../../../../long_paper.md#a-Data-card_gridIndex) · [引理 4.2.1.A6](../../../../../long_paper.md#a-Data-card_neg_gridSigns_eq_sum) · [引理 4.2.1.A7](../../../../../long_paper.md#a-Data-chi_hasWeight) · [命题 4.2.1.A8](../../../../../long_paper.md#a-Data-exists_isTameFor_costsSquares_one) (**AI 测试中提供**) · [引理 4.2.1.A9](../../../../../long_paper.md#a-Data-gridChar_hasWeight) · [命题 4.2.1.A10](../../../../../long_paper.md#a-Data-hasSum_inner_triLift) (**AI 测试中提供**) · [引理 4.2.1.A11](../../../../../long_paper.md#a-Data-isPrimitiveMulChar_of_isTameFor) · [引理 4.2.1.A12](../../../../../long_paper.md#a-Data-k_add_t_add_one_le_h₂) · [引理 4.2.1.A13](../../../../../long_paper.md#a-Data-omega_eq_one_of_not_isChosen) · [命题 4.2.1.A14](../../../../../long_paper.md#a-Data-paramsCorrespond_first_arrow) (**AI 测试中提供**) · [引理 4.2.1.A15](../../../../../long_paper.md#a-Data-paramsCorrespond_grid) · [引理 4.2.1.A16](../../../../../long_paper.md#a-Data-r_add_six_le_t) · [命题 4.2.1.A21](../../../../../long_paper.md#a-IsEdgeFamily-exists_adjoint_first_arrow) (**AI 测试中提供**) · [命题 4.2.1.A26](../../../../../long_paper.md#a-SquareLaw-sum_eq_nextDatum) (**AI 测试中提供**) · [命题 4.2.1.A27](../../../../../long_paper.md#a-SquareLaw-sum_fourier_eq_nextDatum) (**AI 测试中提供**) · [引理 4.2.A2](../../../../../long_paper.md#a-Data-CostsSquares-of_norm_sq_eq_mul_card_zpow) · [引理 4.2.A12](../../../../../long_paper.md#a-Data-omega_zpow_ne_one)
 
 [打开附录 A](../../../../../long_paper.md#app-5-2-1)
+
+**引用的结果 (19)**
+
+引用了 19 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.1.A18](../../../../../long_paper.md#a-isVacuum_realVac) (引用) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [定理 3.A7](../../../../../long_paper.md#a-Space-inner_formRep) (引用) — Standard fact: invariance of Haar measure on U(F)\U(𝔸) (Borel, Automorphic forms on reductive groups, Park City; Satake, Sém. Cartan 10, exp. 9 bis)
+- [定理 4.1.2.A6](../../../../../long_paper.md#a-AutChar-HasWeight-zpow) (引用) — Immediate from the definition of the weight; standard
+- [定理 4.2.1.A1](../../../../../long_paper.md#a-AutChar-HasWeight-inv) (引用) — Standard property of Hecke characters (weights and tame parts are multiplicative); background result
+- [定理 4.2.1.A2](../../../../../long_paper.md#a-AutChar-HasWeight-mul) (引用) — Standard property of Hecke characters; background result
+- [定理 4.2.1.A3](../../../../../long_paper.md#a-AutChar-HasWeight-mul_upsilonU1_pow) (引用) — Standard consequence of multiplicativity of weights and the triviality of the tame part of υ; background result
+- [定理 4.2.1.A17](../../../../../long_paper.md#a-G-onHom_scalarFin) (引用) — Standard property of the Weil representation (action of the centre); background result
+- [定理 4.2.1.A18](../../../../../long_paper.md#a-IsArrow-formRep_formLift_of_eq_smul) (引用) — Standard equivariance of theta lifts; background result
+- [定理 4.2.1.A19](../../../../../long_paper.md#a-IsArrow-inner_formLift_adjoint) (引用) — Standard (Fubini for the theta integral); background result
+- [定理 4.2.1.A20](../../../../../long_paper.md#a-IsConjKernelPair-form_mem_rapidFunctions) (引用) — J.-S. Li, Crelle 428 (1992)
+- [定理 4.2.1.A22](../../../../../long_paper.md#a-IsEdgeFamily-isArrow_modDatum) (引用) — J.-S. Li, Crelle 428 (1992)
+- [定理 4.2.1.A23](../../../../../long_paper.md#a-IsEdgeFamily-petersson_descent_eq) (引用) — J.-S. Li, Crelle 428 (1992)
+- [定理 4.2.1.A24](../../../../../long_paper.md#a-Modulus-isPrimitive_primAddChar) (引用) — Standard (the trace form is nondegenerate on O_E/𝔪 via the different); background result
+- [定理 4.2.1.A25](../../../../../long_paper.md#a-Space-conj_petersson) (引用) — Standard; Godement, The spectral decomposition of cusp forms, PSPM 9 (1966); Borel, Automorphic forms on reductive groups
+- [定理 4.2.1.A28](../../../../../long_paper.md#a-ThetaKernel-lift_omega_left) (引用) — Standard equivariance of the theta kernel; background result
+- [定理 4.2.1.A29](../../../../../long_paper.md#a-WeilData-hasWeight_upsilonU1_pow) (引用) — Standard property of the splitting character; background result
+- [定理 4.2.1.A30](../../../../../long_paper.md#a-exists_conj_modKernel_eq_swap) (引用) — J.-S. Li, Crelle 428 (1992)
+- [定理 4.2.1.A31](../../../../../long_paper.md#a-isEdgeFamily_of_paramsCorrespond) (引用) — J.-S. Li, Crelle 428 (1992)
+- [定理 4.2.1.A32](../../../../../long_paper.md#a-negCount_sumElim) (引用) — Elementary counting; background result
 
 </details>
 

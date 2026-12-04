@@ -16,7 +16,7 @@
 >
 > Removing one plane hinges on eliminating every contribution from a nonzero isotropic vector on the small side. With translation invariance in hand, it suffices to show that the pairing is nonzero throughout the support of the sliced datum. Matching the frame at the conjugate places turns the projection into the ordinary transpose of the embedding, so the slice formula reveals full-rank support. Full rank supplies the nonzero pairing required by the Harris–Kudla–Sweet vanishing criterion.
 
-### Depends on (8)
+### Depends on (33)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -35,6 +35,36 @@ Also given to the AI: [Theorem 4.2.1.1.1.1.1.A5](../../../../../../../../long_pa
 [Proposition 4.2.1.1.1.1.2.A1](../../../../../../../../long_paper.md#a-exists_constant_term_thetaLarge) (**given to the AI**) · [Lemma 4.2.1.1.1.2.A8](../../../../../../../../long_paper.md#a-exists_isBaseAdapted) · [Proposition 4.2.1.1.1.2.A11](../../../../../../../../long_paper.md#a-surjOn_cone_integral_detVectors) (**given to the AI**) · [Proposition 4.2.1.1.1.2.A12](../../../../../../../../long_paper.md#a-thetaLarge_move) (**given to the AI**) · [Lemma 4.2.1.1.1.A6](../../../../../../../../long_paper.md#a-slice_zero_comp)
 
 [Open Appendix A](../../../../../../../../long_paper.md#app-5-2-1-1-1-2)
+
+**Cited results (25)**
+
+25 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.1.A18](../../../../../../../../long_paper.md#a-isVacuum_realVac) (cited) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [Theorem 2.1.2.A12](../../../../../../../../long_paper.md#a-Space-Splitting-zeroTerm_rho_kAdelic) (cited) — Background result on mixed models
+- [Theorem 3.1.1.1.3.A4](../../../../../../../../long_paper.md#a-IsIntMatrix-mul) (cited) — Standard; only cited
+- [Theorem 4.2.1.1.1.1.1.1.A11](../../../../../../../../long_paper.md#a-exists_isBaseAdapted_stage) (cited) — Background result from the theorem library on adapted splittings
+- [Theorem 4.2.1.1.1.1.1.2.A2](../../../../../../../../long_paper.md#a-HasLeftInv-of_ne_zero) (cited) — Standard linear algebra
+- [Theorem 4.2.1.1.1.1.1.A4](../../../../../../../../long_paper.md#a-Space-Splitting-sourceTerm_levi) (cited) (**given to the AI**) — Standard formula for the action of the Levi factor in the mixed model: Weil, Sur certains groupes d'opérateurs unitaires (1964); Kudla, Splitting metaplectic…
+- [Theorem 4.2.1.1.1.1.1.A5](../../../../../../../../long_paper.md#a-ReadsAt-sourceTerm_localDatum) (cited) (**given to the AI**) — Background computation of the mixed model of a localised datum (zero term and slices of the Weil representation; cf. Mœglin–Vignéras–Waldspurger, LNM 1291). …
+- [Theorem 4.2.1.1.1.1.1.A10](../../../../../../../../long_paper.md#a-IntegralFrame-blocks_spec) (cited) — Standard property of adapted (orthonormal-integral) frames
+- [Theorem 4.2.1.1.1.1.1.A13](../../../../../../../../long_paper.md#a-Membership-mem-transpose_mem_schwartzBruhat) (cited) — Standard (Weil, Basic Number Theory)
+- [Theorem 4.2.1.1.1.1.1.A14](../../../../../../../../long_paper.md#a-ReadsAt-isTargetBounded) (cited) — Standard decay of theta kernels (Weil 1965; Kudla, Seesaw dual reductive pairs, 1984)
+- [Theorem 4.2.1.1.1.1.1.A38](../../../../../../../../long_paper.md#a-rankTwist_eq_mul_of_splitting) (cited) — Standard: ⌊(rk W + 2b)/2⌋ = ⌊rk W/2⌋ + b
+- [Theorem 4.2.1.1.1.2.A1](../../../../../../../../long_paper.md#a-MixedModel-isRapidDatum_slice) (cited) — Background fact on mixed Fock models (Weil representation theory)
+- [Theorem 4.2.1.1.1.2.A2](../../../../../../../../long_paper.md#a-Space-Splitting-homTarget_kAdelic) (cited) — Weil, Sur certains groupes d'opérateurs unitaires, Acta Math. 111 (1964)
+- [Theorem 4.2.1.1.1.2.A3](../../../../../../../../long_paper.md#a-Space-coordMatrix_mul_ne_zero) (cited) — Harris, Kudla, Sweet, Theta dichotomy for unitary groups, JAMS 9 (1996)
+- [Theorem 4.2.1.1.1.2.A4](../../../../../../../../long_paper.md#a-Space-exists_splitting) (cited) — Standard Witt theory of hermitian spaces
+- [Theorem 4.2.1.1.1.2.A5](../../../../../../../../long_paper.md#a-Space-varrho_pairWeil) (cited) — Weil, Sur certains groupes d'opérateurs unitaires, Acta Math. 111 (1964)
+- [Theorem 4.2.1.1.1.2.A6](../../../../../../../../long_paper.md#a-constTermAt_smul_k) (cited) (**given to the AI**) — Background computation of the constant term of a theta integral along a line (Rallis 1984)
+- [Theorem 4.2.1.1.1.2.A7](../../../../../../../../long_paper.md#a-constTermAt_zero) (cited) — Background computation of the constant term of a theta integral along a line (Rallis 1984)
+- [Theorem 4.2.1.1.1.2.A9](../../../../../../../../long_paper.md#a-integral_thetaIntegral_lineRadical) (cited) — Standard unfolding of the constant term of a theta integral (Rallis 1984)
+- [Theorem 4.2.1.1.1.2.A10](../../../../../../../../long_paper.md#a-name_eq_zero_of_invariant) (cited) (**given to the AI**) — Harris, Kudla, Sweet, Theta dichotomy for unitary groups, JAMS 9 (1996)
+- [Theorem 4.2.1.1.1.A4](../../../../../../../../long_paper.md#a-instIsBaseAdaptedSumComp) (cited) — Elementary property of adapted Witt decompositions (Kudla–Rallis). Cited, not proved
+- [Theorem 4.2.1.1.1.A11](../../../../../../../../long_paper.md#a-stdColDatum_mem_schwartzBruhat) (cited) — Elementary: it is locally constant and supported on integral matrices. Cited, not proved
+- [Theorem 4.2.1.1.1.A13](../../../../../../../../long_paper.md#a-ReadsAt-star) (cited) — Elementary bookkeeping of adelic coordinates. Cited, not proved
+- [Theorem 4.2.1.1.1.A14](../../../../../../../../long_paper.md#a-ReadsAt-isSchwartzBruhat) (cited) — Elementary property of restricted tensor products of Schwartz–Bruhat spaces. Cited, not proved
+- [Theorem 4.2.1.A32](../../../../../../../../long_paper.md#a-negCount_sumElim) (cited) — Elementary counting; background result
 
 ### Links
 
@@ -63,7 +93,7 @@ Also given to the AI: [Theorem 4.2.1.1.1.1.1.A5](../../../../../../../../long_pa
 >
 > 去掉一个双曲平面的难点，在于消去小侧常数项中每个非零迷向向量的贡献。有了平移不变性，只要证明配对在切片数据的整个支集上处处非零，就能推出这些项消失。在共轭位处匹配标架后，坐标投影可写成嵌入的普通转置，于是切片公式给出支集上的满秩性。满秩保证了 Harris–Kudla–Sweet 消失判据所需的非零配对。
 
-#### 依赖 (8)
+#### 依赖 (33)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -82,6 +112,36 @@ AI 测试中还提供了：[定理 4.2.1.1.1.1.1.A5](../../../../../../../../lon
 [命题 4.2.1.1.1.1.2.A1](../../../../../../../../long_paper.md#a-exists_constant_term_thetaLarge) (**AI 测试中提供**) · [引理 4.2.1.1.1.2.A8](../../../../../../../../long_paper.md#a-exists_isBaseAdapted) · [命题 4.2.1.1.1.2.A11](../../../../../../../../long_paper.md#a-surjOn_cone_integral_detVectors) (**AI 测试中提供**) · [命题 4.2.1.1.1.2.A12](../../../../../../../../long_paper.md#a-thetaLarge_move) (**AI 测试中提供**) · [引理 4.2.1.1.1.A6](../../../../../../../../long_paper.md#a-slice_zero_comp)
 
 [打开附录 A](../../../../../../../../long_paper.md#app-5-2-1-1-1-2)
+
+**引用的结果 (25)**
+
+引用了 25 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.1.A18](../../../../../../../../long_paper.md#a-isVacuum_realVac) (引用) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [定理 2.1.2.A12](../../../../../../../../long_paper.md#a-Space-Splitting-zeroTerm_rho_kAdelic) (引用) — Background result on mixed models
+- [定理 3.1.1.1.3.A4](../../../../../../../../long_paper.md#a-IsIntMatrix-mul) (引用) — Standard; only cited
+- [定理 4.2.1.1.1.1.1.1.A11](../../../../../../../../long_paper.md#a-exists_isBaseAdapted_stage) (引用) — Background result from the theorem library on adapted splittings
+- [定理 4.2.1.1.1.1.1.2.A2](../../../../../../../../long_paper.md#a-HasLeftInv-of_ne_zero) (引用) — Standard linear algebra
+- [定理 4.2.1.1.1.1.1.A4](../../../../../../../../long_paper.md#a-Space-Splitting-sourceTerm_levi) (引用) (**AI 测试中提供**) — Standard formula for the action of the Levi factor in the mixed model: Weil, Sur certains groupes d'opérateurs unitaires (1964); Kudla, Splitting metaplectic…
+- [定理 4.2.1.1.1.1.1.A5](../../../../../../../../long_paper.md#a-ReadsAt-sourceTerm_localDatum) (引用) (**AI 测试中提供**) — Background computation of the mixed model of a localised datum (zero term and slices of the Weil representation; cf. Mœglin–Vignéras–Waldspurger, LNM 1291). …
+- [定理 4.2.1.1.1.1.1.A10](../../../../../../../../long_paper.md#a-IntegralFrame-blocks_spec) (引用) — Standard property of adapted (orthonormal-integral) frames
+- [定理 4.2.1.1.1.1.1.A13](../../../../../../../../long_paper.md#a-Membership-mem-transpose_mem_schwartzBruhat) (引用) — Standard (Weil, Basic Number Theory)
+- [定理 4.2.1.1.1.1.1.A14](../../../../../../../../long_paper.md#a-ReadsAt-isTargetBounded) (引用) — Standard decay of theta kernels (Weil 1965; Kudla, Seesaw dual reductive pairs, 1984)
+- [定理 4.2.1.1.1.1.1.A38](../../../../../../../../long_paper.md#a-rankTwist_eq_mul_of_splitting) (引用) — Standard: ⌊(rk W + 2b)/2⌋ = ⌊rk W/2⌋ + b
+- [定理 4.2.1.1.1.2.A1](../../../../../../../../long_paper.md#a-MixedModel-isRapidDatum_slice) (引用) — Background fact on mixed Fock models (Weil representation theory)
+- [定理 4.2.1.1.1.2.A2](../../../../../../../../long_paper.md#a-Space-Splitting-homTarget_kAdelic) (引用) — Weil, Sur certains groupes d'opérateurs unitaires, Acta Math. 111 (1964)
+- [定理 4.2.1.1.1.2.A3](../../../../../../../../long_paper.md#a-Space-coordMatrix_mul_ne_zero) (引用) — Harris, Kudla, Sweet, Theta dichotomy for unitary groups, JAMS 9 (1996)
+- [定理 4.2.1.1.1.2.A4](../../../../../../../../long_paper.md#a-Space-exists_splitting) (引用) — Standard Witt theory of hermitian spaces
+- [定理 4.2.1.1.1.2.A5](../../../../../../../../long_paper.md#a-Space-varrho_pairWeil) (引用) — Weil, Sur certains groupes d'opérateurs unitaires, Acta Math. 111 (1964)
+- [定理 4.2.1.1.1.2.A6](../../../../../../../../long_paper.md#a-constTermAt_smul_k) (引用) (**AI 测试中提供**) — Background computation of the constant term of a theta integral along a line (Rallis 1984)
+- [定理 4.2.1.1.1.2.A7](../../../../../../../../long_paper.md#a-constTermAt_zero) (引用) — Background computation of the constant term of a theta integral along a line (Rallis 1984)
+- [定理 4.2.1.1.1.2.A9](../../../../../../../../long_paper.md#a-integral_thetaIntegral_lineRadical) (引用) — Standard unfolding of the constant term of a theta integral (Rallis 1984)
+- [定理 4.2.1.1.1.2.A10](../../../../../../../../long_paper.md#a-name_eq_zero_of_invariant) (引用) (**AI 测试中提供**) — Harris, Kudla, Sweet, Theta dichotomy for unitary groups, JAMS 9 (1996)
+- [定理 4.2.1.1.1.A4](../../../../../../../../long_paper.md#a-instIsBaseAdaptedSumComp) (引用) — Elementary property of adapted Witt decompositions (Kudla–Rallis). Cited, not proved
+- [定理 4.2.1.1.1.A11](../../../../../../../../long_paper.md#a-stdColDatum_mem_schwartzBruhat) (引用) — Elementary: it is locally constant and supported on integral matrices. Cited, not proved
+- [定理 4.2.1.1.1.A13](../../../../../../../../long_paper.md#a-ReadsAt-star) (引用) — Elementary bookkeeping of adelic coordinates. Cited, not proved
+- [定理 4.2.1.1.1.A14](../../../../../../../../long_paper.md#a-ReadsAt-isSchwartzBruhat) (引用) — Elementary property of restricted tensor products of Schwartz–Bruhat spaces. Cited, not proved
+- [定理 4.2.1.A32](../../../../../../../../long_paper.md#a-negCount_sumElim) (引用) — Elementary counting; background result
 
 </details>
 

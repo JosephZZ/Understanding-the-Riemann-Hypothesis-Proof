@@ -16,7 +16,7 @@
 >
 > The proof hinges on checking the row determinant bounds and the interpolation character bounds at the same inertia element. The twisting theorem needs both checks at once, and even one character value equal to 1 gives an infinite valuation for its difference from 1. The idea is to use a common tame inertia generator at a chosen place of norm exactly g_i, where the row bounds apply and every family character takes a nontrivial value of order dividing g_i−1, giving the required valuation bound.
 
-### Depends on (12)
+### Depends on (41)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -33,6 +33,40 @@ Also given to the AI: `IsRow.eventually_isBalanced` · `Data.Pair.exists_isInteg
 [Lemma 4.1.1.A20](../../../../../long_paper.md#a-ellVal_le_crudeUnit) · [Lemma 4.1.1.A28](../../../../../long_paper.md#a-norm_natCast_le_norm_sub_of_pow_eq_one) · [Lemma 4.1.2.A10](../../../../../long_paper.md#a-Data-IsChosen-not_star) · [Lemma 4.1.2.A11](../../../../../long_paper.md#a-Data-TameChar-IsIntegralMeasure-norm_apply_one_le) · [Lemma 4.1.2.A25](../../../../../long_paper.md#a-exists_chosen_notMem_placesDividing) · [Lemma 4.1.2.A27](../../../../../long_paper.md#a-exists_tameChar_invAvatar_eq) · [Lemma 4.1.2.A28](../../../../../long_paper.md#a-invAvatar_eq_of_artinMap_eq) · [Lemma 4.1.A3](../../../../../long_paper.md#a-Data-finite_pair) · [Lemma 4.1.3.2.A17](../../../../../long_paper.md#a-placesDividing_union_subset_badPlaces) · [Lemma 4.1.A23](../../../../../long_paper.md#a-coprime_q_of_isAuxiliary) · [Lemma 4.2.A3](../../../../../long_paper.md#a-Data-TameChar-ψ_eq_one)
 
 [Open Appendix A](../../../../../long_paper.md#app-5-1-2)
+
+**Cited results (29)**
+
+29 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.3.3.A1](../../../../../long_paper.md#a-AutChar-HasWeight-charUnramifiedAt) (cited) — Background result on algebraic Hecke characters: a character whose local component is trivial on the local units is unramified (cf. Neukirch, Algebraic Numbe…
+- [Theorem 2.3.3.A14](../../../../../long_paper.md#a-v_uniformizer) (cited) — Definition of a uniformiser
+- [Theorem 4.1.1.A17](../../../../../long_paper.md#a-card_ResField) (cited) — Definition of the absolute norm; standard
+- [Theorem 4.1.1.A21](../../../../../long_paper.md#a-ellVal_le_ellVal) (cited) — Immediate from the definition of the (truncated) valuation; standard
+- [Theorem 4.1.1.A22](../../../../../long_paper.md#a-ellVal_mul_le) (cited) — Immediate from multiplicativity of |·|; standard
+- [Theorem 4.1.2.A1](../../../../../long_paper.md#a-AlgHeckeChar-avatar_frob) (cited) — Standard compatibility of ℓ-adic avatars with Frobenius; B. Conrad, Lifting global representations with local properties
+- [Theorem 4.1.2.A2](../../../../../long_paper.md#a-AlgHeckeChar-avatar_localArtin) (cited) — Standard property of ℓ-adic avatars of algebraic Hecke characters (Weil; Serre, Abelian ℓ-adic representations)
+- [Theorem 4.1.2.A3](../../../../../long_paper.md#a-AlgHeckeChar-continuous_avatar) (cited) — Standard (Serre, Abelian ℓ-adic representations and elliptic curves)
+- [Theorem 4.1.2.A4](../../../../../long_paper.md#a-AutChar-HasWeight-apply_eq) (cited) — Standard description of Hecke characters of U(1) by infinity type and local components
+- [Theorem 4.1.2.A5](../../../../../long_paper.md#a-AutChar-HasWeight-baseChange_finPart_locIdele) (cited) — Direct computation from BC(ν)(x) = ν(x/x̄) and the local description of ν; standard
+- [Theorem 4.1.2.A6](../../../../../long_paper.md#a-AutChar-HasWeight-zpow) (cited) — Immediate from the definition of the weight; standard
+- [Theorem 4.1.2.A7](../../../../../long_paper.md#a-AutChar-eq_of_mem_integralU1) (cited) — Standard computation with Hecke characters of U(1)
+- [Theorem 4.1.2.A8](../../../../../long_paper.md#a-CoeffRing-normLength_mono) (cited) — Standard (division by the positive constant v_O(ℓ))
+- [Theorem 4.1.2.A9](../../../../../long_paper.md#a-CoeffRing-norm_le_one) (cited) — Standard: O is the valuation ring of a finite extension of ℚ_ℓ
+- [Theorem 4.1.2.A12](../../../../../long_paper.md#a-IsFromU1-eq_one_of_mem_decompGroup) (cited) — Local–global compatibility of class field theory (Neukirch, Algebraic Number Theory, Ch. VI)
+- [Theorem 4.1.2.A13](../../../../../long_paper.md#a-IsFromU1-eq_one_of_mem_inertiaAbove) (cited) — Local–global compatibility of class field theory (Neukirch, Algebraic Number Theory, Ch. VI)
+- [Theorem 4.1.2.A14](../../../../../long_paper.md#a-IsHeckeOfType-toAlgebraic_locIdele) (cited) — Standard: the algebraic normalisation only changes archimedean components
+- [Theorem 4.1.2.A15](../../../../../long_paper.md#a-IsPlaceOver-artinAt_eq_of_localArtin_eq) (cited) — Serre, Local Fields, 1979
+- [Theorem 4.1.2.A16](../../../../../long_paper.md#a-IsPlaceOver-exists_localArtin_eq) (cited) — Serre, Local Fields, 1979
+- [Theorem 4.1.2.A17](../../../../../long_paper.md#a-IsPlaceOver-exists_localArtin_eq_tameGenerator) (cited) — Serre, Local Fields, 1979
+- [Theorem 4.1.2.A18](../../../../../long_paper.md#a-Nat-Coprime-norm_natCast_eq_one) (cited) — Standard
+- [Theorem 4.1.2.A19](../../../../../long_paper.md#a-artinMap_locIdele) (cited) — Standard global class field theory (Neukirch, Algebraic Number Theory, Ch. VI)
+- [Theorem 4.1.2.A20](../../../../../long_paper.md#a-artinMap_surjective) (cited) — Standard global class field theory (Neukirch, Algebraic Number Theory, Ch. VI)
+- [Theorem 4.1.2.A21](../../../../../long_paper.md#a-crysCocycles-map) (cited) — Functoriality of crystalline cohomology (Bloch–Kato, L-functions and Tamagawa numbers of motives)
+- [Theorem 4.1.2.A22](../../../../../long_paper.md#a-cycChar_eq_one_of_mem_inertiaAbove) (cited) — Standard
+- [Theorem 4.1.2.A23](../../../../../long_paper.md#a-ellVal_le_add_iff) (cited) — Standard manipulation of v_ℓ = max(0, −log_ℓ|·|)
+- [Theorem 4.1.2.A24](../../../../../long_paper.md#a-ellVal_pow) (cited) — Standard
+- [Theorem 4.1.2.A26](../../../../../long_paper.md#a-exists_divStar) (cited) — Hilbert's Theorem 90 applied place by place; standard
+- [Theorem 4.1.2.A29](../../../../../long_paper.md#a-length_mono) (cited) — Standard
 
 ### Links
 
@@ -61,7 +95,7 @@ Also given to the AI: `IsRow.eventually_isBalanced` · `Data.Pair.exists_isInteg
 >
 > 证明的关键是找到同一个惯性元素，使行列式估计和插值族的特征标估计同时成立。扭转定理要求两项估计在同一元素处成立，而只要有一个特征标在该处取值为 1，它与 1 之差的赋值就是无穷大。办法是在范数恰为 g_i 的选定素位取一个共同的驯惯性生成元，此处各行的行列式估计成立，且每个插值族特征标的取值都非平凡、阶都整除 g_i−1，从而得到所需的赋值上界。
 
-#### 依赖 (12)
+#### 依赖 (41)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -78,6 +112,40 @@ AI 测试中还提供了：`IsRow.eventually_isBalanced` · `Data.Pair.exists_is
 [引理 4.1.1.A20](../../../../../long_paper.md#a-ellVal_le_crudeUnit) · [引理 4.1.1.A28](../../../../../long_paper.md#a-norm_natCast_le_norm_sub_of_pow_eq_one) · [引理 4.1.2.A10](../../../../../long_paper.md#a-Data-IsChosen-not_star) · [引理 4.1.2.A11](../../../../../long_paper.md#a-Data-TameChar-IsIntegralMeasure-norm_apply_one_le) · [引理 4.1.2.A25](../../../../../long_paper.md#a-exists_chosen_notMem_placesDividing) · [引理 4.1.2.A27](../../../../../long_paper.md#a-exists_tameChar_invAvatar_eq) · [引理 4.1.2.A28](../../../../../long_paper.md#a-invAvatar_eq_of_artinMap_eq) · [引理 4.1.A3](../../../../../long_paper.md#a-Data-finite_pair) · [引理 4.1.3.2.A17](../../../../../long_paper.md#a-placesDividing_union_subset_badPlaces) · [引理 4.1.A23](../../../../../long_paper.md#a-coprime_q_of_isAuxiliary) · [引理 4.2.A3](../../../../../long_paper.md#a-Data-TameChar-ψ_eq_one)
 
 [打开附录 A](../../../../../long_paper.md#app-5-1-2)
+
+**引用的结果 (29)**
+
+引用了 29 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.3.3.A1](../../../../../long_paper.md#a-AutChar-HasWeight-charUnramifiedAt) (引用) — Background result on algebraic Hecke characters: a character whose local component is trivial on the local units is unramified (cf. Neukirch, Algebraic Numbe…
+- [定理 2.3.3.A14](../../../../../long_paper.md#a-v_uniformizer) (引用) — Definition of a uniformiser
+- [定理 4.1.1.A17](../../../../../long_paper.md#a-card_ResField) (引用) — Definition of the absolute norm; standard
+- [定理 4.1.1.A21](../../../../../long_paper.md#a-ellVal_le_ellVal) (引用) — Immediate from the definition of the (truncated) valuation; standard
+- [定理 4.1.1.A22](../../../../../long_paper.md#a-ellVal_mul_le) (引用) — Immediate from multiplicativity of |·|; standard
+- [定理 4.1.2.A1](../../../../../long_paper.md#a-AlgHeckeChar-avatar_frob) (引用) — Standard compatibility of ℓ-adic avatars with Frobenius; B. Conrad, Lifting global representations with local properties
+- [定理 4.1.2.A2](../../../../../long_paper.md#a-AlgHeckeChar-avatar_localArtin) (引用) — Standard property of ℓ-adic avatars of algebraic Hecke characters (Weil; Serre, Abelian ℓ-adic representations)
+- [定理 4.1.2.A3](../../../../../long_paper.md#a-AlgHeckeChar-continuous_avatar) (引用) — Standard (Serre, Abelian ℓ-adic representations and elliptic curves)
+- [定理 4.1.2.A4](../../../../../long_paper.md#a-AutChar-HasWeight-apply_eq) (引用) — Standard description of Hecke characters of U(1) by infinity type and local components
+- [定理 4.1.2.A5](../../../../../long_paper.md#a-AutChar-HasWeight-baseChange_finPart_locIdele) (引用) — Direct computation from BC(ν)(x) = ν(x/x̄) and the local description of ν; standard
+- [定理 4.1.2.A6](../../../../../long_paper.md#a-AutChar-HasWeight-zpow) (引用) — Immediate from the definition of the weight; standard
+- [定理 4.1.2.A7](../../../../../long_paper.md#a-AutChar-eq_of_mem_integralU1) (引用) — Standard computation with Hecke characters of U(1)
+- [定理 4.1.2.A8](../../../../../long_paper.md#a-CoeffRing-normLength_mono) (引用) — Standard (division by the positive constant v_O(ℓ))
+- [定理 4.1.2.A9](../../../../../long_paper.md#a-CoeffRing-norm_le_one) (引用) — Standard: O is the valuation ring of a finite extension of ℚ_ℓ
+- [定理 4.1.2.A12](../../../../../long_paper.md#a-IsFromU1-eq_one_of_mem_decompGroup) (引用) — Local–global compatibility of class field theory (Neukirch, Algebraic Number Theory, Ch. VI)
+- [定理 4.1.2.A13](../../../../../long_paper.md#a-IsFromU1-eq_one_of_mem_inertiaAbove) (引用) — Local–global compatibility of class field theory (Neukirch, Algebraic Number Theory, Ch. VI)
+- [定理 4.1.2.A14](../../../../../long_paper.md#a-IsHeckeOfType-toAlgebraic_locIdele) (引用) — Standard: the algebraic normalisation only changes archimedean components
+- [定理 4.1.2.A15](../../../../../long_paper.md#a-IsPlaceOver-artinAt_eq_of_localArtin_eq) (引用) — Serre, Local Fields, 1979
+- [定理 4.1.2.A16](../../../../../long_paper.md#a-IsPlaceOver-exists_localArtin_eq) (引用) — Serre, Local Fields, 1979
+- [定理 4.1.2.A17](../../../../../long_paper.md#a-IsPlaceOver-exists_localArtin_eq_tameGenerator) (引用) — Serre, Local Fields, 1979
+- [定理 4.1.2.A18](../../../../../long_paper.md#a-Nat-Coprime-norm_natCast_eq_one) (引用) — Standard
+- [定理 4.1.2.A19](../../../../../long_paper.md#a-artinMap_locIdele) (引用) — Standard global class field theory (Neukirch, Algebraic Number Theory, Ch. VI)
+- [定理 4.1.2.A20](../../../../../long_paper.md#a-artinMap_surjective) (引用) — Standard global class field theory (Neukirch, Algebraic Number Theory, Ch. VI)
+- [定理 4.1.2.A21](../../../../../long_paper.md#a-crysCocycles-map) (引用) — Functoriality of crystalline cohomology (Bloch–Kato, L-functions and Tamagawa numbers of motives)
+- [定理 4.1.2.A22](../../../../../long_paper.md#a-cycChar_eq_one_of_mem_inertiaAbove) (引用) — Standard
+- [定理 4.1.2.A23](../../../../../long_paper.md#a-ellVal_le_add_iff) (引用) — Standard manipulation of v_ℓ = max(0, −log_ℓ|·|)
+- [定理 4.1.2.A24](../../../../../long_paper.md#a-ellVal_pow) (引用) — Standard
+- [定理 4.1.2.A26](../../../../../long_paper.md#a-exists_divStar) (引用) — Hilbert's Theorem 90 applied place by place; standard
+- [定理 4.1.2.A29](../../../../../long_paper.md#a-length_mono) (引用) — Standard
 
 </details>
 

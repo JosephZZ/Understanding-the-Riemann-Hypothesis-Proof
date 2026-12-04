@@ -16,7 +16,7 @@
 >
 > The proof hinges on recovering the conjugate summand along the complementary block up to a nonzero factor. A residual real action could change the summand under averaging, while dependence on finite class representatives would prevent the integral from recovering the class weights. To realize the sum as a block period, the proof pairs the split theta kernel with translated matrix coefficients so the real actions cancel, and uses the chosen finite shift to ensure right K-invariance. A real translation of the vacuum makes the fixed-block factor nonzero.
 
-### Depends on (8)
+### Depends on (51)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -37,6 +37,54 @@ Also given to the AI: [Theorem 4.3.2.2.1.A9](../../../../../../../long_paper.md#
 [Lemma 4.3.1.2.A25](../../../../../../../long_paper.md#a-realPairWeil_fockLetters) · [Lemma 4.3.2.2.1.A1](../../../../../../../long_paper.md#a-AuxPair-isAutomorphic_star_algFormCoeff) · [Proposition 4.3.2.2.1.A2](../../../../../../../long_paper.md#a-AuxPair-smul_chosenGLRep_eq) (**given to the AI**) · [Lemma 4.3.2.2.1.A16](../../../../../../../long_paper.md#a-atPlace_twistPlace_eq_one) · [Lemma 4.3.2.2.1.A19](../../../../../../../long_paper.md#a-exists_reduceAt_mul_incl_eq) · [Lemma 4.3.2.2.1.A22](../../../../../../../long_paper.md#a-inner_pointForm)
 
 [Open Appendix A](../../../../../../../long_paper.md#app-5-3-2-2-1)
+
+**Cited results (43)**
+
+43 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.1.A15](../../../../../../../long_paper.md#a-Space-projOn_vacElem) (cited) — Standard property of the vacuum vector of the Weil representation (Kudla, 'Notes on the local theta correspondence', 1996)
+- [Theorem 2.1.1.1.1.A18](../../../../../../../long_paper.md#a-isVacuum_realVac) (cited) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [Theorem 2.1.1.A19](../../../../../../../long_paper.md#a-relIndex_ne_zero_of_isLevel) (cited) — Standard: K₀ is compact and the subgroup is open. See V. Platonov, A. Rapinchuk, Algebraic groups and number theory
+- [Theorem 2.1.2.A7](../../../../../../../long_paper.md#a-Space-θ_ϱ) (cited) — Basic property of the theta functional and Heisenberg operators (Weil, Sur certains groupes d'opérateurs unitaires)
+- [Theorem 2.2.1.A9](../../../../../../../long_paper.md#a-Space-dataInner_vacElem_vacElem) (cited) — Normalisation of the vacuum in the Schrödinger model (Weil, Acta Math. 1964)
+- [Theorem 2.3.2.1.A8](../../../../../../../long_paper.md#a-sum_schur_smul_nablaBasis) (cited) — Standard: the action of z on the tensor product of Weyl modules in the standard basis (straightening of bitableaux); see Désarménien–Kung–Rota (1978), Akin–B…
+- [Theorem 2.3.3.A12](../../../../../../../long_paper.md#a-pairWeil_eq_smul_of_projOn_eq) (cited) — Standard: the vacuum spans the line of K-fixed vectors of the unramified Weil representation, on which K acts through the splitting characters (Kudla, Notes …
+- [Theorem 2.3.4.A16](../../../../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (cited) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [Theorem 2.3.4.A30](../../../../../../../long_paper.md#a-schur_map) (cited) — Fulton, Young Tableaux, §8; Goodman–Wallach 2009
+- [Theorem 4.2.1.1.1.1.1.1.A8](../../../../../../../long_paper.md#a-Gf-supportedOn_compl) (cited) — Standard: the components of a unitary element at w and at w̄ determine each other
+- [Theorem 4.2.1.1.1.1.1.A35](../../../../../../../long_paper.md#a-pairWeil_integrated_right) (cited) — Standard: restricted tensor product structure of the Weil representation
+- [Theorem 4.2.1.1.1.2.A5](../../../../../../../long_paper.md#a-Space-varrho_pairWeil) (cited) — Weil, Sur certains groupes d'opérateurs unitaires, Acta Math. 111 (1964)
+- [Theorem 4.2.1.1.2.A5](../../../../../../../long_paper.md#a-Space-IsAutomorphic-mem_rapidFunctions) (cited) — Standard consequence of compactness of [U(V)] for definite V (Borel, Some finiteness properties of adele groups over number fields, Publ. IHES 16 (1963)); ci…
+- [Theorem 4.2.1.1.A6](../../../../../../../long_paper.md#a-continuous_pairTheta) (cited) — Weil, Sur certains groupes d'opérateurs unitaires
+- [Theorem 4.2.1.A28](../../../../../../../long_paper.md#a-ThetaKernel-lift_omega_left) (cited) — Standard equivariance of the theta kernel; background result
+- [Theorem 4.2.1.A29](../../../../../../../long_paper.md#a-WeilData-hasWeight_upsilonU1_pow) (cited) — Standard property of the splitting character; background result
+- [Theorem 4.3.2.2.1.A3](../../../../../../../long_paper.md#a-G-isClosedEmbedding_blockEmb) (cited) — Standard fact about adelic points of a closed subgroup
+- [Theorem 4.3.2.2.1.A4](../../../../../../../long_paper.md#a-Gf-commute_supportedOn_trivialOn) (cited) — Standard: the restricted product is componentwise
+- [Theorem 4.3.2.2.1.A5](../../../../../../../long_paper.md#a-Gf-supportedOn_mono) (cited) — Standard; immediate from the definition of support
+- [Theorem 4.3.2.2.1.A6](../../../../../../../long_paper.md#a-Kf-reduceAt_eq_one_of_atPlace) (cited) — Standard; see Platonov–Rapinchuk, Algebraic groups and number theory
+- [Theorem 4.3.2.2.1.A7](../../../../../../../long_paper.md#a-Space-IsAutomorphic-comp_mul_right) (cited) — Standard; cf. Borel, Some finiteness properties of adele groups over number fields, Publ. IHES 16 (1963)
+- [Theorem 4.3.2.2.1.A8](../../../../../../../long_paper.md#a-Space-boxProd_projOn) (cited) — Standard property of the Schrödinger model
+- [Theorem 4.3.2.2.1.A9](../../../../../../../long_paper.md#a-Space-eq_zero_of_realVec) (cited) (**given to the AI**) — Standard property of the theta distribution in the Fock model
+- [Theorem 4.3.2.2.1.A10](../../../../../../../long_paper.md#a-Space-integral_quotMeasure_eq_classSum) (cited) — Standard unfolding of the automorphic quotient of a definite group (Weil's integration formula)
+- [Theorem 4.3.2.2.1.A11](../../../../../../../long_paper.md#a-Space-projOn_integrated) (cited) — Standard; immediate from the construction of the datum
+- [Theorem 4.3.2.2.1.A12](../../../../../../../long_paper.md#a-Space-projOn_name_vacElem) (cited) — Standard; immediate from the construction of the datum
+- [Theorem 4.3.2.2.1.A13](../../../../../../../long_paper.md#a-Space-projOn_ϱ) (cited) — Standard property of the Heisenberg action
+- [Theorem 4.3.2.2.1.A14](../../../../../../../long_paper.md#a-ThetaKernel-integrable_theta_mul) (cited) — Standard moderate growth of theta kernels
+- [Theorem 4.3.2.2.1.A15](../../../../../../../long_paper.md#a-ThetaKernel-theta_rat_mul) (cited) — Standard (Weil)
+- [Theorem 4.3.2.2.1.A17](../../../../../../../long_paper.md#a-blockEmb_mem_Gamma_iff) (cited) — Standard
+- [Theorem 4.3.2.2.1.A18](../../../../../../../long_paper.md#a-dataInner_pairWeil) (cited) — Weil, Sur certains groupes d'opérateurs unitaires
+- [Theorem 4.3.2.2.1.A20](../../../../../../../long_paper.md#a-gramForm_conjWeylRep) (cited) — Standard invariant form on Weyl modules
+- [Theorem 4.3.2.2.1.A21](../../../../../../../long_paper.md#a-inf_trivialOn_le_levelOf) (cited) — Standard; Platonov–Rapinchuk, Algebraic groups and number theory
+- [Theorem 4.3.2.2.1.A23](../../../../../../../long_paper.md#a-instIsProbabilityMeasureSubtypeGeneralLinearGroupComplexMemSubgroupUSignMatrixOfNatForallUnitsIntVolume) (cited) — Standard normalisation
+- [Theorem 4.3.2.2.1.A24](../../../../../../../long_paper.md#a-modKernel_mul_Kf_right) (cited) — Standard action of K₀ on data in the Schrödinger model
+- [Theorem 4.3.2.2.1.A25](../../../../../../../long_paper.md#a-pairTheta_mul) (cited) — Weil, Sur certains groupes d'opérateurs unitaires
+- [Theorem 4.3.2.2.1.A26](../../../../../../../long_paper.md#a-pairWeil_boxProd_source) (cited) — Standard
+- [Theorem 4.3.2.2.1.A27](../../../../../../../long_paper.md#a-pairWeil_boxProd_target) (cited) — Standard
+- [Theorem 4.3.2.2.1.A28](../../../../../../../long_paper.md#a-period_eq_zero) (cited) — Fourier coefficients of theta lifts as periods over stabilisers: S. Rallis, On the Howe duality conjecture, Compositio Math. (1984); Walls, arXiv:1501.01565,…
+- [Theorem 4.3.2.2.1.A29](../../../../../../../long_paper.md#a-projOn_pairWeil) (cited) — Standard
+- [Theorem 4.3.2.2.1.A30](../../../../../../../long_paper.md#a-theta_boxProd_source) (cited) — Standard
+- [Theorem 4.3.2.2.1.A31](../../../../../../../long_paper.md#a-theta_boxProd_target) (cited) — Standard
+- [Theorem 4.3.2.2.1.A32](../../../../../../../long_paper.md#a-upsilonU1_det_of_mem_Kf) (cited) — Standard: υ is unramified on the norm-one units
 
 ### Links
 
@@ -65,7 +113,7 @@ Also given to the AI: [Theorem 4.3.2.2.1.A9](../../../../../../../long_paper.md#
 >
 > 证明的关键是沿互补块精确还原求和项的复共轭，只差一个非零因子。实处的作用若未抵消，取平均就可能改变求和项，而有限处的取值若依赖类代表元，积分就无法还原类权重。为把类和写成分块周期积分，证明将分块的 theta 核与平移后的矩阵系数配对，使实处的作用彼此抵消，并借助选定的有限处平移保证右 K 不变性。只在实处平移真空数据，就能使固定块的因子非零。
 
-#### 依赖 (8)
+#### 依赖 (51)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -86,6 +134,54 @@ AI 测试中还提供了：[定理 4.3.2.2.1.A9](../../../../../../../long_paper
 [引理 4.3.1.2.A25](../../../../../../../long_paper.md#a-realPairWeil_fockLetters) · [引理 4.3.2.2.1.A1](../../../../../../../long_paper.md#a-AuxPair-isAutomorphic_star_algFormCoeff) · [命题 4.3.2.2.1.A2](../../../../../../../long_paper.md#a-AuxPair-smul_chosenGLRep_eq) (**AI 测试中提供**) · [引理 4.3.2.2.1.A16](../../../../../../../long_paper.md#a-atPlace_twistPlace_eq_one) · [引理 4.3.2.2.1.A19](../../../../../../../long_paper.md#a-exists_reduceAt_mul_incl_eq) · [引理 4.3.2.2.1.A22](../../../../../../../long_paper.md#a-inner_pointForm)
 
 [打开附录 A](../../../../../../../long_paper.md#app-5-3-2-2-1)
+
+**引用的结果 (43)**
+
+引用了 43 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.1.A15](../../../../../../../long_paper.md#a-Space-projOn_vacElem) (引用) — Standard property of the vacuum vector of the Weil representation (Kudla, 'Notes on the local theta correspondence', 1996)
+- [定理 2.1.1.1.1.A18](../../../../../../../long_paper.md#a-isVacuum_realVac) (引用) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [定理 2.1.1.A19](../../../../../../../long_paper.md#a-relIndex_ne_zero_of_isLevel) (引用) — Standard: K₀ is compact and the subgroup is open. See V. Platonov, A. Rapinchuk, Algebraic groups and number theory
+- [定理 2.1.2.A7](../../../../../../../long_paper.md#a-Space-θ_ϱ) (引用) — Basic property of the theta functional and Heisenberg operators (Weil, Sur certains groupes d'opérateurs unitaires)
+- [定理 2.2.1.A9](../../../../../../../long_paper.md#a-Space-dataInner_vacElem_vacElem) (引用) — Normalisation of the vacuum in the Schrödinger model (Weil, Acta Math. 1964)
+- [定理 2.3.2.1.A8](../../../../../../../long_paper.md#a-sum_schur_smul_nablaBasis) (引用) — Standard: the action of z on the tensor product of Weyl modules in the standard basis (straightening of bitableaux); see Désarménien–Kung–Rota (1978), Akin–B…
+- [定理 2.3.3.A12](../../../../../../../long_paper.md#a-pairWeil_eq_smul_of_projOn_eq) (引用) — Standard: the vacuum spans the line of K-fixed vectors of the unramified Weil representation, on which K acts through the splitting characters (Kudla, Notes …
+- [定理 2.3.4.A16](../../../../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (引用) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [定理 2.3.4.A30](../../../../../../../long_paper.md#a-schur_map) (引用) — Fulton, Young Tableaux, §8; Goodman–Wallach 2009
+- [定理 4.2.1.1.1.1.1.1.A8](../../../../../../../long_paper.md#a-Gf-supportedOn_compl) (引用) — Standard: the components of a unitary element at w and at w̄ determine each other
+- [定理 4.2.1.1.1.1.1.A35](../../../../../../../long_paper.md#a-pairWeil_integrated_right) (引用) — Standard: restricted tensor product structure of the Weil representation
+- [定理 4.2.1.1.1.2.A5](../../../../../../../long_paper.md#a-Space-varrho_pairWeil) (引用) — Weil, Sur certains groupes d'opérateurs unitaires, Acta Math. 111 (1964)
+- [定理 4.2.1.1.2.A5](../../../../../../../long_paper.md#a-Space-IsAutomorphic-mem_rapidFunctions) (引用) — Standard consequence of compactness of [U(V)] for definite V (Borel, Some finiteness properties of adele groups over number fields, Publ. IHES 16 (1963)); ci…
+- [定理 4.2.1.1.A6](../../../../../../../long_paper.md#a-continuous_pairTheta) (引用) — Weil, Sur certains groupes d'opérateurs unitaires
+- [定理 4.2.1.A28](../../../../../../../long_paper.md#a-ThetaKernel-lift_omega_left) (引用) — Standard equivariance of the theta kernel; background result
+- [定理 4.2.1.A29](../../../../../../../long_paper.md#a-WeilData-hasWeight_upsilonU1_pow) (引用) — Standard property of the splitting character; background result
+- [定理 4.3.2.2.1.A3](../../../../../../../long_paper.md#a-G-isClosedEmbedding_blockEmb) (引用) — Standard fact about adelic points of a closed subgroup
+- [定理 4.3.2.2.1.A4](../../../../../../../long_paper.md#a-Gf-commute_supportedOn_trivialOn) (引用) — Standard: the restricted product is componentwise
+- [定理 4.3.2.2.1.A5](../../../../../../../long_paper.md#a-Gf-supportedOn_mono) (引用) — Standard; immediate from the definition of support
+- [定理 4.3.2.2.1.A6](../../../../../../../long_paper.md#a-Kf-reduceAt_eq_one_of_atPlace) (引用) — Standard; see Platonov–Rapinchuk, Algebraic groups and number theory
+- [定理 4.3.2.2.1.A7](../../../../../../../long_paper.md#a-Space-IsAutomorphic-comp_mul_right) (引用) — Standard; cf. Borel, Some finiteness properties of adele groups over number fields, Publ. IHES 16 (1963)
+- [定理 4.3.2.2.1.A8](../../../../../../../long_paper.md#a-Space-boxProd_projOn) (引用) — Standard property of the Schrödinger model
+- [定理 4.3.2.2.1.A9](../../../../../../../long_paper.md#a-Space-eq_zero_of_realVec) (引用) (**AI 测试中提供**) — Standard property of the theta distribution in the Fock model
+- [定理 4.3.2.2.1.A10](../../../../../../../long_paper.md#a-Space-integral_quotMeasure_eq_classSum) (引用) — Standard unfolding of the automorphic quotient of a definite group (Weil's integration formula)
+- [定理 4.3.2.2.1.A11](../../../../../../../long_paper.md#a-Space-projOn_integrated) (引用) — Standard; immediate from the construction of the datum
+- [定理 4.3.2.2.1.A12](../../../../../../../long_paper.md#a-Space-projOn_name_vacElem) (引用) — Standard; immediate from the construction of the datum
+- [定理 4.3.2.2.1.A13](../../../../../../../long_paper.md#a-Space-projOn_ϱ) (引用) — Standard property of the Heisenberg action
+- [定理 4.3.2.2.1.A14](../../../../../../../long_paper.md#a-ThetaKernel-integrable_theta_mul) (引用) — Standard moderate growth of theta kernels
+- [定理 4.3.2.2.1.A15](../../../../../../../long_paper.md#a-ThetaKernel-theta_rat_mul) (引用) — Standard (Weil)
+- [定理 4.3.2.2.1.A17](../../../../../../../long_paper.md#a-blockEmb_mem_Gamma_iff) (引用) — Standard
+- [定理 4.3.2.2.1.A18](../../../../../../../long_paper.md#a-dataInner_pairWeil) (引用) — Weil, Sur certains groupes d'opérateurs unitaires
+- [定理 4.3.2.2.1.A20](../../../../../../../long_paper.md#a-gramForm_conjWeylRep) (引用) — Standard invariant form on Weyl modules
+- [定理 4.3.2.2.1.A21](../../../../../../../long_paper.md#a-inf_trivialOn_le_levelOf) (引用) — Standard; Platonov–Rapinchuk, Algebraic groups and number theory
+- [定理 4.3.2.2.1.A23](../../../../../../../long_paper.md#a-instIsProbabilityMeasureSubtypeGeneralLinearGroupComplexMemSubgroupUSignMatrixOfNatForallUnitsIntVolume) (引用) — Standard normalisation
+- [定理 4.3.2.2.1.A24](../../../../../../../long_paper.md#a-modKernel_mul_Kf_right) (引用) — Standard action of K₀ on data in the Schrödinger model
+- [定理 4.3.2.2.1.A25](../../../../../../../long_paper.md#a-pairTheta_mul) (引用) — Weil, Sur certains groupes d'opérateurs unitaires
+- [定理 4.3.2.2.1.A26](../../../../../../../long_paper.md#a-pairWeil_boxProd_source) (引用) — Standard
+- [定理 4.3.2.2.1.A27](../../../../../../../long_paper.md#a-pairWeil_boxProd_target) (引用) — Standard
+- [定理 4.3.2.2.1.A28](../../../../../../../long_paper.md#a-period_eq_zero) (引用) — Fourier coefficients of theta lifts as periods over stabilisers: S. Rallis, On the Howe duality conjecture, Compositio Math. (1984); Walls, arXiv:1501.01565,…
+- [定理 4.3.2.2.1.A29](../../../../../../../long_paper.md#a-projOn_pairWeil) (引用) — Standard
+- [定理 4.3.2.2.1.A30](../../../../../../../long_paper.md#a-theta_boxProd_source) (引用) — Standard
+- [定理 4.3.2.2.1.A31](../../../../../../../long_paper.md#a-theta_boxProd_target) (引用) — Standard
+- [定理 4.3.2.2.1.A32](../../../../../../../long_paper.md#a-upsilonU1_det_of_mem_Kf) (引用) — Standard: υ is unramified on the norm-one units
 
 </details>
 

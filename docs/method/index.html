@@ -307,12 +307,12 @@ const S={
  en:{stmt:'Statement',idea:'Key idea',why:'Why it is needed',interp:'interpretation',kids:'Sub-theorems',props:'Propositions',lemmas:'Lemmas',
   longer:'Longer explanation',core:'Summary used by the AI method',more:'More',formal:'Detailed Proof',lean:'Lean',
   formalT:'Open this section in the Detailed Proof',leanT:'Lean declaration',journal:'Full Proof',journalT:'Open this theorem in the Full Proof',
-  lemmaNote:n=>n+' routine result'+(n===1?'':'s')+' used here, proved in Appendix A of the Detailed Proof.',lemmaAll:'Open Appendix A',what:'What is the problem',whyw:'Why it is needed',deps:'Dependencies',aiTag:'the summary given to the AI, verbatim',givenTag:'given to the AI',givenExtra:'Also given to the AI:',givenNote:'Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.',aiNote:'In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.',coreZh:'Chinese translation',how:'How it is proved',crux:'The crux',cruxT:'technique',cruxC:'sub-problem',others:'Other sub-problems',precise:'Precise statement',mainline:'crux path',
+  lemmaNote:n=>n+' routine result'+(n===1?'':'s')+' used here, proved here, in Appendix A of the Detailed Proof.',lemmaAll:'Open Appendix A',cited:'Cited results',citedNote:n=>n+' result'+(n===1?'':'s')+' cited from the background library (src/Lib), from the literature or standard; stated, not proved here. Hover for the source.',citedTag:'cited',provedTag:'proved here',what:'What is the problem',whyw:'Why it is needed',deps:'Dependencies',aiTag:'the summary given to the AI, verbatim',givenTag:'given to the AI',givenExtra:'Also given to the AI:',givenNote:'Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.',aiNote:'In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.',coreZh:'Chinese translation',how:'How it is proved',crux:'The crux',cruxT:'technique',cruxC:'sub-problem',others:'Other sub-problems',precise:'Precise statement',mainline:'crux path',
   stale:'(English: the Chinese version of this field is being updated)'},
  zh:{stmt:'陈述',idea:'关键想法',why:'为什么需要它',interp:'解读',kids:'子定理',props:'命题',lemmas:'引理',
   longer:'更长的讲解',core:'AI 方法使用的总结',more:'更多',formal:'详细证明',lean:'Lean',
   formalT:'在详细证明中打开本节',leanT:'Lean 声明',journal:'完整证明',journalT:'在完整证明中打开本定理',
-  lemmaNote:n=>'本节用到 '+n+' 个常规结果，在详细证明的附录 A 中证明。',lemmaAll:'打开附录 A',what:'要解决什么问题',whyw:'为什么需要',deps:'依赖',aiTag:'AI 测试所用的总结原文',givenTag:'AI 测试中提供',givenExtra:'AI 测试中还提供了：',givenNote:'标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。',aiNote:'接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。',coreZh:'中文译文',how:'怎么证',crux:'关键',cruxT:'技巧',cruxC:'子问题',others:'其他子问题',precise:'精确陈述',mainline:'难点主线',
+  lemmaNote:n=>'本节用到 '+n+' 个常规结果，由本文在详细证明的附录 A 中证明。',lemmaAll:'打开附录 A',cited:'引用的结果',citedNote:n=>'引用了 '+n+' 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。鼠标停留可看出处。',citedTag:'引用',provedTag:'本文证明',what:'要解决什么问题',whyw:'为什么需要',deps:'依赖',aiTag:'AI 测试所用的总结原文',givenTag:'AI 测试中提供',givenExtra:'AI 测试中还提供了：',givenNote:'标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。',aiNote:'接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。',coreZh:'中文译文',how:'怎么证',crux:'关键',cruxT:'技巧',cruxC:'子问题',others:'其他子问题',precise:'精确陈述',mainline:'难点主线',
   stale:'（英文：此字段的中文版正在更新）'}};
 function html(c,o){
  const L=S[o.lang]||S.en,e=o.esc,r=o.rich||o.esc,concise=o.mode==='concise';
@@ -350,10 +350,12 @@ function html(c,o){
  const lem=c.lemmas?`<p class="tc-note">${e(L.lemmaNote(c.lemmas))}</p>`+((c.lemmaList||[]).length?'<div class="tc-lems">'+c.lemmaList.map(x=>
    `<a href="${e(x.href)}" target="_blank" rel="noopener"${x.given?' class="tc-lgiven"':''}>${e(x.label)}${x.given?` <span class="tc-given">${L.givenTag}</span>`:''}</a>`).join('')+'</div>':'')+(c.lemmaHref?`<p class="tc-note"><a href="${e(c.lemmaHref)}" target="_blank" rel="noopener">${L.lemmaAll} ↗</a></p>`:''):'';
  const sub=(t,n,b)=>b?`<div class="tc-dsub"><div class="tc-ck">${e(t)} <span class="tc-n">${n}</span></div>${b}</div>`:'';
- const nd=(c.children||[]).length+(c.props||[]).length+(c.lemmas||0);
+ const cit=(c.cited||[]).length?`<p class="tc-note">${e(L.citedNote(c.cited.length))}</p><div class="tc-lems">`+c.cited.map(x=>
+   `<a href="${e(x.href)}" target="_blank" rel="noopener" title="${e(x.src||'')}"${x.given?' class="tc-lgiven"':''}>${e(x.label)} <span class="tc-cited">${L.citedTag}</span>${x.given?` <span class="tc-given">${L.givenTag}</span>`:''}</a>`).join('')+'</div>':'';
+ const nd=(c.children||[]).length+(c.props||[]).length+(c.lemmas||0)+(c.cited||[]).length;
  const gnote=c.hasGiven?`<p class="tc-note">${e(L.givenNote)}</p>`+(c.givenExtra?`<p class="tc-note">${e(L.givenExtra)} ${c.givenExtra}</p>`:''):'';
- const rest=(W&&W.coreHtml?fold(L.deps,nd,gnote+sub(L.kids,(c.children||[]).length,kids)+sub(L.props,(c.props||[]).length,props)+sub(L.lemmas,c.lemmas||0,lem))
-   :fold(L.kids,(c.children||[]).length,kids)+fold(L.props,(c.props||[]).length,props)+fold(L.lemmas,c.lemmas||0,lem))
+ const rest=(W&&W.coreHtml?fold(L.deps,nd,gnote+sub(L.kids,(c.children||[]).length,kids)+sub(L.props,(c.props||[]).length,props)+sub(L.lemmas,c.lemmas||0,lem)+sub(L.cited,(c.cited||[]).length,cit))
+   :fold(L.kids,(c.children||[]).length,kids)+fold(L.props,(c.props||[]).length,props)+fold(L.lemmas,c.lemmas||0,lem)+fold(L.cited,(c.cited||[]).length,cit))
    +fold(L.longer,null,c.longer)+(W&&W.coreHtml?'':fold(L.core,null,c.core));
  if(concise)h+=fold(L.more,null,why+rest,'tc-morefold');
  else h+=why+rest;
@@ -386,6 +388,7 @@ const CSS=`.tc{border:1px solid var(--tc-line,#e3dfd6);border-radius:10px;backgr
 .tc-lems{display:flex;flex-wrap:wrap;gap:4px 6px;margin:0 0 8px}.tc-lems a{font:12px system-ui,sans-serif;border:1px solid var(--tc-line,#e3dfd6);border-radius:10px;padding:0 7px;text-decoration:none}
 .tc-stale{font-size:12px;color:var(--tc-muted,#6b6862)}
 .tc-dsub{margin:4px 0 10px}.tc-core{font-size:15px}.tc-core a{text-decoration:none;border-bottom:1px dotted currentColor}
+.tc-cited{font:600 10.5px system-ui,sans-serif;color:#55504a;border:1px dashed #8a837a;border-radius:4px;padding:0 4px;margin-left:2px}
 .tc-given{font:600 10.5px system-ui,sans-serif;color:var(--tc-acc,#8a3b12);border:1px solid currentColor;border-radius:4px;padding:0 4px;margin-left:4px;white-space:nowrap;vertical-align:1px}
 .tc-crux{background:var(--tc-cx,rgba(199,110,50,.09));border-left:3px solid var(--tc-acc,#8a3b12);border-radius:6px;padding:6px 10px;margin:8px 0}
 .tc-ck{font:600 12px system-ui,sans-serif;color:var(--tc-acc,#8a3b12);margin-bottom:2px}.tc-ck b{font-weight:700}
@@ -421,6 +424,7 @@ window.ThmCard={html,CSS,S};
 .tc-lems{display:flex;flex-wrap:wrap;gap:4px 6px;margin:0 0 8px}.tc-lems a{font:12px system-ui,sans-serif;border:1px solid var(--tc-line,#e3dfd6);border-radius:10px;padding:0 7px;text-decoration:none}
 .tc-stale{font-size:12px;color:var(--tc-muted,#6b6862)}
 .tc-dsub{margin:4px 0 10px}.tc-core{font-size:15px}.tc-core a{text-decoration:none;border-bottom:1px dotted currentColor}
+.tc-cited{font:600 10.5px system-ui,sans-serif;color:#55504a;border:1px dashed #8a837a;border-radius:4px;padding:0 4px;margin-left:2px}
 .tc-given{font:600 10.5px system-ui,sans-serif;color:var(--tc-acc,#8a3b12);border:1px solid currentColor;border-radius:4px;padding:0 4px;margin-left:4px;white-space:nowrap;vertical-align:1px}
 .tc-crux{background:var(--tc-cx,rgba(199,110,50,.09));border-left:3px solid var(--tc-acc,#8a3b12);border-radius:6px;padding:6px 10px;margin:8px 0}
 .tc-ck{font:600 12px system-ui,sans-serif;color:var(--tc-acc,#8a3b12);margin-bottom:2px}.tc-ck b{font-weight:700}

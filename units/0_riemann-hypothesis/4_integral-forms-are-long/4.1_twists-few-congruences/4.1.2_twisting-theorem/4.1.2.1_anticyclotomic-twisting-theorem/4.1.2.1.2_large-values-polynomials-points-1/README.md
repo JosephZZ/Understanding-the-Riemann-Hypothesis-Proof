@@ -16,6 +16,17 @@
 >
 > The proof hinges on turning a small value at every shifted root into a forced rise in the product’s Gauss norm between consecutive radii. The small factor can vary from point to point, and as the derivative coefficient shrinks, interpolation corrections could obscure the quotient’s norm. Powered interpolation at two radii multiplies each small value by the remaining factors, then raises the result to a power that grows with the level, letting the derivative term determine the quotient’s norm exactly and its monotonicity force the rise.
 
+### Depends on (4)
+
+**Cited results (4)**
+
+4 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.2.1.2.A1](../../../../../../../long_paper.md#a-CoeffRing-eventually_primitiveRoot) (cited) — Standard fact: ℚ_ℓ(μ_n) is the splitting field of X^n − 1, hence a finite Galois extension, and roots of unity are integral (Serre, Local Fields, Ch. IV; Neu…
+- [Theorem 4.1.2.1.2.A2](../../../../../../../long_paper.md#a-norm_pow_sub_one_le_norm_sub_one) (cited) — Standard fact: η^i − 1 = (η − 1)(1 + η + … + η^{i−1}) and the second factor has absolute value ≤ 1 by the ultrametric inequality (cf. Washington, Introductio…
+- [Theorem 4.1.2.1.2.A3](../../../../../../../long_paper.md#a-norm_zeta_sub_one_pow) (cited) — Standard fact: (1 − ζ)^{φ(ℓ^n)} generates the ideal (ℓ) (Washington, Introduction to Cyclotomic Fields, Lemma 1.4; Neukirch, Algebraic Number Theory, Ch. II …
+- [Theorem 4.1.2.A9](../../../../../../../long_paper.md#a-CoeffRing-norm_le_one) (cited) — Standard: O is the valuation ring of a finite extension of ℚ_ℓ
+
 ### Links
 
 - Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.1.2.3.4>
@@ -42,6 +53,17 @@
 > **关键** · 技巧：**取幂插值与相邻半径比较**
 >
 > 证明的关键是，如何从每个平移后的根处都有一个小值，推出乘积的高斯范数在相邻半径之间必然增长。取值小的因子可能因点而异，而且随着导数项的系数变小，插值修正项可能使商的范数无法精确算出。两个半径上的幂次插值把每个小值乘上其余因子，再取随层数增大的幂，使导数项占优，从而精确算出商的范数，再由商的范数随半径单调不减推出乘积的范数必然增长。
+
+#### 依赖 (4)
+
+**引用的结果 (4)**
+
+引用了 4 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.2.1.2.A1](../../../../../../../long_paper.md#a-CoeffRing-eventually_primitiveRoot) (引用) — Standard fact: ℚ_ℓ(μ_n) is the splitting field of X^n − 1, hence a finite Galois extension, and roots of unity are integral (Serre, Local Fields, Ch. IV; Neu…
+- [定理 4.1.2.1.2.A2](../../../../../../../long_paper.md#a-norm_pow_sub_one_le_norm_sub_one) (引用) — Standard fact: η^i − 1 = (η − 1)(1 + η + … + η^{i−1}) and the second factor has absolute value ≤ 1 by the ultrametric inequality (cf. Washington, Introductio…
+- [定理 4.1.2.1.2.A3](../../../../../../../long_paper.md#a-norm_zeta_sub_one_pow) (引用) — Standard fact: (1 − ζ)^{φ(ℓ^n)} generates the ideal (ℓ) (Washington, Introduction to Cyclotomic Fields, Lemma 1.4; Neukirch, Algebraic Number Theory, Ch. II …
+- [定理 4.1.2.A9](../../../../../../../long_paper.md#a-CoeffRing-norm_le_one) (引用) — Standard: O is the valuation ring of a finite extension of ℚ_ℓ
 
 </details>
 

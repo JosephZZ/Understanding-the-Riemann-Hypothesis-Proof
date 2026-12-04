@@ -16,7 +16,7 @@
 >
 > The proof hinges on isolating the saving from the Hecke values in the ratio of the two lift determinants. If the comparison introduced a different determinant factor for each twist, the height of that extra factor could swallow the saving. [Theorem 4.3.1](4.3.1_comparison-forms/) gives both lifts a common reference so that factor cancels, and lets the proof bound the remaining Gram correction using the untwisted determinant at infinity and the twisted one at the relevant primes.
 
-### Depends on (11)
+### Depends on (13)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -39,6 +39,13 @@ Also given to the AI: `Data.finrank_rows_eq_finrank_goodForms`
 [Lemma 4.3.A1](../../../../long_paper.md#a-Data-adjoint_comp_eq_conj_smul) · [Lemma 4.3.A2](../../../../long_paper.md#a-Data-det_compressedGramOp) · [Lemma 4.3.2.A2](../../../../long_paper.md#a-HeightLe-mul) · [Lemma 4.3.2.A4](../../../../long_paper.md#a-HeightLe-pow) · [Lemma 4.3.2.A5](../../../../long_paper.md#a-Data-IsFitFamily-heightLe_of_eq_zpow_mul) · [Proposition 4.3.A3](../../../../long_paper.md#a-Data-norm_det_compressedGramOp_arch_le) (**given to the AI**) · [Proposition 4.3.A4](../../../../long_paper.md#a-Data-norm_det_compressedGramOp_padic_le) (**given to the AI**)
 
 [Open Appendix A](../../../../long_paper.md#app-5-3)
+
+**Cited results (2)**
+
+2 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.3.4.A16](../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (cited) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [Theorem 4.3.A5](../../../../long_paper.md#a-hookNumber_ne_zero) (cited) — Standard: the hook number is the squared Fock norm ⟨f, f⟩ of a non-zero integral polynomial, hence a positive integer
 
 ### Links
 
@@ -67,7 +74,7 @@ Also given to the AI: `Data.finrank_rows_eq_finrank_goodForms`
 >
 > 证明的关键是从两个提升的行列式之比中分离出 Hecke 值带来的高度节省。若比较时引入的额外行列式因子随扭曲而变，它在比值中贡献的高度就可能抵消这部分节省。[定理 4.3.1](4.3.1_comparison-forms/) 为两个提升提供同一个比较基准，使该因子约去，并使余下的 Gram 修正项可以通过在无穷处估计未扭曲的 Gram 行列式、在相应素数处估计扭曲后的 Gram 行列式来控制。
 
-#### 依赖 (11)
+#### 依赖 (13)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -90,6 +97,13 @@ AI 测试中还提供了：`Data.finrank_rows_eq_finrank_goodForms`
 [引理 4.3.A1](../../../../long_paper.md#a-Data-adjoint_comp_eq_conj_smul) · [引理 4.3.A2](../../../../long_paper.md#a-Data-det_compressedGramOp) · [引理 4.3.2.A2](../../../../long_paper.md#a-HeightLe-mul) · [引理 4.3.2.A4](../../../../long_paper.md#a-HeightLe-pow) · [引理 4.3.2.A5](../../../../long_paper.md#a-Data-IsFitFamily-heightLe_of_eq_zpow_mul) · [命题 4.3.A3](../../../../long_paper.md#a-Data-norm_det_compressedGramOp_arch_le) (**AI 测试中提供**) · [命题 4.3.A4](../../../../long_paper.md#a-Data-norm_det_compressedGramOp_padic_le) (**AI 测试中提供**)
 
 [打开附录 A](../../../../long_paper.md#app-5-3)
+
+**引用的结果 (2)**
+
+引用了 2 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.3.4.A16](../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (引用) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [定理 4.3.A5](../../../../long_paper.md#a-hookNumber_ne_zero) (引用) — Standard: the hook number is the squared Fock norm ⟨f, f⟩ of a non-zero integral polynomial, hence a positive integer
 
 </details>
 

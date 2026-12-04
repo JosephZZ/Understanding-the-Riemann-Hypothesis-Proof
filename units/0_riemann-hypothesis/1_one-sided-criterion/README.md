@@ -16,7 +16,7 @@
 >
 > The same auxiliary prime d must give Landau’s lemma nonnegative residues on the real axis and make a vanishing residue at ρ rule out an untwisted zero there. The explicit formula subtracts the multiplicities of twisted zeros, so they can make a real residue negative or cancel an untwisted zero’s contribution at ρ. A zero-density estimate at the height of ρ lets us choose d in the prescribed class so that all twists are zero-free in a box containing ρ and the real interval (β, 1).
 
-### Depends on (1)
+### Depends on (5)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -27,6 +27,15 @@
 [Lemma 0.A9](../../../long_paper.md#a-isPolar_primeError) (**given to the AI**)
 
 [Open Appendix A](../../../long_paper.md#app-1)
+
+**Cited results (4)**
+
+4 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 1.A1](../../../long_paper.md#a-IsPolar-landau) (cited) — Literature result: H. L. Montgomery and R. C. Vaughan, Multiplicative number theory I. Classical theory (2007), Lemma 15.1 (Landau's theorem on Laplace trans…
+- [Theorem 1.A2](../../../long_paper.md#a-entireL_ne_zero) (cited) — Standard fact: H. L. Montgomery and R. C. Vaughan, Multiplicative number theory I. Classical theory (2007), non-vanishing of L(s, χ) on Re s ≥ 1
+- [Theorem 1.A3](../../../long_paper.md#a-exists_entireL_quadTwist_ne_zero) (cited) — Literature result: a zero-density estimate for quadratic twists, combined with Dirichlet's theorem; compare M. Jutila, On mean values of Dirichlet polynomial…
+- [Theorem 1.A4](../../../long_paper.md#a-tendsto_sub_mul_logDeriv_entireL) (cited) — Standard fact about entire functions that are not identically zero; see H. L. Montgomery and R. C. Vaughan, Multiplicative number theory I. Classical theory …
 
 ### Links
 
@@ -55,7 +64,7 @@
 >
 > 证明必须用同一个辅助素数 d，让实轴上的留数满足朗道引理的非负性要求，同时让 ρ 处留数为零足以排除原 L 函数在该点有零点。显式公式会减去扭转后的零点重数，这可能使实轴上的留数变负，也可能抵消原 L 函数在 ρ 处的零点贡献。按 ρ 的高度应用零点密度估计，就能在指定的剩余类中选出 d，使所有扭转后的 L 函数在同时包含 ρ 和实区间 (β, 1) 的矩形区域内都没有零点。
 
-#### 依赖 (1)
+#### 依赖 (5)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -66,6 +75,15 @@
 [引理 0.A9](../../../long_paper.md#a-isPolar_primeError) (**AI 测试中提供**)
 
 [打开附录 A](../../../long_paper.md#app-1)
+
+**引用的结果 (4)**
+
+引用了 4 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 1.A1](../../../long_paper.md#a-IsPolar-landau) (引用) — Literature result: H. L. Montgomery and R. C. Vaughan, Multiplicative number theory I. Classical theory (2007), Lemma 15.1 (Landau's theorem on Laplace trans…
+- [定理 1.A2](../../../long_paper.md#a-entireL_ne_zero) (引用) — Standard fact: H. L. Montgomery and R. C. Vaughan, Multiplicative number theory I. Classical theory (2007), non-vanishing of L(s, χ) on Re s ≥ 1
+- [定理 1.A3](../../../long_paper.md#a-exists_entireL_quadTwist_ne_zero) (引用) — Literature result: a zero-density estimate for quadratic twists, combined with Dirichlet's theorem; compare M. Jutila, On mean values of Dirichlet polynomial…
+- [定理 1.A4](../../../long_paper.md#a-tendsto_sub_mul_logDeriv_entireL) (引用) — Standard fact about entire functions that are not identically zero; see H. L. Montgomery and R. C. Vaughan, Multiplicative number theory I. Classical theory …
 
 </details>
 

@@ -14,7 +14,7 @@
 >
 > Bounding the transverse squared discriminant requires a sharp lower bound for the block detected by the z-pairing in the two links’ intersection. The whole-link bound controls only the product, so a weak lower bound leaves too much room for the transverse factor. Test vectors for the z-pairing turn a nonzero integral minor into a Gram determinant comparison, with the full test-vector Gram determinant tied to the term discriminant. When the links coincide at the top level, the fixing condition strengthens the lower bound on that same minor’s index.
 
-### Depends on (25)
+### Depends on (33)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -33,6 +33,19 @@ Also given to the AI: [Theorem 3.1.1.1.3.3 · The lifting lemma](../3.1.1.1.3.3_
 [Lemma 3.1.1.1.1.A18](../../../../../../../../long_paper.md#a-Filling-N_prime) · [Lemma 3.1.1.1.3.4.A2](../../../../../../../../long_paper.md#a-Filling-card_eq_finrank_colSpan) · [Lemma 3.1.1.1.3.4.A3](../../../../../../../../long_paper.md#a-Filling-exists_basis_extend_ker) · [Lemma 3.1.1.1.3.4.A4](../../../../../../../../long_paper.md#a-Filling-xRows_conjTranspose_mul_eq) · [Lemma 3.1.1.1.3.4.A5](../../../../../../../../long_paper.md#a-Filling-det_gram_linkMetric_ne_zero) · [Lemma 3.1.1.1.3.4.A6](../../../../../../../../long_paper.md#a-Filling-HasIntegralLifts-exists_isIntMatrix) · [Lemma 3.1.1.1.3.4.A7](../../../../../../../../long_paper.md#a-Filling-HasIntegralLifts-exists_orthogonal_split) · [Lemma 3.1.1.1.3.4.A8](../../../../../../../../long_paper.md#a-Filling-HasLevel-inv) · [Proposition 3.1.1.1.3.4.A9](../../../../../../../../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq) (**given to the AI**) · [Lemma 3.1.1.1.3.4.A10](../../../../../../../../long_paper.md#a-Filling-sublatticeDisc_mul_index_sq_le) · [Lemma 3.1.1.1.3.A11](../../../../../../../../long_paper.md#a-Filling-termsOver-mul) · [Lemma 3.1.1.1.3.A12](../../../../../../../../long_paper.md#a-Filling-termsOver-inv) · [Lemma 3.1.1.1.3.A13](../../../../../../../../long_paper.md#a-Filling-principalLevel_eq_unitaryLevel) · [Lemma 3.1.1.1.3.A14](../../../../../../../../long_paper.md#a-Filling-isUnimodular_latMiddle) · [Lemma 3.1.1.1.3.A15](../../../../../../../../long_paper.md#a-Filling-classCoord_conj_splitGram) · [Lemma 3.1.1.1.3.A16](../../../../../../../../long_paper.md#a-Filling-gram_classCoordX₀) · [Lemma 3.1.1.1.3.A17](../../../../../../../../long_paper.md#a-Filling-gram_linkForm_eq_zero_of_le_link) · [Lemma 3.1.1.1.3.A18](../../../../../../../../long_paper.md#a-Filling-finrank_link) · [Proposition 3.1.1.1.3.A19](../../../../../../../../long_paper.md#a-mem_link_iff_orthogonal) (**given to the AI**) · [Lemma 3.1.1.1.3.A20](../../../../../../../../long_paper.md#a-Filling-linkMetric_posDef) · [Lemma 3.1.1.1.3.A21](../../../../../../../../long_paper.md#a-Filling-HasLevel-minorNorm_pos) · [Lemma 3.1.1.1.3.A23](../../../../../../../../long_paper.md#a-Filling-liouville_gram)
 
 [Open Appendix A](../../../../../../../../long_paper.md#app-4-1-1-1-3-4)
+
+**Cited results (8)**
+
+8 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.2.1.1.A25](../../../../../../../../long_paper.md#a-map_star_complex) (cited) — Standard property of CM fields
+- [Theorem 3.1.1.1.1.A16](../../../../../../../../long_paper.md#a-Membership-mem-isIntMatrix) (cited) — Background (Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra)
+- [Theorem 3.1.1.1.3.A1](../../../../../../../../long_paper.md#a-abs_norm_eq_prod_norm_sq) (cited) — Standard fact (the norm is the product over all embeddings, which come in conjugate pairs); only cited
+- [Theorem 3.1.1.1.3.A2](../../../../../../../../long_paper.md#a-genIndex_natCast) (cited) — Standard (index of nO in O is n^{[E:ℚ]}); only cited
+- [Theorem 3.1.1.1.3.A3](../../../../../../../../long_paper.md#a-one_le_genIndex) (cited) — Standard fact about indices of open subgroups; only cited
+- [Theorem 3.1.1.1.3.A4](../../../../../../../../long_paper.md#a-IsIntMatrix-mul) (cited) — Standard; only cited
+- [Theorem 3.1.1.1.3.4.A1](../../../../../../../../long_paper.md#a-minors_eq_zero_iff) (cited) — Standard linear algebra; only cited
+- [Theorem 3.1.1.1.3.A5](../../../../../../../../long_paper.md#a-IsIntMatrix-det_mem) (cited) — Standard; only cited
 
 ### Links
 
@@ -59,7 +72,7 @@ Also given to the AI: [Theorem 3.1.1.1.3.3 · The lifting lemma](../3.1.1.1.3.3_
 >
 > 要控制横向部分的判别式平方，就必须给两个联结的交集中由 z-配对检出的那一块一个足够强的下界。整个联结的上界只控制各因子的乘积，因此这块的下界一旦偏弱，横向因子的上界就会过大。z-配对的测试向量把一个非零整子式纳入 Gram 行列式的比较，而测试向量的完整 Gram 行列式与项的判别式相联系。当两个联结在最高层重合时，固定条件给出同一个子式的指数的更强下界。
 
-#### 依赖 (25)
+#### 依赖 (33)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -78,6 +91,19 @@ AI 测试中还提供了：[定理 3.1.1.1.3.3 · 提升引理](../3.1.1.1.3.3_l
 [引理 3.1.1.1.1.A18](../../../../../../../../long_paper.md#a-Filling-N_prime) · [引理 3.1.1.1.3.4.A2](../../../../../../../../long_paper.md#a-Filling-card_eq_finrank_colSpan) · [引理 3.1.1.1.3.4.A3](../../../../../../../../long_paper.md#a-Filling-exists_basis_extend_ker) · [引理 3.1.1.1.3.4.A4](../../../../../../../../long_paper.md#a-Filling-xRows_conjTranspose_mul_eq) · [引理 3.1.1.1.3.4.A5](../../../../../../../../long_paper.md#a-Filling-det_gram_linkMetric_ne_zero) · [引理 3.1.1.1.3.4.A6](../../../../../../../../long_paper.md#a-Filling-HasIntegralLifts-exists_isIntMatrix) · [引理 3.1.1.1.3.4.A7](../../../../../../../../long_paper.md#a-Filling-HasIntegralLifts-exists_orthogonal_split) · [引理 3.1.1.1.3.4.A8](../../../../../../../../long_paper.md#a-Filling-HasLevel-inv) · [命题 3.1.1.1.3.4.A9](../../../../../../../../long_paper.md#a-Filling-HasLevel-exists_mem_link_termDisc_eq) (**AI 测试中提供**) · [引理 3.1.1.1.3.4.A10](../../../../../../../../long_paper.md#a-Filling-sublatticeDisc_mul_index_sq_le) · [引理 3.1.1.1.3.A11](../../../../../../../../long_paper.md#a-Filling-termsOver-mul) · [引理 3.1.1.1.3.A12](../../../../../../../../long_paper.md#a-Filling-termsOver-inv) · [引理 3.1.1.1.3.A13](../../../../../../../../long_paper.md#a-Filling-principalLevel_eq_unitaryLevel) · [引理 3.1.1.1.3.A14](../../../../../../../../long_paper.md#a-Filling-isUnimodular_latMiddle) · [引理 3.1.1.1.3.A15](../../../../../../../../long_paper.md#a-Filling-classCoord_conj_splitGram) · [引理 3.1.1.1.3.A16](../../../../../../../../long_paper.md#a-Filling-gram_classCoordX₀) · [引理 3.1.1.1.3.A17](../../../../../../../../long_paper.md#a-Filling-gram_linkForm_eq_zero_of_le_link) · [引理 3.1.1.1.3.A18](../../../../../../../../long_paper.md#a-Filling-finrank_link) · [命题 3.1.1.1.3.A19](../../../../../../../../long_paper.md#a-mem_link_iff_orthogonal) (**AI 测试中提供**) · [引理 3.1.1.1.3.A20](../../../../../../../../long_paper.md#a-Filling-linkMetric_posDef) · [引理 3.1.1.1.3.A21](../../../../../../../../long_paper.md#a-Filling-HasLevel-minorNorm_pos) · [引理 3.1.1.1.3.A23](../../../../../../../../long_paper.md#a-Filling-liouville_gram)
 
 [打开附录 A](../../../../../../../../long_paper.md#app-4-1-1-1-3-4)
+
+**引用的结果 (8)**
+
+引用了 8 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.2.1.1.A25](../../../../../../../../long_paper.md#a-map_star_complex) (引用) — Standard property of CM fields
+- [定理 3.1.1.1.1.A16](../../../../../../../../long_paper.md#a-Membership-mem-isIntMatrix) (引用) — Background (Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra)
+- [定理 3.1.1.1.3.A1](../../../../../../../../long_paper.md#a-abs_norm_eq_prod_norm_sq) (引用) — Standard fact (the norm is the product over all embeddings, which come in conjugate pairs); only cited
+- [定理 3.1.1.1.3.A2](../../../../../../../../long_paper.md#a-genIndex_natCast) (引用) — Standard (index of nO in O is n^{[E:ℚ]}); only cited
+- [定理 3.1.1.1.3.A3](../../../../../../../../long_paper.md#a-one_le_genIndex) (引用) — Standard fact about indices of open subgroups; only cited
+- [定理 3.1.1.1.3.A4](../../../../../../../../long_paper.md#a-IsIntMatrix-mul) (引用) — Standard; only cited
+- [定理 3.1.1.1.3.4.A1](../../../../../../../../long_paper.md#a-minors_eq_zero_iff) (引用) — Standard linear algebra; only cited
+- [定理 3.1.1.1.3.A5](../../../../../../../../long_paper.md#a-IsIntMatrix-det_mem) (引用) — Standard; only cited
 
 </details>
 

@@ -16,7 +16,7 @@
 >
 > The proof hinges on getting a saving in N by controlling the discriminant weights on each subspace. The reference lattice bound is independent of N, so applying it to each coset gives the same bound after averaging. **Coset averaging using one row** uses the row’s divisibility condition to strengthen the discriminant lower bound and its residue modulo π̄ to distinguish the cosets, keeping the weighted sum small enough for division by the number of cosets to give the required saving.
 
-### Depends on (20)
+### Depends on (29)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -34,6 +34,20 @@
 [Lemma 3.1.1.1.3.1.2.A1](../../../../../../../../../long_paper.md#a-Filling-IsAdmissible-N_le) · [Lemma 3.1.1.1.3.2.2.A1](../../../../../../../../../long_paper.md#a-Filling-IsAdmissible-columnLevel_eq) · [Lemma 3.1.1.1.3.2.2.A2](../../../../../../../../../long_paper.md#a-Filling-IsAdmissible-le_relIndex) · [Lemma 3.1.1.1.3.2.2.A3](../../../../../../../../../long_paper.md#a-Filling-classSum_eq_sum) · [Lemma 3.1.1.1.3.2.2.A4](../../../../../../../../../long_paper.md#a-Filling-hasFiniteType_columnLevel) · [Lemma 3.1.1.1.3.2.2.A5](../../../../../../../../../long_paper.md#a-Filling-inclHFin_mem_latStabilizer) · [Lemma 3.1.1.1.3.2.2.A6](../../../../../../../../../long_paper.md#a-Filling-piBar_mem) · [Lemma 3.1.1.1.3.2.2.A7](../../../../../../../../../long_paper.md#a-Filling-piBar_mul_star) · [Proposition 3.1.1.1.3.2.2.A8](../../../../../../../../../long_paper.md#a-Filling-size_le) (**given to the AI**) · [Proposition 3.1.1.1.3.2.2.A9](../../../../../../../../../long_paper.md#a-Filling-tsum_sublatticeDisc_inv_le) (**given to the AI**) · [Lemma 3.1.1.1.3.2.2.A15](../../../../../../../../../long_paper.md#a-Filling-isIntMatrix_middleBaseChange_mul) · [Lemma 3.1.1.1.3.4.A10](../../../../../../../../../long_paper.md#a-Filling-sublatticeDisc_mul_index_sq_le) · [Lemma 3.1.1.1.3.A13](../../../../../../../../../long_paper.md#a-Filling-principalLevel_eq_unitaryLevel) · [Lemma 3.1.1.1.3.A16](../../../../../../../../../long_paper.md#a-Filling-gram_classCoordX₀) · [Proposition 3.1.1.1.A5](../../../../../../../../../long_paper.md#a-Filling-ϱ_le_k) (**given to the AI**) · [Lemma 3.1.1.1.A12](../../../../../../../../../long_paper.md#a-Filling-tailScale_pow_four)
 
 [Open Appendix A](../../../../../../../../../long_paper.md#app-4-1-1-1-3-2-2)
+
+**Cited results (9)**
+
+9 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.3.4.A16](../../../../../../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (cited) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [Theorem 3.1.1.1.1.A16](../../../../../../../../../long_paper.md#a-Membership-mem-isIntMatrix) (cited) — Background (Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra)
+- [Theorem 3.1.1.1.3.A2](../../../../../../../../../long_paper.md#a-genIndex_natCast) (cited) — Standard (index of nO in O is n^{[E:ℚ]}); only cited
+- [Theorem 3.1.1.1.3.2.2.A10](../../../../../../../../../long_paper.md#a-IsIntMatrix-isInt_transpose) (cited) — Standard linear algebra over Ô
+- [Theorem 3.1.1.1.3.2.2.A11](../../../../../../../../../long_paper.md#a-Membership-mem-isIntMatrix_inv) (cited) — Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra (standard)
+- [Theorem 3.1.1.1.3.2.2.A12](../../../../../../../../../long_paper.md#a-classIntegral_eq_classSum) (cited) — G. Shimura, Introduction to the Arithmetic Theory of Automorphic Functions (1971); Greenberg–Voight, Lattice methods for algebraic modular forms on classical…
+- [Theorem 3.1.1.1.3.2.2.A13](../../../../../../../../../long_paper.md#a-classIntegral_sum) (cited) — G. Shimura, Introduction to the Arithmetic Theory of Automorphic Functions (1971); Greenberg–Voight, Lattice methods for algebraic modular forms on classical…
+- [Theorem 3.1.1.1.3.2.2.A14](../../../../../../../../../long_paper.md#a-genIndex_star) (cited) — Standard: complex conjugation permutes the finite places and preserves local indices
+- [Theorem 3.1.1.1.3.A4](../../../../../../../../../long_paper.md#a-IsIntMatrix-mul) (cited) — Standard; only cited
 
 ### Links
 
@@ -62,7 +76,7 @@
 >
 > 证明的关键在于控制每个子空间上的判别式权重，从而在平均后得到 N 的负幂因子。参考格的计数上界与 N 无关，若对每个陪集都套用这个上界，取平均后上界依然相同。**用单行做陪集平均**时，同一行的整除条件抬高了判别式的下界，而它模 π̄ 的余类又能区分各个陪集，使加权和足够小，除以陪集数后就能得到所需的负幂因子。
 
-#### 依赖 (20)
+#### 依赖 (29)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -80,6 +94,20 @@
 [引理 3.1.1.1.3.1.2.A1](../../../../../../../../../long_paper.md#a-Filling-IsAdmissible-N_le) · [引理 3.1.1.1.3.2.2.A1](../../../../../../../../../long_paper.md#a-Filling-IsAdmissible-columnLevel_eq) · [引理 3.1.1.1.3.2.2.A2](../../../../../../../../../long_paper.md#a-Filling-IsAdmissible-le_relIndex) · [引理 3.1.1.1.3.2.2.A3](../../../../../../../../../long_paper.md#a-Filling-classSum_eq_sum) · [引理 3.1.1.1.3.2.2.A4](../../../../../../../../../long_paper.md#a-Filling-hasFiniteType_columnLevel) · [引理 3.1.1.1.3.2.2.A5](../../../../../../../../../long_paper.md#a-Filling-inclHFin_mem_latStabilizer) · [引理 3.1.1.1.3.2.2.A6](../../../../../../../../../long_paper.md#a-Filling-piBar_mem) · [引理 3.1.1.1.3.2.2.A7](../../../../../../../../../long_paper.md#a-Filling-piBar_mul_star) · [命题 3.1.1.1.3.2.2.A8](../../../../../../../../../long_paper.md#a-Filling-size_le) (**AI 测试中提供**) · [命题 3.1.1.1.3.2.2.A9](../../../../../../../../../long_paper.md#a-Filling-tsum_sublatticeDisc_inv_le) (**AI 测试中提供**) · [引理 3.1.1.1.3.2.2.A15](../../../../../../../../../long_paper.md#a-Filling-isIntMatrix_middleBaseChange_mul) · [引理 3.1.1.1.3.4.A10](../../../../../../../../../long_paper.md#a-Filling-sublatticeDisc_mul_index_sq_le) · [引理 3.1.1.1.3.A13](../../../../../../../../../long_paper.md#a-Filling-principalLevel_eq_unitaryLevel) · [引理 3.1.1.1.3.A16](../../../../../../../../../long_paper.md#a-Filling-gram_classCoordX₀) · [命题 3.1.1.1.A5](../../../../../../../../../long_paper.md#a-Filling-ϱ_le_k) (**AI 测试中提供**) · [引理 3.1.1.1.A12](../../../../../../../../../long_paper.md#a-Filling-tailScale_pow_four)
 
 [打开附录 A](../../../../../../../../../long_paper.md#app-4-1-1-1-3-2-2)
+
+**引用的结果 (9)**
+
+引用了 9 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.3.4.A16](../../../../../../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (引用) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [定理 3.1.1.1.1.A16](../../../../../../../../../long_paper.md#a-Membership-mem-isIntMatrix) (引用) — Background (Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra)
+- [定理 3.1.1.1.3.A2](../../../../../../../../../long_paper.md#a-genIndex_natCast) (引用) — Standard (index of nO in O is n^{[E:ℚ]}); only cited
+- [定理 3.1.1.1.3.2.2.A10](../../../../../../../../../long_paper.md#a-IsIntMatrix-isInt_transpose) (引用) — Standard linear algebra over Ô
+- [定理 3.1.1.1.3.2.2.A11](../../../../../../../../../long_paper.md#a-Membership-mem-isIntMatrix_inv) (引用) — Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra (standard)
+- [定理 3.1.1.1.3.2.2.A12](../../../../../../../../../long_paper.md#a-classIntegral_eq_classSum) (引用) — G. Shimura, Introduction to the Arithmetic Theory of Automorphic Functions (1971); Greenberg–Voight, Lattice methods for algebraic modular forms on classical…
+- [定理 3.1.1.1.3.2.2.A13](../../../../../../../../../long_paper.md#a-classIntegral_sum) (引用) — G. Shimura, Introduction to the Arithmetic Theory of Automorphic Functions (1971); Greenberg–Voight, Lattice methods for algebraic modular forms on classical…
+- [定理 3.1.1.1.3.2.2.A14](../../../../../../../../../long_paper.md#a-genIndex_star) (引用) — Standard: complex conjugation permutes the finite places and preserves local indices
+- [定理 3.1.1.1.3.A4](../../../../../../../../../long_paper.md#a-IsIntMatrix-mul) (引用) — Standard; only cited
 
 </details>
 

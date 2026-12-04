@@ -16,7 +16,7 @@
 >
 > The proof hinges on making two labels impose incompatible constraints on the same tame inertia matrix. Even when the twisted root sets are disjoint, both descriptions can still allow the same auxiliary eigenvalues. The determinant argument uses local–global compatibility to force every eigenvalue into that overlap. The M_ω-th power must then send the determinant to one, yet in the determinant formula that power kills the auxiliary factors and leaves a nontrivial power of the twisted root product.
 
-### Depends on (4)
+### Depends on (17)
 
 **Lemmas (4)**
 
@@ -25,6 +25,24 @@
 [Lemma 4.1.1.A15](../../../../../long_paper.md#a-IsPrimitiveLabel-isPrimitiveRoot_prod_roots) · [Lemma 4.1.1.A16](../../../../../long_paper.md#a-IsPrimitiveLabel-scaleRoots) · [Lemma 4.1.A8](../../../../../long_paper.md#a-Data-isEigenform_of_hasHeckePolyAt) · [Lemma 4.2.3.A1](../../../../../long_paper.md#a-Data-dvd_card_resField_sub_one)
 
 [Open Appendix A](../../../../../long_paper.md#app-5-2-2)
+
+**Cited results (13)**
+
+13 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.3.3.A9](../../../../../long_paper.md#a-FinPlace-natCast_mem_iff_dvd) (cited) — Standard: a prime ideal above p meets ℤ in pℤ (any algebraic number theory text, e.g. Neukirch, Ch. I §8)
+- [Theorem 4.1.1.A14](../../../../../long_paper.md#a-IsPlaceOver-valuation_natCast_eq_one_iff) (cited) — Standard algebraic number theory; no citation recorded
+- [Theorem 4.1.1.A18](../../../../../long_paper.md#a-charName_pow_eq_one) (cited) — Green 1955 (parametrisation of characters by names); the name is a group isomorphism
+- [Theorem 4.1.1.A24](../../../../../long_paper.md#a-exists_isTameExponent) (cited) — Standard local class field theory / tame ramification (Serre, Local Fields, Ch. IV); no citation recorded
+- [Theorem 4.1.1.A27](../../../../../long_paper.md#a-isRoot_of_isRoot_charpoly) (cited) — Standard linear algebra (Cayley–Hamilton / minimal polynomial)
+- [Theorem 4.1.3.3.1.A9](../../../../../long_paper.md#a-reduceGL_surjective) (cited) — Platonov–Rapinchuk, Algebraic groups and number theory
+- [Theorem 4.1.A13](../../../../../long_paper.md#a-HasParahoricType-hasProductLabel) (cited) — Literature (formalised background): local theory of parahoric types and Deligne–Lusztig labels for GL_r over finite fields
+- [Theorem 4.1.A26](../../../../../long_paper.md#a-faithfulChar_injective) (cited) — Standard fact (definition of a faithful character)
+- [Theorem 4.1.A34](../../../../../long_paper.md#a-sphericalCompat_std) (cited) — Literature: Chenevier–Harris, Construction of automorphic Galois representations II, Camb. J. Math. 1 (2013), Thm 3.2.3; Labesse, Changement de base CM et sé…
+- [Theorem 4.2.2.A1](../../../../../long_paper.md#a-Attached-isLabelledAt) (cited) — Literature: Harris–Taylor, The geometry and cohomology of some simple Shimura varieties (2001); Taylor–Yoshida, Compatibility of local and global Langlands c…
+- [Theorem 4.2.2.A2](../../../../../long_paper.md#a-exists_heckeSplit_eq_smul) (cited) — Standard theory of the spherical Hecke algebra of GL_n over a local field (Satake isomorphism; e.g. Cartier, Representations of p-adic groups, Corvallis 1979)
+- [Theorem 4.2.2.A3](../../../../../long_paper.md#a-exists_ringEquiv_extend) (cited) — Steinitz's theorem (Steinitz 1910; e.g. Lang, Algebra)
+- [Theorem 4.2.2.A4](../../../../../long_paper.md#a-mk_complex_eq_mk_padicAlgCl) (cited) — Standard set theory and ℓ-adic analysis
 
 ### Links
 
@@ -53,7 +71,7 @@
 >
 > 证明的关键是让两个标签对同一个驯惯性作用矩阵给出相互矛盾的约束。即使扭转后的标签根集互不相交，两种描述仍可能允许相同的辅助特征值。行列式反证法利用局部–整体相容性，把所有特征值限制在两组候选值的交集中。这样，行列式的 M_ω 次幂就必须等于 1，可按行列式公式取同一次幂，辅助因子都变成 1，扭转后标签各根的乘积的 M_ω 次幂却不等于 1。
 
-#### 依赖 (4)
+#### 依赖 (17)
 
 **引理 (4)**
 
@@ -62,6 +80,24 @@
 [引理 4.1.1.A15](../../../../../long_paper.md#a-IsPrimitiveLabel-isPrimitiveRoot_prod_roots) · [引理 4.1.1.A16](../../../../../long_paper.md#a-IsPrimitiveLabel-scaleRoots) · [引理 4.1.A8](../../../../../long_paper.md#a-Data-isEigenform_of_hasHeckePolyAt) · [引理 4.2.3.A1](../../../../../long_paper.md#a-Data-dvd_card_resField_sub_one)
 
 [打开附录 A](../../../../../long_paper.md#app-5-2-2)
+
+**引用的结果 (13)**
+
+引用了 13 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.3.3.A9](../../../../../long_paper.md#a-FinPlace-natCast_mem_iff_dvd) (引用) — Standard: a prime ideal above p meets ℤ in pℤ (any algebraic number theory text, e.g. Neukirch, Ch. I §8)
+- [定理 4.1.1.A14](../../../../../long_paper.md#a-IsPlaceOver-valuation_natCast_eq_one_iff) (引用) — Standard algebraic number theory; no citation recorded
+- [定理 4.1.1.A18](../../../../../long_paper.md#a-charName_pow_eq_one) (引用) — Green 1955 (parametrisation of characters by names); the name is a group isomorphism
+- [定理 4.1.1.A24](../../../../../long_paper.md#a-exists_isTameExponent) (引用) — Standard local class field theory / tame ramification (Serre, Local Fields, Ch. IV); no citation recorded
+- [定理 4.1.1.A27](../../../../../long_paper.md#a-isRoot_of_isRoot_charpoly) (引用) — Standard linear algebra (Cayley–Hamilton / minimal polynomial)
+- [定理 4.1.3.3.1.A9](../../../../../long_paper.md#a-reduceGL_surjective) (引用) — Platonov–Rapinchuk, Algebraic groups and number theory
+- [定理 4.1.A13](../../../../../long_paper.md#a-HasParahoricType-hasProductLabel) (引用) — Literature (formalised background): local theory of parahoric types and Deligne–Lusztig labels for GL_r over finite fields
+- [定理 4.1.A26](../../../../../long_paper.md#a-faithfulChar_injective) (引用) — Standard fact (definition of a faithful character)
+- [定理 4.1.A34](../../../../../long_paper.md#a-sphericalCompat_std) (引用) — Literature: Chenevier–Harris, Construction of automorphic Galois representations II, Camb. J. Math. 1 (2013), Thm 3.2.3; Labesse, Changement de base CM et sé…
+- [定理 4.2.2.A1](../../../../../long_paper.md#a-Attached-isLabelledAt) (引用) — Literature: Harris–Taylor, The geometry and cohomology of some simple Shimura varieties (2001); Taylor–Yoshida, Compatibility of local and global Langlands c…
+- [定理 4.2.2.A2](../../../../../long_paper.md#a-exists_heckeSplit_eq_smul) (引用) — Standard theory of the spherical Hecke algebra of GL_n over a local field (Satake isomorphism; e.g. Cartier, Representations of p-adic groups, Corvallis 1979)
+- [定理 4.2.2.A3](../../../../../long_paper.md#a-exists_ringEquiv_extend) (引用) — Steinitz's theorem (Steinitz 1910; e.g. Lang, Algebra)
+- [定理 4.2.2.A4](../../../../../long_paper.md#a-mk_complex_eq_mk_padicAlgCl) (引用) — Standard set theory and ℓ-adic analysis
 
 </details>
 

@@ -16,7 +16,7 @@
 >
 > The frame must contain a vector that exactly offsets the period factor at every relevant p-adic place while keeping its Gram matrix scalar. For a nonunit period factor, adding that vector alone would spoil the Gram identity, while requiring it to be integral everywhere would rule out the size it needs. Cancellation by rotated root-of-unity differences makes the mixed terms vanish when summed over a full cycle. A congruence for the coefficient and the formula for the cyclotomic different give the required local integrality while preserving that exact size.
 
-### Depends on (11)
+### Depends on (13)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -31,6 +31,13 @@
 [Lemma 2.2.1.1.A12](../../../../../../../long_paper.md#a-Parameters-isTightFrame_zeta_pow) · [Lemma 4.3.2.1.4.A1](../../../../../../../long_paper.md#a-Parameters-adeleExtension_alpha) · [Lemma 4.3.2.1.4.A2](../../../../../../../long_paper.md#a-Parameters-c₀InE_mul_one_sub) · [Lemma 4.3.2.1.4.A3](../../../../../../../long_paper.md#a-Parameters-dvd_norm_c₀) · [Lemma 4.3.2.1.4.A4](../../../../../../../long_paper.md#a-Parameters-exists_cyclotomic_different_factor) · [Lemma 4.3.2.1.4.A5](../../../../../../../long_paper.md#a-Parameters-isPrimitiveRoot_zetaInt) · [Lemma 4.3.2.1.4.A6](../../../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor) (**given to the AI**) · [Lemma 4.3.2.1.4.A7](../../../../../../../long_paper.md#a-Parameters-relDifferentGen_ne_zero) · [Lemma 4.3.2.1.4.A8](../../../../../../../long_paper.md#a-Parameters-star_c₀InE) · [Proposition 4.3.2.1.A19](../../../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one) (**given to the AI**)
 
 [Open Appendix A](../../../../../../../long_paper.md#app-5-3-2-1-4)
+
+**Cited results (2)**
+
+2 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.2.1.1.A25](../../../../../../../long_paper.md#a-map_star_complex) (cited) — Standard property of CM fields
+- [Theorem 4.3.2.1.4.A9](../../../../../../../long_paper.md#a-norm_ringOfIntegers_le) (cited) — Standard fact: algebraic integers have p-adic absolute value at most 1 under every embedding (e.g. Neukirch, Algebraic Number Theory, Ch. II)
 
 ### Links
 
@@ -59,7 +66,7 @@
 >
 > 框架既要包含一个在所有相关的 p 进赋值下都能恰好抵消周期因子大小的向量，又要保持 Gram 矩阵为标量矩阵。当周期因子为 p 进非单位时，单独加入这个向量会破坏 Gram 恒等式，而要求它处处整又会使它无法达到所需的 p 进大小。把单位根的幂差作旋转，并对完整周期求和，混合项就会相消。系数满足的同余式与分圆域的不同理想公式共同保证所需的局部整性，同时保留这个向量恰好的 p 进大小。
 
-#### 依赖 (11)
+#### 依赖 (13)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -74,6 +81,13 @@
 [引理 2.2.1.1.A12](../../../../../../../long_paper.md#a-Parameters-isTightFrame_zeta_pow) · [引理 4.3.2.1.4.A1](../../../../../../../long_paper.md#a-Parameters-adeleExtension_alpha) · [引理 4.3.2.1.4.A2](../../../../../../../long_paper.md#a-Parameters-c₀InE_mul_one_sub) · [引理 4.3.2.1.4.A3](../../../../../../../long_paper.md#a-Parameters-dvd_norm_c₀) · [引理 4.3.2.1.4.A4](../../../../../../../long_paper.md#a-Parameters-exists_cyclotomic_different_factor) · [引理 4.3.2.1.4.A5](../../../../../../../long_paper.md#a-Parameters-isPrimitiveRoot_zetaInt) · [引理 4.3.2.1.4.A6](../../../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor) (**AI 测试中提供**) · [引理 4.3.2.1.4.A7](../../../../../../../long_paper.md#a-Parameters-relDifferentGen_ne_zero) · [引理 4.3.2.1.4.A8](../../../../../../../long_paper.md#a-Parameters-star_c₀InE) · [命题 4.3.2.1.A19](../../../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one) (**AI 测试中提供**)
 
 [打开附录 A](../../../../../../../long_paper.md#app-5-3-2-1-4)
+
+**引用的结果 (2)**
+
+引用了 2 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.2.1.1.A25](../../../../../../../long_paper.md#a-map_star_complex) (引用) — Standard property of CM fields
+- [定理 4.3.2.1.4.A9](../../../../../../../long_paper.md#a-norm_ringOfIntegers_le) (引用) — Standard fact: algebraic integers have p-adic absolute value at most 1 under every embedding (e.g. Neukirch, Algebraic Number Theory, Ch. II)
 
 </details>
 

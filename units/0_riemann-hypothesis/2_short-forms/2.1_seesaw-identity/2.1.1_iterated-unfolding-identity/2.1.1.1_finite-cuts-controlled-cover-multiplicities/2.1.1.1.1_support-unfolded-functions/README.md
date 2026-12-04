@@ -16,7 +16,7 @@
 >
 > The induction hinges on ruling out one configuration at the middle line of an odd-length string. The lattice argument leaves the valuation bound for reversed pairs open there, blocking the step that controls the next stage’s support. In **cancellation by central translation**, ramification gives a difference of two forms, and equivariance carries the shift through the paired lifts using the same data. The even-stage formula uses one functional for both coefficients, and the exceptional configuration lets the stage level absorb the shift, so the coefficients cancel.
 
-### Depends on (22)
+### Depends on (35)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -36,6 +36,24 @@ Also given to the AI: [Claim 2.1b](../../../paper.md#l-3-1b)
 [Lemma 2.1.1.1.1.A2](../../../../../../../long_paper.md#a-Data-exists_eq_sub_centralGen) · [Lemma 2.1.1.1.1.A3](../../../../../../../long_paper.md#a-Data-scalarFin_centralGen_mem) · [Lemma 2.1.1.1.1.A4](../../../../../../../long_paper.md#a-Data-valuation_shift_const_eq_ideleA_norm) · [Lemma 2.1.1.1.1.A10](../../../../../../../long_paper.md#a-IsAdmissibleCoeffs-support_subset) · [Lemma 2.1.1.1.1.A16](../../../../../../../long_paper.md#a-chain₂_equivariant) · [Lemma 2.1.1.1.1.A17](../../../../../../../long_paper.md#a-isAdmissibleComb_name) · [Lemma 2.1.1.1.1.A20](../../../../../../../long_paper.md#a-pairWeilFinite_scalarFin) · [Lemma 2.1.1.1.1.A21](../../../../../../../long_paper.md#a-span_piGBar) · [Lemma 2.1.1.1.1.A24](../../../../../../../long_paper.md#a-levelPlaces_not_above_N) · [Lemma 2.1.1.1.A9](../../../../../../../long_paper.md#a-Filling-Fits-exists_besselFin_mul_mem_of_ne_zero) · [Lemma 2.1.1.1.A10](../../../../../../../long_paper.md#a-Data-spansLattice_gradingY) · [Lemma 2.1.1.1.A11](../../../../../../../long_paper.md#a-Data-piIdele_spec) · [Lemma 2.1.1.1.A16](../../../../../../../long_paper.md#a-Grading-hasNearLines_zero) · [Proposition 2.1.1.A4](../../../../../../../long_paper.md#a-Data-filling_fits) (**given to the AI**) · [Proposition 2.1.1.A7](../../../../../../../long_paper.md#a-Data-isGeneric_unfoldStage) (**given to the AI**) · [Lemma 2.1.1.A9](../../../../../../../long_paper.md#a-Data-unfoldStage_update) · [Lemma 2.3.1.A1](../../../../../../../long_paper.md#a-Data-charUnramifiedAt_rankTwist_of_N_mem) · [Lemma 2.3.1.A2](../../../../../../../long_paper.md#a-Data-isSplitLevel_piPlaces)
 
 [Open Appendix A](../../../../../../../long_paper.md#app-3-1-1-1-1)
+
+**Cited results (13)**
+
+13 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.1.A1](../../../../../../../long_paper.md#a-CharUnramifiedAt-det_maxCompactAt_eq_one) (cited) — Standard fact on unramified characters of local unitary groups (see e.g. Tate, 'Number theoretic background', Corvallis 1979)
+- [Theorem 2.1.1.1.1.A7](../../../../../../../long_paper.md#a-Grading-IsGeneric-unipotent_mul) (cited) — Background on Fourier–Jacobi (Bessel) coefficients; see Gan–Gross–Prasad, 'Symplectic local root numbers, central critical L-values, and restriction problems…
+- [Theorem 2.1.1.1.1.A8](../../../../../../../long_paper.md#a-Grading-exists_unipotent_mul_inclX) (cited) — Standard structure of Bessel subgroups (Levi decomposition); Gan–Gross–Prasad, Astérisque 346 (2012), §12
+- [Theorem 2.1.1.1.1.A9](../../../../../../../long_paper.md#a-Grading-hasDegreeGe_two_of_odd) (cited) — Standard property of the grading by the isotropic flag (Gan–Gross–Prasad, Astérisque 346 (2012), §12)
+- [Theorem 2.1.1.1.1.A11](../../../../../../../long_paper.md#a-Modulus-generator_spec) (cited) — Standard adelic fact (Weil, Basic Number Theory, Ch. V)
+- [Theorem 2.1.1.1.1.A12](../../../../../../../long_paper.md#a-Modulus-valued_generator) (cited) — Standard adelic fact (Weil, Basic Number Theory, Ch. V)
+- [Theorem 2.1.1.1.1.A13](../../../../../../../long_paper.md#a-Space-finHeisOp_comm) (cited) — Standard Heisenberg commutation relation (Kudla, 'Notes on the local theta correspondence', 1996)
+- [Theorem 2.1.1.1.1.A14](../../../../../../../long_paper.md#a-Space-finHeisOp_vacElem) (cited) — Standard property of the lattice model of the Weil representation (Kudla, 'Notes on the local theta correspondence', 1996)
+- [Theorem 2.1.1.1.1.A15](../../../../../../../long_paper.md#a-Space-projOn_vacElem) (cited) — Standard property of the vacuum vector of the Weil representation (Kudla, 'Notes on the local theta correspondence', 1996)
+- [Theorem 2.1.1.1.1.A18](../../../../../../../long_paper.md#a-isVacuum_realVac) (cited) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [Theorem 2.1.1.1.1.A19](../../../../../../../long_paper.md#a-maxCompactAt_le_levelOf) (cited) — Immediate from the definition of principal-type level groups; standard (Bump, Automorphic Forms and Representations, §3.2)
+- [Theorem 2.1.1.1.1.A22](../../../../../../../long_paper.md#a-stdLattice-mem_stdLattice_iff_psi₀) (cited) — Standard self-duality of Ô^n for the standard character (Tate's thesis)
+- [Theorem 2.1.1.1.1.A23](../../../../../../../long_paper.md#a-stdLattice-smul_mem_stdLattice) (cited) — Standard: the standard lattice is an Ô-module
 
 ### Links
 
@@ -64,7 +82,7 @@ Also given to the AI: [Claim 2.1b](../../../paper.md#l-3-1b)
 >
 > 归纳的关键是排除奇数长度串的中间直线上唯一的例外情形。格的论证在这里无法确立反向配对的赋值界，因此归纳步无法控制下一阶段的支撑。**中心平移消去法**利用分歧把源形式写成两个形式之差，再借助等变性，用同一组数据将平移沿成对提升传递下去。偶数阶段的公式用同一个线性泛函求出两个系数，而例外情形恰好使该阶段的水平子群吸收这次平移，于是两个系数相等并相消。
 
-#### 依赖 (22)
+#### 依赖 (35)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -84,6 +102,24 @@ AI 测试中还提供了：[断言 2.1b](../../../paper.md#l-3-1b)
 [引理 2.1.1.1.1.A2](../../../../../../../long_paper.md#a-Data-exists_eq_sub_centralGen) · [引理 2.1.1.1.1.A3](../../../../../../../long_paper.md#a-Data-scalarFin_centralGen_mem) · [引理 2.1.1.1.1.A4](../../../../../../../long_paper.md#a-Data-valuation_shift_const_eq_ideleA_norm) · [引理 2.1.1.1.1.A10](../../../../../../../long_paper.md#a-IsAdmissibleCoeffs-support_subset) · [引理 2.1.1.1.1.A16](../../../../../../../long_paper.md#a-chain₂_equivariant) · [引理 2.1.1.1.1.A17](../../../../../../../long_paper.md#a-isAdmissibleComb_name) · [引理 2.1.1.1.1.A20](../../../../../../../long_paper.md#a-pairWeilFinite_scalarFin) · [引理 2.1.1.1.1.A21](../../../../../../../long_paper.md#a-span_piGBar) · [引理 2.1.1.1.1.A24](../../../../../../../long_paper.md#a-levelPlaces_not_above_N) · [引理 2.1.1.1.A9](../../../../../../../long_paper.md#a-Filling-Fits-exists_besselFin_mul_mem_of_ne_zero) · [引理 2.1.1.1.A10](../../../../../../../long_paper.md#a-Data-spansLattice_gradingY) · [引理 2.1.1.1.A11](../../../../../../../long_paper.md#a-Data-piIdele_spec) · [引理 2.1.1.1.A16](../../../../../../../long_paper.md#a-Grading-hasNearLines_zero) · [命题 2.1.1.A4](../../../../../../../long_paper.md#a-Data-filling_fits) (**AI 测试中提供**) · [命题 2.1.1.A7](../../../../../../../long_paper.md#a-Data-isGeneric_unfoldStage) (**AI 测试中提供**) · [引理 2.1.1.A9](../../../../../../../long_paper.md#a-Data-unfoldStage_update) · [引理 2.3.1.A1](../../../../../../../long_paper.md#a-Data-charUnramifiedAt_rankTwist_of_N_mem) · [引理 2.3.1.A2](../../../../../../../long_paper.md#a-Data-isSplitLevel_piPlaces)
 
 [打开附录 A](../../../../../../../long_paper.md#app-3-1-1-1-1)
+
+**引用的结果 (13)**
+
+引用了 13 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.1.A1](../../../../../../../long_paper.md#a-CharUnramifiedAt-det_maxCompactAt_eq_one) (引用) — Standard fact on unramified characters of local unitary groups (see e.g. Tate, 'Number theoretic background', Corvallis 1979)
+- [定理 2.1.1.1.1.A7](../../../../../../../long_paper.md#a-Grading-IsGeneric-unipotent_mul) (引用) — Background on Fourier–Jacobi (Bessel) coefficients; see Gan–Gross–Prasad, 'Symplectic local root numbers, central critical L-values, and restriction problems…
+- [定理 2.1.1.1.1.A8](../../../../../../../long_paper.md#a-Grading-exists_unipotent_mul_inclX) (引用) — Standard structure of Bessel subgroups (Levi decomposition); Gan–Gross–Prasad, Astérisque 346 (2012), §12
+- [定理 2.1.1.1.1.A9](../../../../../../../long_paper.md#a-Grading-hasDegreeGe_two_of_odd) (引用) — Standard property of the grading by the isotropic flag (Gan–Gross–Prasad, Astérisque 346 (2012), §12)
+- [定理 2.1.1.1.1.A11](../../../../../../../long_paper.md#a-Modulus-generator_spec) (引用) — Standard adelic fact (Weil, Basic Number Theory, Ch. V)
+- [定理 2.1.1.1.1.A12](../../../../../../../long_paper.md#a-Modulus-valued_generator) (引用) — Standard adelic fact (Weil, Basic Number Theory, Ch. V)
+- [定理 2.1.1.1.1.A13](../../../../../../../long_paper.md#a-Space-finHeisOp_comm) (引用) — Standard Heisenberg commutation relation (Kudla, 'Notes on the local theta correspondence', 1996)
+- [定理 2.1.1.1.1.A14](../../../../../../../long_paper.md#a-Space-finHeisOp_vacElem) (引用) — Standard property of the lattice model of the Weil representation (Kudla, 'Notes on the local theta correspondence', 1996)
+- [定理 2.1.1.1.1.A15](../../../../../../../long_paper.md#a-Space-projOn_vacElem) (引用) — Standard property of the vacuum vector of the Weil representation (Kudla, 'Notes on the local theta correspondence', 1996)
+- [定理 2.1.1.1.1.A18](../../../../../../../long_paper.md#a-isVacuum_realVac) (引用) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [定理 2.1.1.1.1.A19](../../../../../../../long_paper.md#a-maxCompactAt_le_levelOf) (引用) — Immediate from the definition of principal-type level groups; standard (Bump, Automorphic Forms and Representations, §3.2)
+- [定理 2.1.1.1.1.A22](../../../../../../../long_paper.md#a-stdLattice-mem_stdLattice_iff_psi₀) (引用) — Standard self-duality of Ô^n for the standard character (Tate's thesis)
+- [定理 2.1.1.1.1.A23](../../../../../../../long_paper.md#a-stdLattice-smul_mem_stdLattice) (引用) — Standard: the standard lattice is an Ô-module
 
 </details>
 

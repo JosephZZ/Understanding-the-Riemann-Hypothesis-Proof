@@ -16,7 +16,7 @@
 >
 > The proof hinges on expressing the Hecke sum as a pairing and controlling the index loss in its middle factor modulo p^m. Even when the extracted factors Q₁ and Q₂ each have a left inverse, their pairing can vanish in some directions, causing a loss beyond that from the depth weights. [Theorem 2.3.4.1.2](2.3.4.1.2_exists-projector/) connects the pairing to the Hecke sum by weighted transposition and gives the pairing lemma a scalar reference that lets it count exceptional elementary divisors using independent excess-free residue forms.
 
-### Depends on (10)
+### Depends on (11)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -38,6 +38,12 @@
 [Lemma 2.3.4.1.A2](../../../../../../long_paper.md#a-TwistingData-w_ne_zero) · [Lemma 2.3.4.1.A3](../../../../../../long_paper.md#a-IndexDvd-trans) · [Lemma 2.3.4.1.A4](../../../../../../long_paper.md#a-IndexDvd-map) · [Lemma 2.3.4.1.A5](../../../../../../long_paper.md#a-IndexDvd-comp) · [Lemma 2.3.4.1.A6](../../../../../../long_paper.md#a-IndexDvd-of_det_dvd)
 
 [Open Appendix A](../../../../../../long_paper.md#app-3-3-4-1)
+
+**Cited results (1)**
+
+1 result cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.3.4.1.A1](../../../../../../long_paper.md#a-CharP-of_eq_zero) (cited) — Standard fact: the characteristic divides p and is not 1. See any standard algebra text, e.g. Lang, Algebra, Ch. II
 
 ### Links
 
@@ -66,7 +72,7 @@
 >
 > 证明的关键是把 Hecke 算子的陪集和写成配对，并控制其中间因子模 p^m 时造成的指标损失。即使提取出的两个因子 Q₁ 和 Q₂ 各有左逆，它们的配对仍可能在某些方向上为零，造成深度权重之外的损失。[定理 2.3.4.1.2](2.3.4.1.2_exists-projector/) 通过带权转置把配对与原陪集和联系起来，并为配对引理提供一个标量作为比较基准，使它能用线性无关的无超额剩余形式来计数例外的初等因子。
 
-#### 依赖 (10)
+#### 依赖 (11)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -88,6 +94,12 @@
 [引理 2.3.4.1.A2](../../../../../../long_paper.md#a-TwistingData-w_ne_zero) · [引理 2.3.4.1.A3](../../../../../../long_paper.md#a-IndexDvd-trans) · [引理 2.3.4.1.A4](../../../../../../long_paper.md#a-IndexDvd-map) · [引理 2.3.4.1.A5](../../../../../../long_paper.md#a-IndexDvd-comp) · [引理 2.3.4.1.A6](../../../../../../long_paper.md#a-IndexDvd-of_det_dvd)
 
 [打开附录 A](../../../../../../long_paper.md#app-3-3-4-1)
+
+**引用的结果 (1)**
+
+引用了 1 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.3.4.1.A1](../../../../../../long_paper.md#a-CharP-of_eq_zero) (引用) — Standard fact: the characteristic divides p and is not 1. See any standard algebra text, e.g. Lang, Algebra, Ch. II
 
 </details>
 

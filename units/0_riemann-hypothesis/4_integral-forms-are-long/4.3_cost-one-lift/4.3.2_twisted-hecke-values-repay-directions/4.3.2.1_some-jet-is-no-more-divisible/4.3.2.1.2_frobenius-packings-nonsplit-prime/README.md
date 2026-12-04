@@ -16,7 +16,7 @@
 >
 > At small primes, the termwise estimate uses a loan for each eligible short odd Frobenius step between b-places, and the pairs must be disjoint. Sharing a lender would charge two loans against the same degree budget. An overlap puts three b-places on a short Frobenius orbit segment. Suitable powers of the two ratios to the starting place agree, so the three-term condition gives $(-p)^i \equiv 1 \pmod{2^{s+1}}$. The 2-adic order bound and scale inequality force the first gap to exceed the segment’s length.
 
-### Depends on (12)
+### Depends on (14)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -29,6 +29,13 @@ Also given to the AI: `Data.ne_d_of_placeClass_eq`
 [Lemma 2.3.4.A2](../../../../../../../long_paper.md#a-Parameters-thirteen_le_of_chiK_ne_one) · [Lemma 4.3.2.1.2.A1](../../../../../../../long_paper.md#a-Data-instHasLogUpperCastRealSLogLogX₁) · [Lemma 4.3.2.1.2.A2](../../../../../../../long_paper.md#a-Data-summable_localAsk) · [Lemma 4.3.2.1.2.A3](../../../../../../../long_paper.md#a-Data-three_term) (**given to the AI**) · [Lemma 4.3.2.1.2.A4](../../../../../../../long_paper.md#a-Parameters-isCoprime_N₀_of_not_dvd) · [Lemma 4.3.2.1.2.A5](../../../../../../../long_paper.md#a-Parameters-placeClass_placeOfInt) · [Lemma 4.3.2.1.2.A6](../../../../../../../long_paper.md#a-Parameters-placeOfInt_pow) · [Lemma 4.3.2.1.2.A7](../../../../../../../long_paper.md#a-Parameters-two_pow_dvd_N₁) · [Lemma 4.3.2.1.2.A9](../../../../../../../long_paper.md#a-hasSum_live_inv_pow) · [Lemma 4.3.2.1.2.A11](../../../../../../../long_paper.md#a-Data-c_ge) · [Lemma 4.3.2.1.A7](../../../../../../../long_paper.md#a-Data-nominalWeight_add_le) · [Lemma 4.3.2.1.A13](../../../../../../../long_paper.md#a-Parameters-chiK_eq_one_of_dvd)
 
 [Open Appendix A](../../../../../../../long_paper.md#app-5-3-2-1-2)
+
+**Cited results (2)**
+
+2 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.3.2.1.2.A8](../../../../../../../long_paper.md#a-chiK_cases) (cited) — Standard property of the Kronecker symbol of the imaginary quadratic field ℚ(√−d) with prime discriminant divisor d (e.g. Ireland–Rosen, A Classical Introduc…
+- [Theorem 4.3.2.1.2.A10](../../../../../../../long_paper.md#a-two_pow_le_of_pow_eq_one) (cited) — Standard elementary number theory: the lifting-the-exponent lemma for the 2-adic valuation of q^o − 1
 
 ### Links
 
@@ -57,7 +64,7 @@ Also given to the AI: `Data.ne_d_of_placeClass_eq`
 >
 > 小素数情形下，逐项估计为两个 b-位之间每个符合条件的短程奇数步 Frobenius 跳步安排一笔借额，各配对必须互不重叠。共用一个出借方会让两笔借额占用同一处的次数预算。配对一旦重叠，同一段短 Frobenius 轨道上就会出现三个 b-位。后两个位各自与起点的比值取适当的幂后同余，三项条件由此给出 $(-p)^i \equiv 1 \pmod{2^{s+1}}$。再由乘法阶的下界和尺度不等式可知，前两个位之间的步数超过了整段轨道的长度。
 
-#### 依赖 (12)
+#### 依赖 (14)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -70,6 +77,13 @@ AI 测试中还提供了：`Data.ne_d_of_placeClass_eq`
 [引理 2.3.4.A2](../../../../../../../long_paper.md#a-Parameters-thirteen_le_of_chiK_ne_one) · [引理 4.3.2.1.2.A1](../../../../../../../long_paper.md#a-Data-instHasLogUpperCastRealSLogLogX₁) · [引理 4.3.2.1.2.A2](../../../../../../../long_paper.md#a-Data-summable_localAsk) · [引理 4.3.2.1.2.A3](../../../../../../../long_paper.md#a-Data-three_term) (**AI 测试中提供**) · [引理 4.3.2.1.2.A4](../../../../../../../long_paper.md#a-Parameters-isCoprime_N₀_of_not_dvd) · [引理 4.3.2.1.2.A5](../../../../../../../long_paper.md#a-Parameters-placeClass_placeOfInt) · [引理 4.3.2.1.2.A6](../../../../../../../long_paper.md#a-Parameters-placeOfInt_pow) · [引理 4.3.2.1.2.A7](../../../../../../../long_paper.md#a-Parameters-two_pow_dvd_N₁) · [引理 4.3.2.1.2.A9](../../../../../../../long_paper.md#a-hasSum_live_inv_pow) · [引理 4.3.2.1.2.A11](../../../../../../../long_paper.md#a-Data-c_ge) · [引理 4.3.2.1.A7](../../../../../../../long_paper.md#a-Data-nominalWeight_add_le) · [引理 4.3.2.1.A13](../../../../../../../long_paper.md#a-Parameters-chiK_eq_one_of_dvd)
 
 [打开附录 A](../../../../../../../long_paper.md#app-5-3-2-1-2)
+
+**引用的结果 (2)**
+
+引用了 2 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.3.2.1.2.A8](../../../../../../../long_paper.md#a-chiK_cases) (引用) — Standard property of the Kronecker symbol of the imaginary quadratic field ℚ(√−d) with prime discriminant divisor d (e.g. Ireland–Rosen, A Classical Introduc…
+- [定理 4.3.2.1.2.A10](../../../../../../../long_paper.md#a-two_pow_le_of_pow_eq_one) (引用) — Standard elementary number theory: the lifting-the-exponent lemma for the 2-adic valuation of q^o − 1
 
 </details>
 

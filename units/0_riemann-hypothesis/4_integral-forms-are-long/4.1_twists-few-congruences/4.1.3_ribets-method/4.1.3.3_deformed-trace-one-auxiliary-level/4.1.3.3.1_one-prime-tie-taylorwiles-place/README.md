@@ -16,7 +16,7 @@
 >
 > The proof hinges on choosing an integral weight that detects inertia and makes changes of lift harmless. The unweighted group sum kills the inertia trace, and an arbitrary weight can leave an error that makes the substitution depend on the lifts. A quadratic finite difference gives the linear weight, and character transfer aligns the shifts for the line stabilizer and the full group. Averaging makes the lift error a multiple of the group sum, with a coefficient killed by the same operator that kills the constant-weight term.
 
-### Depends on (4)
+### Depends on (24)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -31,6 +31,31 @@
 [Lemma 4.1.3.3.1.A1](../../../../../../../long_paper.md#a-mul_weightedSum) · [Lemma 4.1.3.3.1.A2](../../../../../../../long_paper.md#a-BaseLevel-weightedSum_ext) · [Lemma 4.1.3.3.1.A3](../../../../../../../long_paper.md#a-exists_line_stabilizer_log)
 
 [Open Appendix A](../../../../../../../long_paper.md#app-5-1-3-3-1)
+
+**Cited results (20)**
+
+20 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.2.A16](../../../../../../../long_paper.md#a-IsPlaceOver-exists_localArtin_eq) (cited) — Serre, Local Fields, 1979
+- [Theorem 4.1.2.A17](../../../../../../../long_paper.md#a-IsPlaceOver-exists_localArtin_eq_tameGenerator) (cited) — Serre, Local Fields, 1979
+- [Theorem 4.1.3.A3](../../../../../../../long_paper.md#a-BaseLevel-diagOp_apply) (cited) — Background on Hecke algebras of finite level (the Hecke algebra of a finite level is the algebra of functions on its eigensystems)
+- [Theorem 4.1.3.3.1.A5](../../../../../../../long_paper.md#a-BaseLevel-formsOfLevel_le_of_eigensystem) (cited) — Decomposition of forms into Hecke eigensystems (Clozel–Harris–Taylor 2008, §3)
+- [Theorem 4.1.3.3.1.A6](../../../../../../../long_paper.md#a-BaseLevel-residueRep_mulSingle) (cited) — Clozel–Harris–Taylor, Automorphy for some ℓ-adic lifts of automorphic mod ℓ Galois representations (2008), §3
+- [Theorem 4.1.3.3.1.A7](../../../../../../../long_paper.md#a-BaseLevel-exists_localOps_aeval_hecke) (cited) — Clozel–Harris–Taylor, Automorphy for some ℓ-adic lifts of automorphic mod ℓ Galois representations (2008), §3
+- [Theorem 4.1.3.3.1.A8](../../../../../../../long_paper.md#a-Space-exists_isUnitary_formTranslation) (cited) — Standard Petersson-type inner product on forms of a definite unitary group (e.g. Clozel–Harris–Taylor 2008, §3)
+- [Theorem 4.1.3.3.1.A9](../../../../../../../long_paper.md#a-reduceGL_surjective) (cited) — Platonov–Rapinchuk, Algebraic groups and number theory
+- [Theorem 4.1.3.3.1.A10](../../../../../../../long_paper.md#a-proIwahori_le_blockParahoric) (cited) — Standard structure of parahoric subgroups of GL_n over a local field (e.g. Bushnell–Kutzko, The admissible dual of GL(N))
+- [Theorem 4.1.3.3.1.A11](../../../../../../../long_paper.md#a-heckeCoset_mem_parahoricEigenspace) (cited) — Iwahori–Hecke algebra computations for GL_n (Clozel–Harris–Taylor 2008, §3; Taylor, Automorphy for some ℓ-adic lifts II)
+- [Theorem 4.1.3.3.1.A12](../../../../../../../long_paper.md#a-hasHeckePolyAt_iff_localFormRep) (cited) — Unramified Hecke theory for GL_n (Satake); see Clozel–Harris–Taylor 2008, §3
+- [Theorem 4.1.3.3.1.A13](../../../../../../../long_paper.md#a-chain_lemma) (cited) — Key external result: the orthogonality step (Proposition 2.1) is exactly part (b). Tadić, Classification of unitary representations in irreducible representa…
+- [Theorem 4.1.3.3.1.A14](../../../../../../../long_paper.md#a-galRep_of_parahoric_type) (cited) — Local–global compatibility at ℓ ≠ p for parahoric types (Clozel–Harris–Taylor 2008, §3; Caraiani, local–global compatibility at ℓ ≠ p)
+- [Theorem 4.1.3.3.1.A15](../../../../../../../long_paper.md#a-hecke_eq_frob_on_parahoricEigenspace) (cited) — Key external result: Proposition 3.2, which turns the inertia trace into the Frobenius trace, is this statement. It is local–global compatibility for the lin…
+- [Theorem 4.1.3.3.A2](../../../../../../../long_paper.md#a-BaseLevel-exists_higman_operator) (cited) — Key external result. It is Taylor–Wiles freeness at auxiliary primes, up to the stabiliser orders (Taylor–Wiles 1995; L. Clozel, M. Harris, R. Taylor, Automo…
+- [Theorem 4.1.3.3.A3](../../../../../../../long_paper.md#a-BaseLevel-localOps-commute_heckeAction) (cited) — Background result from the Taylor–Wiles setup (Clozel–Harris–Taylor 2008)
+- [Theorem 4.1.3.3.A4](../../../../../../../long_paper.md#a-BaseLevel-mem_baseLevel_iff_residueRep_fixed) (cited) — Background result from the Taylor–Wiles setup (Clozel–Harris–Taylor 2008)
+- [Theorem 4.1.3.3.A5](../../../../../../../long_paper.md#a-BaseLevel-residueRep_mem_localOps) (cited) — Background result from the Taylor–Wiles setup (Clozel–Harris–Taylor 2008)
+- [Theorem 4.1.3.A5](../../../../../../../long_paper.md#a-BaseLevel-formsOfLevel_base_le) (cited) — Background on levels: auxiliary levels are obtained by shrinking the base level at added places
+- [Theorem 4.1.3.A28](../../../../../../../long_paper.md#a-hasHeckePolyAt_of_mem_eigenformsAt) (cited) — Background on spherical Hecke algebras (Satake)
 
 ### Links
 
@@ -59,7 +84,7 @@
 >
 > 证明的关键是选取一个整值权重，既能捕捉惯性迹的信息，又能使代入结果不受提升选取的影响。无权的群求和会消去惯性迹，随意选取权重又可能留下使代入结果依赖于提升的误差。对二次权重取有限差分得到线性权重，再借助特征标转移，使直线稳定子与全群所对应的平移相吻合。平均使更换提升产生的误差成为群和的倍数，其系数也被消去常权项的那个算子消去。
 
-#### 依赖 (4)
+#### 依赖 (24)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -74,6 +99,31 @@
 [引理 4.1.3.3.1.A1](../../../../../../../long_paper.md#a-mul_weightedSum) · [引理 4.1.3.3.1.A2](../../../../../../../long_paper.md#a-BaseLevel-weightedSum_ext) · [引理 4.1.3.3.1.A3](../../../../../../../long_paper.md#a-exists_line_stabilizer_log)
 
 [打开附录 A](../../../../../../../long_paper.md#app-5-1-3-3-1)
+
+**引用的结果 (20)**
+
+引用了 20 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.2.A16](../../../../../../../long_paper.md#a-IsPlaceOver-exists_localArtin_eq) (引用) — Serre, Local Fields, 1979
+- [定理 4.1.2.A17](../../../../../../../long_paper.md#a-IsPlaceOver-exists_localArtin_eq_tameGenerator) (引用) — Serre, Local Fields, 1979
+- [定理 4.1.3.A3](../../../../../../../long_paper.md#a-BaseLevel-diagOp_apply) (引用) — Background on Hecke algebras of finite level (the Hecke algebra of a finite level is the algebra of functions on its eigensystems)
+- [定理 4.1.3.3.1.A5](../../../../../../../long_paper.md#a-BaseLevel-formsOfLevel_le_of_eigensystem) (引用) — Decomposition of forms into Hecke eigensystems (Clozel–Harris–Taylor 2008, §3)
+- [定理 4.1.3.3.1.A6](../../../../../../../long_paper.md#a-BaseLevel-residueRep_mulSingle) (引用) — Clozel–Harris–Taylor, Automorphy for some ℓ-adic lifts of automorphic mod ℓ Galois representations (2008), §3
+- [定理 4.1.3.3.1.A7](../../../../../../../long_paper.md#a-BaseLevel-exists_localOps_aeval_hecke) (引用) — Clozel–Harris–Taylor, Automorphy for some ℓ-adic lifts of automorphic mod ℓ Galois representations (2008), §3
+- [定理 4.1.3.3.1.A8](../../../../../../../long_paper.md#a-Space-exists_isUnitary_formTranslation) (引用) — Standard Petersson-type inner product on forms of a definite unitary group (e.g. Clozel–Harris–Taylor 2008, §3)
+- [定理 4.1.3.3.1.A9](../../../../../../../long_paper.md#a-reduceGL_surjective) (引用) — Platonov–Rapinchuk, Algebraic groups and number theory
+- [定理 4.1.3.3.1.A10](../../../../../../../long_paper.md#a-proIwahori_le_blockParahoric) (引用) — Standard structure of parahoric subgroups of GL_n over a local field (e.g. Bushnell–Kutzko, The admissible dual of GL(N))
+- [定理 4.1.3.3.1.A11](../../../../../../../long_paper.md#a-heckeCoset_mem_parahoricEigenspace) (引用) — Iwahori–Hecke algebra computations for GL_n (Clozel–Harris–Taylor 2008, §3; Taylor, Automorphy for some ℓ-adic lifts II)
+- [定理 4.1.3.3.1.A12](../../../../../../../long_paper.md#a-hasHeckePolyAt_iff_localFormRep) (引用) — Unramified Hecke theory for GL_n (Satake); see Clozel–Harris–Taylor 2008, §3
+- [定理 4.1.3.3.1.A13](../../../../../../../long_paper.md#a-chain_lemma) (引用) — Key external result: the orthogonality step (Proposition 2.1) is exactly part (b). Tadić, Classification of unitary representations in irreducible representa…
+- [定理 4.1.3.3.1.A14](../../../../../../../long_paper.md#a-galRep_of_parahoric_type) (引用) — Local–global compatibility at ℓ ≠ p for parahoric types (Clozel–Harris–Taylor 2008, §3; Caraiani, local–global compatibility at ℓ ≠ p)
+- [定理 4.1.3.3.1.A15](../../../../../../../long_paper.md#a-hecke_eq_frob_on_parahoricEigenspace) (引用) — Key external result: Proposition 3.2, which turns the inertia trace into the Frobenius trace, is this statement. It is local–global compatibility for the lin…
+- [定理 4.1.3.3.A2](../../../../../../../long_paper.md#a-BaseLevel-exists_higman_operator) (引用) — Key external result. It is Taylor–Wiles freeness at auxiliary primes, up to the stabiliser orders (Taylor–Wiles 1995; L. Clozel, M. Harris, R. Taylor, Automo…
+- [定理 4.1.3.3.A3](../../../../../../../long_paper.md#a-BaseLevel-localOps-commute_heckeAction) (引用) — Background result from the Taylor–Wiles setup (Clozel–Harris–Taylor 2008)
+- [定理 4.1.3.3.A4](../../../../../../../long_paper.md#a-BaseLevel-mem_baseLevel_iff_residueRep_fixed) (引用) — Background result from the Taylor–Wiles setup (Clozel–Harris–Taylor 2008)
+- [定理 4.1.3.3.A5](../../../../../../../long_paper.md#a-BaseLevel-residueRep_mem_localOps) (引用) — Background result from the Taylor–Wiles setup (Clozel–Harris–Taylor 2008)
+- [定理 4.1.3.A5](../../../../../../../long_paper.md#a-BaseLevel-formsOfLevel_base_le) (引用) — Background on levels: auxiliary levels are obtained by shrinking the base level at added places
+- [定理 4.1.3.A28](../../../../../../../long_paper.md#a-hasHeckePolyAt_of_mem_eigenformsAt) (引用) — Background on spherical Hecke algebras (Satake)
 
 </details>
 

@@ -16,7 +16,7 @@
 >
 > The proof hinges on keeping the safety inequalities valid where a fresh point meets one carried from the previous cut. Their difference inherits the weaker exponent bound, so a low fresh exponent could make the required sum nonpositive. The Frobenius walk makes shifted lifts start from the strictly previous cut, so three pairings vanish between cuts. Choosing the auxiliary lift according to which side leads cancels another pairing at each cut and lets the leading side’s exponent bound work with the previous cut’s depth inequality to control the mixed pairs.
 
-### Depends on (9)
+### Depends on (10)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -37,6 +37,12 @@
 [Lemma 4.1.3.2.3.2.1.A2](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-isSafe_sum) · [Proposition 4.1.3.2.3.2.1.A3](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-smul_sub_mem_kerWithExponents) (**given to the AI**) · [Lemma 4.1.3.2.3.2.1.A4](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-sub_mem_kerWithExponents_of_pointsOver) · [Lemma 4.1.3.2.3.2.3.1.1.A6](../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-smul_sub_mem_withExponents) · [Proposition 4.1.3.2.3.2.3.A5](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver) (**given to the AI**)
 
 [Open Appendix A](../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-1)
+
+**Cited results (1)**
+
+1 result cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.3.2.3.2.1.A1](../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-sum_letterProj) (cited) — Background result: the eigenspace decomposition for the action of the cyclic group of (ℓ^f − 1)-th roots of unity of Λ, i.e. orthogonality of its characters …
 
 ### Links
 
@@ -65,7 +71,7 @@
 >
 > 证明的关键在于，当切点上新选的点与从前一切点传来的点相遇时，安全性不等式仍须成立。两点之差只能沿用较弱的指数下界，因此新点的指数若太低，所需的和就可能不再为正。Frobenius 行走使移位后的提升都从当前位置之前最近的切点出发，从而让切点之间的三项配对消失。在每个切点，按哪一侧主导来选择辅助提升，又能消去一项配对，并将主导侧的指数下界与前一切点的深度不等式合用，控制余下的混合配对。
 
-#### 依赖 (9)
+#### 依赖 (10)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -86,6 +92,12 @@
 [引理 4.1.3.2.3.2.1.A2](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-isSafe_sum) · [命题 4.1.3.2.3.2.1.A3](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-smul_sub_mem_kerWithExponents) (**AI 测试中提供**) · [引理 4.1.3.2.3.2.1.A4](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-sub_mem_kerWithExponents_of_pointsOver) · [引理 4.1.3.2.3.2.3.1.1.A6](../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-smul_sub_mem_withExponents) · [命题 4.1.3.2.3.2.3.A5](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver) (**AI 测试中提供**)
 
 [打开附录 A](../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-1)
+
+**引用的结果 (1)**
+
+引用了 1 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.3.2.3.2.1.A1](../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-sum_letterProj) (引用) — Background result: the eigenspace decomposition for the action of the cyclic group of (ℓ^f − 1)-th roots of unity of Λ, i.e. orthogonality of its characters …
 
 </details>
 

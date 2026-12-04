@@ -16,7 +16,7 @@
 >
 > The proof hinges on choosing one rational scale that cancels the prime gains in the size bound up to the allowed losses while keeping the index small. Divide out too little and the remaining gains can swamp the saving from the prime-sum remainder, while dividing out too much can leave denominators in the lifts. [Theorem 2.3](2.3_divisibility-composite-lift-single-prime/) lets the proof match each prime exponent to the gain it must cancel and keep the total index cost across translates within budget.
 
-### Depends on (13)
+### Depends on (16)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -38,6 +38,14 @@
 [Lemma 2.A1](../../../long_paper.md#a-exists_rat_log_eq_and_padic_norm_eq) · [Lemma 2.A3](../../../long_paper.md#a-Data-sum_allowedLoss_mul_log_le) · [Lemma 2.3.A2](../../../long_paper.md#a-IndexDvd-comap) · [Proposition 2.A4](../../../long_paper.md#a-Data-span_short_ramifiedColumns) (**given to the AI**) · [Lemma 2.A5](../../../long_paper.md#a-Data-heightPerRow_le) · [Proposition 2.A7](../../../long_paper.md#a-Data-normSqAt_goodProjTranslate_le) (**given to the AI**) · [Lemma 2.A9](../../../long_paper.md#a-Data-goodProjTranslate_mem_integralForms) · [Lemma 2.A10](../../../long_paper.md#a-IndexDvd-sup)
 
 [Open Appendix A](../../../long_paper.md#app-3)
+
+**Cited results (3)**
+
+3 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.A2](../../../long_paper.md#a-norm_p_eq_inv) (cited) — Standard fact about the normalised p-adic absolute value (any text on p-adic numbers, e.g. Koblitz, p-adic Numbers, p-adic Analysis, and Zeta-Functions)
+- [Theorem 2.A6](../../../long_paper.md#a-weylNormSq_comp_smul) (cited) — Standard property of a Hermitian norm (any linear algebra text)
+- [Theorem 2.A8](../../../long_paper.md#a-weylGauge_smul) (cited) — Standard: the sup-norm of coordinates over a valued field is absolutely homogeneous (any text on non-archimedean normed spaces)
 
 ### Links
 
@@ -66,7 +74,7 @@
 >
 > 证明的难处在于选出同一个有理缩放因子，把大小上界中的各素数增益抵消到容许误差以内，同时控制指数。除得太少，残留的增益可能淹没素数和余项带来的节省，而除得太多，提升后的形式就可能带有分母。[定理 2.3](2.3_divisibility-composite-lift-single-prime/) 让证明能按需要抵消的增益选定各素数的幂次，并把所有平移合计的指数代价控制在预算内。
 
-#### 依赖 (13)
+#### 依赖 (16)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -88,6 +96,14 @@
 [引理 2.A1](../../../long_paper.md#a-exists_rat_log_eq_and_padic_norm_eq) · [引理 2.A3](../../../long_paper.md#a-Data-sum_allowedLoss_mul_log_le) · [引理 2.3.A2](../../../long_paper.md#a-IndexDvd-comap) · [命题 2.A4](../../../long_paper.md#a-Data-span_short_ramifiedColumns) (**AI 测试中提供**) · [引理 2.A5](../../../long_paper.md#a-Data-heightPerRow_le) · [命题 2.A7](../../../long_paper.md#a-Data-normSqAt_goodProjTranslate_le) (**AI 测试中提供**) · [引理 2.A9](../../../long_paper.md#a-Data-goodProjTranslate_mem_integralForms) · [引理 2.A10](../../../long_paper.md#a-IndexDvd-sup)
 
 [打开附录 A](../../../long_paper.md#app-3)
+
+**引用的结果 (3)**
+
+引用了 3 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.A2](../../../long_paper.md#a-norm_p_eq_inv) (引用) — Standard fact about the normalised p-adic absolute value (any text on p-adic numbers, e.g. Koblitz, p-adic Numbers, p-adic Analysis, and Zeta-Functions)
+- [定理 2.A6](../../../long_paper.md#a-weylNormSq_comp_smul) (引用) — Standard property of a Hermitian norm (any linear algebra text)
+- [定理 2.A8](../../../long_paper.md#a-weylGauge_smul) (引用) — Standard: the sup-norm of coordinates over a valued field is absolutely homogeneous (any text on non-archimedean normed spaces)
 
 </details>
 

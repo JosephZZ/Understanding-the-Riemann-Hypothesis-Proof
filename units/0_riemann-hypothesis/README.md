@@ -16,7 +16,7 @@
 >
 > The proof hinges on making the main height enter both bounds for the log of the squared covolume with the same coefficient. The upper bound counts the chosen lifts, so even a few missing dimensions could leave a height term that swamps the arithmetic remainder. [Theorem 2](2_short-forms/) brings the remainder into the upper bound, and [Theorem 4](4_integral-forms-are-long/) ties the same family to a lower bound at full dimension, so controlling the index and the missing dimensions lets the main height cancel.
 
-### Depends on (12)
+### Depends on (13)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -40,6 +40,12 @@ Also given to the AI: [Claim 0a](paper.md#l-0a)
 [Lemma 0.A1](../../long_paper.md#a-Data-abs_mainHeight_add_remainder_le) · [Lemma 0.A2](../../long_paper.md#a-Data-finrank_rows_ne_zero) · [Lemma 0.A3](../../long_paper.md#a-Data-remainder_eq) · [Lemma 0.A6](../../long_paper.md#a-New-zeta_zeros_on_line) · [Lemma 0.A7](../../long_paper.md#a-Parameters-card_placeClass_eq) · [Lemma 0.A8](../../long_paper.md#a-Parameters-coprime_N₁_d) · [Lemma 0.A9](../../long_paper.md#a-isPolar_primeError)
 
 [Open Appendix A](../../long_paper.md#app-0)
+
+**Cited results (1)**
+
+1 result cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 0.A5](../../long_paper.md#a-LevelPlaces-LevelForm-covolumeSq_le) (cited) — Standard fact: Hadamard's determinant inequality for Gram matrices (any linear algebra text, e.g. Horn–Johnson, Matrix Analysis, Thm. 7.8.1)
 
 ### Links
 
@@ -68,7 +74,7 @@ Also given to the AI: [Claim 0a](paper.md#l-0a)
 >
 > 证明的关键在于让余体积平方的对数在上下界中有同样的主高度系数。上界按选出的提升个数累加，因此即使只差几个维度，残留的高度项也可能淹没算术余项。[定理 2](2_short-forms/) 把余项带入上界，[定理 4](4_integral-forms-are-long/) 则把同一族提升与按全空间维数计的下界联系起来，因此只要控制住指数和维数缺口，就能消去主高度项。
 
-#### 依赖 (12)
+#### 依赖 (13)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -92,6 +98,12 @@ AI 测试中还提供了：[断言 0a](paper.md#l-0a)
 [引理 0.A1](../../long_paper.md#a-Data-abs_mainHeight_add_remainder_le) · [引理 0.A2](../../long_paper.md#a-Data-finrank_rows_ne_zero) · [引理 0.A3](../../long_paper.md#a-Data-remainder_eq) · [引理 0.A6](../../long_paper.md#a-New-zeta_zeros_on_line) · [引理 0.A7](../../long_paper.md#a-Parameters-card_placeClass_eq) · [引理 0.A8](../../long_paper.md#a-Parameters-coprime_N₁_d) · [引理 0.A9](../../long_paper.md#a-isPolar_primeError)
 
 [打开附录 A](../../long_paper.md#app-0)
+
+**引用的结果 (1)**
+
+引用了 1 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 0.A5](../../long_paper.md#a-LevelPlaces-LevelForm-covolumeSq_le) (引用) — Standard fact: Hadamard's determinant inequality for Gram matrices (any linear algebra text, e.g. Horn–Johnson, Matrix Analysis, Thm. 7.8.1)
 
 </details>
 

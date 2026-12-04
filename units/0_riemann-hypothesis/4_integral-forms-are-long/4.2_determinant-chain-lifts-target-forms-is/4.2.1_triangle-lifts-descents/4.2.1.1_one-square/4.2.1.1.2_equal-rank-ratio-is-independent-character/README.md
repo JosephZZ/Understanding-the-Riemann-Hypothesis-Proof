@@ -16,7 +16,7 @@
 >
 > The proof hinges on pinning down the product of the two exchange constants. Multiplying the two identities cancels the reciprocal L-value factors and leaves the ratio tied to the magnitude of that product, which could still vary with the character. The round trip through the zero space uses the datum produced by the first exchange in the return exchange, so both share a theta kernel. Integrating that kernel in the two orders identifies the product with the value at zero of a fixed datum.
 
-### Depends on (5)
+### Depends on (34)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -33,6 +33,40 @@ Also given to the AI: [Theorem 4.2.1.1.1 · Exchange for partner data with an im
 [Lemma 4.2.1.1.1.1.A11](../../../../../../../long_paper.md#a-thetaOnRealData_boxProd_eq_mul) · [Lemma 4.2.1.1.1.2.A8](../../../../../../../long_paper.md#a-exists_isBaseAdapted) · [Proposition 4.2.1.1.1.2.A12](../../../../../../../long_paper.md#a-thetaLarge_move) (**given to the AI**) · [Lemma 4.2.1.1.2.A10](../../../../../../../long_paper.md#a-name_vacElem_of_isEmpty)
 
 [Open Appendix A](../../../../../../../long_paper.md#app-5-2-1-1-2)
+
+**Cited results (29)**
+
+29 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.1.A18](../../../../../../../long_paper.md#a-isVacuum_realVac) (cited) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [Theorem 2.1.2.A43](../../../../../../../long_paper.md#a-Space-isFiniteMeasure_quotMeasure) (cited) — A. Borel, Some finiteness properties of adele groups over number fields, Publ. IHES 16 (1963); A. Weil, Sur la formule de Siegel dans la théorie des groupes …
+- [Theorem 2.2.1.A15](../../../../../../../long_paper.md#a-Space-projReal_of_mem_finitePart) (cited) — Basic property of the finite part in the Schrödinger model (Weil, Acta Math. 1964)
+- [Theorem 2.2.1.A19](../../../../../../../long_paper.md#a-Space-vacElem_apply_eq_prod_lineTheta) (cited) — Tensor-product structure of the vacuum (Weil, Acta Math. 1964)
+- [Theorem 2.2.1.A20](../../../../../../../long_paper.md#a-Space-vacElem_mem_finitePart) (cited) — Immediate from the definition of 𝒲_f (ϱ(0) is the identity)
+- [Theorem 4.2.1.1.1.1.1.1.A17](../../../../../../../long_paper.md#a-Space-exists_eq_move) (cited) — Landherr's Hasse principle for hermitian forms (W. Landherr, Abh. Math. Sem. Hamburg 12, 1938)
+- [Theorem 4.2.1.1.1.1.1.A11](../../../../../../../long_paper.md#a-IsIntMatrix-one) (cited) — Standard
+- [Theorem 4.2.1.1.1.1.1.A18](../../../../../../../long_paper.md#a-Space-discreteTopology_Gamma) (cited) — Standard: E is discrete in 𝔸 (Weil, Basic Number Theory)
+- [Theorem 4.2.1.1.1.1.A9](../../../../../../../long_paper.md#a-isRapidDatum_vacVector) (cited) — Standard (Gaussian moments are finite)
+- [Theorem 4.2.1.1.1.1.A10](../../../../../../../long_paper.md#a-lintegral_weightedNorm_smul_le) (cited) — Routine integral estimate from the definition of weighted norms; background result
+- [Theorem 4.2.1.1.1.1.A13](../../../../../../../long_paper.md#a-weightedNorm_realHeisOp_le) (cited) — Routine estimate (change of variables and the triangle inequality); background result
+- [Theorem 4.2.1.1.1.2.A1](../../../../../../../long_paper.md#a-MixedModel-isRapidDatum_slice) (cited) — Background fact on mixed Fock models (Weil representation theory)
+- [Theorem 4.2.1.1.1.A3](../../../../../../../long_paper.md#a-instIsBaseAdaptedSymm) (cited) — Elementary property of adapted Witt decompositions (Kudla–Rallis). Cited, not proved
+- [Theorem 4.2.1.1.1.A4](../../../../../../../long_paper.md#a-instIsBaseAdaptedSumComp) (cited) — Elementary property of adapted Witt decompositions (Kudla–Rallis). Cited, not proved
+- [Theorem 4.2.1.1.1.A10](../../../../../../../long_paper.md#a-isPartner_stdRowDatum_stdColDatum) (cited) — Elementary block-matrix computation from the definitions (block-partner algebra). Cited, not proved
+- [Theorem 4.2.1.1.1.A11](../../../../../../../long_paper.md#a-stdColDatum_mem_schwartzBruhat) (cited) — Elementary: it is locally constant and supported on integral matrices. Cited, not proved
+- [Theorem 4.2.1.1.2.A1](../../../../../../../long_paper.md#a-Heisenberg-IsVacuum-continuous) (cited) — Standard background on the Schrödinger–Fock model of the Heisenberg representation (e.g. R. Howe, On the role of the Heisenberg group in harmonic analysis, B…
+- [Theorem 4.2.1.1.2.A2](../../../../../../../long_paper.md#a-Heisenberg-IsVacuum-map_eq_integral) (cited) — Standard property of the Fock/Bargmann model (Howe, loc. cit.; Folland, Harmonic Analysis in Phase Space); cited only
+- [Theorem 4.2.1.1.2.A3](../../../../../../../long_paper.md#a-Heisenberg-OrthogonalSum-heisOp_tmul) (cited) — Standard compatibility of the Heisenberg representation with orthogonal sums (Howe, loc. cit.); cited only
+- [Theorem 4.2.1.1.2.A4](../../../../../../../long_paper.md#a-Heisenberg-OrthogonalSum-tmul_vacElem) (cited) — Standard property of Fock models of orthogonal sums (Howe, loc. cit.); cited only
+- [Theorem 4.2.1.1.2.A5](../../../../../../../long_paper.md#a-Space-IsAutomorphic-mem_rapidFunctions) (cited) — Standard consequence of compactness of [U(V)] for definite V (Borel, Some finiteness properties of adele groups over number fields, Publ. IHES 16 (1963)); ci…
+- [Theorem 4.2.1.1.2.A6](../../../../../../../long_paper.md#a-Space-isAutomorphic_const) (cited) — Standard (A. Borel, Some finiteness properties of adele groups over number fields, Publ. IHES 16 (1963); A. Weil, Sur la formule de Siegel dans la théorie de…
+- [Theorem 4.2.1.1.2.A7](../../../../../../../long_paper.md#a-instSubsingletonGfOfIsEmpty) (cited) — Trivial standard fact; cited only
+- [Theorem 4.2.1.1.2.A8](../../../../../../../long_paper.md#a-isRapidDatum_integral) (cited) — Standard Bochner-integral estimate in the Fock model (Folland, Harmonic Analysis in Phase Space); cited only
+- [Theorem 4.2.1.1.2.A9](../../../../../../../long_paper.md#a-lValueProdInt_pos) (cited) — Non-vanishing of Hecke L-values in the region of absolute convergence and on the line Re s = 1 (standard; Tate's thesis / Hecke); cited only
+- [Theorem 4.2.1.1.2.A11](../../../../../../../long_paper.md#a-weightedNorm_realWeil_le) (cited) — Standard estimate for the Fock model of the real Weil representation; cited only
+- [Theorem 4.2.1.1.2.A12](../../../../../../../long_paper.md#a-weightedNorm_smul) (cited) — Trivial from the definition; cited only
+- [Theorem 4.2.1.1.A23](../../../../../../../long_paper.md#a-ThetaKernel-integral_lift_eq_integral_descent) (cited) — Standard (Fubini's theorem applied to the theta kernel); no specific source recorded
+- [Theorem 4.2.1.A32](../../../../../../../long_paper.md#a-negCount_sumElim) (cited) — Elementary counting; background result
 
 ### Links
 
@@ -61,7 +95,7 @@ Also given to the AI: [Theorem 4.2.1.1.1 · Exchange for partner data with an im
 >
 > 证明的关键是确定两个交换常数的乘积。将两条等式相乘，互为倒数的 L 值因子便会相消，但等秩比值仍取决于这个乘积的绝对值，而这个绝对值可能随特征标变化。经过零空间的往返交换把第一次交换得到的数据用于反向交换，使两次交换共用同一个 theta 核。按两种次序对这个核积分，就能算出两个常数的乘积等于一份固定数据在零点的取值。
 
-#### 依赖 (5)
+#### 依赖 (34)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -78,6 +112,40 @@ AI 测试中还提供了：[定理 4.2.1.1.1 · 带隐含常数的伙伴数据�
 [引理 4.2.1.1.1.1.A11](../../../../../../../long_paper.md#a-thetaOnRealData_boxProd_eq_mul) · [引理 4.2.1.1.1.2.A8](../../../../../../../long_paper.md#a-exists_isBaseAdapted) · [命题 4.2.1.1.1.2.A12](../../../../../../../long_paper.md#a-thetaLarge_move) (**AI 测试中提供**) · [引理 4.2.1.1.2.A10](../../../../../../../long_paper.md#a-name_vacElem_of_isEmpty)
 
 [打开附录 A](../../../../../../../long_paper.md#app-5-2-1-1-2)
+
+**引用的结果 (29)**
+
+引用了 29 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.1.A18](../../../../../../../long_paper.md#a-isVacuum_realVac) (引用) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [定理 2.1.2.A43](../../../../../../../long_paper.md#a-Space-isFiniteMeasure_quotMeasure) (引用) — A. Borel, Some finiteness properties of adele groups over number fields, Publ. IHES 16 (1963); A. Weil, Sur la formule de Siegel dans la théorie des groupes …
+- [定理 2.2.1.A15](../../../../../../../long_paper.md#a-Space-projReal_of_mem_finitePart) (引用) — Basic property of the finite part in the Schrödinger model (Weil, Acta Math. 1964)
+- [定理 2.2.1.A19](../../../../../../../long_paper.md#a-Space-vacElem_apply_eq_prod_lineTheta) (引用) — Tensor-product structure of the vacuum (Weil, Acta Math. 1964)
+- [定理 2.2.1.A20](../../../../../../../long_paper.md#a-Space-vacElem_mem_finitePart) (引用) — Immediate from the definition of 𝒲_f (ϱ(0) is the identity)
+- [定理 4.2.1.1.1.1.1.1.A17](../../../../../../../long_paper.md#a-Space-exists_eq_move) (引用) — Landherr's Hasse principle for hermitian forms (W. Landherr, Abh. Math. Sem. Hamburg 12, 1938)
+- [定理 4.2.1.1.1.1.1.A11](../../../../../../../long_paper.md#a-IsIntMatrix-one) (引用) — Standard
+- [定理 4.2.1.1.1.1.1.A18](../../../../../../../long_paper.md#a-Space-discreteTopology_Gamma) (引用) — Standard: E is discrete in 𝔸 (Weil, Basic Number Theory)
+- [定理 4.2.1.1.1.1.A9](../../../../../../../long_paper.md#a-isRapidDatum_vacVector) (引用) — Standard (Gaussian moments are finite)
+- [定理 4.2.1.1.1.1.A10](../../../../../../../long_paper.md#a-lintegral_weightedNorm_smul_le) (引用) — Routine integral estimate from the definition of weighted norms; background result
+- [定理 4.2.1.1.1.1.A13](../../../../../../../long_paper.md#a-weightedNorm_realHeisOp_le) (引用) — Routine estimate (change of variables and the triangle inequality); background result
+- [定理 4.2.1.1.1.2.A1](../../../../../../../long_paper.md#a-MixedModel-isRapidDatum_slice) (引用) — Background fact on mixed Fock models (Weil representation theory)
+- [定理 4.2.1.1.1.A3](../../../../../../../long_paper.md#a-instIsBaseAdaptedSymm) (引用) — Elementary property of adapted Witt decompositions (Kudla–Rallis). Cited, not proved
+- [定理 4.2.1.1.1.A4](../../../../../../../long_paper.md#a-instIsBaseAdaptedSumComp) (引用) — Elementary property of adapted Witt decompositions (Kudla–Rallis). Cited, not proved
+- [定理 4.2.1.1.1.A10](../../../../../../../long_paper.md#a-isPartner_stdRowDatum_stdColDatum) (引用) — Elementary block-matrix computation from the definitions (block-partner algebra). Cited, not proved
+- [定理 4.2.1.1.1.A11](../../../../../../../long_paper.md#a-stdColDatum_mem_schwartzBruhat) (引用) — Elementary: it is locally constant and supported on integral matrices. Cited, not proved
+- [定理 4.2.1.1.2.A1](../../../../../../../long_paper.md#a-Heisenberg-IsVacuum-continuous) (引用) — Standard background on the Schrödinger–Fock model of the Heisenberg representation (e.g. R. Howe, On the role of the Heisenberg group in harmonic analysis, B…
+- [定理 4.2.1.1.2.A2](../../../../../../../long_paper.md#a-Heisenberg-IsVacuum-map_eq_integral) (引用) — Standard property of the Fock/Bargmann model (Howe, loc. cit.; Folland, Harmonic Analysis in Phase Space); cited only
+- [定理 4.2.1.1.2.A3](../../../../../../../long_paper.md#a-Heisenberg-OrthogonalSum-heisOp_tmul) (引用) — Standard compatibility of the Heisenberg representation with orthogonal sums (Howe, loc. cit.); cited only
+- [定理 4.2.1.1.2.A4](../../../../../../../long_paper.md#a-Heisenberg-OrthogonalSum-tmul_vacElem) (引用) — Standard property of Fock models of orthogonal sums (Howe, loc. cit.); cited only
+- [定理 4.2.1.1.2.A5](../../../../../../../long_paper.md#a-Space-IsAutomorphic-mem_rapidFunctions) (引用) — Standard consequence of compactness of [U(V)] for definite V (Borel, Some finiteness properties of adele groups over number fields, Publ. IHES 16 (1963)); ci…
+- [定理 4.2.1.1.2.A6](../../../../../../../long_paper.md#a-Space-isAutomorphic_const) (引用) — Standard (A. Borel, Some finiteness properties of adele groups over number fields, Publ. IHES 16 (1963); A. Weil, Sur la formule de Siegel dans la théorie de…
+- [定理 4.2.1.1.2.A7](../../../../../../../long_paper.md#a-instSubsingletonGfOfIsEmpty) (引用) — Trivial standard fact; cited only
+- [定理 4.2.1.1.2.A8](../../../../../../../long_paper.md#a-isRapidDatum_integral) (引用) — Standard Bochner-integral estimate in the Fock model (Folland, Harmonic Analysis in Phase Space); cited only
+- [定理 4.2.1.1.2.A9](../../../../../../../long_paper.md#a-lValueProdInt_pos) (引用) — Non-vanishing of Hecke L-values in the region of absolute convergence and on the line Re s = 1 (standard; Tate's thesis / Hecke); cited only
+- [定理 4.2.1.1.2.A11](../../../../../../../long_paper.md#a-weightedNorm_realWeil_le) (引用) — Standard estimate for the Fock model of the real Weil representation; cited only
+- [定理 4.2.1.1.2.A12](../../../../../../../long_paper.md#a-weightedNorm_smul) (引用) — Trivial from the definition; cited only
+- [定理 4.2.1.1.A23](../../../../../../../long_paper.md#a-ThetaKernel-integral_lift_eq_integral_descent) (引用) — Standard (Fubini's theorem applied to the theta kernel); no specific source recorded
+- [定理 4.2.1.A32](../../../../../../../long_paper.md#a-negCount_sumElim) (引用) — Elementary counting; background result
 
 </details>
 

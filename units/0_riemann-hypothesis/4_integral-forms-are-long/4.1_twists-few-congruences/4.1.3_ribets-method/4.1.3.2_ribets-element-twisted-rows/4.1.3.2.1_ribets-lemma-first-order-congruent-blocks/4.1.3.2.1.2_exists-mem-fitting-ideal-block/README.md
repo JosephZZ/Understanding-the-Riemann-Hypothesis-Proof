@@ -16,6 +16,17 @@
 >
 > Before adjoining each φ-difference, its C·X_j multiple must already lie in the current module T. This lets determinant expansion bring the result with these factors into Fitt(K), then multiplication by e into Fitt(N). The ordered ties use earlier adjoined differences in I and the original variable hypothesis outside I. Finite-module duality puts the scaled τ-difference’s image in T once all O-linear forms to O/p vanishing on Φ⁻¹(T) kill the difference, and the τ–φ relation gives the required multiple.
 
+### Depends on (4)
+
+**Cited results (4)**
+
+4 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.3.2.1.2.A1](../../../../../../../../long_paper.md#a-fittingIdeal-exists_cost_le_relLength) (cited) — Background result about Fitting ideals, cited and not proved here. It is proved by induction on N: each time a missing vector Φ(w) is adjoined, one uniformis…
+- [Theorem 4.1.3.2.1.2.A2](../../../../../../../../long_paper.md#a-fittingIdeal-triangle) (cited) — Background Fitting-ideal manipulation, cited and not proved here. Adjoin the w_j one at a time in increasing order; if r·w ∈ K then r·Fitt(K + Rw) ⊆ Fitt(K),…
+- [Theorem 4.1.3.2.1.A5](../../../../../../../../long_paper.md#a-fittingIdeal-sup_smul_top_le) (cited) — Standard fact (multilinearity of the determinant in the rows), cited: Stacks Project, Tag 07Z6; D. G. Northcott, Finite Free Resolutions, Ch. 3
+- [Theorem 4.1.3.2.1.A6](../../../../../../../../long_paper.md#a-mem_of_forall_form_eq_zero) (cited) — Standard duality, cited: Hom(−, O/p) is faithful on finitely generated O-modules killed by p, by the structure theorem for finitely generated modules over a …
+
 ### Links
 
 - Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.1.3.2.1.2>
@@ -42,6 +53,17 @@
 > **关键** · 技巧：**用有限模对偶性处理有序联结**
 >
 > 每添入一个 φ 差向量之前，必须先证明它乘以 C·X_j 后已属于当前模 T。有了这一步，才能通过行列式展开把乘上这些因子的结果带回 Fitt(K)，再乘以 e 回到 Fitt(N)。应用有序等值条件时，I 内的较早指标借助已添入的差向量，I 外的较早指标则借助关于变量的原假设。每个在 Φ⁻¹(T) 上取零、以 O/p 为值的 O-线性形式也在乘以 C 的 τ 差向量上取零，有限模对偶由此推出该差向量的像属于 T，再用 τ 与 φ 之间的关系得到所需的倍数。
+
+#### 依赖 (4)
+
+**引用的结果 (4)**
+
+引用了 4 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.3.2.1.2.A1](../../../../../../../../long_paper.md#a-fittingIdeal-exists_cost_le_relLength) (引用) — Background result about Fitting ideals, cited and not proved here. It is proved by induction on N: each time a missing vector Φ(w) is adjoined, one uniformis…
+- [定理 4.1.3.2.1.2.A2](../../../../../../../../long_paper.md#a-fittingIdeal-triangle) (引用) — Background Fitting-ideal manipulation, cited and not proved here. Adjoin the w_j one at a time in increasing order; if r·w ∈ K then r·Fitt(K + Rw) ⊆ Fitt(K),…
+- [定理 4.1.3.2.1.A5](../../../../../../../../long_paper.md#a-fittingIdeal-sup_smul_top_le) (引用) — Standard fact (multilinearity of the determinant in the rows), cited: Stacks Project, Tag 07Z6; D. G. Northcott, Finite Free Resolutions, Ch. 3
+- [定理 4.1.3.2.1.A6](../../../../../../../../long_paper.md#a-mem_of_forall_form_eq_zero) (引用) — Standard duality, cited: Hom(−, O/p) is faithful on finitely generated O-modules killed by p, by the structure theorem for finitely generated modules over a …
 
 </details>
 

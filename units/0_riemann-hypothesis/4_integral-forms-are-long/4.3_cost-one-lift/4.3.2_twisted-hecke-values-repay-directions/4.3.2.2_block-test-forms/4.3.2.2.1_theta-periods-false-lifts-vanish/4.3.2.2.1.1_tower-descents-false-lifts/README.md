@@ -16,7 +16,7 @@
 >
 > The proof hinges on extending one vanishing descent to every polynomial test vector and every conjugate matrix coefficient. The hypothesis tests a single pair of inputs, while starting the tower requires the whole family. Swapping the groups matches the distinguished vector to the conjugate type, so Li’s reproducing property at the real places writes descents with other polynomials as convolutions of the zero descent. Moving coefficient translations into the test data preserves polynomiality, and the highest-weight orbit spans the representation.
 
-### Depends on (6)
+### Depends on (22)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -32,6 +32,27 @@
 [Lemma 4.3.2.2.1.A1](../../../../../../../../long_paper.md#a-AuxPair-isAutomorphic_star_algFormCoeff) · [Lemma 4.3.2.2.1.1.A1](../../../../../../../../long_paper.md#a-AuxPair-FitsParams-isEdge) · [Lemma 4.3.2.2.1.1.A2](../../../../../../../../long_paper.md#a-AuxPair-isHCParam_paramV) · [Lemma 4.3.2.2.1.1.A3](../../../../../../../../long_paper.md#a-AuxPair-theta_eq_smul_star_lift_swap)
 
 [Open Appendix A](../../../../../../../../long_paper.md#app-5-3-2-2-1-1)
+
+**Cited results (16)**
+
+16 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.1.A18](../../../../../../../../long_paper.md#a-isVacuum_realVac) (cited) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [Theorem 2.1.1.A19](../../../../../../../../long_paper.md#a-relIndex_ne_zero_of_isLevel) (cited) — Standard: K₀ is compact and the subgroup is open. See V. Platonov, A. Rapinchuk, Algebraic groups and number theory
+- [Theorem 2.1.A6](../../../../../../../../long_paper.md#a-Space-IsForm-conj) (cited) — Standard background on automorphic forms (Borel, Automorphic forms on reductive groups; Godement, The spectral decomposition of cusp forms, PSPM 9 (1966)); c…
+- [Theorem 4.2.1.1.1.1.1.2.A10](../../../../../../../../long_paper.md#a-realPairWeil_polyVector) (cited) — Standard computation of the K-types of the Fock model (Kashiwara–Vergne; Howe), cited
+- [Theorem 4.2.1.1.2.A5](../../../../../../../../long_paper.md#a-Space-IsAutomorphic-mem_rapidFunctions) (cited) — Standard consequence of compactness of [U(V)] for definite V (Borel, Some finiteness properties of adele groups over number fields, Publ. IHES 16 (1963)); ci…
+- [Theorem 4.2.1.A28](../../../../../../../../long_paper.md#a-ThetaKernel-lift_omega_left) (cited) — Standard equivariance of the theta kernel; background result
+- [Theorem 4.2.1.A29](../../../../../../../../long_paper.md#a-WeilData-hasWeight_upsilonU1_pow) (cited) — Standard property of the splitting character; background result
+- [Theorem 4.3.2.2.1.1.A4](../../../../../../../../long_paper.md#a-HeckeChar-norm_atUnif) (cited) — Standard fact: a unitary character takes values in the unit circle; it holds at every finite place, unramified or not
+- [Theorem 4.3.2.2.1.1.A5](../../../../../../../../long_paper.md#a-IsHalfEdge-lift_isForm_and_eq_realConv) (cited) — J.-S. Li, Theta lifting for unitary representations with nonzero cohomology. Key: the reproducing property is what lets the single vanishing θΞ = 0 control e…
+- [Theorem 4.3.2.2.1.1.A6](../../../../../../../../long_paper.md#a-LevelPlaces-LevelForm-mem_sphericalAt) (cited) — Background fact on level structures of algebraic modular forms (standard)
+- [Theorem 4.3.2.2.1.1.A7](../../../../../../../../long_paper.md#a-Space-algFormCoeff_algFormRep) (cited) — Standard property of matrix coefficients of algebraic modular forms
+- [Theorem 4.3.2.2.1.1.A8](../../../../../../../../long_paper.md#a-Space-isForm_ofAlgForm) (cited) — Standard correspondence between algebraic modular forms and automorphic forms on definite unitary groups (Gross, Algebraic modular forms)
+- [Theorem 4.3.2.2.1.1.A9](../../../../../../../../long_paper.md#a-highestVector_cyclic) (cited) — Standard: irreducibility of the highest weight representation
+- [Theorem 4.3.2.2.1.1.A10](../../../../../../../../long_paper.md#a-map_heckePolyOp) (cited) — Standard: H_w(T) is a finite combination of translations with coefficients polynomial in T
+- [Theorem 4.3.2.2.1.1.A11](../../../../../../../../long_paper.md#a-pairWeil_integrated) (cited) — Standard factorization of the global Weil representation into local components
+- [Theorem 4.3.2.2.1.A20](../../../../../../../../long_paper.md#a-gramForm_conjWeylRep) (cited) — Standard invariant form on Weyl modules
 
 ### Links
 
@@ -60,7 +81,7 @@
 >
 > 证明的关键是从一个下降的消失出发，推出任意多项式测试向量与任意共轭矩阵系数所给出的下降都消失。假设只检验了一对输入，而要启动塔上的递推，必须先让整族下降都消失。交换两个群后，特选向量与共轭类型相匹配，于是李建书在实处的再生性质把更换多项式后得到的下降写成已知为零的下降的卷积。把矩阵系数的平移转移到测试数据上，数据仍是多项式型的，而最高权向量的轨道张成整个表示空间。
 
-#### 依赖 (6)
+#### 依赖 (22)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -76,6 +97,27 @@
 [引理 4.3.2.2.1.A1](../../../../../../../../long_paper.md#a-AuxPair-isAutomorphic_star_algFormCoeff) · [引理 4.3.2.2.1.1.A1](../../../../../../../../long_paper.md#a-AuxPair-FitsParams-isEdge) · [引理 4.3.2.2.1.1.A2](../../../../../../../../long_paper.md#a-AuxPair-isHCParam_paramV) · [引理 4.3.2.2.1.1.A3](../../../../../../../../long_paper.md#a-AuxPair-theta_eq_smul_star_lift_swap)
 
 [打开附录 A](../../../../../../../../long_paper.md#app-5-3-2-2-1-1)
+
+**引用的结果 (16)**
+
+引用了 16 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.1.A18](../../../../../../../../long_paper.md#a-isVacuum_realVac) (引用) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [定理 2.1.1.A19](../../../../../../../../long_paper.md#a-relIndex_ne_zero_of_isLevel) (引用) — Standard: K₀ is compact and the subgroup is open. See V. Platonov, A. Rapinchuk, Algebraic groups and number theory
+- [定理 2.1.A6](../../../../../../../../long_paper.md#a-Space-IsForm-conj) (引用) — Standard background on automorphic forms (Borel, Automorphic forms on reductive groups; Godement, The spectral decomposition of cusp forms, PSPM 9 (1966)); c…
+- [定理 4.2.1.1.1.1.1.2.A10](../../../../../../../../long_paper.md#a-realPairWeil_polyVector) (引用) — Standard computation of the K-types of the Fock model (Kashiwara–Vergne; Howe), cited
+- [定理 4.2.1.1.2.A5](../../../../../../../../long_paper.md#a-Space-IsAutomorphic-mem_rapidFunctions) (引用) — Standard consequence of compactness of [U(V)] for definite V (Borel, Some finiteness properties of adele groups over number fields, Publ. IHES 16 (1963)); ci…
+- [定理 4.2.1.A28](../../../../../../../../long_paper.md#a-ThetaKernel-lift_omega_left) (引用) — Standard equivariance of the theta kernel; background result
+- [定理 4.2.1.A29](../../../../../../../../long_paper.md#a-WeilData-hasWeight_upsilonU1_pow) (引用) — Standard property of the splitting character; background result
+- [定理 4.3.2.2.1.1.A4](../../../../../../../../long_paper.md#a-HeckeChar-norm_atUnif) (引用) — Standard fact: a unitary character takes values in the unit circle; it holds at every finite place, unramified or not
+- [定理 4.3.2.2.1.1.A5](../../../../../../../../long_paper.md#a-IsHalfEdge-lift_isForm_and_eq_realConv) (引用) — J.-S. Li, Theta lifting for unitary representations with nonzero cohomology. Key: the reproducing property is what lets the single vanishing θΞ = 0 control e…
+- [定理 4.3.2.2.1.1.A6](../../../../../../../../long_paper.md#a-LevelPlaces-LevelForm-mem_sphericalAt) (引用) — Background fact on level structures of algebraic modular forms (standard)
+- [定理 4.3.2.2.1.1.A7](../../../../../../../../long_paper.md#a-Space-algFormCoeff_algFormRep) (引用) — Standard property of matrix coefficients of algebraic modular forms
+- [定理 4.3.2.2.1.1.A8](../../../../../../../../long_paper.md#a-Space-isForm_ofAlgForm) (引用) — Standard correspondence between algebraic modular forms and automorphic forms on definite unitary groups (Gross, Algebraic modular forms)
+- [定理 4.3.2.2.1.1.A9](../../../../../../../../long_paper.md#a-highestVector_cyclic) (引用) — Standard: irreducibility of the highest weight representation
+- [定理 4.3.2.2.1.1.A10](../../../../../../../../long_paper.md#a-map_heckePolyOp) (引用) — Standard: H_w(T) is a finite combination of translations with coefficients polynomial in T
+- [定理 4.3.2.2.1.1.A11](../../../../../../../../long_paper.md#a-pairWeil_integrated) (引用) — Standard factorization of the global Weil representation into local components
+- [定理 4.3.2.2.1.A20](../../../../../../../../long_paper.md#a-gramForm_conjWeylRep) (引用) — Standard invariant form on Weyl modules
 
 </details>
 

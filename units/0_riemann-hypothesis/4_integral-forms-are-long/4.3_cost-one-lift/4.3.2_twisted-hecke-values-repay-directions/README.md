@@ -16,7 +16,7 @@
 >
 > The proof hinges on bounding how divisible the twisted rank-one lift’s squared norm can be, using one normalization across all primes and embeddings. The doubled Taylor-coefficient losses add up to the prime sum in U, and projection adds a denominator loss γ_ℓ at each prime, so further losses would weaken the stated height bound only if they exceeded the remaining margin. [Theorem 4.3.2.1](4.3.2.1_some-jet-is-no-more-divisible/) gives the argument a Taylor coefficient to start from, and character averaging and a test pairing carry its divisibility bound over to the squared norm.
 
-### Depends on (54)
+### Depends on (56)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -46,6 +46,13 @@ Also given to the AI: [Lemma 4.3.1.3a](../4.3.1_comparison-forms/4.3.1.3_integra
 
 [Open Appendix A](../../../../../long_paper.md#app-5-3-2)
 
+**Cited results (2)**
+
+2 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.3.4.A16](../../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (cited) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [Theorem 4.3.2.A11](../../../../../long_paper.md#a-AutChar-finite_tameChars) (cited) — Standard finiteness of ray class groups (finiteness of the class number and of the unit index); see e.g. Neukirch, Algebraic Number Theory, Ch. VI
+
 ### Links
 
 - Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.3.2>
@@ -73,7 +80,7 @@ Also given to the AI: [Lemma 4.3.1.3a](../4.3.1_comparison-forms/4.3.1.3_integra
 >
 > 证明的关键是用同一个归一化因子，在所有素数及其对应的嵌入下控制扭曲秩一提升的平方范数的整除程度。泰勒系数带来的损失加倍后求和，恰好得到 U 中的素数和，而投影的分母还在每个素数 ℓ 处带来 γ_ℓ 的损失，因此只有额外损失超过剩余的余量，才会抬高最终给出的高度上界。[定理 4.3.2.1](4.3.2.1_some-jet-is-no-more-divisible/) 让证明从一个泰勒系数入手，再借助特征标平均和测试配对，把这个系数的整除性界传递到平方范数上。
 
-#### 依赖 (54)
+#### 依赖 (56)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -102,6 +109,13 @@ AI 测试中还提供了：[引理 4.3.1.3a](../4.3.1_comparison-forms/4.3.1.3_i
 [引理 2.2.1.1.A14](../../../../../long_paper.md#a-Parameters-placePerm_spec) · [引理 2.2.A4](../../../../../long_paper.md#a-Data-jetSize_le_add) · [引理 2.2.A6](../../../../../long_paper.md#a-Data-norm_map_star_piG_sq) · [引理 2.3.2.A4](../../../../../long_paper.md#a-Data-norm_star_piG_le_one) · [引理 4.1.2.A11](../../../../../long_paper.md#a-Data-TameChar-IsIntegralMeasure-norm_apply_one_le) · [引理 4.1.3.A6](../../../../../long_paper.md#a-Data-card_classAut_dvd_chosenGroupOrder) · [引理 4.2.1.A7](../../../../../long_paper.md#a-Data-chi_hasWeight) · [引理 4.2.1.A13](../../../../../long_paper.md#a-Data-omega_eq_one_of_not_isChosen) · [引理 4.2.A12](../../../../../long_paper.md#a-Data-omega_zpow_ne_one) · [引理 4.3.1.3.A5](../../../../../long_paper.md#a-Data-norm_mul_gProd_pow_mem_modulus) · [引理 4.3.1.A6](../../../../../long_paper.md#a-Data-prod_q_chosenPlace) · [引理 4.3.2.A1](../../../../../long_paper.md#a-HeightLe-mono) · [引理 4.3.2.1.A15](../../../../../long_paper.md#a-Parameters-exists_algEquiv_norm_eq) · [引理 4.3.2.A2](../../../../../long_paper.md#a-HeightLe-mul) · [引理 4.3.2.A3](../../../../../long_paper.md#a-HeightLe-prod) · [引理 4.3.2.A4](../../../../../long_paper.md#a-HeightLe-pow) · [引理 4.3.2.A5](../../../../../long_paper.md#a-Data-IsFitFamily-heightLe_of_eq_zpow_mul) · [引理 4.3.2.A6](../../../../../long_paper.md#a-Data-Pair-ratio_ne_zero_and_real) · [命题 4.3.2.A7](../../../../../long_paper.md#a-Data-Pair-ratio_eq_intAlgPart_div) (**AI 测试中提供**) · [引理 4.3.2.A8](../../../../../long_paper.md#a-Data-Pair-intAlgPart_ne_zero) · [引理 4.3.2.A9](../../../../../long_paper.md#a-Data-Pair-trivialLift_ne_zero) · [引理 4.3.2.A10](../../../../../long_paper.md#a-Data-Pair-lValueProd_eq) · [引理 4.3.2.A12](../../../../../long_paper.md#a-Data-classAut_eq_bot_of_le_chosenLevel) · [引理 4.3.2.A13](../../../../../long_paper.md#a-exists_twisted_classSum_ge) · [命题 4.3.2.A14](../../../../../long_paper.md#a-Data-exists_factorisation_le) (**AI 测试中提供**) · [引理 4.3.2.A15](../../../../../long_paper.md#a-Data-exists_isFlat) · [引理 4.3.2.A16](../../../../../long_paper.md#a-Data-nominalWeight_le_w_sub) · [引理 4.3.2.A17](../../../../../long_paper.md#a-Data-w_le_nominalWeight_add) · [引理 4.3.2.A18](../../../../../long_paper.md#a-Data-primeSum_eq_sum_localAsk) · [命题 4.3.2.A19](../../../../../long_paper.md#a-Data-Pair-norm_conj_intAlgPart_le) (**AI 测试中提供**) · [引理 4.3.2.A20](../../../../../long_paper.md#a-LValueData-theta_eq_inner_kernelForm) · [引理 4.3.2.A21](../../../../../long_paper.md#a-LValueData-inner_trivialLift) · [命题 4.3.2.A22](../../../../../long_paper.md#a-DenominatorLe-rank_one_bound) (**AI 测试中提供**) · [引理 4.3.2.A25](../../../../../long_paper.md#a-LValueData-trivialLift_eq_stdClassSum_translate) · [引理 4.3.2.A27](../../../../../long_paper.md#a-AuxPair-levelIndicator_support_and_normSq) · [引理 4.3.2.A28](../../../../../long_paper.md#a-AuxPair-lift_auxDatum_eq_lift_modDatum) · [引理 4.3.2.A29](../../../../../long_paper.md#a-LevelPlaces-LevelForm-inner_eq_petersson) · [引理 4.3.2.A30](../../../../../long_paper.md#a-LevelPlaces-card_levelModulus_resRing) · [引理 4.3.2.A31](../../../../../long_paper.md#a-LevelPlaces-card_GL_levelModulus) · [引理 4.3.2.A32](../../../../../long_paper.md#a-LValueData-hookNumber_eq_prod_factorial) · [引理 4.3.2.A34](../../../../../long_paper.md#a-Data-Pair-trivialLift_apply) · [引理 4.3.2.A35](../../../../../long_paper.md#a-Data-Pair-weylGauge_pointKernel_le_one) · [引理 4.4.A22](../../../../../long_paper.md#a-Parameters-smul_vacuumDatum_mem_standardData) · [引理 4.4.A23](../../../../../long_paper.md#a-Parameters-mem_raises_of_dvd)
 
 [打开附录 A](../../../../../long_paper.md#app-5-3-2)
+
+**引用的结果 (2)**
+
+引用了 2 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.3.4.A16](../../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (引用) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [定理 4.3.2.A11](../../../../../long_paper.md#a-AutChar-finite_tameChars) (引用) — Standard finiteness of ray class groups (finiteness of the class number and of the unit index); see e.g. Neukirch, Algebraic Number Theory, Ch. VI
 
 </details>
 

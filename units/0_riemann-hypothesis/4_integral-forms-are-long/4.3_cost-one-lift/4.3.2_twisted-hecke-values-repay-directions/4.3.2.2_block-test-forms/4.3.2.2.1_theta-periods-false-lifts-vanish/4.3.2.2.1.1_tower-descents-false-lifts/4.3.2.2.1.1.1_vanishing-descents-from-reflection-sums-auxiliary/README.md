@@ -16,7 +16,7 @@
 >
 > The proof hinges on forcing each coset’s descent to vanish. A coset symmetry is useful only if its action on the form can be computed, and the auxiliary sum could vanish by cancellation. With the rows outside the distinguished block scaled by a uniformiser at twist places, Smith normal form gives either a symmetry satisfying the required block condition or a basis change putting the coset in the auxiliary datum’s support. Coset transport makes the weighted contributions in the translated sum equal, so each vanishes.
 
-### Depends on (5)
+### Depends on (36)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -31,6 +31,42 @@
 [Lemma 4.3.2.2.1.A1](../../../../../../../../../long_paper.md#a-AuxPair-isAutomorphic_star_algFormCoeff) · [Lemma 4.3.2.2.1.1.1.A1](../../../../../../../../../long_paper.md#a-AuxPair-exists_annihilator_or_congr_inclMatrix) · [Lemma 4.3.2.2.1.1.1.A2](../../../../../../../../../long_paper.md#a-AuxPair-exists_atPlace_eq) · [Proposition 4.3.2.2.1.A2](../../../../../../../../../long_paper.md#a-AuxPair-smul_chosenGLRep_eq) (**given to the AI**)
 
 [Open Appendix A](../../../../../../../../../long_paper.md#app-5-3-2-2-1-1-1)
+
+**Cited results (31)**
+
+31 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.1.A15](../../../../../../../../../long_paper.md#a-Space-projOn_vacElem) (cited) — Standard property of the vacuum vector of the Weil representation (Kudla, 'Notes on the local theta correspondence', 1996)
+- [Theorem 2.1.1.1.1.A18](../../../../../../../../../long_paper.md#a-isVacuum_realVac) (cited) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [Theorem 2.3.3.A12](../../../../../../../../../long_paper.md#a-pairWeil_eq_smul_of_projOn_eq) (cited) — Standard: the vacuum spans the line of K-fixed vectors of the unramified Weil representation, on which K acts through the splitting characters (Kudla, Notes …
+- [Theorem 2.3.3.A14](../../../../../../../../../long_paper.md#a-v_uniformizer) (cited) — Definition of a uniformiser
+- [Theorem 4.2.1.1.1.1.1.2.A8](../../../../../../../../../long_paper.md#a-Space-ext_integrated) (cited) — Background density statement for the Fock–Schrödinger model of the Weil representation, cited
+- [Theorem 4.2.1.1.1.1.1.A28](../../../../../../../../../long_paper.md#a-ideleAbs_nonneg_and_ne_zero) (cited) — Standard
+- [Theorem 4.2.1.1.1.1.1.A31](../../../../../../../../../long_paper.md#a-isSchwartzBruhat_boxIndicator) (cited) — Standard
+- [Theorem 4.2.1.1.2.A5](../../../../../../../../../long_paper.md#a-Space-IsAutomorphic-mem_rapidFunctions) (cited) — Standard consequence of compactness of [U(V)] for definite V (Borel, Some finiteness properties of adele groups over number fields, Publ. IHES 16 (1963)); ci…
+- [Theorem 4.3.2.2.1.1.1.A3](../../../../../../../../../long_paper.md#a-Gf-mulVec_mem_integralBox) (cited) — Standard: definition of the maximal compact subgroup as the integral points (e.g. Platonov–Rapinchuk, Algebraic Groups and Number Theory)
+- [Theorem 4.3.2.2.1.1.1.A4](../../../../../../../../../long_paper.md#a-IsSchwartzBruhat-comp_mulVec) (cited) — Standard (Bruhat 1961; Weil, Basic Number Theory)
+- [Theorem 4.3.2.2.1.1.1.A5](../../../../../../../../../long_paper.md#a-IsSchwartzBruhat-eq_sum_cosetIndicator) (cited) — Standard structure of Schwartz–Bruhat functions (Bruhat 1961; Tate's thesis)
+- [Theorem 4.3.2.2.1.1.1.A6](../../../../../../../../../long_paper.md#a-IsSchwartzBruhat-mem_of_cosets) (cited) — Standard: Schwartz–Bruhat functions are finite combinations of coset indicators (Bruhat 1961)
+- [Theorem 4.3.2.2.1.1.1.A7](../../../../../../../../../long_paper.md#a-Space-name_schrodingerAct_boxIndicator) (cited) — Standard description of the mixed model of the Weil representation (Kudla, Notes on the local theta correspondence)
+- [Theorem 4.3.2.2.1.1.1.A8](../../../../../../../../../long_paper.md#a-ThetaKernel-exists_clm_lift) (cited) — Standard convergence of theta integrals (Weil, Sur la formule de Siegel dans la théorie des groupes classiques, 1965)
+- [Theorem 4.3.2.2.1.1.1.A9](../../../../../../../../../long_paper.md#a-ThetaKernel-lift_equivariant) (cited) — Standard equivariance of theta integrals (Kudla, Notes on the local theta correspondence)
+- [Theorem 4.3.2.2.1.1.1.A10](../../../../../../../../../long_paper.md#a-eq_inclMatrix_mul_iff) (cited) — Elementary linear algebra
+- [Theorem 4.3.2.2.1.1.1.A11](../../../../../../../../../long_paper.md#a-idem_mul_mem_Ô) (cited) — Standard property of adeles (Cassels–Fröhlich, Algebraic Number Theory)
+- [Theorem 4.3.2.2.1.1.1.A12](../../../../../../../../../long_paper.md#a-instIsSchwartzBruhatCosetIndicator) (cited) — Standard (Bruhat 1961; Weil, Basic Number Theory)
+- [Theorem 4.3.2.2.1.1.1.A13](../../../../../../../../../long_paper.md#a-isSchwartzBruhat_residueDatum) (cited) — Davidson 1987 (work found, no place given)
+- [Theorem 4.3.2.2.1.1.1.A14](../../../../../../../../../long_paper.md#a-isUnit_of_mapMatrix) (cited) — Standard commutative algebra (Atiyah–Macdonald)
+- [Theorem 4.3.2.2.1.1.1.A15](../../../../../../../../../long_paper.md#a-liftFn_eq_residueDatum) (cited) — Davidson 1987 (work found, no place given)
+- [Theorem 4.3.2.2.1.1.1.A16](../../../../../../../../../long_paper.md#a-lift_mul_right) (cited) — Standard equivariance of theta integrals (Kudla, Notes on the local theta correspondence)
+- [Theorem 4.3.2.2.1.1.1.A17](../../../../../../../../../long_paper.md#a-pairWeil_integrated_fin) (cited) — Standard factorisation of the global Weil representation (Weil 1964)
+- [Theorem 4.3.2.2.1.1.1.A18](../../../../../../../../../long_paper.md#a-pairWeil_name_of_mem) (cited) — Standard formula for the linear action in the Schrödinger model (Kudla, Notes on the local theta correspondence)
+- [Theorem 4.3.2.2.1.1.1.A19](../../../../../../../../../long_paper.md#a-pairWeil_name_on) (cited) — Standard formula for the split Weil representation at split places (Kudla, Notes on the local theta correspondence)
+- [Theorem 4.3.2.2.1.1.1.A20](../../../../../../../../../long_paper.md#a-residueDatum_congr) (cited) — Davidson 1987 (work found, no place given)
+- [Theorem 4.3.2.2.1.1.1.A21](../../../../../../../../../long_paper.md#a-residue_eq_iff_valuation_sub_lt_one) (cited) — Standard (Serre, Local Fields)
+- [Theorem 4.3.2.2.1.1.1.A22](../../../../../../../../../long_paper.md#a-v_inv) (cited) — Standard (Serre, Local Fields)
+- [Theorem 4.3.2.2.1.1.1.A23](../../../../../../../../../long_paper.md#a-v_uniformizer_inv_mul_le_one_iff) (cited) — Standard (Serre, Local Fields)
+- [Theorem 4.3.2.2.1.1.A7](../../../../../../../../../long_paper.md#a-Space-algFormCoeff_algFormRep) (cited) — Standard property of matrix coefficients of algebraic modular forms
+- [Theorem 4.3.2.2.1.A32](../../../../../../../../../long_paper.md#a-upsilonU1_det_of_mem_Kf) (cited) — Standard: υ is unramified on the norm-one units
 
 ### Links
 
@@ -59,7 +95,7 @@
 >
 > 证明的关口是让每个陪集的下降都为零。要利用陪集的对称性，就得算出它在模形式上的作用，而辅助数据对应的和可能因各项抵消而为零。在扭曲处用一致化元缩放指定块之外的行后，史密斯标准形要么给出满足所需分块条件的对称性，要么给出将该陪集移入辅助数据支集的基变换。陪集输运使平移后的和中各陪集的加权贡献相等，因此每一项都为零。
 
-#### 依赖 (5)
+#### 依赖 (36)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -74,6 +110,42 @@
 [引理 4.3.2.2.1.A1](../../../../../../../../../long_paper.md#a-AuxPair-isAutomorphic_star_algFormCoeff) · [引理 4.3.2.2.1.1.1.A1](../../../../../../../../../long_paper.md#a-AuxPair-exists_annihilator_or_congr_inclMatrix) · [引理 4.3.2.2.1.1.1.A2](../../../../../../../../../long_paper.md#a-AuxPair-exists_atPlace_eq) · [命题 4.3.2.2.1.A2](../../../../../../../../../long_paper.md#a-AuxPair-smul_chosenGLRep_eq) (**AI 测试中提供**)
 
 [打开附录 A](../../../../../../../../../long_paper.md#app-5-3-2-2-1-1-1)
+
+**引用的结果 (31)**
+
+引用了 31 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.1.A15](../../../../../../../../../long_paper.md#a-Space-projOn_vacElem) (引用) — Standard property of the vacuum vector of the Weil representation (Kudla, 'Notes on the local theta correspondence', 1996)
+- [定理 2.1.1.1.1.A18](../../../../../../../../../long_paper.md#a-isVacuum_realVac) (引用) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [定理 2.3.3.A12](../../../../../../../../../long_paper.md#a-pairWeil_eq_smul_of_projOn_eq) (引用) — Standard: the vacuum spans the line of K-fixed vectors of the unramified Weil representation, on which K acts through the splitting characters (Kudla, Notes …
+- [定理 2.3.3.A14](../../../../../../../../../long_paper.md#a-v_uniformizer) (引用) — Definition of a uniformiser
+- [定理 4.2.1.1.1.1.1.2.A8](../../../../../../../../../long_paper.md#a-Space-ext_integrated) (引用) — Background density statement for the Fock–Schrödinger model of the Weil representation, cited
+- [定理 4.2.1.1.1.1.1.A28](../../../../../../../../../long_paper.md#a-ideleAbs_nonneg_and_ne_zero) (引用) — Standard
+- [定理 4.2.1.1.1.1.1.A31](../../../../../../../../../long_paper.md#a-isSchwartzBruhat_boxIndicator) (引用) — Standard
+- [定理 4.2.1.1.2.A5](../../../../../../../../../long_paper.md#a-Space-IsAutomorphic-mem_rapidFunctions) (引用) — Standard consequence of compactness of [U(V)] for definite V (Borel, Some finiteness properties of adele groups over number fields, Publ. IHES 16 (1963)); ci…
+- [定理 4.3.2.2.1.1.1.A3](../../../../../../../../../long_paper.md#a-Gf-mulVec_mem_integralBox) (引用) — Standard: definition of the maximal compact subgroup as the integral points (e.g. Platonov–Rapinchuk, Algebraic Groups and Number Theory)
+- [定理 4.3.2.2.1.1.1.A4](../../../../../../../../../long_paper.md#a-IsSchwartzBruhat-comp_mulVec) (引用) — Standard (Bruhat 1961; Weil, Basic Number Theory)
+- [定理 4.3.2.2.1.1.1.A5](../../../../../../../../../long_paper.md#a-IsSchwartzBruhat-eq_sum_cosetIndicator) (引用) — Standard structure of Schwartz–Bruhat functions (Bruhat 1961; Tate's thesis)
+- [定理 4.3.2.2.1.1.1.A6](../../../../../../../../../long_paper.md#a-IsSchwartzBruhat-mem_of_cosets) (引用) — Standard: Schwartz–Bruhat functions are finite combinations of coset indicators (Bruhat 1961)
+- [定理 4.3.2.2.1.1.1.A7](../../../../../../../../../long_paper.md#a-Space-name_schrodingerAct_boxIndicator) (引用) — Standard description of the mixed model of the Weil representation (Kudla, Notes on the local theta correspondence)
+- [定理 4.3.2.2.1.1.1.A8](../../../../../../../../../long_paper.md#a-ThetaKernel-exists_clm_lift) (引用) — Standard convergence of theta integrals (Weil, Sur la formule de Siegel dans la théorie des groupes classiques, 1965)
+- [定理 4.3.2.2.1.1.1.A9](../../../../../../../../../long_paper.md#a-ThetaKernel-lift_equivariant) (引用) — Standard equivariance of theta integrals (Kudla, Notes on the local theta correspondence)
+- [定理 4.3.2.2.1.1.1.A10](../../../../../../../../../long_paper.md#a-eq_inclMatrix_mul_iff) (引用) — Elementary linear algebra
+- [定理 4.3.2.2.1.1.1.A11](../../../../../../../../../long_paper.md#a-idem_mul_mem_Ô) (引用) — Standard property of adeles (Cassels–Fröhlich, Algebraic Number Theory)
+- [定理 4.3.2.2.1.1.1.A12](../../../../../../../../../long_paper.md#a-instIsSchwartzBruhatCosetIndicator) (引用) — Standard (Bruhat 1961; Weil, Basic Number Theory)
+- [定理 4.3.2.2.1.1.1.A13](../../../../../../../../../long_paper.md#a-isSchwartzBruhat_residueDatum) (引用) — Davidson 1987 (work found, no place given)
+- [定理 4.3.2.2.1.1.1.A14](../../../../../../../../../long_paper.md#a-isUnit_of_mapMatrix) (引用) — Standard commutative algebra (Atiyah–Macdonald)
+- [定理 4.3.2.2.1.1.1.A15](../../../../../../../../../long_paper.md#a-liftFn_eq_residueDatum) (引用) — Davidson 1987 (work found, no place given)
+- [定理 4.3.2.2.1.1.1.A16](../../../../../../../../../long_paper.md#a-lift_mul_right) (引用) — Standard equivariance of theta integrals (Kudla, Notes on the local theta correspondence)
+- [定理 4.3.2.2.1.1.1.A17](../../../../../../../../../long_paper.md#a-pairWeil_integrated_fin) (引用) — Standard factorisation of the global Weil representation (Weil 1964)
+- [定理 4.3.2.2.1.1.1.A18](../../../../../../../../../long_paper.md#a-pairWeil_name_of_mem) (引用) — Standard formula for the linear action in the Schrödinger model (Kudla, Notes on the local theta correspondence)
+- [定理 4.3.2.2.1.1.1.A19](../../../../../../../../../long_paper.md#a-pairWeil_name_on) (引用) — Standard formula for the split Weil representation at split places (Kudla, Notes on the local theta correspondence)
+- [定理 4.3.2.2.1.1.1.A20](../../../../../../../../../long_paper.md#a-residueDatum_congr) (引用) — Davidson 1987 (work found, no place given)
+- [定理 4.3.2.2.1.1.1.A21](../../../../../../../../../long_paper.md#a-residue_eq_iff_valuation_sub_lt_one) (引用) — Standard (Serre, Local Fields)
+- [定理 4.3.2.2.1.1.1.A22](../../../../../../../../../long_paper.md#a-v_inv) (引用) — Standard (Serre, Local Fields)
+- [定理 4.3.2.2.1.1.1.A23](../../../../../../../../../long_paper.md#a-v_uniformizer_inv_mul_le_one_iff) (引用) — Standard (Serre, Local Fields)
+- [定理 4.3.2.2.1.1.A7](../../../../../../../../../long_paper.md#a-Space-algFormCoeff_algFormRep) (引用) — Standard property of matrix coefficients of algebraic modular forms
+- [定理 4.3.2.2.1.A32](../../../../../../../../../long_paper.md#a-upsilonU1_det_of_mem_Kf) (引用) — Standard: υ is unramified on the norm-one units
 
 </details>
 

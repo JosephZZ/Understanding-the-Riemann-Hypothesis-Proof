@@ -16,7 +16,7 @@
 >
 > The proof hinges on making the edge coefficients transform correctly under every admissible family of translations while still giving the same diagonal period. The edge-by-edge expansion gives the required rule only within the node levels, which falls short of tidiness. Character-weighted averaging over the cosets of the node levels gives the full transformation rule and preserves the period because translating both factors together preserves the integral.
 
-### Depends on (10)
+### Depends on (14)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -38,6 +38,15 @@ Also given to the AI: [Theorem 4.2.1 · The triangle of lifts and descents](../.
 [Lemma 2.1.1.1.A7](../../../../../long_paper.md#a-Data-levelY_le_chosenLevel) · [Lemma 4.4.1.A2](../../../../../long_paper.md#a-Data-exists_restrict_bordered) · [Lemma 4.4.1.A3](../../../../../long_paper.md#a-Data-gridModulus_one_ideal) · [Lemma 4.4.1.A4](../../../../../long_paper.md#a-Data-iotaPlus_adjoint_weightedChain) · [Proposition 4.4.1.A5](../../../../../long_paper.md#a-IsTriangle-eq_zero_of_weightedChain) (**given to the AI**) · [Lemma 4.4.1.A6](../../../../../long_paper.md#a-LevelPlaces-ker_reductionK₀_eq) · [Lemma 4.4.1.A9](../../../../../long_paper.md#a-diagonal_period_translation)
 
 [Open Appendix A](../../../../../long_paper.md#app-5-4-1)
+
+**Cited results (4)**
+
+4 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.A23](../../../../../long_paper.md#a-mem_levelOf) (cited) — V. Platonov, A. Rapinchuk, Algebraic groups and number theory (definition of principal congruence subgroups)
+- [Theorem 2.3.4.A27](../../../../../long_paper.md#a-levelSpace_anti) (cited) — Immediate from the definitions
+- [Theorem 4.4.1.A7](../../../../../long_paper.md#a-Space-finite_levelSpace) (cited) — Standard finiteness of automorphic forms of fixed type and level (Harish-Chandra, Automorphic forms on semisimple Lie groups; Borel–Jacquet, Automorphic form…
+- [Theorem 4.4.1.A8](../../../../../long_paper.md#a-isOpen_principalLevel) (cited) — V. Platonov, A. Rapinchuk, Algebraic groups and number theory (place confirmed at second hand)
 
 ### Links
 
@@ -66,7 +75,7 @@ Also given to the AI: [Theorem 4.2.1 · The triangle of lifts and descents](../.
 >
 > 证明的关键是让逐边展开的系数在每个容许的平移族作用下都按规定变换，同时仍给出同一个对角周期。逐边展开只在各节点的层子群内给出所需的变换规律，尚未满足数据的整齐性要求。对节点层子群的陪集按特征标加权平均，就能得到完整的变换规律，而两个因子同时平移保持积分值，因此平均也保留了周期值。
 
-#### 依赖 (10)
+#### 依赖 (14)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -88,6 +97,15 @@ AI 测试中还提供了：[定理 4.2.1 · 提升与下降的三角形](../../4
 [引理 2.1.1.1.A7](../../../../../long_paper.md#a-Data-levelY_le_chosenLevel) · [引理 4.4.1.A2](../../../../../long_paper.md#a-Data-exists_restrict_bordered) · [引理 4.4.1.A3](../../../../../long_paper.md#a-Data-gridModulus_one_ideal) · [引理 4.4.1.A4](../../../../../long_paper.md#a-Data-iotaPlus_adjoint_weightedChain) · [命题 4.4.1.A5](../../../../../long_paper.md#a-IsTriangle-eq_zero_of_weightedChain) (**AI 测试中提供**) · [引理 4.4.1.A6](../../../../../long_paper.md#a-LevelPlaces-ker_reductionK₀_eq) · [引理 4.4.1.A9](../../../../../long_paper.md#a-diagonal_period_translation)
 
 [打开附录 A](../../../../../long_paper.md#app-5-4-1)
+
+**引用的结果 (4)**
+
+引用了 4 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.A23](../../../../../long_paper.md#a-mem_levelOf) (引用) — V. Platonov, A. Rapinchuk, Algebraic groups and number theory (definition of principal congruence subgroups)
+- [定理 2.3.4.A27](../../../../../long_paper.md#a-levelSpace_anti) (引用) — Immediate from the definitions
+- [定理 4.4.1.A7](../../../../../long_paper.md#a-Space-finite_levelSpace) (引用) — Standard finiteness of automorphic forms of fixed type and level (Harish-Chandra, Automorphic forms on semisimple Lie groups; Borel–Jacquet, Automorphic form…
+- [定理 4.4.1.A8](../../../../../long_paper.md#a-isOpen_principalLevel) (引用) — V. Platonov, A. Rapinchuk, Algebraic groups and number theory (place confirmed at second hand)
 
 </details>
 

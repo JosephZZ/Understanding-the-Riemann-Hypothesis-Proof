@@ -16,7 +16,7 @@
 >
 > The proof hinges on crossing between the two middle groups and recovering the top-route edge data with one correction factor for the whole family. The seesaw identities leave two separate integrals, and replacing the test vector from the exchange could change different pairings by different factors. [Theorem 4.2.1.1.1](4.2.1.1.1_exchange-partner-data-implicit-constant/) bridges the middle groups, while real convolution and Schur orthogonality make each polynomial approximant scale the top-route pairings for matrices whose transpose has a left inverse by the same factor, a property that survives in the limit.
 
-### Depends on (4)
+### Depends on (32)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -34,6 +34,39 @@ Also given to the AI: [Lemma 4.1.3.2.3a](../../../4.1_twists-few-congruences/4.1
 [Lemma 4.2.1.1.A7](../../../../../../long_paper.md#a-exists_integrable_kernel_bound) · [Lemma 4.2.1.1.A19](../../../../../../long_paper.md#a-integral_integral_sum_eq)
 
 [Open Appendix A](../../../../../../long_paper.md#app-5-2-1-1)
+
+**Cited results (28)**
+
+28 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.1.A18](../../../../../../long_paper.md#a-isVacuum_realVac) (cited) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [Theorem 2.1.1.A16](../../../../../../long_paper.md#a-IsArrow-integral_mul_formLift_swap) (cited) — Standard adjointness of theta lifts, obtained by Fubini's theorem applied to the theta kernel; see e.g. S. Kudla, Notes on the local theta correspondence, an…
+- [Theorem 2.1.2.A43](../../../../../../long_paper.md#a-Space-isFiniteMeasure_quotMeasure) (cited) — A. Borel, Some finiteness properties of adele groups over number fields, Publ. IHES 16 (1963); A. Weil, Sur la formule de Siegel dans la théorie des groupes …
+- [Theorem 4.2.1.1.A1](../../../../../../long_paper.md#a-weightedNorm_polyVector_ne_top) (cited) — Standard property of the Fock model (polynomial times Gaussian); no specific source recorded
+- [Theorem 4.2.1.1.A2](../../../../../../long_paper.md#a-Modulus-isSchwartzBruhat_liftFn) (cited) — Standard fact (locally constant, compactly supported at finite places); no specific source recorded
+- [Theorem 4.2.1.1.A3](../../../../../../long_paper.md#a-Modulus-disjoint_places_star) (cited) — Part of the standing conventions on moduli; no specific source recorded
+- [Theorem 4.2.1.1.A4](../../../../../../long_paper.md#a-isPrimitiveMatrix_of_liftFn_ne_zero) (cited) — Elementary property of reduction modulo 𝔪; no specific source recorded
+- [Theorem 4.2.1.1.A5](../../../../../../long_paper.md#a-pairTheta_decay_of_onto) (cited) (**given to the AI**) — Harris, Kudla, Sweet, Theta dichotomy for unitary groups, JAMS 9 (1996)
+- [Theorem 4.2.1.1.A6](../../../../../../long_paper.md#a-continuous_pairTheta) (cited) — Weil, Sur certains groupes d'opérateurs unitaires
+- [Theorem 4.2.1.1.A8](../../../../../../long_paper.md#a-exists_tendsto_weightedNorm) (cited) — Standard density of polynomial vectors in the Fock model; no specific source recorded
+- [Theorem 4.2.1.1.A9](../../../../../../long_paper.md#a-mem_rename_range_mul) (cited) — Standard algebra (expand into monomials)
+- [Theorem 4.2.1.1.A10](../../../../../../long_paper.md#a-IsEdgeFamily-exists_lift_eq_realConv) (cited) — J.-S. Li, Crelle 428 (1992). Key external result: the uniformity of κ in Step 5 rests on α_R depending only on R
+- [Theorem 4.2.1.1.A11](../../../../../../long_paper.md#a-modKernel_sum_left) (cited) — Standard seesaw factorization of the Weil representation; no specific source recorded
+- [Theorem 4.2.1.1.A12](../../../../../../long_paper.md#a-Space-IsForm-petersson_realConv_realConv) (cited) — Schur orthogonality for the discrete series; Godement, The spectral decomposition of cusp forms, PSPM 9 (1966); Borel, Automorphic forms on reductive groups …
+- [Theorem 4.2.1.1.A13](../../../../../../long_paper.md#a-IsTameFor-inv) (cited) — Immediate from the definition of tameness; no specific source recorded
+- [Theorem 4.2.1.1.A14](../../../../../../long_paper.md#a-IsTameFor-mul) (cited) — Immediate from the definition of tameness; no specific source recorded
+- [Theorem 4.2.1.1.A15](../../../../../../long_paper.md#a-IsTameFor-apply_det) (cited) — Standard (the tame part of ν at the places of 𝔪 factors through the residue ring); no specific source recorded
+- [Theorem 4.2.1.1.A16](../../../../../../long_paper.md#a-reductionK₀_liftMod) (cited) — Standard (surjectivity of reduction for split local groups); no specific source recorded
+- [Theorem 4.2.1.1.A17](../../../../../../long_paper.md#a-pairWeil_modDatum_single) (cited) — J.-S. Li, Crelle 428 (1992)
+- [Theorem 4.2.1.1.A18](../../../../../../long_paper.md#a-hasLeftInv_invLastRows_transpose) (cited) — Elementary linear algebra
+- [Theorem 4.2.1.1.A20](../../../../../../long_paper.md#a-invFirstRows_mul_firstCols) (cited) — Elementary linear algebra
+- [Theorem 4.2.1.1.A21](../../../../../../long_paper.md#a-pairTheta_modDatum_decay) (cited) (**given to the AI**) — Theta kernel decay for primitive data; no specific source recorded
+- [Theorem 4.2.1.1.A22](../../../../../../long_paper.md#a-modKernel_sum_right) (cited) — Standard seesaw factorization of the Weil representation; no specific source recorded
+- [Theorem 4.2.1.1.A23](../../../../../../long_paper.md#a-ThetaKernel-integral_lift_eq_integral_descent) (cited) — Standard (Fubini's theorem applied to the theta kernel); no specific source recorded
+- [Theorem 4.2.1.A18](../../../../../../long_paper.md#a-IsArrow-formRep_formLift_of_eq_smul) (cited) — Standard equivariance of theta lifts; background result
+- [Theorem 4.2.1.A20](../../../../../../long_paper.md#a-IsConjKernelPair-form_mem_rapidFunctions) (cited) — J.-S. Li, Crelle 428 (1992)
+- [Theorem 4.2.1.A22](../../../../../../long_paper.md#a-IsEdgeFamily-isArrow_modDatum) (cited) — J.-S. Li, Crelle 428 (1992)
+- [Theorem 4.2.1.A29](../../../../../../long_paper.md#a-WeilData-hasWeight_upsilonU1_pow) (cited) — Standard property of the splitting character; background result
 
 ### Links
 
@@ -62,7 +95,7 @@ Also given to the AI: [Lemma 4.1.3.2.3a](../../../4.1_twists-few-congruences/4.1
 >
 > 证明的关键是跨过两个中间群之间的差异，并在回到上路的边数据时，让整个族共用一个修正因子。跷跷板恒等式只把两条路线各自写成积分，而替换交换中得到的测试向量时，不同配对可能会乘上不同的因子。[定理 4.2.1.1.1](4.2.1.1.1_exchange-partner-data-implicit-constant/) 搭起两个中间群之间的桥梁，实群上的卷积与 Schur 正交性则使每个多项式近似都将转置有左逆的矩阵所对应的上路配对乘以同一个因子，这一性质在取极限后仍然成立。
 
-#### 依赖 (4)
+#### 依赖 (32)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -80,6 +113,39 @@ AI 测试中还提供了：[引理 4.1.3.2.3a](../../../4.1_twists-few-congruenc
 [引理 4.2.1.1.A7](../../../../../../long_paper.md#a-exists_integrable_kernel_bound) · [引理 4.2.1.1.A19](../../../../../../long_paper.md#a-integral_integral_sum_eq)
 
 [打开附录 A](../../../../../../long_paper.md#app-5-2-1-1)
+
+**引用的结果 (28)**
+
+引用了 28 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.1.A18](../../../../../../long_paper.md#a-isVacuum_realVac) (引用) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [定理 2.1.1.A16](../../../../../../long_paper.md#a-IsArrow-integral_mul_formLift_swap) (引用) — Standard adjointness of theta lifts, obtained by Fubini's theorem applied to the theta kernel; see e.g. S. Kudla, Notes on the local theta correspondence, an…
+- [定理 2.1.2.A43](../../../../../../long_paper.md#a-Space-isFiniteMeasure_quotMeasure) (引用) — A. Borel, Some finiteness properties of adele groups over number fields, Publ. IHES 16 (1963); A. Weil, Sur la formule de Siegel dans la théorie des groupes …
+- [定理 4.2.1.1.A1](../../../../../../long_paper.md#a-weightedNorm_polyVector_ne_top) (引用) — Standard property of the Fock model (polynomial times Gaussian); no specific source recorded
+- [定理 4.2.1.1.A2](../../../../../../long_paper.md#a-Modulus-isSchwartzBruhat_liftFn) (引用) — Standard fact (locally constant, compactly supported at finite places); no specific source recorded
+- [定理 4.2.1.1.A3](../../../../../../long_paper.md#a-Modulus-disjoint_places_star) (引用) — Part of the standing conventions on moduli; no specific source recorded
+- [定理 4.2.1.1.A4](../../../../../../long_paper.md#a-isPrimitiveMatrix_of_liftFn_ne_zero) (引用) — Elementary property of reduction modulo 𝔪; no specific source recorded
+- [定理 4.2.1.1.A5](../../../../../../long_paper.md#a-pairTheta_decay_of_onto) (引用) (**AI 测试中提供**) — Harris, Kudla, Sweet, Theta dichotomy for unitary groups, JAMS 9 (1996)
+- [定理 4.2.1.1.A6](../../../../../../long_paper.md#a-continuous_pairTheta) (引用) — Weil, Sur certains groupes d'opérateurs unitaires
+- [定理 4.2.1.1.A8](../../../../../../long_paper.md#a-exists_tendsto_weightedNorm) (引用) — Standard density of polynomial vectors in the Fock model; no specific source recorded
+- [定理 4.2.1.1.A9](../../../../../../long_paper.md#a-mem_rename_range_mul) (引用) — Standard algebra (expand into monomials)
+- [定理 4.2.1.1.A10](../../../../../../long_paper.md#a-IsEdgeFamily-exists_lift_eq_realConv) (引用) — J.-S. Li, Crelle 428 (1992). Key external result: the uniformity of κ in Step 5 rests on α_R depending only on R
+- [定理 4.2.1.1.A11](../../../../../../long_paper.md#a-modKernel_sum_left) (引用) — Standard seesaw factorization of the Weil representation; no specific source recorded
+- [定理 4.2.1.1.A12](../../../../../../long_paper.md#a-Space-IsForm-petersson_realConv_realConv) (引用) — Schur orthogonality for the discrete series; Godement, The spectral decomposition of cusp forms, PSPM 9 (1966); Borel, Automorphic forms on reductive groups …
+- [定理 4.2.1.1.A13](../../../../../../long_paper.md#a-IsTameFor-inv) (引用) — Immediate from the definition of tameness; no specific source recorded
+- [定理 4.2.1.1.A14](../../../../../../long_paper.md#a-IsTameFor-mul) (引用) — Immediate from the definition of tameness; no specific source recorded
+- [定理 4.2.1.1.A15](../../../../../../long_paper.md#a-IsTameFor-apply_det) (引用) — Standard (the tame part of ν at the places of 𝔪 factors through the residue ring); no specific source recorded
+- [定理 4.2.1.1.A16](../../../../../../long_paper.md#a-reductionK₀_liftMod) (引用) — Standard (surjectivity of reduction for split local groups); no specific source recorded
+- [定理 4.2.1.1.A17](../../../../../../long_paper.md#a-pairWeil_modDatum_single) (引用) — J.-S. Li, Crelle 428 (1992)
+- [定理 4.2.1.1.A18](../../../../../../long_paper.md#a-hasLeftInv_invLastRows_transpose) (引用) — Elementary linear algebra
+- [定理 4.2.1.1.A20](../../../../../../long_paper.md#a-invFirstRows_mul_firstCols) (引用) — Elementary linear algebra
+- [定理 4.2.1.1.A21](../../../../../../long_paper.md#a-pairTheta_modDatum_decay) (引用) (**AI 测试中提供**) — Theta kernel decay for primitive data; no specific source recorded
+- [定理 4.2.1.1.A22](../../../../../../long_paper.md#a-modKernel_sum_right) (引用) — Standard seesaw factorization of the Weil representation; no specific source recorded
+- [定理 4.2.1.1.A23](../../../../../../long_paper.md#a-ThetaKernel-integral_lift_eq_integral_descent) (引用) — Standard (Fubini's theorem applied to the theta kernel); no specific source recorded
+- [定理 4.2.1.A18](../../../../../../long_paper.md#a-IsArrow-formRep_formLift_of_eq_smul) (引用) — Standard equivariance of theta lifts; background result
+- [定理 4.2.1.A20](../../../../../../long_paper.md#a-IsConjKernelPair-form_mem_rapidFunctions) (引用) — J.-S. Li, Crelle 428 (1992)
+- [定理 4.2.1.A22](../../../../../../long_paper.md#a-IsEdgeFamily-isArrow_modDatum) (引用) — J.-S. Li, Crelle 428 (1992)
+- [定理 4.2.1.A29](../../../../../../long_paper.md#a-WeilData-hasWeight_upsilonU1_pow) (引用) — Standard property of the splitting character; background result
 
 </details>
 

@@ -14,7 +14,7 @@
 >
 > The proof hinges on getting the exact multiplier coefficient at the product of all auxiliary variables while making every proper-divisor coefficient vanish. Each character’s weighted sum of reduced block determinants is known only modulo an ideal set by the earlier variables, so its error could spoil the vanishing or invalidate the valuation bound. Assembling the blocks and summing gives a product of these weighted sums, and ordered telescoping multiplies each error by the earlier blocks’ variables, forcing a repeated variable in every error monomial.
 
-### Depends on (2)
+### Depends on (10)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -22,6 +22,19 @@
 
 - [Theorem 4.1.3.2.1.1 · Ribet's Cramer-rule construction.](4.1.3.2.1.1_ribets-cramer-rule-construction/) — *How does Cramer's rule turn row relations into a function in S?* — Ribet's Cramer-rule construction: shows β ∈ S.
 - [Theorem 4.1.3.2.1.2 · Ties at auxiliary primes arranged in a triangle put F·∏_{j∈I}X_j into the …](4.1.3.2.1.2_exists-mem-fitting-ideal-block/) — *How do tied primes force a ∏X_j multiple into the Fitting ideal?* — Triangle Fitting lemma: applied to each character block after the ι₀-coordinates are eliminated, and modulo (𝔮 : P_e), it gives d_e with d_e·∏_{I_e}X_j ∈ Fitt(N_e) and v(d_e(0)) ≤ b_e + (|I_e| + …
+
+**Cited results (8)**
+
+8 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.2.1.1.A2](../../../../../../../long_paper.md#a-smul_quot_eq_zero_of_dvd) (cited) — Standard: b ∈ (a)
+- [Theorem 4.1.2.1.1.A11](../../../../../../../long_paper.md#a-length_le_of_le_map) (cited) — Standard: length(A′) ≤ length(F(A)) ≤ length(A), since F(A) is a quotient of A
+- [Theorem 4.1.3.2.1.A1](../../../../../../../long_paper.md#a-addVal_prod) (cited) — Standard fact, cited and not proved: the valuation is a monoid homomorphism to ℕ ∪ {∞}. See J.-P. Serre, Local Fields, Ch. I, §1
+- [Theorem 4.1.3.2.1.A2](../../../../../../../long_paper.md#a-det_fromBlocks_one₁₁-) (cited) — Standard fact (Schur complement), cited: R. Horn and C. Johnson, Matrix Analysis, 2nd ed., §0.8.5
+- [Theorem 4.1.3.2.1.A3](../../../../../../../long_paper.md#a-det_fromBlocks_zero₁₂-) (cited) — Standard fact (determinant of a block triangular matrix), cited: N. Bourbaki, Algebra, Ch. III, §8; S. Lang, Algebra, XIII §4
+- [Theorem 4.1.3.2.1.A4](../../../../../../../long_paper.md#a-exists_rows_addVal_det_le) (cited) — Standard fact over a discrete valuation ring, cited and not proved. The structure theorem (Smith normal form) shows that the valuation of the zeroth Fitting …
+- [Theorem 4.1.3.2.1.A5](../../../../../../../long_paper.md#a-fittingIdeal-sup_smul_top_le) (cited) — Standard fact (multilinearity of the determinant in the rows), cited: Stacks Project, Tag 07Z6; D. G. Northcott, Finite Free Resolutions, Ch. 3
+- [Theorem 4.1.3.2.1.A6](../../../../../../../long_paper.md#a-mem_of_forall_form_eq_zero) (cited) — Standard duality, cited: Hom(−, O/p) is faithful on finitely generated O-modules killed by p, by the structure theorem for finitely generated modules over a …
 
 ### Links
 
@@ -48,7 +61,7 @@
 >
 > 证明的难点是精确求出乘子中全体辅助变量乘积项的系数，同时使这个单项式的每个真因子所对应的系数都为零。对每个特征标，约化块行列式的加权和只能在模相应理想的意义下确定，而该理想由先前各块的变量决定，因此误差可能使本应为零的系数出现，也可能使赋值上界失去依据。分块拼接后求和，得到这些加权和的乘积，再按顺序作望远镜展开，使每处误差都乘上先前各块的变量，从而让误差中的每个单项式都含有重复的变量。
 
-#### 依赖 (2)
+#### 依赖 (10)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -56,6 +69,19 @@
 
 - [定理 4.1.3.2.1.1 · Ribet 的 Cramer 法则构造。](4.1.3.2.1.1_ribets-cramer-rule-construction/) — *Cramer 法则如何把行关系化为 S 中的函数？* — Ribet's Cramer-rule construction: shows β ∈ S.
 - [定理 4.1.3.2.1.2 · 三角形排列的辅助素数处绑定将 F·∏_{j∈I}X_j 置于…](4.1.3.2.1.2_exists-mem-fitting-ideal-block/) — *绑定的辅助素数如何把 ∏X_j 的倍元放进 Fitting 理想？* — Triangle Fitting lemma: applied to each character block after the ι₀-coordinates are eliminated, and modulo (𝔮 : P_e), it gives d_e with d_e·∏_{I_e}X_j ∈ Fitt(N_e) and v(d_e(0)) ≤ b_e + (|I_e| + …
+
+**引用的结果 (8)**
+
+引用了 8 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.2.1.1.A2](../../../../../../../long_paper.md#a-smul_quot_eq_zero_of_dvd) (引用) — Standard: b ∈ (a)
+- [定理 4.1.2.1.1.A11](../../../../../../../long_paper.md#a-length_le_of_le_map) (引用) — Standard: length(A′) ≤ length(F(A)) ≤ length(A), since F(A) is a quotient of A
+- [定理 4.1.3.2.1.A1](../../../../../../../long_paper.md#a-addVal_prod) (引用) — Standard fact, cited and not proved: the valuation is a monoid homomorphism to ℕ ∪ {∞}. See J.-P. Serre, Local Fields, Ch. I, §1
+- [定理 4.1.3.2.1.A2](../../../../../../../long_paper.md#a-det_fromBlocks_one₁₁-) (引用) — Standard fact (Schur complement), cited: R. Horn and C. Johnson, Matrix Analysis, 2nd ed., §0.8.5
+- [定理 4.1.3.2.1.A3](../../../../../../../long_paper.md#a-det_fromBlocks_zero₁₂-) (引用) — Standard fact (determinant of a block triangular matrix), cited: N. Bourbaki, Algebra, Ch. III, §8; S. Lang, Algebra, XIII §4
+- [定理 4.1.3.2.1.A4](../../../../../../../long_paper.md#a-exists_rows_addVal_det_le) (引用) — Standard fact over a discrete valuation ring, cited and not proved. The structure theorem (Smith normal form) shows that the valuation of the zeroth Fitting …
+- [定理 4.1.3.2.1.A5](../../../../../../../long_paper.md#a-fittingIdeal-sup_smul_top_le) (引用) — Standard fact (multilinearity of the determinant in the rows), cited: Stacks Project, Tag 07Z6; D. G. Northcott, Finite Free Resolutions, Ch. 3
+- [定理 4.1.3.2.1.A6](../../../../../../../long_paper.md#a-mem_of_forall_form_eq_zero) (引用) — Standard duality, cited: Hom(−, O/p) is faithful on finitely generated O-modules killed by p, by the structure theorem for finitely generated modules over a …
 
 </details>
 

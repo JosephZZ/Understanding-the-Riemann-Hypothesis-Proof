@@ -16,7 +16,7 @@
 >
 > If the mirror condition fails, adding a prime must lower the total Selmer length enough to offset the extra prime while preserving the bounds at the smaller modulus. Allowing ramification at that prime and its conjugate can introduce new classes even as the tie cuts others out. Length descent by tilting uses one unit slope at both moduli to bound the affected row’s new length by that of the old classes whose Frobenius values can be matched by tame values. Those classes form a proper submodule at the larger modulus, contradicting minimality.
 
-### Depends on (5)
+### Depends on (16)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -36,6 +36,22 @@
 [Proposition 4.1.2.1.1.1.A14](../../../../../../../long_paper.md#a-exists_isAnticyclotomicAt) (**given to the AI**) · [Lemma 4.1.2.1.1.A5](../../../../../../../long_paper.md#a-exists_corepresenting_coords)
 
 [Open Appendix A](../../../../../../../long_paper.md#app-5-1-2-2-1)
+
+**Cited results (11)**
+
+11 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.2.1.1.A1](../../../../../../../long_paper.md#a-nsmul_quot_eq_zero) (cited) — Standard commutative algebra: ℓ^M ∈ (a) annihilates O/(a)
+- [Theorem 4.1.2.1.1.A2](../../../../../../../long_paper.md#a-smul_quot_eq_zero_of_dvd) (cited) — Standard: b ∈ (a)
+- [Theorem 4.1.2.1.1.A3](../../../../../../../long_paper.md#a-instFiniteQuotSpanOfHasFiniteQuotientsOfNeZero) (cited) — Standard property of the coefficient ring (a discrete valuation ring with finite residue field): O/(ϖ^r) has finite length r with finite graded pieces
+- [Theorem 4.1.2.1.1.A4](../../../../../../../long_paper.md#a-comp_mem_obeying_iff) (cited) — Standard linear algebra: F commutes with the action of matrices over O, so F(Σ_g f(g)c(g)) = Σ_g f(g)F(c(g)); injectivity gives the converse
+- [Theorem 4.1.2.1.1.A6](../../../../../../../long_paper.md#a-exists_conj_side_detects) (cited) — Standard structure of tame ramification: on inertia, a cocycle is a homomorphism killed by ℓ^M, so it factors through the pro-ℓ tame quotient, which is topol…
+- [Theorem 4.1.2.1.1.A7](../../../../../../../long_paper.md#a-selmerModule_mono) (cited) — Immediate from the definition of the Selmer module
+- [Theorem 4.1.2.1.1.A8](../../../../../../../long_paper.md#a-relLength_add_length_inf) (cited) — Additivity of length in short exact sequences (Atiyah–Macdonald, Ch. 6)
+- [Theorem 4.1.2.1.1.A9](../../../../../../../long_paper.md#a-relLength_ker) (cited) — Standard: A/(A ∩ ker F) ≅ F(A) ⊆ B′, together with monotonicity of length
+- [Theorem 4.1.2.1.1.A10](../../../../../../../long_paper.md#a-relLength_eq_zero) (cited) — Standard: a module of length zero is zero
+- [Theorem 4.1.2.1.1.A11](../../../../../../../long_paper.md#a-length_le_of_le_map) (cited) — Standard: length(A′) ≤ length(F(A)) ≤ length(A), since F(A) is a quotient of A
+- [Theorem 4.1.2.A29](../../../../../../../long_paper.md#a-length_mono) (cited) — Standard
 
 ### Links
 
@@ -64,7 +80,7 @@
 >
 > 若镜像条件失效，加入一个素位就必须让 Selmer 模的总长度下降，足以抵消素位数的增加，同时保住较小模数下各行的长度界。新的联结条件会排除一些类，而允许在该素位及其共轭处分歧又可能引入新的类。倾斜法用同一个单位斜率控制两个模数下受影响一行的新模长度，其上界是原模中弗罗贝尼乌斯值可由驯分歧值匹配的类所组成的子模的长度。在较大模数下，这是一个真子模，因而总长度严格下降，与最小性矛盾。
 
-#### 依赖 (5)
+#### 依赖 (16)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -84,6 +100,22 @@
 [命题 4.1.2.1.1.1.A14](../../../../../../../long_paper.md#a-exists_isAnticyclotomicAt) (**AI 测试中提供**) · [引理 4.1.2.1.1.A5](../../../../../../../long_paper.md#a-exists_corepresenting_coords)
 
 [打开附录 A](../../../../../../../long_paper.md#app-5-1-2-2-1)
+
+**引用的结果 (11)**
+
+引用了 11 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.2.1.1.A1](../../../../../../../long_paper.md#a-nsmul_quot_eq_zero) (引用) — Standard commutative algebra: ℓ^M ∈ (a) annihilates O/(a)
+- [定理 4.1.2.1.1.A2](../../../../../../../long_paper.md#a-smul_quot_eq_zero_of_dvd) (引用) — Standard: b ∈ (a)
+- [定理 4.1.2.1.1.A3](../../../../../../../long_paper.md#a-instFiniteQuotSpanOfHasFiniteQuotientsOfNeZero) (引用) — Standard property of the coefficient ring (a discrete valuation ring with finite residue field): O/(ϖ^r) has finite length r with finite graded pieces
+- [定理 4.1.2.1.1.A4](../../../../../../../long_paper.md#a-comp_mem_obeying_iff) (引用) — Standard linear algebra: F commutes with the action of matrices over O, so F(Σ_g f(g)c(g)) = Σ_g f(g)F(c(g)); injectivity gives the converse
+- [定理 4.1.2.1.1.A6](../../../../../../../long_paper.md#a-exists_conj_side_detects) (引用) — Standard structure of tame ramification: on inertia, a cocycle is a homomorphism killed by ℓ^M, so it factors through the pro-ℓ tame quotient, which is topol…
+- [定理 4.1.2.1.1.A7](../../../../../../../long_paper.md#a-selmerModule_mono) (引用) — Immediate from the definition of the Selmer module
+- [定理 4.1.2.1.1.A8](../../../../../../../long_paper.md#a-relLength_add_length_inf) (引用) — Additivity of length in short exact sequences (Atiyah–Macdonald, Ch. 6)
+- [定理 4.1.2.1.1.A9](../../../../../../../long_paper.md#a-relLength_ker) (引用) — Standard: A/(A ∩ ker F) ≅ F(A) ⊆ B′, together with monotonicity of length
+- [定理 4.1.2.1.1.A10](../../../../../../../long_paper.md#a-relLength_eq_zero) (引用) — Standard: a module of length zero is zero
+- [定理 4.1.2.1.1.A11](../../../../../../../long_paper.md#a-length_le_of_le_map) (引用) — Standard: length(A′) ≤ length(F(A)) ≤ length(A), since F(A) is a quotient of A
+- [定理 4.1.2.A29](../../../../../../../long_paper.md#a-length_mono) (引用) — Standard
 
 </details>
 

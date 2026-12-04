@@ -16,7 +16,7 @@
 >
 > The proof hinges on choosing a box charge that covers every required Frobenius coupling while keeping the loss of jet divisibility within the column budget. Leaving a pair uncovered blocks the jet estimate, and excess charge eats into divisibility box by box. Since the couplings pair conjugate primes, matching the charge to the diagonal rescaling means charging shrinking boxes and unscaled single-box columns above marked primes. Shrinkage exactly offsets the charge on shrinking boxes, and each single-box column above a marked prime pays once.
 
-### Depends on (16)
+### Depends on (28)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -40,6 +40,23 @@ Also given to the AI: [Theorem 4.3.2.1.3.1 · Normal form of theta products at a
 [Lemma 2.2.A3](../../../../../long_paper.md#a-Data-isLiftWeight_kappa) · [Lemma 2.3.2.A1](../../../../../long_paper.md#a-Data-IsGoodDatum-translateDatum_mem_standardData) · [Lemma 2.3.2.A2](../../../../../long_paper.md#a-Data-IsMarked-not_dvd_gProd_mul_N) · [Lemma 2.3.2.A3](../../../../../long_paper.md#a-Data-IsMarked-star_notMem) · [Lemma 2.3.2.A4](../../../../../long_paper.md#a-Data-norm_star_piG_le_one) · [Proposition 2.3.2.A6](../../../../../long_paper.md#a-Parameters-mem_raises_of_jet_bound) (**given to the AI**) · [Proposition 2.3.2.A7](../../../../../long_paper.md#a-Parameters-norm_jetSeries_le) (**given to the AI**) · [Proposition 2.3.3.A3](../../../../../long_paper.md#a-Data-IsMarked-sum_inducedPlace_sub_star_eq_zero) (**given to the AI**) · [Lemma 2.3.4.A10](../../../../../long_paper.md#a-Data-IsMarked-valuation_p) · [Lemma 4.3.2.1.A13](../../../../../long_paper.md#a-Parameters-chiK_eq_one_of_dvd) · [Proposition 4.3.2.1.A19](../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one) (**given to the AI**)
 
 [Open Appendix A](../../../../../long_paper.md#app-3-3-2)
+
+**Cited results (12)**
+
+12 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.A8](../../../../../long_paper.md#a-Kf_le_localLevel) (cited) — Standard (definition of the maximal compact subgroup); see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [Theorem 2.A2](../../../../../long_paper.md#a-norm_p_eq_inv) (cited) — Standard fact about the normalised p-adic absolute value (any text on p-adic numbers, e.g. Koblitz, p-adic Numbers, p-adic Analysis, and Zeta-Functions)
+- [Theorem 2.3.2.A5](../../../../../long_paper.md#a-Gf-atPlace_star) (cited) — Standard description of unitary groups at split places (e.g. Bump, Automorphic Forms and Representations)
+- [Theorem 2.3.2.A8](../../../../../long_paper.md#a-atSplits_mem_Kf) (cited) — Standard: componentwise description of K_f at split places
+- [Theorem 2.3.2.A9](../../../../../long_paper.md#a-atSplits_mem_supportedOn) (cited) — Standard: by construction of the point from its components
+- [Theorem 2.3.2.A10](../../../../../long_paper.md#a-basicDoubleCoset_eq) (cited) — Standard: Cartan decomposition / elementary divisors over a discrete valuation ring (e.g. Bump, Automorphic Forms and Representations)
+- [Theorem 2.3.2.A11](../../../../../long_paper.md#a-diagGL_mem_basicDoubleCoset) (cited) — Standard: definition of the Hecke double coset
+- [Theorem 2.3.2.A12](../../../../../long_paper.md#a-exists_placeOfEmb_extension) (cited) — Standard: universal property of completion (e.g. Neukirch, Algebraic Number Theory, Ch. II)
+- [Theorem 2.3.2.A13](../../../../../long_paper.md#a-instIsStdProdHomStdSpace) (cited) — Standard construction of hermitian spaces
+- [Theorem 2.3.2.A14](../../../../../long_paper.md#a-le_card_of_mem_basicDoubleCoset) (cited) — Standard: the kernel of the reduction has dimension at most n
+- [Theorem 2.3.2.A15](../../../../../long_paper.md#a-placeOfEmb_comp_star) (cited) — Standard: elementary property of places induced by embeddings
+- [Theorem 2.3.2.A16](../../../../../long_paper.md#a-tableau_col_injective) (cited) — Standard: columns of standard tableaux strictly increase (Fulton, Young Tableaux)
 
 ### Links
 
@@ -68,7 +85,7 @@ Also given to the AI: [Theorem 4.3.2.1.3.1 · Normal form of theta products at a
 >
 > 证明的关键是选好方格的荷，既让每一组需要考虑的弗罗贝尼乌斯耦合至少有一端带荷，又把喷射整除性的损失控制在逐列限额内。漏掉一组耦合，喷射估计就无法使用，而多赋的荷会逐格削弱整除性。由于耦合两端位于共轭素点上方，可以让荷与对角缩放相配，给缩小的方格和标记素点上方未缩放的单格列赋荷。缩小恰好抵消这些方格的荷，而标记素点上方的单格列各只付出一次代价。
 
-#### 依赖 (16)
+#### 依赖 (28)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -92,6 +109,23 @@ AI 测试中还提供了：[定理 4.3.2.1.3.1 · 非分裂素数处 theta 乘�
 [引理 2.2.A3](../../../../../long_paper.md#a-Data-isLiftWeight_kappa) · [引理 2.3.2.A1](../../../../../long_paper.md#a-Data-IsGoodDatum-translateDatum_mem_standardData) · [引理 2.3.2.A2](../../../../../long_paper.md#a-Data-IsMarked-not_dvd_gProd_mul_N) · [引理 2.3.2.A3](../../../../../long_paper.md#a-Data-IsMarked-star_notMem) · [引理 2.3.2.A4](../../../../../long_paper.md#a-Data-norm_star_piG_le_one) · [命题 2.3.2.A6](../../../../../long_paper.md#a-Parameters-mem_raises_of_jet_bound) (**AI 测试中提供**) · [命题 2.3.2.A7](../../../../../long_paper.md#a-Parameters-norm_jetSeries_le) (**AI 测试中提供**) · [命题 2.3.3.A3](../../../../../long_paper.md#a-Data-IsMarked-sum_inducedPlace_sub_star_eq_zero) (**AI 测试中提供**) · [引理 2.3.4.A10](../../../../../long_paper.md#a-Data-IsMarked-valuation_p) · [引理 4.3.2.1.A13](../../../../../long_paper.md#a-Parameters-chiK_eq_one_of_dvd) · [命题 4.3.2.1.A19](../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one) (**AI 测试中提供**)
 
 [打开附录 A](../../../../../long_paper.md#app-3-3-2)
+
+**引用的结果 (12)**
+
+引用了 12 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.A8](../../../../../long_paper.md#a-Kf_le_localLevel) (引用) — Standard (definition of the maximal compact subgroup); see Platonov–Rapinchuk, Algebraic Groups and Number Theory
+- [定理 2.A2](../../../../../long_paper.md#a-norm_p_eq_inv) (引用) — Standard fact about the normalised p-adic absolute value (any text on p-adic numbers, e.g. Koblitz, p-adic Numbers, p-adic Analysis, and Zeta-Functions)
+- [定理 2.3.2.A5](../../../../../long_paper.md#a-Gf-atPlace_star) (引用) — Standard description of unitary groups at split places (e.g. Bump, Automorphic Forms and Representations)
+- [定理 2.3.2.A8](../../../../../long_paper.md#a-atSplits_mem_Kf) (引用) — Standard: componentwise description of K_f at split places
+- [定理 2.3.2.A9](../../../../../long_paper.md#a-atSplits_mem_supportedOn) (引用) — Standard: by construction of the point from its components
+- [定理 2.3.2.A10](../../../../../long_paper.md#a-basicDoubleCoset_eq) (引用) — Standard: Cartan decomposition / elementary divisors over a discrete valuation ring (e.g. Bump, Automorphic Forms and Representations)
+- [定理 2.3.2.A11](../../../../../long_paper.md#a-diagGL_mem_basicDoubleCoset) (引用) — Standard: definition of the Hecke double coset
+- [定理 2.3.2.A12](../../../../../long_paper.md#a-exists_placeOfEmb_extension) (引用) — Standard: universal property of completion (e.g. Neukirch, Algebraic Number Theory, Ch. II)
+- [定理 2.3.2.A13](../../../../../long_paper.md#a-instIsStdProdHomStdSpace) (引用) — Standard construction of hermitian spaces
+- [定理 2.3.2.A14](../../../../../long_paper.md#a-le_card_of_mem_basicDoubleCoset) (引用) — Standard: the kernel of the reduction has dimension at most n
+- [定理 2.3.2.A15](../../../../../long_paper.md#a-placeOfEmb_comp_star) (引用) — Standard: elementary property of places induced by embeddings
+- [定理 2.3.2.A16](../../../../../long_paper.md#a-tableau_col_injective) (引用) — Standard: columns of standard tableaux strictly increase (Fulton, Young Tableaux)
 
 </details>
 

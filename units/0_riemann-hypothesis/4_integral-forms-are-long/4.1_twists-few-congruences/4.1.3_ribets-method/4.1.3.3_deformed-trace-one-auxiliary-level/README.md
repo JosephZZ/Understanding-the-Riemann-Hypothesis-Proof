@@ -16,7 +16,7 @@
 >
 > The proof hinges on making every lower term vanish after operator substitution. Lower coefficients can still act outside the lifts, so the proof uses the full group sum weighted by A·p(b)·f_e, which kills z in B. The factor p(b) ensures agreement before and after projection, and the local tie needs its nonvanishing alongside A’s congruence condition. Degree-raising induction turns failures of invariance into higher-degree terms, starting where repeated variables give zero, and Higman averaging uses that invariance and the weighted sum to kill the term after another factor of P.
 
-### Depends on (2)
+### Depends on (9)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -31,6 +31,18 @@
 [Lemma 4.1.3.3.A1](../../../../../../long_paper.md#a-BaseLevel-charpoly_mem_heckeAlgebra)
 
 [Open Appendix A](../../../../../../long_paper.md#app-5-1-3-3)
+
+**Cited results (7)**
+
+7 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.1.A21](../../../../../../long_paper.md#a-ellVal_le_ellVal) (cited) — Immediate from the definition of the (truncated) valuation; standard
+- [Theorem 4.1.3.3.A2](../../../../../../long_paper.md#a-BaseLevel-exists_higman_operator) (cited) — Key external result. It is Taylor–Wiles freeness at auxiliary primes, up to the stabiliser orders (Taylor–Wiles 1995; L. Clozel, M. Harris, R. Taylor, Automo…
+- [Theorem 4.1.3.3.A3](../../../../../../long_paper.md#a-BaseLevel-localOps-commute_heckeAction) (cited) — Background result from the Taylor–Wiles setup (Clozel–Harris–Taylor 2008)
+- [Theorem 4.1.3.3.A4](../../../../../../long_paper.md#a-BaseLevel-mem_baseLevel_iff_residueRep_fixed) (cited) — Background result from the Taylor–Wiles setup (Clozel–Harris–Taylor 2008)
+- [Theorem 4.1.3.3.A5](../../../../../../long_paper.md#a-BaseLevel-residueRep_mem_localOps) (cited) — Background result from the Taylor–Wiles setup (Clozel–Harris–Taylor 2008)
+- [Theorem 4.1.3.3.A6](../../../../../../long_paper.md#a-commute_of_mem_localGroupAlgebra) (cited) — Standard fact: elements supported at w commute with elements trivial at w in the restricted product
+- [Theorem 4.1.3.A5](../../../../../../long_paper.md#a-BaseLevel-formsOfLevel_base_le) (cited) — Background on levels: auxiliary levels are obtained by shrinking the base level at added places
 
 ### Links
 
@@ -59,7 +71,7 @@
 >
 > 证明的关键是让所有低次项在算子代换后消失。低次系数在提升空间之外仍可能有非零作用，因此证明利用全群求和经 A·p(b)·f_e 加权后会湮灭 B 中的向量 z。因子 p(b) 保证投影前后的作用相同，而局部联结既需要 p(b) 非零，也需要 A 给出的同余条件。升次归纳从变量重复、代换结果为零的情形出发，把不满足群不变性产生的差项化为更高次的项，再用 Higman 平均法结合所得的群不变性与加权求和，使该项再乘一次 P 后消失。
 
-#### 依赖 (2)
+#### 依赖 (9)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -74,6 +86,18 @@
 [引理 4.1.3.3.A1](../../../../../../long_paper.md#a-BaseLevel-charpoly_mem_heckeAlgebra)
 
 [打开附录 A](../../../../../../long_paper.md#app-5-1-3-3)
+
+**引用的结果 (7)**
+
+引用了 7 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.1.A21](../../../../../../long_paper.md#a-ellVal_le_ellVal) (引用) — Immediate from the definition of the (truncated) valuation; standard
+- [定理 4.1.3.3.A2](../../../../../../long_paper.md#a-BaseLevel-exists_higman_operator) (引用) — Key external result. It is Taylor–Wiles freeness at auxiliary primes, up to the stabiliser orders (Taylor–Wiles 1995; L. Clozel, M. Harris, R. Taylor, Automo…
+- [定理 4.1.3.3.A3](../../../../../../long_paper.md#a-BaseLevel-localOps-commute_heckeAction) (引用) — Background result from the Taylor–Wiles setup (Clozel–Harris–Taylor 2008)
+- [定理 4.1.3.3.A4](../../../../../../long_paper.md#a-BaseLevel-mem_baseLevel_iff_residueRep_fixed) (引用) — Background result from the Taylor–Wiles setup (Clozel–Harris–Taylor 2008)
+- [定理 4.1.3.3.A5](../../../../../../long_paper.md#a-BaseLevel-residueRep_mem_localOps) (引用) — Background result from the Taylor–Wiles setup (Clozel–Harris–Taylor 2008)
+- [定理 4.1.3.3.A6](../../../../../../long_paper.md#a-commute_of_mem_localGroupAlgebra) (引用) — Standard fact: elements supported at w commute with elements trivial at w in the restricted product
+- [定理 4.1.3.A5](../../../../../../long_paper.md#a-BaseLevel-formsOfLevel_base_le) (引用) — Background on levels: auxiliary levels are obtained by shrinking the base level at added places
 
 </details>
 

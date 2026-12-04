@@ -16,7 +16,7 @@
 >
 > The unscaled cup bound hinges on a strict inequality at step 1 when L leads, after Frobenius transport from the preceding letter. If the third-side jump is small, its transported exponent is zero, and a far jump of L gets none of the extra depth reserved for low jumps. Taking every letter as a cut makes the comparisons from step 2 onward automatic. At step 1, the small third-side jump forces the partner into the opposite far window, so the two far jumps cancel to within W and give the strict inequality.
 
-### Depends on (11)
+### Depends on (17)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -41,6 +41,17 @@ Also given to the AI: [Theorem 4.1.3.2.3.2.1 · The walk along cuts](../4.1.3.2.
 [Proposition 4.1.3.2.3.1.A8](../../../../../../../../../long_paper.md#a-Lift-KummerChart-mem_cupOrthogonal_of_scaledCupBounds) (**given to the AI**) · [Lemma 4.1.3.2.3.2.3.1.A5](../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_deep) (**given to the AI**) · [Proposition 4.1.3.2.3.2.3.1.A8](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) (**given to the AI**) · [Proposition 4.1.3.2.3.2.3.1.A9](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_noMultipleNear) (**given to the AI**) · [Proposition 4.1.3.2.3.2.3.A5](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver)
 
 [Open Appendix A](../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-3)
+
+**Cited results (6)**
+
+6 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.3.2.2.A3](../../../../../../../../../long_paper.md#a-relLength_comap) (cited) — Standard: second isomorphism theorem (e.g. Atiyah–Macdonald, Ch. 2 and 6)
+- [Theorem 4.1.3.2.3.2.3.A1](../../../../../../../../../long_paper.md#a-IsPotCrys-exists_hasJumps) (cited) — Fontaine; Brinon–Conrad, CMI notes on p-adic Hodge theory (2009)
+- [Theorem 4.1.3.2.3.2.3.A2](../../../../../../../../../long_paper.md#a-card_algHom_eq_finrank) (cited) — Standard: the number of embeddings of a finite separable extension equals its degree (e.g. Neukirch, Algebraic Number Theory, Ch. II)
+- [Theorem 4.1.3.2.3.2.3.A3](../../../../../../../../../long_paper.md#a-Lift-isUnit_teichmuller_sub) (cited) — Standard property of Teichmüller representatives: the difference reduces to a nonzero element of the residue field (Serre, Local Fields, Ch. II §4)
+- [Theorem 4.1.3.2.3.2.3.A4](../../../../../../../../../long_paper.md#a-relLength_iInf_le) (cited) — Standard: S/(S ∩ ⋂C_j) embeds into ⊕_j S/(S ∩ C_j); e.g. Atiyah–Macdonald, Ch. 6
+- [Theorem 4.1.3.2.A18](../../../../../../../../../long_paper.md#a-relLength_mono) (cited) — Standard: S/(S ∩ T) ≅ (S + T)/T
 
 ### Links
 
@@ -69,7 +80,7 @@ Also given to the AI: [Theorem 4.1.3.2.3.2.1 · The walk along cuts](../4.1.3.2.
 >
 > 要在不缩放的情况下得到杯积界，关键是当 L 主导时，从前一字母经 Frobenius 转移后，第 1 步仍须满足一个严格不等式。第三侧的跳跃较小时，转移过来的指数为零，而 L 的远端跳跃也没有低位跳跃才有的额外深度。将每个字母都设为切点后，从第 2 步起的比较自动成立。第 1 步中，第三侧的小跳跃迫使配对的跳跃落入符号相反的远端窗口，两个远端跳跃相消后的余量至多为 W，从而保证所需的严格不等式。
 
-#### 依赖 (11)
+#### 依赖 (17)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -94,6 +105,17 @@ AI 测试中还提供了：[定理 4.1.3.2.3.2.1 · 沿割的游走](../4.1.3.2.
 [命题 4.1.3.2.3.1.A8](../../../../../../../../../long_paper.md#a-Lift-KummerChart-mem_cupOrthogonal_of_scaledCupBounds) (**AI 测试中提供**) · [引理 4.1.3.2.3.2.3.1.A5](../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_deep) (**AI 测试中提供**) · [命题 4.1.3.2.3.2.3.1.A8](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_killsCokernel) (**AI 测试中提供**) · [命题 4.1.3.2.3.2.3.1.A9](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-pointsOver_nonempty_of_noMultipleNear) (**AI 测试中提供**) · [命题 4.1.3.2.3.2.3.A5](../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver)
 
 [打开附录 A](../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-3)
+
+**引用的结果 (6)**
+
+引用了 6 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.3.2.2.A3](../../../../../../../../../long_paper.md#a-relLength_comap) (引用) — Standard: second isomorphism theorem (e.g. Atiyah–Macdonald, Ch. 2 and 6)
+- [定理 4.1.3.2.3.2.3.A1](../../../../../../../../../long_paper.md#a-IsPotCrys-exists_hasJumps) (引用) — Fontaine; Brinon–Conrad, CMI notes on p-adic Hodge theory (2009)
+- [定理 4.1.3.2.3.2.3.A2](../../../../../../../../../long_paper.md#a-card_algHom_eq_finrank) (引用) — Standard: the number of embeddings of a finite separable extension equals its degree (e.g. Neukirch, Algebraic Number Theory, Ch. II)
+- [定理 4.1.3.2.3.2.3.A3](../../../../../../../../../long_paper.md#a-Lift-isUnit_teichmuller_sub) (引用) — Standard property of Teichmüller representatives: the difference reduces to a nonzero element of the residue field (Serre, Local Fields, Ch. II §4)
+- [定理 4.1.3.2.3.2.3.A4](../../../../../../../../../long_paper.md#a-relLength_iInf_le) (引用) — Standard: S/(S ∩ ⋂C_j) embeds into ⊕_j S/(S ∩ C_j); e.g. Atiyah–Macdonald, Ch. 6
+- [定理 4.1.3.2.A18](../../../../../../../../../long_paper.md#a-relLength_mono) (引用) — Standard: S/(S ∩ T) ≅ (S + T)/T
 
 </details>
 

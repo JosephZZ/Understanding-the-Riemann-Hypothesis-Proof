@@ -16,7 +16,7 @@
 >
 > The proof hinges on matching the link discriminant to the term’s leading principal minor while keeping track of the lattice factors. Even an exact determinant equality would leave the bound out of reach if its lattice factor were uncontrolled. The bordered Jacobi identity relates the determinants after lift pairings isolate the link metric and the shift makes h(z,z) + N vanish, letting Lemma 3.1.1.1.3.3.A1 extract the minor via normal form. The row relations and lattice saturation then show that the product of the three required indices divides the lattice factor.
 
-### Depends on (16)
+### Depends on (32)
 
 **Lemmas (16)**
 
@@ -25,6 +25,27 @@
 [Lemma 3.1.1.1.1.A18](../../../../../../../../long_paper.md#a-Filling-N_prime) · [Lemma 3.1.1.1.2.A2](../../../../../../../../long_paper.md#a-Filling-star_mul_last_eq_of_frameImage_eq) · [Lemma 3.1.1.1.2.A4](../../../../../../../../long_paper.md#a-IsNormalForm-inv) · [Lemma 3.1.1.1.2.A5](../../../../../../../../long_paper.md#a-Filling-exists_frameImage_eq_of_isNormalForm) · [Lemma 3.1.1.1.3.2.A1](../../../../../../../../long_paper.md#a-Filling-classCoord_gram) · [Lemma 3.1.1.1.3.2.1.A10](../../../../../../../../long_paper.md#a-Filling-termsOver-isIntMatrix_termPosition) · [Lemma 3.1.1.1.3.3.A1](../../../../../../../../long_paper.md#a-Filling-HasLevel-abs_norm_bordered_det) · [Lemma 3.1.1.1.3.3.A2](../../../../../../../../long_paper.md#a-Filling-classCoord_mul_isotropicFramePair) · [Lemma 3.1.1.1.3.3.A3](../../../../../../../../long_paper.md#a-Filling-framePair_last_eq_zFormPair_mul) · [Lemma 3.1.1.1.3.4.A2](../../../../../../../../long_paper.md#a-Filling-card_eq_finrank_colSpan) · [Lemma 3.1.1.1.3.4.A4](../../../../../../../../long_paper.md#a-Filling-xRows_conjTranspose_mul_eq) · [Lemma 3.1.1.1.3.A14](../../../../../../../../long_paper.md#a-Filling-isUnimodular_latMiddle) · [Lemma 3.1.1.1.3.A15](../../../../../../../../long_paper.md#a-Filling-classCoord_conj_splitGram) · [Lemma 3.1.1.1.3.A18](../../../../../../../../long_paper.md#a-Filling-finrank_link) · [Lemma 3.1.1.1.3.A21](../../../../../../../../long_paper.md#a-Filling-HasLevel-minorNorm_pos) · [Lemma 3.1.1.1.A18](../../../../../../../../long_paper.md#a-Filling-frameGram_termPosition)
 
 [Open Appendix A](../../../../../../../../long_paper.md#app-4-1-1-1-3-3)
+
+**Cited results (16)**
+
+16 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 3.1.1.1.3.A1](../../../../../../../../long_paper.md#a-abs_norm_eq_prod_norm_sq) (cited) — Standard fact (the norm is the product over all embeddings, which come in conjugate pairs); only cited
+- [Theorem 3.1.1.1.3.1.A7](../../../../../../../../long_paper.md#a-colLattice_le) (cited) — Background fact on lattices; cf. Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra
+- [Theorem 3.1.1.1.3.1.A8](../../../../../../../../long_paper.md#a-col_mem_colLattice) (cited) — Background fact on lattices; cf. Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra
+- [Theorem 3.1.1.1.3.A2](../../../../../../../../long_paper.md#a-genIndex_natCast) (cited) — Standard (index of nO in O is n^{[E:ℚ]}); only cited
+- [Theorem 3.1.1.1.3.2.1.A20](../../../../../../../../long_paper.md#a-genIndex_algebraMap) (cited) — Standard algebraic number theory (product formula; Neukirch, Ch. III)
+- [Theorem 3.1.1.1.3.2.1.A21](../../../../../../../../long_paper.md#a-genIndex_pos) (cited) — Standard: the module of a Haar measure is positive (Weil, Basic Number Theory)
+- [Theorem 3.1.1.1.3.2.1.A23](../../../../../../../../long_paper.md#a-star_algebraMap_finAdele) (cited) — Standard: conjugation extends continuously to 𝔸_f
+- [Theorem 3.1.1.1.3.2.A3](../../../../../../../../long_paper.md#a-Filling-exists_mul_eq_of_col_mem_range) (cited) — Standard linear algebra (e.g. Bourbaki, Algèbre, Ch. II)
+- [Theorem 3.1.1.1.3.2.A4](../../../../../../../../long_paper.md#a-Filling-submoduleIndex_dvd_of_le) (cited) — Standard group theory: K′/(K′ ∩ K) embeds in (P(M) + K)/K, which is a quotient of M/(M ∩ D) (e.g. Lang, Algebra, Ch. I)
+- [Theorem 3.1.1.1.3.3.A4](../../../../../../../../long_paper.md#a-Filling-jacobi_perp_discriminant) (cited) — Jacobi's complementary-minor identity for a Gram matrix and its inverse (e.g. Horn–Johnson, Matrix Analysis, §0.8.4), applied to the saturated decomposition …
+- [Theorem 3.1.1.1.3.3.A5](../../../../../../../../long_paper.md#a-exists_isPrimitiveMatrix_mul_fromBlocks) (cited) — Standard elementary-divisor theory over the maximal order: saturated sublattices have compatible bases (e.g. O'Meara, Introduction to Quadratic Forms, §81)
+- [Theorem 3.1.1.1.3.3.A6](../../../../../../../../long_paper.md#a-Filling-frameGram_inv) (cited) — Standard: h(f_a, γ⁻¹f_l) = h(γf_a, f_l) = conj h(f_l, γf_a)
+- [Theorem 3.1.1.1.3.3.A7](../../../../../../../../long_paper.md#a-submoduleIndex_colLattice_intVectors) (cited) — Standard (elementary divisors over Ô)
+- [Theorem 3.1.1.1.3.3.A8](../../../../../../../../long_paper.md#a-det_fromBlocks_zero₂₁-) (cited) — Standard linear algebra
+- [Theorem 3.1.1.1.3.3.A9](../../../../../../../../long_paper.md#a-genIndex_det_conj) (cited) — Standard: multiplicativity of the generalised index and [d̄] = [d]
+- [Theorem 3.1.1.1.3.3.A10](../../../../../../../../long_paper.md#a-ne_zero_and_le_of_dvd) (cited) — Elementary arithmetic
 
 ### Links
 
@@ -53,7 +74,7 @@
 >
 > 证明的难点在于把联结空间的判别式同该项的顺序主子式联系起来，同时追踪其中的格因子。即使得到精确的行列式等式，若其中的格因子无法控制，所需的上界仍推不出来。计算提升向量的配对可分离出联结空间的度量，而正交补一侧的平移使 h(z,z) + N 为零，引理 3.1.1.1.3.3.A1 再利用正规形从行列式中提取该子式，加边的雅可比恒等式把两侧的行列式联系起来。最后，借助行关系与格的饱和化，证明所需的三个指数之积整除等式中的格因子。
 
-#### 依赖 (16)
+#### 依赖 (32)
 
 **引理 (16)**
 
@@ -62,6 +83,27 @@
 [引理 3.1.1.1.1.A18](../../../../../../../../long_paper.md#a-Filling-N_prime) · [引理 3.1.1.1.2.A2](../../../../../../../../long_paper.md#a-Filling-star_mul_last_eq_of_frameImage_eq) · [引理 3.1.1.1.2.A4](../../../../../../../../long_paper.md#a-IsNormalForm-inv) · [引理 3.1.1.1.2.A5](../../../../../../../../long_paper.md#a-Filling-exists_frameImage_eq_of_isNormalForm) · [引理 3.1.1.1.3.2.A1](../../../../../../../../long_paper.md#a-Filling-classCoord_gram) · [引理 3.1.1.1.3.2.1.A10](../../../../../../../../long_paper.md#a-Filling-termsOver-isIntMatrix_termPosition) · [引理 3.1.1.1.3.3.A1](../../../../../../../../long_paper.md#a-Filling-HasLevel-abs_norm_bordered_det) · [引理 3.1.1.1.3.3.A2](../../../../../../../../long_paper.md#a-Filling-classCoord_mul_isotropicFramePair) · [引理 3.1.1.1.3.3.A3](../../../../../../../../long_paper.md#a-Filling-framePair_last_eq_zFormPair_mul) · [引理 3.1.1.1.3.4.A2](../../../../../../../../long_paper.md#a-Filling-card_eq_finrank_colSpan) · [引理 3.1.1.1.3.4.A4](../../../../../../../../long_paper.md#a-Filling-xRows_conjTranspose_mul_eq) · [引理 3.1.1.1.3.A14](../../../../../../../../long_paper.md#a-Filling-isUnimodular_latMiddle) · [引理 3.1.1.1.3.A15](../../../../../../../../long_paper.md#a-Filling-classCoord_conj_splitGram) · [引理 3.1.1.1.3.A18](../../../../../../../../long_paper.md#a-Filling-finrank_link) · [引理 3.1.1.1.3.A21](../../../../../../../../long_paper.md#a-Filling-HasLevel-minorNorm_pos) · [引理 3.1.1.1.A18](../../../../../../../../long_paper.md#a-Filling-frameGram_termPosition)
 
 [打开附录 A](../../../../../../../../long_paper.md#app-4-1-1-1-3-3)
+
+**引用的结果 (16)**
+
+引用了 16 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 3.1.1.1.3.A1](../../../../../../../../long_paper.md#a-abs_norm_eq_prod_norm_sq) (引用) — Standard fact (the norm is the product over all embeddings, which come in conjugate pairs); only cited
+- [定理 3.1.1.1.3.1.A7](../../../../../../../../long_paper.md#a-colLattice_le) (引用) — Background fact on lattices; cf. Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra
+- [定理 3.1.1.1.3.1.A8](../../../../../../../../long_paper.md#a-col_mem_colLattice) (引用) — Background fact on lattices; cf. Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra
+- [定理 3.1.1.1.3.A2](../../../../../../../../long_paper.md#a-genIndex_natCast) (引用) — Standard (index of nO in O is n^{[E:ℚ]}); only cited
+- [定理 3.1.1.1.3.2.1.A20](../../../../../../../../long_paper.md#a-genIndex_algebraMap) (引用) — Standard algebraic number theory (product formula; Neukirch, Ch. III)
+- [定理 3.1.1.1.3.2.1.A21](../../../../../../../../long_paper.md#a-genIndex_pos) (引用) — Standard: the module of a Haar measure is positive (Weil, Basic Number Theory)
+- [定理 3.1.1.1.3.2.1.A23](../../../../../../../../long_paper.md#a-star_algebraMap_finAdele) (引用) — Standard: conjugation extends continuously to 𝔸_f
+- [定理 3.1.1.1.3.2.A3](../../../../../../../../long_paper.md#a-Filling-exists_mul_eq_of_col_mem_range) (引用) — Standard linear algebra (e.g. Bourbaki, Algèbre, Ch. II)
+- [定理 3.1.1.1.3.2.A4](../../../../../../../../long_paper.md#a-Filling-submoduleIndex_dvd_of_le) (引用) — Standard group theory: K′/(K′ ∩ K) embeds in (P(M) + K)/K, which is a quotient of M/(M ∩ D) (e.g. Lang, Algebra, Ch. I)
+- [定理 3.1.1.1.3.3.A4](../../../../../../../../long_paper.md#a-Filling-jacobi_perp_discriminant) (引用) — Jacobi's complementary-minor identity for a Gram matrix and its inverse (e.g. Horn–Johnson, Matrix Analysis, §0.8.4), applied to the saturated decomposition …
+- [定理 3.1.1.1.3.3.A5](../../../../../../../../long_paper.md#a-exists_isPrimitiveMatrix_mul_fromBlocks) (引用) — Standard elementary-divisor theory over the maximal order: saturated sublattices have compatible bases (e.g. O'Meara, Introduction to Quadratic Forms, §81)
+- [定理 3.1.1.1.3.3.A6](../../../../../../../../long_paper.md#a-Filling-frameGram_inv) (引用) — Standard: h(f_a, γ⁻¹f_l) = h(γf_a, f_l) = conj h(f_l, γf_a)
+- [定理 3.1.1.1.3.3.A7](../../../../../../../../long_paper.md#a-submoduleIndex_colLattice_intVectors) (引用) — Standard (elementary divisors over Ô)
+- [定理 3.1.1.1.3.3.A8](../../../../../../../../long_paper.md#a-det_fromBlocks_zero₂₁-) (引用) — Standard linear algebra
+- [定理 3.1.1.1.3.3.A9](../../../../../../../../long_paper.md#a-genIndex_det_conj) (引用) — Standard: multiplicativity of the generalised index and [d̄] = [d]
+- [定理 3.1.1.1.3.3.A10](../../../../../../../../long_paper.md#a-ne_zero_and_le_of_dvd) (引用) — Elementary arithmetic
 
 </details>
 

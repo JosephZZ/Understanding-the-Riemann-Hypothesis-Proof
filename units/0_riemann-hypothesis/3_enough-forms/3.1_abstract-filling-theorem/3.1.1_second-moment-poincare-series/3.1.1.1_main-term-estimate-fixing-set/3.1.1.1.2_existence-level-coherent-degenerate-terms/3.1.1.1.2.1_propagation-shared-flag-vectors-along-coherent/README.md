@@ -16,7 +16,7 @@
 >
 > The lift hinges on showing that every linear functional vanishing on both original flag spans takes equal values on the two shifted vectors. Any difference survives adjustments to the lower coefficients, while coherence compares character values on elements of 𝖴 conjugate by γ. Eichler transformations built from the shared vector and the functional encode the two values in the character arguments of such a pair. Varying the common scale forces the functional values to agree by density and nondegeneracy of the additive character.
 
-### Depends on (7)
+### Depends on (14)
 
 **Lemmas (7)**
 
@@ -25,6 +25,18 @@
 [Lemma 3.1.1.1.A1](../../../../../../../../long_paper.md#a-Filling-levelPrime_prime) · [Lemma 3.1.1.1.2.1.A2](../../../../../../../../long_paper.md#a-Filling-simpleRootSum_adelicToFin) · [Lemma 3.1.1.1.2.1.A3](../../../../../../../../long_paper.md#a-Filling-simpleRootSum_ratToAdelic) · [Lemma 3.1.1.1.2.1.A4](../../../../../../../../long_paper.md#a-Filling-varpi_ne_zero) · [Lemma 3.1.1.1.2.1.A10](../../../../../../../../long_paper.md#a-exists_mem_besselU_eq_eichlerMap) · [Lemma 3.1.1.1.2.1.A12](../../../../../../../../long_paper.md#a-exists_star_vecMul_eq) · [Lemma 3.1.1.1.2.1.A13](../../../../../../../../long_paper.md#a-frameImage_mulVec)
 
 [Open Appendix A](../../../../../../../../long_paper.md#app-4-1-1-1-2-1)
+
+**Cited results (7)**
+
+7 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 3.1.1.1.2.1.A1](../../../../../../../../long_paper.md#a-DenseRange-eq) (cited) — Standard point-set topology (e.g. Bourbaki, General Topology, Ch. I)
+- [Theorem 3.1.1.1.2.1.A5](../../../../../../../../long_paper.md#a-U-form_mulVec_mulVec) (cited) — Standard: definition of the unitary group (γ*Jγ = J)
+- [Theorem 3.1.1.1.2.1.A6](../../../../../../../../long_paper.md#a-continuous_ψf) (cited) — Standard property of the standard additive character of the adeles (Tate's thesis)
+- [Theorem 3.1.1.1.2.1.A7](../../../../../../../../long_paper.md#a-denseRange_algebraMap_finAdele) (cited) — Strong approximation for the additive group (standard, e.g. Cassels–Fröhlich, Ch. II)
+- [Theorem 3.1.1.1.2.1.A8](../../../../../../../../long_paper.md#a-eichlerMap_mulVec) (cited) — Definition of the Eichler transformation unwound; standard (Eichler, Quadratische Formen und orthogonale Gruppen)
+- [Theorem 3.1.1.1.2.1.A9](../../../../../../../../long_paper.md#a-eq_of_ψf) (cited) — Nondegeneracy (self-duality) of the standard additive character (Tate's thesis)
+- [Theorem 3.1.1.1.2.1.A11](../../../../../../../../long_paper.md#a-exists_mulVec_eq_of_annihilator) (cited) — Standard linear algebra: a vector lies in a subspace iff every functional vanishing on the subspace kills it, applied to Pp − P′q and the span of the columns…
 
 ### Links
 
@@ -53,7 +65,7 @@
 >
 > 要把共有向量提升一阶，关键是证明，任何在原来两个旗标子空间上都为零的线性泛函，在两个移位向量上的取值都相同。只要这两个取值有差，调整低阶系数就无法消除这个差，而相干性只比较 𝖴 中由 γ 共轭的元素的特征标值。用共有向量和该泛函构造一对这样的 Eichler 变换，就能把两个泛函值分别写进特征标的自变量。让两边的缩放因子同步变化，再利用稠密性和加法特征标的非退化性，就能推出两个泛函值相等。
 
-#### 依赖 (7)
+#### 依赖 (14)
 
 **引理 (7)**
 
@@ -62,6 +74,18 @@
 [引理 3.1.1.1.A1](../../../../../../../../long_paper.md#a-Filling-levelPrime_prime) · [引理 3.1.1.1.2.1.A2](../../../../../../../../long_paper.md#a-Filling-simpleRootSum_adelicToFin) · [引理 3.1.1.1.2.1.A3](../../../../../../../../long_paper.md#a-Filling-simpleRootSum_ratToAdelic) · [引理 3.1.1.1.2.1.A4](../../../../../../../../long_paper.md#a-Filling-varpi_ne_zero) · [引理 3.1.1.1.2.1.A10](../../../../../../../../long_paper.md#a-exists_mem_besselU_eq_eichlerMap) · [引理 3.1.1.1.2.1.A12](../../../../../../../../long_paper.md#a-exists_star_vecMul_eq) · [引理 3.1.1.1.2.1.A13](../../../../../../../../long_paper.md#a-frameImage_mulVec)
 
 [打开附录 A](../../../../../../../../long_paper.md#app-4-1-1-1-2-1)
+
+**引用的结果 (7)**
+
+引用了 7 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 3.1.1.1.2.1.A1](../../../../../../../../long_paper.md#a-DenseRange-eq) (引用) — Standard point-set topology (e.g. Bourbaki, General Topology, Ch. I)
+- [定理 3.1.1.1.2.1.A5](../../../../../../../../long_paper.md#a-U-form_mulVec_mulVec) (引用) — Standard: definition of the unitary group (γ*Jγ = J)
+- [定理 3.1.1.1.2.1.A6](../../../../../../../../long_paper.md#a-continuous_ψf) (引用) — Standard property of the standard additive character of the adeles (Tate's thesis)
+- [定理 3.1.1.1.2.1.A7](../../../../../../../../long_paper.md#a-denseRange_algebraMap_finAdele) (引用) — Strong approximation for the additive group (standard, e.g. Cassels–Fröhlich, Ch. II)
+- [定理 3.1.1.1.2.1.A8](../../../../../../../../long_paper.md#a-eichlerMap_mulVec) (引用) — Definition of the Eichler transformation unwound; standard (Eichler, Quadratische Formen und orthogonale Gruppen)
+- [定理 3.1.1.1.2.1.A9](../../../../../../../../long_paper.md#a-eq_of_ψf) (引用) — Nondegeneracy (self-duality) of the standard additive character (Tate's thesis)
+- [定理 3.1.1.1.2.1.A11](../../../../../../../../long_paper.md#a-exists_mulVec_eq_of_annihilator) (引用) — Standard linear algebra: a vector lies in a subspace iff every functional vanishing on the subspace kills it, applied to Pp − P′q and the span of the columns…
 
 </details>
 

@@ -16,7 +16,7 @@
 >
 > The proof hinges on carrying out Cramer’s rule over S when the hypothesis gives characteristic-polynomial coefficients only for individual group elements. If combining the rows requires scalars outside S, the trace-ideal argument no longer guarantees that the resulting product belongs to 𝒥. Amitsur’s theorem and its block-matrix extension carry this coefficient control to group-algebra elements and the relation matrix, giving polynomial formulas over S for both adjugates and keeping the final trace in S.
 
-### Depends on (1)
+### Depends on (3)
 
 **Lemmas (1)**
 
@@ -25,6 +25,13 @@
 [Lemma 4.1.3.2.1.1.A2](../../../../../../../../long_paper.md#a-amitsur_charpoly_mem_matrix)
 
 [Open Appendix A](../../../../../../../../long_paper.md#app-5-1-3-2-1-1)
+
+**Cited results (2)**
+
+2 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.3.2.1.1.A1](../../../../../../../../long_paper.md#a-amitsur_charpoly_mem_of_span) (cited) — Literature: S. A. Amitsur, On the characteristic polynomial of a sum of matrices, Linear and Multilinear Algebra 8 (1980), 177–182; G. Chenevier 2014, (1.5).…
+- [Theorem 4.1.3.2.1.1.A3](../../../../../../../../long_paper.md#a-exists_adjugate_of_charpoly_mem) (cited) — Standard fact: an immediate consequence of the Cayley–Hamilton theorem (e.g. Lang, Algebra, Ch. XIV), applied to ρ(w) with the characteristic polynomial coef…
 
 ### Links
 
@@ -53,7 +60,7 @@
 >
 > 证明的关口是，仅凭单个群元素的特征多项式系数属于 S，就要在 S 上实施克拉默法则。如果合并各行关系需要用到 S 之外的标量，迹理想就无法保证所得乘积属于 𝒥。阿米茨尔定理及其分块矩阵推广把对系数的控制扩展到群代数元素和关系矩阵，使两个伴随矩阵都能用系数在 S 中的多项式表示，最后取出的迹也属于 S。
 
-#### 依赖 (1)
+#### 依赖 (3)
 
 **引理 (1)**
 
@@ -62,6 +69,13 @@
 [引理 4.1.3.2.1.1.A2](../../../../../../../../long_paper.md#a-amitsur_charpoly_mem_matrix)
 
 [打开附录 A](../../../../../../../../long_paper.md#app-5-1-3-2-1-1)
+
+**引用的结果 (2)**
+
+引用了 2 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.3.2.1.1.A1](../../../../../../../../long_paper.md#a-amitsur_charpoly_mem_of_span) (引用) — Literature: S. A. Amitsur, On the characteristic polynomial of a sum of matrices, Linear and Multilinear Algebra 8 (1980), 177–182; G. Chenevier 2014, (1.5).…
+- [定理 4.1.3.2.1.1.A3](../../../../../../../../long_paper.md#a-exists_adjugate_of_charpoly_mem) (引用) — Standard fact: an immediate consequence of the Cayley–Hamilton theorem (e.g. Lang, Algebra, Ch. XIV), applied to ρ(w) with the characteristic polynomial coef…
 
 </details>
 

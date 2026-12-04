@@ -16,7 +16,7 @@
 >
 > The proof hinges on making the mean invariant over O while controlling which row weights each term uses. Ordinary averaging would divide by the group order, a nonunit in O. In the divided-power trace on a weight lattice, the coefficient weights turn Levi conjugation of the polynomial into conjugation of its operator, so cyclicity gives invariance. Levi translates of the chosen basis vectors span the lattice, and the same identity moves each translate onto the polynomial, letting each term read only the prescribed row weights of the conjugated polynomial.
 
-### Depends on (2)
+### Depends on (5)
 
 **Lemmas (2)**
 
@@ -25,6 +25,14 @@
 [Lemma 2.3.4.1.2.A1](../../../../../../../../long_paper.md#a-ClassMean-exists_invariant_diagonal_form) · [Lemma 2.3.4.1.2.1.A1](../../../../../../../../long_paper.md#a-ClassMean-eq_top_of_eval_monomial)
 
 [Open Appendix A](../../../../../../../../long_paper.md#app-3-3-4-1-2-1)
+
+**Cited results (3)**
+
+3 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.3.4.1.1.A4](../../../../../../../../long_paper.md#a-kroneckerPi_mul) (cited) — Standard multilinear algebra: the (α,β) entry of both sides is ∏_s Σ_{γ_s}(A_s)_{α_sγ_s}(B_s)_{γ_sβ_s}, expanded by distributivity
+- [Theorem 2.3.4.1.2.1.A2](../../../../../../../../long_paper.md#a-kroneckerPi_map) (cited) — Standard multilinear algebra (e.g. Bourbaki, Algebra, Ch. II §3, tensor product of linear maps)
+- [Theorem 2.3.4.1.2.1.A3](../../../../../../../../long_paper.md#a-sum_monomials_eq_of_isHomogeneous) (cited) — Elementary; recorded e.g. in N. Alon, Combinatorial Nullstellensatz, and S. Ball, O. Serra, Punctured combinatorial Nullstellensätze
 
 ### Links
 
@@ -53,7 +61,7 @@
 >
 > 证明的关节在于让平均泛函在 O 上保持不变性，同时控制展开后每一项用到哪些行权重。通常的平均需要除以群的阶，而群的阶在 O 中不是单位。新办法是在权重格上取除幂加权的迹：系数的除幂权因子把多项式的 Levi 共轭变成算子的共轭，再由迹的循环性得到不变性。选定基向量的 Levi 平移张成整个格，同一个恒等式把这些平移转为对多项式的共轭，使每一项只取共轭后多项式中具有指定行权重的系数。
 
-#### 依赖 (2)
+#### 依赖 (5)
 
 **引理 (2)**
 
@@ -62,6 +70,14 @@
 [引理 2.3.4.1.2.A1](../../../../../../../../long_paper.md#a-ClassMean-exists_invariant_diagonal_form) · [引理 2.3.4.1.2.1.A1](../../../../../../../../long_paper.md#a-ClassMean-eq_top_of_eval_monomial)
 
 [打开附录 A](../../../../../../../../long_paper.md#app-3-3-4-1-2-1)
+
+**引用的结果 (3)**
+
+引用了 3 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.3.4.1.1.A4](../../../../../../../../long_paper.md#a-kroneckerPi_mul) (引用) — Standard multilinear algebra: the (α,β) entry of both sides is ∏_s Σ_{γ_s}(A_s)_{α_sγ_s}(B_s)_{γ_sβ_s}, expanded by distributivity
+- [定理 2.3.4.1.2.1.A2](../../../../../../../../long_paper.md#a-kroneckerPi_map) (引用) — Standard multilinear algebra (e.g. Bourbaki, Algebra, Ch. II §3, tensor product of linear maps)
+- [定理 2.3.4.1.2.1.A3](../../../../../../../../long_paper.md#a-sum_monomials_eq_of_isHomogeneous) (引用) — Elementary; recorded e.g. in N. Alon, Combinatorial Nullstellensatz, and S. Ball, O. Serra, Punctured combinatorial Nullstellensätze
 
 </details>
 

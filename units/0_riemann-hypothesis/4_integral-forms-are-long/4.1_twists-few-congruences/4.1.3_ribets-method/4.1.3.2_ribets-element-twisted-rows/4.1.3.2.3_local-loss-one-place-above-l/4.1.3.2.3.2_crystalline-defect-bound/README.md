@@ -16,7 +16,7 @@
 >
 > The proof hinges on keeping the scaling exponent within the factorial-loss budget, with a direct estimate needed for large primes of small loss. Any excess in the exponent is multiplied by the rank in the length bound, and a nearby multiple of ℓ blocks the direct estimate. Sparsity or carefully chosen offsets place the cuts within budget for [Theorem 4.1.3.2.3.2.2](4.1.3.2.3.2.2_exponent-bounds-cuts/), and [Theorem 4.1.3.2.3.2.3](4.1.3.2.3.2.3_crystalline-classes-few-low-jumps/) applies once the factorial product rules out multiples near the larger far weight, where any such multiple would contribute at least h³ to the loss.
 
-### Depends on (7)
+### Depends on (12)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -38,6 +38,16 @@
 [Proposition 4.1.3.2.3.1.A8](../../../../../../../../long_paper.md#a-Lift-KummerChart-mem_cupOrthogonal_of_scaledCupBounds) (**given to the AI**) · [Proposition 4.1.3.2.3.A20](../../../../../../../../long_paper.md#a-normLength_defect_le) (**given to the AI**)
 
 [Open Appendix A](../../../../../../../../long_paper.md#app-5-1-3-2-3-2)
+
+**Cited results (5)**
+
+5 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.2.1.1.A10](../../../../../../../../long_paper.md#a-relLength_eq_zero) (cited) — Standard: a module of length zero is zero
+- [Theorem 4.1.2.1.A3](../../../../../../../../long_paper.md#a-CoeffRing-normLength_addVal) (cited) — Standard: v_ℓ = v_O·v_ℓ(ϖ) for a uniformiser ϖ of O (e.g. Serre, Local Fields)
+- [Theorem 4.1.2.A8](../../../../../../../../long_paper.md#a-CoeffRing-normLength_mono) (cited) — Standard (division by the positive constant v_O(ℓ))
+- [Theorem 4.1.3.2.A1](../../../../../../../../long_paper.md#a-CoeffRing-normLength_natCast_mul) (cited) — Standard: linearity of n ↦ n·v_ℓ(ϖ_O)
+- [Theorem 4.1.3.2.3.2.A1](../../../../../../../../long_paper.md#a-length_quot_span_eq_addVal) (cited) — Standard fact on discrete valuation rings: if a = uϖ^n, then O/aO has the composition series O ⊃ ϖO ⊃ … ⊃ ϖ^nO. See Serre, Local Fields, Ch. I, or Atiyah–Mac…
 
 ### Links
 
@@ -66,7 +76,7 @@
 >
 > 证明的关键是把缩放所用的指数控制在阶乘损失给出的预算内，而素数大、损失小时则需要直接估计。指数一旦超出预算，超出的部分就会在长度上界中被秩放大，而权值附近若有 ℓ 的倍数，直接估计就无法使用。借助稀疏性或精心选取的偏移量布置切点，可让[定理 4.1.3.2.3.2.2](4.1.3.2.3.2.2_exponent-bounds-cuts/) 所需的指数落在预算内，而较大的远端权值附近若有 ℓ 的倍数，就会通过阶乘乘积给损失至少贡献 h³，从而在损失小时排除这种倍数，使[定理 4.1.3.2.3.2.3](4.1.3.2.3.2.3_crystalline-classes-few-low-jumps/) 得以应用。
 
-#### 依赖 (7)
+#### 依赖 (12)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -88,6 +98,16 @@
 [命题 4.1.3.2.3.1.A8](../../../../../../../../long_paper.md#a-Lift-KummerChart-mem_cupOrthogonal_of_scaledCupBounds) (**AI 测试中提供**) · [命题 4.1.3.2.3.A20](../../../../../../../../long_paper.md#a-normLength_defect_le) (**AI 测试中提供**)
 
 [打开附录 A](../../../../../../../../long_paper.md#app-5-1-3-2-3-2)
+
+**引用的结果 (5)**
+
+引用了 5 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.2.1.1.A10](../../../../../../../../long_paper.md#a-relLength_eq_zero) (引用) — Standard: a module of length zero is zero
+- [定理 4.1.2.1.A3](../../../../../../../../long_paper.md#a-CoeffRing-normLength_addVal) (引用) — Standard: v_ℓ = v_O·v_ℓ(ϖ) for a uniformiser ϖ of O (e.g. Serre, Local Fields)
+- [定理 4.1.2.A8](../../../../../../../../long_paper.md#a-CoeffRing-normLength_mono) (引用) — Standard (division by the positive constant v_O(ℓ))
+- [定理 4.1.3.2.A1](../../../../../../../../long_paper.md#a-CoeffRing-normLength_natCast_mul) (引用) — Standard: linearity of n ↦ n·v_ℓ(ϖ_O)
+- [定理 4.1.3.2.3.2.A1](../../../../../../../../long_paper.md#a-length_quot_span_eq_addVal) (引用) — Standard fact on discrete valuation rings: if a = uϖ^n, then O/aO has the composition series O ⊃ ϖO ⊃ … ⊃ ϖ^nO. See Serre, Local Fields, Ch. I, or Atiyah–Mac…
 
 </details>
 

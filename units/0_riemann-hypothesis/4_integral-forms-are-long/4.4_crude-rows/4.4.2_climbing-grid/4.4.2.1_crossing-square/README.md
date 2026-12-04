@@ -16,7 +16,7 @@
 >
 > The proof hinges on giving the outgoing datum a short-sum form while preserving the exact exchange formula. The kernel divides roots of unity by the size of the change-of-basis group, so its weights may fail the short sum’s root-of-unity requirement. **Orbit averaging** normalizes the kernel by keeping one input matrix per orbit and scaling its weights to cancel the denominator. Equivariance ensures that every change-of-basis translate of this reweighting gives the same datum, and averaging these translates recovers the original formula.
 
-### Depends on (5)
+### Depends on (8)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -31,6 +31,14 @@
 [Lemma 4.4.2.1.A3](../../../../../../long_paper.md#a-injective_gl_inv_mul_mul) · [Lemma 4.4.2.1.A4](../../../../../../long_paper.md#a-graph-kernel-values) · [Lemma 4.4.2.1.A5](../../../../../../long_paper.md#a-graphKernel_equivariant) · [Lemma 4.4.2.1.A7](../../../../../../long_paper.md#a-Data-IsShortSum-bind)
 
 [Open Appendix A](../../../../../../long_paper.md#app-5-4-2-1)
+
+**Cited results (3)**
+
+3 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 3.1.1.1.3.3.A8](../../../../../../long_paper.md#a-det_fromBlocks_zero₂₁-) (cited) — Standard linear algebra
+- [Theorem 4.4.2.1.A1](../../../../../../long_paper.md#a-det_fromBlocks_one₂₂-) (cited) — Standard linear algebra: the determinant of a block-diagonal matrix (e.g. Lang, Algebra, Ch. XIII)
+- [Theorem 4.4.2.1.A2](../../../../../../long_paper.md#a-Modulus-isValuationPair_resRing) (cited) — Standard commutative algebra. By the Chinese remainder theorem, O_E/𝔪 is a finite product of rings O_E/𝔭^k, each a finite chain ring in which one of any two …
 
 ### Links
 
@@ -59,7 +67,7 @@
 >
 > 证明的关键是把换边后的格数据写成短和，同时保证交换公式仍然精确成立。核的权重是单位根除以换基群的阶，因而可能失去短和所要求的单位根性质。**按轨道平均**来归一化核时，每条轨道只保留一个输入矩阵作为代表，并放大其权重以消去分母。等变性保证这套缩放因子经任意换基平移后都给出同一个格数据，而对这些平移取平均就恢复了原公式。
 
-#### 依赖 (5)
+#### 依赖 (8)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -74,6 +82,14 @@
 [引理 4.4.2.1.A3](../../../../../../long_paper.md#a-injective_gl_inv_mul_mul) · [引理 4.4.2.1.A4](../../../../../../long_paper.md#a-graph-kernel-values) · [引理 4.4.2.1.A5](../../../../../../long_paper.md#a-graphKernel_equivariant) · [引理 4.4.2.1.A7](../../../../../../long_paper.md#a-Data-IsShortSum-bind)
 
 [打开附录 A](../../../../../../long_paper.md#app-5-4-2-1)
+
+**引用的结果 (3)**
+
+引用了 3 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 3.1.1.1.3.3.A8](../../../../../../long_paper.md#a-det_fromBlocks_zero₂₁-) (引用) — Standard linear algebra
+- [定理 4.4.2.1.A1](../../../../../../long_paper.md#a-det_fromBlocks_one₂₂-) (引用) — Standard linear algebra: the determinant of a block-diagonal matrix (e.g. Lang, Algebra, Ch. XIII)
+- [定理 4.4.2.1.A2](../../../../../../long_paper.md#a-Modulus-isValuationPair_resRing) (引用) — Standard commutative algebra. By the Chinese remainder theorem, O_E/𝔪 is a finite product of rings O_E/𝔭^k, each a finite chain ring in which one of any two …
 
 </details>
 

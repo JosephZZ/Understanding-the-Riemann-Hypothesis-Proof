@@ -16,7 +16,7 @@
 >
 > The proof hinges on keeping every real branching integral large enough in magnitude. A residual linear phase can make contributions near the identity cancel, letting the error swamp the main term. Phase cancellation by Lagrange interpolation uses the interlaced weights to build a rotation that preserves the indefinite Hermitian form and makes the two linear phase terms agree exactly. Laplace’s method then gives the required lower bound from the resulting Gaussian peak.
 
-### Depends on (8)
+### Depends on (16)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -37,6 +37,19 @@
 [Lemma 4.4.1.1.A1](../../../../../../long_paper.md#a-Data-abs_gridParam_le) · [Lemma 4.4.1.1.A2](../../../../../../long_paper.md#a-Data-exists_isSteep) · [Lemma 4.4.1.1.A3](../../../../../../long_paper.md#a-Data-hasGap_gridParam) · [Proposition 4.4.1.1.A4](../../../../../../long_paper.md#a-Data-hasLogBound_rootDisc) (**given to the AI**)
 
 [Open Appendix A](../../../../../../long_paper.md#app-5-4-1-1)
+
+**Cited results (8)**
+
+8 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.2.1.1.A25](../../../../../../long_paper.md#a-map_star_complex) (cited) — Standard property of CM fields
+- [Theorem 3.1.1.1.3.1.1.1.A5](../../../../../../long_paper.md#a-U-norm_inv) (cited) — Standard fact: J is a signed permutation matrix, so it is Euclidean unitary, and ‖gᴴ‖ = ‖g‖
+- [Theorem 4.4.1.1.A5](../../../../../../long_paper.md#a-HCParam-HasGap-mono) (cited) — Immediate from the definition of gap; standard (Harish-Chandra parameters of discrete series, e.g. Knapp, Representation Theory of Semisimple Groups, Ch. IX)
+- [Theorem 4.4.1.1.A6](../../../../../../long_paper.md#a-HCParam-HasGap-neg) (cited) — Immediate from the definition of gap, since distinctness, parity and differences are preserved under negation; standard
+- [Theorem 4.4.1.1.A7](../../../../../../long_paper.md#a-IsProperMap-monoidHom_id) (cited) — Standard topology
+- [Theorem 4.4.1.1.A10](../../../../../../long_paper.md#a-instIsMulRightInvariantSubtypeGeneralLinearGroupComplexMemSubgroupUVolume) (cited) — Standard: reductive groups are unimodular (e.g. Knapp, Lie Groups Beyond an Introduction, Ch. VIII)
+- [Theorem 4.4.1.1.A11](../../../../../../long_paper.md#a-isProperMap_inl) (cited) — Standard: a closed embedding of a closed subgroup
+- [Theorem 4.4.1.1.A12](../../../../../../long_paper.md#a-norm_fromBlocks) (cited) — Standard linear algebra
 
 ### Links
 
@@ -65,7 +78,7 @@
 >
 > 证明的关键在于，每个实位的分支积分都必须有足够大的绝对值。若线性相位没有消去，单位元附近的积分贡献就可能相互抵消，使主项被误差淹没。消去相位的办法是用拉格朗日插值从交错的权重构造一个保持不定厄米型的旋转，使两项线性相位完全吻合。这样，拉普拉斯法就能从得到的高斯峰推出所需的下界。
 
-#### 依赖 (8)
+#### 依赖 (16)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -86,6 +99,19 @@
 [引理 4.4.1.1.A1](../../../../../../long_paper.md#a-Data-abs_gridParam_le) · [引理 4.4.1.1.A2](../../../../../../long_paper.md#a-Data-exists_isSteep) · [引理 4.4.1.1.A3](../../../../../../long_paper.md#a-Data-hasGap_gridParam) · [命题 4.4.1.1.A4](../../../../../../long_paper.md#a-Data-hasLogBound_rootDisc) (**AI 测试中提供**)
 
 [打开附录 A](../../../../../../long_paper.md#app-5-4-1-1)
+
+**引用的结果 (8)**
+
+引用了 8 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.2.1.1.A25](../../../../../../long_paper.md#a-map_star_complex) (引用) — Standard property of CM fields
+- [定理 3.1.1.1.3.1.1.1.A5](../../../../../../long_paper.md#a-U-norm_inv) (引用) — Standard fact: J is a signed permutation matrix, so it is Euclidean unitary, and ‖gᴴ‖ = ‖g‖
+- [定理 4.4.1.1.A5](../../../../../../long_paper.md#a-HCParam-HasGap-mono) (引用) — Immediate from the definition of gap; standard (Harish-Chandra parameters of discrete series, e.g. Knapp, Representation Theory of Semisimple Groups, Ch. IX)
+- [定理 4.4.1.1.A6](../../../../../../long_paper.md#a-HCParam-HasGap-neg) (引用) — Immediate from the definition of gap, since distinctness, parity and differences are preserved under negation; standard
+- [定理 4.4.1.1.A7](../../../../../../long_paper.md#a-IsProperMap-monoidHom_id) (引用) — Standard topology
+- [定理 4.4.1.1.A10](../../../../../../long_paper.md#a-instIsMulRightInvariantSubtypeGeneralLinearGroupComplexMemSubgroupUVolume) (引用) — Standard: reductive groups are unimodular (e.g. Knapp, Lie Groups Beyond an Introduction, Ch. VIII)
+- [定理 4.4.1.1.A11](../../../../../../long_paper.md#a-isProperMap_inl) (引用) — Standard: a closed embedding of a closed subgroup
+- [定理 4.4.1.1.A12](../../../../../../long_paper.md#a-norm_fromBlocks) (引用) — Standard linear algebra
 
 </details>
 

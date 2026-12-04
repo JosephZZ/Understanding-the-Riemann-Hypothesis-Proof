@@ -16,7 +16,7 @@
 >
 > The partner sum hinges on finding a single cut on which each partner’s frame-value index divides its saturation index. The lattice-point count needs that divisibility to use the given weights, and each dimension lost weakens its bound. The orthogonal cut imposes just the first term’s frame conditions, so the same cut serves every partner. On it, link geometry puts the difference in the partner’s frame span, and congruence lets us divide by g to obtain integral lifts in its saturation lattice.
 
-### Depends on (13)
+### Depends on (19)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -37,6 +37,17 @@
 [Lemma 3.1.1.1.1.A18](../../../../../../../../long_paper.md#a-Filling-N_prime) · [Lemma 3.1.1.1.3.2.A1](../../../../../../../../long_paper.md#a-Filling-classCoord_gram) · [Lemma 3.1.1.1.3.2.A2](../../../../../../../../long_paper.md#a-Filling-eq_zero_of_ratMiddle_form_eq_zero) · [Lemma 3.1.1.1.3.2.A5](../../../../../../../../long_paper.md#a-Filling-submoduleIndex_gIdele_smul) · [Proposition 3.1.1.1.3.A9](../../../../../../../../long_paper.md#a-Filling-pow_le_tailScale) (**given to the AI**) · [Lemma 3.1.1.1.3.A13](../../../../../../../../long_paper.md#a-Filling-principalLevel_eq_unitaryLevel) · [Lemma 3.1.1.1.3.A16](../../../../../../../../long_paper.md#a-Filling-gram_classCoordX₀) · [Proposition 3.1.1.1.3.A19](../../../../../../../../long_paper.md#a-mem_link_iff_orthogonal) (**given to the AI**) · [Lemma 3.1.1.1.3.A22](../../../../../../../../long_paper.md#a-Filling-one_le_xRowsIndex_and_saturationIndex)
 
 [Open Appendix A](../../../../../../../../long_paper.md#app-4-1-1-1-3-2)
+
+**Cited results (6)**
+
+6 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 3.1.1.1.3.1.A7](../../../../../../../../long_paper.md#a-colLattice_le) (cited) — Background fact on lattices; cf. Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra
+- [Theorem 3.1.1.1.3.1.A8](../../../../../../../../long_paper.md#a-col_mem_colLattice) (cited) — Background fact on lattices; cf. Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra
+- [Theorem 3.1.1.1.3.2.A3](../../../../../../../../long_paper.md#a-Filling-exists_mul_eq_of_col_mem_range) (cited) — Standard linear algebra (e.g. Bourbaki, Algèbre, Ch. II)
+- [Theorem 3.1.1.1.3.2.A4](../../../../../../../../long_paper.md#a-Filling-submoduleIndex_dvd_of_le) (cited) — Standard group theory: K′/(K′ ∩ K) embeds in (P(M) + K)/K, which is a quotient of M/(M ∩ D) (e.g. Lang, Algebra, Ch. I)
+- [Theorem 3.1.1.1.3.2.A6](../../../../../../../../long_paper.md#a-IsIntMatrix-mulVec) (cited) — Standard: Ô is a ring
+- [Theorem 3.1.1.1.3.A4](../../../../../../../../long_paper.md#a-IsIntMatrix-mul) (cited) — Standard; only cited
 
 ### Links
 
@@ -65,7 +76,7 @@
 >
 > 配对项求和的关键是找到同一个截面，使每个配对项的标架取值指数都整除其饱和指数。格点计数要用原有权重，就必须有这一整除关系，而截面每少一维，计数上界就会变差。正交截取只施加首项标架给出的正交条件，因此同一截面适用于所有配对项。在这个截面上，链接的几何性质使差向量落在配对项对应的标架张成空间内，而同余条件保证除以 g 后得到的提升仍是其饱和格中的整向量。
 
-#### 依赖 (13)
+#### 依赖 (19)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -86,6 +97,17 @@
 [引理 3.1.1.1.1.A18](../../../../../../../../long_paper.md#a-Filling-N_prime) · [引理 3.1.1.1.3.2.A1](../../../../../../../../long_paper.md#a-Filling-classCoord_gram) · [引理 3.1.1.1.3.2.A2](../../../../../../../../long_paper.md#a-Filling-eq_zero_of_ratMiddle_form_eq_zero) · [引理 3.1.1.1.3.2.A5](../../../../../../../../long_paper.md#a-Filling-submoduleIndex_gIdele_smul) · [命题 3.1.1.1.3.A9](../../../../../../../../long_paper.md#a-Filling-pow_le_tailScale) (**AI 测试中提供**) · [引理 3.1.1.1.3.A13](../../../../../../../../long_paper.md#a-Filling-principalLevel_eq_unitaryLevel) · [引理 3.1.1.1.3.A16](../../../../../../../../long_paper.md#a-Filling-gram_classCoordX₀) · [命题 3.1.1.1.3.A19](../../../../../../../../long_paper.md#a-mem_link_iff_orthogonal) (**AI 测试中提供**) · [引理 3.1.1.1.3.A22](../../../../../../../../long_paper.md#a-Filling-one_le_xRowsIndex_and_saturationIndex)
 
 [打开附录 A](../../../../../../../../long_paper.md#app-4-1-1-1-3-2)
+
+**引用的结果 (6)**
+
+引用了 6 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 3.1.1.1.3.1.A7](../../../../../../../../long_paper.md#a-colLattice_le) (引用) — Background fact on lattices; cf. Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra
+- [定理 3.1.1.1.3.1.A8](../../../../../../../../long_paper.md#a-col_mem_colLattice) (引用) — Background fact on lattices; cf. Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra
+- [定理 3.1.1.1.3.2.A3](../../../../../../../../long_paper.md#a-Filling-exists_mul_eq_of_col_mem_range) (引用) — Standard linear algebra (e.g. Bourbaki, Algèbre, Ch. II)
+- [定理 3.1.1.1.3.2.A4](../../../../../../../../long_paper.md#a-Filling-submoduleIndex_dvd_of_le) (引用) — Standard group theory: K′/(K′ ∩ K) embeds in (P(M) + K)/K, which is a quotient of M/(M ∩ D) (e.g. Lang, Algebra, Ch. I)
+- [定理 3.1.1.1.3.2.A6](../../../../../../../../long_paper.md#a-IsIntMatrix-mulVec) (引用) — Standard: Ô is a ring
+- [定理 3.1.1.1.3.A4](../../../../../../../../long_paper.md#a-IsIntMatrix-mul) (引用) — Standard; only cited
 
 </details>
 

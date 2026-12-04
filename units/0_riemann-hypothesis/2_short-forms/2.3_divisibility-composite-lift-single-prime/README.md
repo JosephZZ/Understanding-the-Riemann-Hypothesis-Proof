@@ -16,7 +16,7 @@
 >
 > At small non-split primes, the jet exponents must still cover the gain up to the allowed loss after subtracting interactions between columns at paired places. A coarse bound on these subtractions can leave too few powers of p to guarantee the required divisibility of the composite lift. The place-by-place comparison expands the weighted column count as a geometric series and matches what survives subtraction to the gain at each place and exponent. This isolates collisions between unprotected tops as the only losses that may exceed the allowance.
 
-### Depends on (45)
+### Depends on (47)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -48,6 +48,13 @@ Also given to the AI: [Claim 2.3a](paper.md#l-3-3a) · [Lemma 2.3h](paper.md#l-3
 
 [Open Appendix A](../../../../long_paper.md#app-3-3)
 
+**Cited results (2)**
+
+2 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.A2](../../../../long_paper.md#a-norm_p_eq_inv) (cited) — Standard fact about the normalised p-adic absolute value (any text on p-adic numbers, e.g. Koblitz, p-adic Numbers, p-adic Analysis, and Zeta-Functions)
+- [Theorem 2.A8](../../../../long_paper.md#a-weylGauge_smul) (cited) — Standard: the sup-norm of coordinates over a valued field is absolutely homogeneous (any text on non-archimedean normed spaces)
+
 ### Links
 
 - Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.3.3>
@@ -75,7 +82,7 @@ Also given to the AI: [Claim 2.3a](paper.md#l-3-3a) · [Lemma 2.3h](paper.md#l-3
 >
 > 在较小的非分裂素数处，扣除配对位置之间的列相互作用后，喷射指数仍须达到增益所要求的水平，差额只能在允许损失之内。若对扣除项估计过粗，所得的 p 的幂次就可能不足以保证复合提升所需的整除性。逐位置比较法将列的加权计数展开成几何级数，再按位置和指数把扣除后的余量与增益逐项对应起来。这样便看出，只有两个未受保护的顶位发生碰撞，才可能使损失超出限额。
 
-#### 依赖 (45)
+#### 依赖 (47)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -106,6 +113,13 @@ AI 测试中还提供了：[断言 2.3a](paper.md#l-3-3a) · [引理 2.3h](paper
 [引理 2.1.1.1.1.A17](../../../../long_paper.md#a-isAdmissibleComb_name) · [引理 2.2.A2](../../../../long_paper.md#a-Data-exists_chain_eq_sum) · [引理 2.2.A7](../../../../long_paper.md#a-Data-principalLevel_le_columnLevel) · [引理 2.3.A1](../../../../long_paper.md#a-IndexDvd-of_le) · [引理 2.3.1.A11](../../../../long_paper.md#a-IsSplitLevel-pairWeilFinite_name) · [引理 2.3.A2](../../../../long_paper.md#a-IndexDvd-comap) · [引理 2.3.2.A2](../../../../long_paper.md#a-Data-IsMarked-not_dvd_gProd_mul_N) · [引理 2.3.2.A4](../../../../long_paper.md#a-Data-norm_star_piG_le_one) · [引理 2.3.A3](../../../../long_paper.md#a-HasType-prod) · [引理 2.3.A4](../../../../long_paper.md#a-Data-le_loss) · [引理 2.3.4.A9](../../../../long_paper.md#a-Data-IsMarked-star_ne) · [引理 2.3.4.A10](../../../../long_paper.md#a-Data-IsMarked-valuation_p) · [引理 2.3.4.A11](../../../../long_paper.md#a-Data-IsMarked-maxCompactAt_le_columnLevel) · [引理 2.3.A5](../../../../long_paper.md#a-Data-collisionSum_le) · [引理 2.3.A6](../../../../long_paper.md#a-Data-mul_collisionSum_le_loss) · [命题 2.3.A7](../../../../long_paper.md#a-Data-exists_isMarked) (**AI 测试中提供**) · [引理 2.3.A8](../../../../long_paper.md#a-Data-IsMarked-card_le) · [引理 2.3.A9](../../../../long_paper.md#a-Data-IsFullMark-collisionSum_evenPlaces_eq_zero) · [命题 2.3.A10](../../../../long_paper.md#a-Data-IsMarked-sum_lowColumns_le) (**AI 测试中提供**) · [引理 2.3.A12](../../../../long_paper.md#a-Data-IsGoodDatum-gaugeLe_one) · [引理 2.3.A13](../../../../long_paper.md#a-Data-isSplitLevel_nonInducedPlaces) · [命题 2.3.A14](../../../../long_paper.md#a-Data-exists_indexDvd_fourierOp_pow) (**AI 测试中提供**) · [引理 2.3.A15](../../../../long_paper.md#a-Data-IsGoodDatum-gaugeLe_chain) · [引理 2.3.A16](../../../../long_paper.md#a-Data-GaugeLe-restrictToY_of_diag) · [引理 2.3.A17](../../../../long_paper.md#a-Data-GaugeLe-restrictToY) · [引理 2.3.A18](../../../../long_paper.md#a-Data-adeleExtension_map_diagN) · [引理 2.3.A19](../../../../long_paper.md#a-Data-atPlaces_conj_mem_mirabolic) · [引理 2.3.A20](../../../../long_paper.md#a-IsSplitLevel-isSchwartzBruhat_liftFn) · [引理 2.3.A21](../../../../long_paper.md#a-Data-isLevel_columnLevel) · [引理 2.3.A23](../../../../long_paper.md#a-Parameters-norm_jet_jetSeries_le_one) · [引理 2.3.A25](../../../../long_paper.md#a-Parameters-finHeisOp_mem_standardData) · [引理 2.3.A26](../../../../long_paper.md#a-Kernel-smul_mem_raises) · [引理 2.3.A27](../../../../long_paper.md#a-Data-N_modEq_one)
 
 [打开附录 A](../../../../long_paper.md#app-3-3)
+
+**引用的结果 (2)**
+
+引用了 2 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.A2](../../../../long_paper.md#a-norm_p_eq_inv) (引用) — Standard fact about the normalised p-adic absolute value (any text on p-adic numbers, e.g. Koblitz, p-adic Numbers, p-adic Analysis, and Zeta-Functions)
+- [定理 2.A8](../../../../long_paper.md#a-weylGauge_smul) (引用) — Standard: the sup-norm of coordinates over a valued field is absolutely homogeneous (any text on non-archimedean normed spaces)
 
 </details>
 

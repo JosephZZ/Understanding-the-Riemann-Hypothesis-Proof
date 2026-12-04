@@ -16,6 +16,15 @@
 >
 > The proof hinges on isolating the pairing identity that lets a single functional determine the whole homomorphism. Polarization gives only a signed sum of four terms, so the differences within the two pairs can cancel each other. Separation by scalar conjugation rescales the inputs of the two pairs by reciprocal factors, so aligning one pair and subtracting forces the other pair’s difference to vanish on every multiple of the unit s² − 1, hence on every input.
 
+### Depends on (2)
+
+**Cited results (2)**
+
+2 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.2.1.1.1.1.A1](../../../../../../../../../long_paper.md#a-card_hom_QZ) (cited) — Standard duality for finite abelian groups; e.g. S. Lang, Algebra, Ch. I, §9 (the dual group of a finite abelian group)
+- [Theorem 4.1.2.1.1.1.1.A2](../../../../../../../../../long_paper.md#a-instFiniteAddMonoidHomQZ) (cited) — Standard fact about duals of finite abelian groups; e.g. S. Lang, Algebra, Ch. I, §9
+
 ### Links
 
 - Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.1.2.3.1.1.1>
@@ -42,6 +51,15 @@
 > **关键** · 技巧：**利用标量共轭分离配对项**
 >
 > 证明的关键是分离出一个配对恒等式，使单个泛函足以确定整个同态。极化只给出四项的带符号和，两对项各自的差可能相互抵消。标量共轭分离法用互为倒数的因子缩放两对项的输入，将其中一对的输入对齐后把两个等式相减，就能迫使另一对项的差在单位 s² − 1 的所有倍数上为零，因而在所有输入上都为零。
+
+#### 依赖 (2)
+
+**引用的结果 (2)**
+
+引用了 2 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.2.1.1.1.1.A1](../../../../../../../../../long_paper.md#a-card_hom_QZ) (引用) — Standard duality for finite abelian groups; e.g. S. Lang, Algebra, Ch. I, §9 (the dual group of a finite abelian group)
+- [定理 4.1.2.1.1.1.1.A2](../../../../../../../../../long_paper.md#a-instFiniteAddMonoidHomQZ) (引用) — Standard fact about duals of finite abelian groups; e.g. S. Lang, Algebra, Ch. I, §9
 
 </details>
 

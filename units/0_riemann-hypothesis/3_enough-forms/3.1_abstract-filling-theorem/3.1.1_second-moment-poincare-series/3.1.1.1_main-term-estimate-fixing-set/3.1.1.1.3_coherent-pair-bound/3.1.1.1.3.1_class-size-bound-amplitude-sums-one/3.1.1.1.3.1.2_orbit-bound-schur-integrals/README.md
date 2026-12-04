@@ -16,7 +16,7 @@
 >
 > The proof hinges on bounding the infinite orbit’s total weight pointwise within each residue class after shifting the averaging regions. Overlapping shifts would make terms contribute from different evaluation points, so a single box count would miss part of the weight. Disjointness of translated averaging regions follows from integrality, since overlap would make the shift difference so small at every infinite place that it must vanish. Terms sharing a shift have frame images differing only along isotropic frame directions, so one box count and one kernel integral suffice per class.
 
-### Depends on (28)
+### Depends on (32)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -38,6 +38,15 @@
 [Lemma 3.1.1.A1](../../../../../../../../../long_paper.md#a-Filling-k_le_b) · [Lemma 3.1.1.1.A1](../../../../../../../../../long_paper.md#a-Filling-levelPrime_prime) · [Lemma 3.1.1.1.1.A18](../../../../../../../../../long_paper.md#a-Filling-N_prime) · [Lemma 3.1.1.1.3.1.1.A10](../../../../../../../../../long_paper.md#a-Filling-isIntegral_frameProducts) · [Lemma 3.1.1.1.3.1.1.A12](../../../../../../../../../long_paper.md#a-Filling-ϱ_le) · [Lemma 3.1.1.1.3.1.2.A1](../../../../../../../../../long_paper.md#a-Filling-IsAdmissible-N_le) · [Lemma 3.1.1.1.3.1.2.A2](../../../../../../../../../long_paper.md#a-Filling-IsAdmissible-one_le_abs_kappa) · [Lemma 3.1.1.1.3.1.2.A3](../../../../../../../../../long_paper.md#a-Filling-col_eq_zero_of_norm_lt_one) · [Lemma 3.1.1.1.3.1.2.A4](../../../../../../../../../long_paper.md#a-Filling-det_submatrix_realFrameGram_ratToInf) · [Lemma 3.1.1.1.3.1.2.A5](../../../../../../../../../long_paper.md#a-Filling-frameVector_sub_eq_sum) · [Lemma 3.1.1.1.3.1.2.A6](../../../../../../../../../long_paper.md#a-Filling-kappa_ne_zero) · [Lemma 3.1.1.1.3.1.2.A7](../../../../../../../../../long_paper.md#a-Filling-le_g) · [Lemma 3.1.1.1.3.1.2.A9](../../../../../../../../../long_paper.md#a-Filling-terms_of_class_spec) · [Lemma 3.1.1.1.3.1.2.A11](../../../../../../../../../long_paper.md#a-IsNormalForm-besselU_mul) · [Lemma 3.1.1.1.3.1.2.A12](../../../../../../../../../long_paper.md#a-IsNormalForm-ratToInf) · [Lemma 3.1.1.1.3.1.2.A13](../../../../../../../../../long_paper.md#a-frameVolume_mul_left) · [Lemma 3.1.1.1.3.1.2.A14](../../../../../../../../../long_paper.md#a-frameX₀Part_unipotentOf_inv_mul) · [Lemma 3.1.1.1.3.1.2.A17](../../../../../../../../../long_paper.md#a-realFrameGram_mul_invariant) · [Lemma 3.1.1.1.3.2.1.A12](../../../../../../../../../long_paper.md#a-Filling-tsum_le_of_colouring) · [Proposition 3.1.1.1.3.A9](../../../../../../../../../long_paper.md#a-Filling-pow_le_tailScale) (**given to the AI**) · [Lemma 3.1.1.1.3.A22](../../../../../../../../../long_paper.md#a-Filling-one_le_xRowsIndex_and_saturationIndex) · [Lemma 3.1.1.1.A14](../../../../../../../../../long_paper.md#a-Filling-realFrameGram_ratToInf) · [Lemma 3.1.1.1.A18](../../../../../../../../../long_paper.md#a-Filling-frameGram_termPosition)
 
 [Open Appendix A](../../../../../../../../../long_paper.md#app-4-1-1-1-3-1-2)
+
+**Cited results (4)**
+
+4 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 3.1.1.1.3.A1](../../../../../../../../../long_paper.md#a-abs_norm_eq_prod_norm_sq) (cited) — Standard fact (the norm is the product over all embeddings, which come in conjugate pairs); only cited
+- [Theorem 3.1.1.1.3.1.1.A16](../../../../../../../../../long_paper.md#a-one_le_prod_norm_Φ) (cited) — Standard background: the norm of a nonzero algebraic integer is a nonzero rational integer; no specific citation
+- [Theorem 3.1.1.1.3.1.2.A15](../../../../../../../../../long_paper.md#a-lintegral_pi_prod) (cited) — Standard measure theory (Tonelli's theorem), e.g. Folland, Real Analysis, §2.5
+- [Theorem 3.1.1.1.3.1.2.A16](../../../../../../../../../long_paper.md#a-mem_besselU0_iff_unipotentOf) (cited) — Standard structure of the unipotent radical of the Bessel subgroup (Heisenberg-type coordinates); background result
 
 ### Links
 
@@ -66,7 +75,7 @@
 >
 > 证明的难点在于，平移平均区域后，必须逐点控制同一剩余类中所有轨道项的总权重。若不同平移得到的区域有重叠，重叠处的各项就会在不同的点取值，一次盒内计数便无法涵盖全部权重。整性保证不同平移得到的平均区域互不相交，因为一旦重叠，平移之差在每个无穷位都小到只能为零。共用同一个平移的项，其标架像只在迷向标架方向上有差异，因此每个剩余类只需一次盒内计数和一个核积分。
 
-#### 依赖 (28)
+#### 依赖 (32)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -88,6 +97,15 @@
 [引理 3.1.1.A1](../../../../../../../../../long_paper.md#a-Filling-k_le_b) · [引理 3.1.1.1.A1](../../../../../../../../../long_paper.md#a-Filling-levelPrime_prime) · [引理 3.1.1.1.1.A18](../../../../../../../../../long_paper.md#a-Filling-N_prime) · [引理 3.1.1.1.3.1.1.A10](../../../../../../../../../long_paper.md#a-Filling-isIntegral_frameProducts) · [引理 3.1.1.1.3.1.1.A12](../../../../../../../../../long_paper.md#a-Filling-ϱ_le) · [引理 3.1.1.1.3.1.2.A1](../../../../../../../../../long_paper.md#a-Filling-IsAdmissible-N_le) · [引理 3.1.1.1.3.1.2.A2](../../../../../../../../../long_paper.md#a-Filling-IsAdmissible-one_le_abs_kappa) · [引理 3.1.1.1.3.1.2.A3](../../../../../../../../../long_paper.md#a-Filling-col_eq_zero_of_norm_lt_one) · [引理 3.1.1.1.3.1.2.A4](../../../../../../../../../long_paper.md#a-Filling-det_submatrix_realFrameGram_ratToInf) · [引理 3.1.1.1.3.1.2.A5](../../../../../../../../../long_paper.md#a-Filling-frameVector_sub_eq_sum) · [引理 3.1.1.1.3.1.2.A6](../../../../../../../../../long_paper.md#a-Filling-kappa_ne_zero) · [引理 3.1.1.1.3.1.2.A7](../../../../../../../../../long_paper.md#a-Filling-le_g) · [引理 3.1.1.1.3.1.2.A9](../../../../../../../../../long_paper.md#a-Filling-terms_of_class_spec) · [引理 3.1.1.1.3.1.2.A11](../../../../../../../../../long_paper.md#a-IsNormalForm-besselU_mul) · [引理 3.1.1.1.3.1.2.A12](../../../../../../../../../long_paper.md#a-IsNormalForm-ratToInf) · [引理 3.1.1.1.3.1.2.A13](../../../../../../../../../long_paper.md#a-frameVolume_mul_left) · [引理 3.1.1.1.3.1.2.A14](../../../../../../../../../long_paper.md#a-frameX₀Part_unipotentOf_inv_mul) · [引理 3.1.1.1.3.1.2.A17](../../../../../../../../../long_paper.md#a-realFrameGram_mul_invariant) · [引理 3.1.1.1.3.2.1.A12](../../../../../../../../../long_paper.md#a-Filling-tsum_le_of_colouring) · [命题 3.1.1.1.3.A9](../../../../../../../../../long_paper.md#a-Filling-pow_le_tailScale) (**AI 测试中提供**) · [引理 3.1.1.1.3.A22](../../../../../../../../../long_paper.md#a-Filling-one_le_xRowsIndex_and_saturationIndex) · [引理 3.1.1.1.A14](../../../../../../../../../long_paper.md#a-Filling-realFrameGram_ratToInf) · [引理 3.1.1.1.A18](../../../../../../../../../long_paper.md#a-Filling-frameGram_termPosition)
 
 [打开附录 A](../../../../../../../../../long_paper.md#app-4-1-1-1-3-1-2)
+
+**引用的结果 (4)**
+
+引用了 4 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 3.1.1.1.3.A1](../../../../../../../../../long_paper.md#a-abs_norm_eq_prod_norm_sq) (引用) — Standard fact (the norm is the product over all embeddings, which come in conjugate pairs); only cited
+- [定理 3.1.1.1.3.1.1.A16](../../../../../../../../../long_paper.md#a-one_le_prod_norm_Φ) (引用) — Standard background: the norm of a nonzero algebraic integer is a nonzero rational integer; no specific citation
+- [定理 3.1.1.1.3.1.2.A15](../../../../../../../../../long_paper.md#a-lintegral_pi_prod) (引用) — Standard measure theory (Tonelli's theorem), e.g. Folland, Real Analysis, §2.5
+- [定理 3.1.1.1.3.1.2.A16](../../../../../../../../../long_paper.md#a-mem_besselU0_iff_unipotentOf) (引用) — Standard structure of the unipotent radical of the Bessel subgroup (Heisenberg-type coordinates); background result
 
 </details>
 

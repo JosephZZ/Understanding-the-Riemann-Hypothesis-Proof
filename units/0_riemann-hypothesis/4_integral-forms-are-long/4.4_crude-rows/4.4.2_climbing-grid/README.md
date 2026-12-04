@@ -16,7 +16,7 @@
 >
 > The move between adjacent diagonal nodes hinges on matching the two theta-kernel factorizations on the common space W. If the incoming Fourier weights are off, the square law cannot link the periods and pass proportionality back. Two seesaws bring both periods to W, where Fourier duality for a line uses splitting characters from odd ranks to sum over rows k with weights from column x₂. Using the square law, [Theorem 4.4.2.1](4.4.2.1_crossing-square/) gives (5.2), which §5.6 uses to match the averages up to a scalar, with y₂ supplying outgoing indicator weights.
 
-### Depends on (15)
+### Depends on (27)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -37,6 +37,23 @@ Also given to the AI: [Theorem 4.2.1.1 · One square](../../4.2_determinant-chai
 [Lemma 4.1.3.2.3.A1](../../../../../long_paper.md#a-Data-t_odd) · [Lemma 4.2.A1](../../../../../long_paper.md#a-Data-CostsSquares-mul) · [Lemma 4.2.1.A4](../../../../../long_paper.md#a-Data-CostsSquares-one) · [Lemma 4.2.1.A5](../../../../../long_paper.md#a-Data-card_gridIndex) · [Proposition 4.2.1.A8](../../../../../long_paper.md#a-Data-exists_isTameFor_costsSquares_one) (**given to the AI**) · [Lemma 4.2.1.A13](../../../../../long_paper.md#a-Data-omega_eq_one_of_not_isChosen) · [Lemma 4.2.A2](../../../../../long_paper.md#a-Data-CostsSquares-of_norm_sq_eq_mul_card_zpow) · [Lemma 4.2.A12](../../../../../long_paper.md#a-Data-omega_zpow_ne_one) · [Lemma 4.4.2.A1](../../../../../long_paper.md#a-Data-card_gridIndex_le) · [Lemma 4.4.2.A2](../../../../../long_paper.md#a-Data-gridSpace_diag) · [Lemma 4.4.2.A3](../../../../../long_paper.md#a-Data-gridSpace_subdiag) · [Lemma 4.4.2.A4](../../../../../long_paper.md#a-Data-isEdgeFamily_grid) · [Lemma 4.4.2.A5](../../../../../long_paper.md#a-Data-mu₀_hasWeight)
 
 [Open Appendix A](../../../../../long_paper.md#app-5-4-2)
+
+**Cited results (12)**
+
+12 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.1.A18](../../../../../long_paper.md#a-isVacuum_realVac) (cited) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [Theorem 4.2.1.1.A6](../../../../../long_paper.md#a-continuous_pairTheta) (cited) — Weil, Sur certains groupes d'opérateurs unitaires
+- [Theorem 4.2.1.1.A9](../../../../../long_paper.md#a-mem_rename_range_mul) (cited) — Standard algebra (expand into monomials)
+- [Theorem 4.2.1.1.A11](../../../../../long_paper.md#a-modKernel_sum_left) (cited) — Standard seesaw factorization of the Weil representation; no specific source recorded
+- [Theorem 4.2.1.1.A22](../../../../../long_paper.md#a-modKernel_sum_right) (cited) — Standard seesaw factorization of the Weil representation; no specific source recorded
+- [Theorem 4.2.1.A2](../../../../../long_paper.md#a-AutChar-HasWeight-mul) (cited) — Standard property of Hecke characters; background result
+- [Theorem 4.2.1.A32](../../../../../long_paper.md#a-negCount_sumElim) (cited) — Elementary counting; background result
+- [Theorem 4.3.1.1.A9](../../../../../long_paper.md#a-modKernel_reindex) (cited) — Standard naturality of the Weil representation under isometries; background result
+- [Theorem 4.4.2.A6](../../../../../long_paper.md#a-Space-integrable_moderate_mul_forms) (cited) — Howe, Transcending classical invariant theory, JAMS 2 (1989); Rallis, Injectivity properties of liftings associated to Weil representations
+- [Theorem 4.4.2.A7](../../../../../long_paper.md#a-ThetaKernel-isModerate) (cited) — Standard estimate for theta functions of the Weil representation (e.g. Weil, Sur certains groupes d'opérateurs unitaires)
+- [Theorem 4.4.2.A8](../../../../../long_paper.md#a-exists_modKernel_flip_line) (cited) — J.-S. Li, Crelle 428 (1992) (Fourier duality of the Weil representation for a line); the core idea names it because it turns the line kernel of the diagonal …
+- [Theorem 4.4.2.A9](../../../../../long_paper.md#a-seesaw_periods) (cited) — S. Kudla, Seesaw dual reductive pairs (1984); Howe, JAMS 2 (1989); Rallis, Injectivity properties of liftings associated to Weil representations. The core id…
 
 ### Links
 
@@ -65,7 +82,7 @@ Also given to the AI: [Theorem 4.2.1.1 · One square](../../4.2_determinant-chai
 >
 > 在相邻的对角节点之间过渡，关键在于让两种 theta 核分解在公共空间 W 上衔接起来。若入边的傅里叶权重有偏差，方格律就无法联结两侧的周期，也就无法把比例关系传回前一个节点。两次应用跷跷板恒等式把两侧的周期转到 W 上，再借助奇数秩给出的分裂特征标，利用直线的傅里叶对偶对行指标 k 求和，权重来自列 x₂。[定理 4.4.2.1](4.4.2.1_crossing-square/) 以方格律为假设得到 (5.2)，第 5.6 节用它将两侧的平均值联系起来，两者相差一个标量因子，出边的权重由 y₂ 的示性函数给出。
 
-#### 依赖 (15)
+#### 依赖 (27)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -86,6 +103,23 @@ AI 测试中还提供了：[定理 4.2.1.1 · 单个方格](../../4.2_determinan
 [引理 4.1.3.2.3.A1](../../../../../long_paper.md#a-Data-t_odd) · [引理 4.2.A1](../../../../../long_paper.md#a-Data-CostsSquares-mul) · [引理 4.2.1.A4](../../../../../long_paper.md#a-Data-CostsSquares-one) · [引理 4.2.1.A5](../../../../../long_paper.md#a-Data-card_gridIndex) · [命题 4.2.1.A8](../../../../../long_paper.md#a-Data-exists_isTameFor_costsSquares_one) (**AI 测试中提供**) · [引理 4.2.1.A13](../../../../../long_paper.md#a-Data-omega_eq_one_of_not_isChosen) · [引理 4.2.A2](../../../../../long_paper.md#a-Data-CostsSquares-of_norm_sq_eq_mul_card_zpow) · [引理 4.2.A12](../../../../../long_paper.md#a-Data-omega_zpow_ne_one) · [引理 4.4.2.A1](../../../../../long_paper.md#a-Data-card_gridIndex_le) · [引理 4.4.2.A2](../../../../../long_paper.md#a-Data-gridSpace_diag) · [引理 4.4.2.A3](../../../../../long_paper.md#a-Data-gridSpace_subdiag) · [引理 4.4.2.A4](../../../../../long_paper.md#a-Data-isEdgeFamily_grid) · [引理 4.4.2.A5](../../../../../long_paper.md#a-Data-mu₀_hasWeight)
 
 [打开附录 A](../../../../../long_paper.md#app-5-4-2)
+
+**引用的结果 (12)**
+
+引用了 12 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.1.A18](../../../../../long_paper.md#a-isVacuum_realVac) (引用) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [定理 4.2.1.1.A6](../../../../../long_paper.md#a-continuous_pairTheta) (引用) — Weil, Sur certains groupes d'opérateurs unitaires
+- [定理 4.2.1.1.A9](../../../../../long_paper.md#a-mem_rename_range_mul) (引用) — Standard algebra (expand into monomials)
+- [定理 4.2.1.1.A11](../../../../../long_paper.md#a-modKernel_sum_left) (引用) — Standard seesaw factorization of the Weil representation; no specific source recorded
+- [定理 4.2.1.1.A22](../../../../../long_paper.md#a-modKernel_sum_right) (引用) — Standard seesaw factorization of the Weil representation; no specific source recorded
+- [定理 4.2.1.A2](../../../../../long_paper.md#a-AutChar-HasWeight-mul) (引用) — Standard property of Hecke characters; background result
+- [定理 4.2.1.A32](../../../../../long_paper.md#a-negCount_sumElim) (引用) — Elementary counting; background result
+- [定理 4.3.1.1.A9](../../../../../long_paper.md#a-modKernel_reindex) (引用) — Standard naturality of the Weil representation under isometries; background result
+- [定理 4.4.2.A6](../../../../../long_paper.md#a-Space-integrable_moderate_mul_forms) (引用) — Howe, Transcending classical invariant theory, JAMS 2 (1989); Rallis, Injectivity properties of liftings associated to Weil representations
+- [定理 4.4.2.A7](../../../../../long_paper.md#a-ThetaKernel-isModerate) (引用) — Standard estimate for theta functions of the Weil representation (e.g. Weil, Sur certains groupes d'opérateurs unitaires)
+- [定理 4.4.2.A8](../../../../../long_paper.md#a-exists_modKernel_flip_line) (引用) — J.-S. Li, Crelle 428 (1992) (Fourier duality of the Weil representation for a line); the core idea names it because it turns the line kernel of the diagonal …
+- [定理 4.4.2.A9](../../../../../long_paper.md#a-seesaw_periods) (引用) — S. Kudla, Seesaw dual reductive pairs (1984); Howe, JAMS 2 (1989); Rallis, Injectivity properties of liftings associated to Weil representations. The core id…
 
 </details>
 

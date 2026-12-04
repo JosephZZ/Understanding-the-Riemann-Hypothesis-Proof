@@ -16,7 +16,7 @@
 >
 > The proof hinges on making the class-size products for pairs left out of the link energy small enough that their sum fits within the error bound. Shared directions pair to zero, so a nonzero intersection makes the full pairing determinant vanish, and coincident links leave no transverse directions. Applied in both orders, [Theorem 3.1.1.1.3.4](3.1.1.1.3.4_link-pairing-estimate/) lets the product formula turn divisibility of the transverse pairing into a saving while retaining the gain from the fixing condition when top-level links coincide.
 
-### Depends on (25)
+### Depends on (32)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -42,6 +42,18 @@ Also given to the AI: [Proposition 3.1.1.1.3.4.A9](../../../../../../../long_pap
 [Lemma 3.1.1.1.3.A6](../../../../../../../long_paper.md#a-Filling-submoduleIndex_smul_intVectors) · [Lemma 3.1.1.1.3.A7](../../../../../../../long_paper.md#a-Filling-IsAdmissible-codimFactor_le_one) · [Lemma 3.1.1.1.3.A8](../../../../../../../long_paper.md#a-Filling-IsAdmissible-mainEnergy_le) · [Proposition 3.1.1.1.3.A9](../../../../../../../long_paper.md#a-Filling-pow_le_tailScale) (**given to the AI**) · [Lemma 3.1.1.1.3.A10](../../../../../../../long_paper.md#a-Filling-summable_amplitude) · [Lemma 3.1.1.1.3.A11](../../../../../../../long_paper.md#a-Filling-termsOver-mul) · [Lemma 3.1.1.1.3.A12](../../../../../../../long_paper.md#a-Filling-termsOver-inv) · [Lemma 3.1.1.1.3.A13](../../../../../../../long_paper.md#a-Filling-principalLevel_eq_unitaryLevel) · [Lemma 3.1.1.1.3.A14](../../../../../../../long_paper.md#a-Filling-isUnimodular_latMiddle) · [Lemma 3.1.1.1.3.A15](../../../../../../../long_paper.md#a-Filling-classCoord_conj_splitGram) · [Lemma 3.1.1.1.3.A16](../../../../../../../long_paper.md#a-Filling-gram_classCoordX₀) · [Lemma 3.1.1.1.3.A17](../../../../../../../long_paper.md#a-Filling-gram_linkForm_eq_zero_of_le_link) · [Lemma 3.1.1.1.3.A18](../../../../../../../long_paper.md#a-Filling-finrank_link) · [Proposition 3.1.1.1.3.A19](../../../../../../../long_paper.md#a-mem_link_iff_orthogonal) (**given to the AI**) · [Lemma 3.1.1.1.3.A20](../../../../../../../long_paper.md#a-Filling-linkMetric_posDef) · [Lemma 3.1.1.1.3.A21](../../../../../../../long_paper.md#a-Filling-HasLevel-minorNorm_pos) · [Lemma 3.1.1.1.3.A22](../../../../../../../long_paper.md#a-Filling-one_le_xRowsIndex_and_saturationIndex) · [Lemma 3.1.1.1.3.A23](../../../../../../../long_paper.md#a-Filling-liouville_gram)
 
 [Open Appendix A](../../../../../../../long_paper.md#app-4-1-1-1-3)
+
+**Cited results (7)**
+
+7 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.2.1.1.A25](../../../../../../../long_paper.md#a-map_star_complex) (cited) — Standard property of CM fields
+- [Theorem 3.1.1.1.1.A16](../../../../../../../long_paper.md#a-Membership-mem-isIntMatrix) (cited) — Background (Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra)
+- [Theorem 3.1.1.1.3.A1](../../../../../../../long_paper.md#a-abs_norm_eq_prod_norm_sq) (cited) — Standard fact (the norm is the product over all embeddings, which come in conjugate pairs); only cited
+- [Theorem 3.1.1.1.3.A2](../../../../../../../long_paper.md#a-genIndex_natCast) (cited) — Standard (index of nO in O is n^{[E:ℚ]}); only cited
+- [Theorem 3.1.1.1.3.A3](../../../../../../../long_paper.md#a-one_le_genIndex) (cited) — Standard fact about indices of open subgroups; only cited
+- [Theorem 3.1.1.1.3.A4](../../../../../../../long_paper.md#a-IsIntMatrix-mul) (cited) — Standard; only cited
+- [Theorem 3.1.1.1.3.A5](../../../../../../../long_paper.md#a-IsIntMatrix-det_mem) (cited) — Standard; only cited
 
 ### Links
 
@@ -70,7 +82,7 @@ Also given to the AI: [Proposition 3.1.1.1.3.4.A9](../../../../../../../long_pap
 >
 > 证明的关键是压低链能量未涵盖的那些配对的类大小乘积，使它们的总和落在所需的误差范围内。公共方向与两边的配对都为零，因此只要交集非零，完整配对的行列式就为零，而两条链重合时，横向方向也全部消失。对每一对按两个次序应用[定理 3.1.1.1.3.4](3.1.1.1.3.4_link-pairing-estimate/)，就能用乘积公式把横向配对的整除性转化为增益，并在最高层的两条链重合时保住固定条件带来的增益。
 
-#### 依赖 (25)
+#### 依赖 (32)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -96,6 +108,18 @@ AI 测试中还提供了：[命题 3.1.1.1.3.4.A9](../../../../../../../long_pap
 [引理 3.1.1.1.3.A6](../../../../../../../long_paper.md#a-Filling-submoduleIndex_smul_intVectors) · [引理 3.1.1.1.3.A7](../../../../../../../long_paper.md#a-Filling-IsAdmissible-codimFactor_le_one) · [引理 3.1.1.1.3.A8](../../../../../../../long_paper.md#a-Filling-IsAdmissible-mainEnergy_le) · [命题 3.1.1.1.3.A9](../../../../../../../long_paper.md#a-Filling-pow_le_tailScale) (**AI 测试中提供**) · [引理 3.1.1.1.3.A10](../../../../../../../long_paper.md#a-Filling-summable_amplitude) · [引理 3.1.1.1.3.A11](../../../../../../../long_paper.md#a-Filling-termsOver-mul) · [引理 3.1.1.1.3.A12](../../../../../../../long_paper.md#a-Filling-termsOver-inv) · [引理 3.1.1.1.3.A13](../../../../../../../long_paper.md#a-Filling-principalLevel_eq_unitaryLevel) · [引理 3.1.1.1.3.A14](../../../../../../../long_paper.md#a-Filling-isUnimodular_latMiddle) · [引理 3.1.1.1.3.A15](../../../../../../../long_paper.md#a-Filling-classCoord_conj_splitGram) · [引理 3.1.1.1.3.A16](../../../../../../../long_paper.md#a-Filling-gram_classCoordX₀) · [引理 3.1.1.1.3.A17](../../../../../../../long_paper.md#a-Filling-gram_linkForm_eq_zero_of_le_link) · [引理 3.1.1.1.3.A18](../../../../../../../long_paper.md#a-Filling-finrank_link) · [命题 3.1.1.1.3.A19](../../../../../../../long_paper.md#a-mem_link_iff_orthogonal) (**AI 测试中提供**) · [引理 3.1.1.1.3.A20](../../../../../../../long_paper.md#a-Filling-linkMetric_posDef) · [引理 3.1.1.1.3.A21](../../../../../../../long_paper.md#a-Filling-HasLevel-minorNorm_pos) · [引理 3.1.1.1.3.A22](../../../../../../../long_paper.md#a-Filling-one_le_xRowsIndex_and_saturationIndex) · [引理 3.1.1.1.3.A23](../../../../../../../long_paper.md#a-Filling-liouville_gram)
 
 [打开附录 A](../../../../../../../long_paper.md#app-4-1-1-1-3)
+
+**引用的结果 (7)**
+
+引用了 7 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.2.1.1.A25](../../../../../../../long_paper.md#a-map_star_complex) (引用) — Standard property of CM fields
+- [定理 3.1.1.1.1.A16](../../../../../../../long_paper.md#a-Membership-mem-isIntMatrix) (引用) — Background (Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra)
+- [定理 3.1.1.1.3.A1](../../../../../../../long_paper.md#a-abs_norm_eq_prod_norm_sq) (引用) — Standard fact (the norm is the product over all embeddings, which come in conjugate pairs); only cited
+- [定理 3.1.1.1.3.A2](../../../../../../../long_paper.md#a-genIndex_natCast) (引用) — Standard (index of nO in O is n^{[E:ℚ]}); only cited
+- [定理 3.1.1.1.3.A3](../../../../../../../long_paper.md#a-one_le_genIndex) (引用) — Standard fact about indices of open subgroups; only cited
+- [定理 3.1.1.1.3.A4](../../../../../../../long_paper.md#a-IsIntMatrix-mul) (引用) — Standard; only cited
+- [定理 3.1.1.1.3.A5](../../../../../../../long_paper.md#a-IsIntMatrix-det_mem) (引用) — Standard; only cited
 
 </details>
 

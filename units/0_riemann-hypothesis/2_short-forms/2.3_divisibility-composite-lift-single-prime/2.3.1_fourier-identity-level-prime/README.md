@@ -16,7 +16,7 @@
 >
 > The proof hinges on extracting a Fourier operator from each paired sum and moving it back to the source. At some places above N, translation and multiplication by a character switch factors, so the terms cannot be matched individually. Finite Fourier duality matches the full sums, and ramification at each stage kills the degenerate terms, leaving a single orbit of residue vectors. Diagonal scaling turns a last-row condition into a last-column condition, allowing equivariance to carry the Fourier operator back through the lifts.
 
-### Depends on (15)
+### Depends on (17)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -32,6 +32,13 @@
 [Lemma 2.3.1.A1](../../../../../long_paper.md#a-Data-charUnramifiedAt_rankTwist_of_N_mem) · [Lemma 2.3.1.A2](../../../../../long_paper.md#a-Data-isSplitLevel_piPlaces) · [Lemma 2.3.1.A3](../../../../../long_paper.md#a-Data-mem_ramified_of_mem_ramifiedColumns) · [Lemma 2.3.1.A4](../../../../../long_paper.md#a-Data-n_mono) · [Lemma 2.3.1.A5](../../../../../long_paper.md#a-Data-norm_detCharAt_diagN_le) · [Lemma 2.3.1.A6](../../../../../long_paper.md#a-Data-spaceChar_rankTwist) · [Lemma 2.3.1.A8](../../../../../long_paper.md#a-IsSplitLevel-detCharAt_inclGL) · [Lemma 2.3.1.A9](../../../../../long_paper.md#a-IsSplitLevel-diagN_eq_sdiff_mul) · [Lemma 2.3.1.A10](../../../../../long_paper.md#a-IsSplitLevel-lastRowDatum_conj_u₀) · [Lemma 2.3.1.A11](../../../../../long_paper.md#a-IsSplitLevel-pairWeilFinite_name) · [Proposition 2.3.1.A12](../../../../../long_paper.md#a-IsSplitLevel-translateSum_eq_sum_name) (**given to the AI**) · [Lemma 2.3.1.A15](../../../../../long_paper.md#a-detChar_diagN_formula) · [Lemma 2.3.A13](../../../../../long_paper.md#a-Data-isSplitLevel_nonInducedPlaces)
 
 [Open Appendix A](../../../../../long_paper.md#app-3-3-1)
+
+**Cited results (2)**
+
+2 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.3.1.A13](../../../../../long_paper.md#a-Kernel-lift_equivariant) (cited) — Standard equivariance of theta lifts (see e.g. S. Kudla, Notes on the local theta correspondence; R. Howe, θ-series and invariant theory)
+- [Theorem 2.3.1.A14](../../../../../long_paper.md#a-liftIntegralFn_mul) (cited) — Elementary background fact (R. Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra)
 
 ### Links
 
@@ -60,7 +67,7 @@
 >
 > 证明的关键是从每个配对和式中提取一个傅里叶算子，并把它移回源端。在 N 上方的某些位置，平移与乘以特征这两种操作在两个因子之间互换，因此无法逐项对应。有限傅里叶对偶使整个和式相等，而每一步的分歧性使退化项消失，留下的剩余类向量恰好构成一个轨道。对角缩放把末行条件变成末列条件，再借助等变性将傅里叶算子沿提升链移回源端。
 
-#### 依赖 (15)
+#### 依赖 (17)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -76,6 +83,13 @@
 [引理 2.3.1.A1](../../../../../long_paper.md#a-Data-charUnramifiedAt_rankTwist_of_N_mem) · [引理 2.3.1.A2](../../../../../long_paper.md#a-Data-isSplitLevel_piPlaces) · [引理 2.3.1.A3](../../../../../long_paper.md#a-Data-mem_ramified_of_mem_ramifiedColumns) · [引理 2.3.1.A4](../../../../../long_paper.md#a-Data-n_mono) · [引理 2.3.1.A5](../../../../../long_paper.md#a-Data-norm_detCharAt_diagN_le) · [引理 2.3.1.A6](../../../../../long_paper.md#a-Data-spaceChar_rankTwist) · [引理 2.3.1.A8](../../../../../long_paper.md#a-IsSplitLevel-detCharAt_inclGL) · [引理 2.3.1.A9](../../../../../long_paper.md#a-IsSplitLevel-diagN_eq_sdiff_mul) · [引理 2.3.1.A10](../../../../../long_paper.md#a-IsSplitLevel-lastRowDatum_conj_u₀) · [引理 2.3.1.A11](../../../../../long_paper.md#a-IsSplitLevel-pairWeilFinite_name) · [命题 2.3.1.A12](../../../../../long_paper.md#a-IsSplitLevel-translateSum_eq_sum_name) (**AI 测试中提供**) · [引理 2.3.1.A15](../../../../../long_paper.md#a-detChar_diagN_formula) · [引理 2.3.A13](../../../../../long_paper.md#a-Data-isSplitLevel_nonInducedPlaces)
 
 [打开附录 A](../../../../../long_paper.md#app-3-3-1)
+
+**引用的结果 (2)**
+
+引用了 2 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.3.1.A13](../../../../../long_paper.md#a-Kernel-lift_equivariant) (引用) — Standard equivariance of theta lifts (see e.g. S. Kudla, Notes on the local theta correspondence; R. Howe, θ-series and invariant theory)
+- [定理 2.3.1.A14](../../../../../long_paper.md#a-liftIntegralFn_mul) (引用) — Elementary background fact (R. Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra)
 
 </details>
 

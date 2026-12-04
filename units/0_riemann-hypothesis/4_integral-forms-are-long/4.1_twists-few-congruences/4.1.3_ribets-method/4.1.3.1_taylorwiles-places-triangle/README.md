@@ -16,7 +16,7 @@
 >
 > Each new Frobenius must make all earlier laws vanish while keeping the divisibility of the new law’s value under control. Conjugation by γ acts by the same scalar on laws of the same twist, so eliminating the earlier laws by twist would also erase the new law’s starting unit. [Theorem 4.1.3.1.1](4.1.3.1.1_existence-reciprocity-laws/) lets the basis correction preserve that unit, so the Vandermonde factors give the divisibility that reciprocity needs to bound the tame value.
 
-### Depends on (6)
+### Depends on (20)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -31,6 +31,25 @@
 [Lemma 4.1.3.1.A3](../../../../../../long_paper.md#a-eq_zero_of_mem_evenClasses) · [Lemma 4.1.3.1.A5](../../../../../../long_paper.md#a-four_dvd_cycChar_sub_one) · [Lemma 4.1.3.1.A8](../../../../../../long_paper.md#a-primeBelowPlus_star) · [Lemma 4.1.3.1.A9](../../../../../../long_paper.md#a-isSplit_of_q_prime) · [Lemma 4.1.3.2.A10](../../../../../../long_paper.md#a-IsNewPlaces-mem_selmerModule_of_tame_eq_zero)
 
 [Open Appendix A](../../../../../../long_paper.md#app-5-1-3-1)
+
+**Cited results (14)**
+
+14 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.1.A14](../../../../../../long_paper.md#a-IsPlaceOver-valuation_natCast_eq_one_iff) (cited) — Standard algebraic number theory; no citation recorded
+- [Theorem 4.1.2.1.1.1.A9](../../../../../../long_paper.md#a-cocycle_apply_inv) (cited) — Standard: apply the cocycle relation to g^{−1}g = 1 (Serre, Galois Cohomology, I §2)
+- [Theorem 4.1.2.1.1.1.A12](../../../../../../long_paper.md#a-cycCharMod_prime_pow_eq) (cited) — Standard, by definition of the ℓ-adic cyclotomic character as an inverse limit
+- [Theorem 4.1.2.1.1.1.A13](../../../../../../long_paper.md#a-cycChar_conjGal) (cited) — Standard: χ has commutative values, so χ(cgc) = χ(c)χ(g)χ(c) = χ(g)
+- [Theorem 4.1.2.1.1.1.A18](../../../../../../long_paper.md#a-isOpen_ker_cycCharMod) (cited) — Standard: it is Gal(Ω/E(μ_m)), of finite index
+- [Theorem 4.1.2.1.1.1.A27](../../../../../../long_paper.md#a-selmerZ1-finite_unramified_cocycles) (cited) — Standard, by the Hermite–Minkowski theorem (Neukirch–Schmidt–Wingberg, Cohomology of Number Fields, VIII §3)
+- [Theorem 4.1.2.A22](../../../../../../long_paper.md#a-cycChar_eq_one_of_mem_inertiaAbove) (cited) — Standard
+- [Theorem 4.1.3.1.A1](../../../../../../long_paper.md#a-Continuous-of_isOpen_ker) (cited) — Standard fact of point-set topology of groups (e.g. Bourbaki, General Topology, Ch. III)
+- [Theorem 4.1.3.1.A2](../../../../../../long_paper.md#a-IsFrob-mem_ker_cycCharMod_iff) (cited) — Standard: σ acts on μ_N by ζ ↦ ζ^q (e.g. Neukirch, Algebraic Number Theory, Ch. I §10)
+- [Theorem 4.1.3.1.A4](../../../../../../long_paper.md#a-exists_detecting_points_cocycles) (cited) — B. Mazur, A. Wiles, Class fields of abelian extensions of Q; C. Greither, Class groups of abelian fields, and the main conjecture. The section's core idea na…
+- [Theorem 4.1.3.1.A6](../../../../../../long_paper.md#a-sah) (cited) — Sah's lemma (C.-H. Sah, Cohomology of split group extensions, J. Algebra 1974); a standard tool in Galois cohomology
+- [Theorem 4.1.3.1.A7](../../../../../../long_paper.md#a-tendsto_place_comap_cofinite) (cited) — Standard algebraic number theory (Neukirch, Ch. I §8)
+- [Theorem 4.1.3.A22](../../../../../../long_paper.md#a-eventually_mostFrobenii) (cited) — J. S. Milne, Class Field Theory (Chebotarev density theorem)
+- [Theorem 4.1.3.A23](../../../../../../long_paper.md#a-eventually_notMem_star_notMem) (cited) — Consequence of the definition of the Frobenius filter (finitely many places excluded); standard
 
 ### Links
 
@@ -59,7 +78,7 @@
 >
 > 每一步选取的 Frobenius 元素都必须使先前各律的取值为零，同时控制新律取值的整除性。γ 的共轭作用对同一扭曲类型的各律乘以同一个标量，因此按扭曲类型消去旧律，也会一并消去新律起初的单位值。[定理 4.1.3.1.1](4.1.3.1.1_existence-reciprocity-laws/) 使基修正保住这个单位值，从而由范德蒙德因子给出互反律约束驯惯性取值所需的整除关系。
 
-#### 依赖 (6)
+#### 依赖 (20)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -74,6 +93,25 @@
 [引理 4.1.3.1.A3](../../../../../../long_paper.md#a-eq_zero_of_mem_evenClasses) · [引理 4.1.3.1.A5](../../../../../../long_paper.md#a-four_dvd_cycChar_sub_one) · [引理 4.1.3.1.A8](../../../../../../long_paper.md#a-primeBelowPlus_star) · [引理 4.1.3.1.A9](../../../../../../long_paper.md#a-isSplit_of_q_prime) · [引理 4.1.3.2.A10](../../../../../../long_paper.md#a-IsNewPlaces-mem_selmerModule_of_tame_eq_zero)
 
 [打开附录 A](../../../../../../long_paper.md#app-5-1-3-1)
+
+**引用的结果 (14)**
+
+引用了 14 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.1.A14](../../../../../../long_paper.md#a-IsPlaceOver-valuation_natCast_eq_one_iff) (引用) — Standard algebraic number theory; no citation recorded
+- [定理 4.1.2.1.1.1.A9](../../../../../../long_paper.md#a-cocycle_apply_inv) (引用) — Standard: apply the cocycle relation to g^{−1}g = 1 (Serre, Galois Cohomology, I §2)
+- [定理 4.1.2.1.1.1.A12](../../../../../../long_paper.md#a-cycCharMod_prime_pow_eq) (引用) — Standard, by definition of the ℓ-adic cyclotomic character as an inverse limit
+- [定理 4.1.2.1.1.1.A13](../../../../../../long_paper.md#a-cycChar_conjGal) (引用) — Standard: χ has commutative values, so χ(cgc) = χ(c)χ(g)χ(c) = χ(g)
+- [定理 4.1.2.1.1.1.A18](../../../../../../long_paper.md#a-isOpen_ker_cycCharMod) (引用) — Standard: it is Gal(Ω/E(μ_m)), of finite index
+- [定理 4.1.2.1.1.1.A27](../../../../../../long_paper.md#a-selmerZ1-finite_unramified_cocycles) (引用) — Standard, by the Hermite–Minkowski theorem (Neukirch–Schmidt–Wingberg, Cohomology of Number Fields, VIII §3)
+- [定理 4.1.2.A22](../../../../../../long_paper.md#a-cycChar_eq_one_of_mem_inertiaAbove) (引用) — Standard
+- [定理 4.1.3.1.A1](../../../../../../long_paper.md#a-Continuous-of_isOpen_ker) (引用) — Standard fact of point-set topology of groups (e.g. Bourbaki, General Topology, Ch. III)
+- [定理 4.1.3.1.A2](../../../../../../long_paper.md#a-IsFrob-mem_ker_cycCharMod_iff) (引用) — Standard: σ acts on μ_N by ζ ↦ ζ^q (e.g. Neukirch, Algebraic Number Theory, Ch. I §10)
+- [定理 4.1.3.1.A4](../../../../../../long_paper.md#a-exists_detecting_points_cocycles) (引用) — B. Mazur, A. Wiles, Class fields of abelian extensions of Q; C. Greither, Class groups of abelian fields, and the main conjecture. The section's core idea na…
+- [定理 4.1.3.1.A6](../../../../../../long_paper.md#a-sah) (引用) — Sah's lemma (C.-H. Sah, Cohomology of split group extensions, J. Algebra 1974); a standard tool in Galois cohomology
+- [定理 4.1.3.1.A7](../../../../../../long_paper.md#a-tendsto_place_comap_cofinite) (引用) — Standard algebraic number theory (Neukirch, Ch. I §8)
+- [定理 4.1.3.A22](../../../../../../long_paper.md#a-eventually_mostFrobenii) (引用) — J. S. Milne, Class Field Theory (Chebotarev density theorem)
+- [定理 4.1.3.A23](../../../../../../long_paper.md#a-eventually_notMem_star_notMem) (引用) — Consequence of the definition of the Frobenius filter (finitely many places excluded); standard
 
 </details>
 

@@ -16,7 +16,7 @@
 >
 > The derivative gains must survive in a unit coefficient of the cofactor at the exponent prescribed by the packing. Competing contributions at that exponent could cancel modulo the maximal ideal, costing the proof its lower bound on a single product of coefficients. By tracking weighted lowest terms modulo the maximal ideal, the proof gives inactive places enough weight to put their terms above the prescribed term, while the packing excludes shorter active partners. The unique lowest terms then multiply to give the required unit coefficient.
 
-### Depends on (2)
+### Depends on (11)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -31,6 +31,20 @@
 [Lemma 2.3.4.A2](../../../../../../../long_paper.md#a-Parameters-thirteen_le_of_chiK_ne_one)
 
 [Open Appendix A](../../../../../../../long_paper.md#app-5-3-2-1-3)
+
+**Cited results (9)**
+
+9 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.3.2.1.A4](../../../../../../../long_paper.md#a-jet_monomial) (cited) — Standard: direct from P(∂)F(0); cf. N. Alon, 'Combinatorial Nullstellensatz', and S. Ball and O. Serra, 'Punctured combinatorial Nullstellensätze'
+- [Theorem 2.3.2.1.A6](../../../../../../../long_paper.md#a-norm_natCast_eq_inv_pow_padicValNat) (cited) — Standard property of the p-adic absolute value; also recorded in J. Milne, Complex Multiplication (2020), and Birch, 'Weber's class invariants' (1969)
+- [Theorem 4.3.2.1.1.A3](../../../../../../../long_paper.md#a-isUnit_integer_iff_norm_eq_one) (cited) — Standard fact about valuation rings of non-archimedean fields
+- [Theorem 4.3.2.1.3.A1](../../../../../../../long_paper.md#a-jet_mul_X) (cited) — Immediate from the definition of the jet, as used in N. Alon, Combinatorial Nullstellensatz, and S. Ball, O. Serra, Punctured combinatorial Nullstellensätze
+- [Theorem 4.3.2.1.3.A2](../../../../../../../long_paper.md#a-map_pderiv) (cited) — Standard fact on formal power series (differentiation is defined coefficientwise by integer factors)
+- [Theorem 4.3.2.1.3.A3](../../../../../../../long_paper.md#a-pderiv_subst) (cited) — Standard chain rule for formal power series
+- [Theorem 4.3.2.1.A8](../../../../../../../long_paper.md#a-HasLargeSplit-mono) (cited) — Elementary background lemma; no citation recorded
+- [Theorem 4.3.2.1.A9](../../../../../../../long_paper.md#a-HasLargeSplit-mul) (cited) — Elementary background lemma; no citation recorded
+- [Theorem 4.3.2.1.A11](../../../../../../../long_paper.md#a-IsLowestTerm-mul) (cited) — Elementary background lemma; no citation recorded
 
 ### Links
 
@@ -59,7 +73,7 @@
 >
 > 求导带来的增益必须落实到余因子中由装填指定的指数上，那里必须有一个单位系数。若有别的项也贡献到这个指数，它们就可能模极大理想相消，使证明失去对单个系数乘积所需的下界。证明在模极大理想后追踪加权最低项，给非活跃位足够大的权重，使它们的项高于指定项，同时利用装填条件排除活跃位上次数更低的配对项。这样，每一步唯一的最低项相乘，就给出所需的单位系数。
 
-#### 依赖 (2)
+#### 依赖 (11)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -74,6 +88,20 @@
 [引理 2.3.4.A2](../../../../../../../long_paper.md#a-Parameters-thirteen_le_of_chiK_ne_one)
 
 [打开附录 A](../../../../../../../long_paper.md#app-5-3-2-1-3)
+
+**引用的结果 (9)**
+
+引用了 9 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.3.2.1.A4](../../../../../../../long_paper.md#a-jet_monomial) (引用) — Standard: direct from P(∂)F(0); cf. N. Alon, 'Combinatorial Nullstellensatz', and S. Ball and O. Serra, 'Punctured combinatorial Nullstellensätze'
+- [定理 2.3.2.1.A6](../../../../../../../long_paper.md#a-norm_natCast_eq_inv_pow_padicValNat) (引用) — Standard property of the p-adic absolute value; also recorded in J. Milne, Complex Multiplication (2020), and Birch, 'Weber's class invariants' (1969)
+- [定理 4.3.2.1.1.A3](../../../../../../../long_paper.md#a-isUnit_integer_iff_norm_eq_one) (引用) — Standard fact about valuation rings of non-archimedean fields
+- [定理 4.3.2.1.3.A1](../../../../../../../long_paper.md#a-jet_mul_X) (引用) — Immediate from the definition of the jet, as used in N. Alon, Combinatorial Nullstellensatz, and S. Ball, O. Serra, Punctured combinatorial Nullstellensätze
+- [定理 4.3.2.1.3.A2](../../../../../../../long_paper.md#a-map_pderiv) (引用) — Standard fact on formal power series (differentiation is defined coefficientwise by integer factors)
+- [定理 4.3.2.1.3.A3](../../../../../../../long_paper.md#a-pderiv_subst) (引用) — Standard chain rule for formal power series
+- [定理 4.3.2.1.A8](../../../../../../../long_paper.md#a-HasLargeSplit-mono) (引用) — Elementary background lemma; no citation recorded
+- [定理 4.3.2.1.A9](../../../../../../../long_paper.md#a-HasLargeSplit-mul) (引用) — Elementary background lemma; no citation recorded
+- [定理 4.3.2.1.A11](../../../../../../../long_paper.md#a-IsLowestTerm-mul) (引用) — Elementary background lemma; no citation recorded
 
 </details>
 

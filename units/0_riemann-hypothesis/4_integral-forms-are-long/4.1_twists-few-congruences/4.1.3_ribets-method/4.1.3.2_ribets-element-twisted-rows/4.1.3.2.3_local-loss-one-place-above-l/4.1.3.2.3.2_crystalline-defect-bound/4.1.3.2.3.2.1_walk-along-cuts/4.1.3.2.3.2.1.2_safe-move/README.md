@@ -16,7 +16,7 @@
 >
 > The proof hinges on getting the standard Tate exponent bound for a lift of the weighted pairing. The hypothesis controls exact jump matches, while both steps require bounds at unequal jumps, where the proof could lose the bound that makes one factor of τ enough for integrality. Lifting the pairing through the third side lets the tensor bound complement the transported bound at the dual jump. Monotonicity preserves the required bound when the tensor jump exceeds the input sum or the third-side jump falls below the dual jump.
 
-### Depends on (7)
+### Depends on (10)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -33,6 +33,14 @@
 [Lemma 4.1.3.2.3.2.1.2.A2](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-tau_pow_smul_mem_ainfLattice_of_chi) · [Lemma 4.1.3.2.3.2.1.2.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-wittPairing_constantAt_and_thirdPairing) · [Proposition 4.1.3.2.3.2.3.1.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_inclKer_eq_of_projTriv_eq_zero) (**given to the AI**) · [Proposition 4.1.3.2.3.2.3.A5](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver)
 
 [Open Appendix A](../../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-1-2)
+
+**Cited results (3)**
+
+3 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.3.2.3.2.1.2.A1](../../../../../../../../../../long_paper.md#a-Lift-Chart-z_eq_teichmuller) (cited) — Background result of Breuil–Kisin theory: the embedding 𝔖 → A_inf sends the Kummer variable to [ϖ^♭] (Kisin, Crystalline representations and F-crystals; Bhat…
+- [Theorem 4.1.3.2.3.2.1.2.A5](../../../../../../../../../../long_paper.md#a-Lift-Pairing-thirdPairing_equivariant) (cited) — Background result from the library of Galois lattices (standard property of the pairing attached to an extension class). It follows directly from the relatio…
+- [Theorem 4.1.3.2.3.2.1.2.A6](../../../../../../../../../../long_paper.md#a-Lift-teichmuller_mem_wittMaxIdeal) (cited) — Standard fact about Witt vectors: [x] has Witt components (x, 0, 0, …), and the non-units of O_{C^♭} form 𝔪^♭ (e.g. Serre, Local Fields, Ch. II §6; Fargues–F…
 
 ### Links
 
@@ -61,7 +69,7 @@
 >
 > 证明的难点是让加权配对的提升满足泰特格的标准指数界。假设只控制跳跃指标恰好匹配的情形，而两步都要处理指标不相等的情形，此时可能失去保证乘一次 τ 后就具有整性的指数界。通过第三侧提升配对，可以把张量的指数界选成与对偶跳跃处经搬运的指数界互补。单调性保证所需的界在两种情形下仍然成立：张量跳跃高于输入跳跃之和，或第三侧跳跃低于对偶跳跃。
 
-#### 依赖 (7)
+#### 依赖 (10)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -78,6 +86,14 @@
 [引理 4.1.3.2.3.2.1.2.A2](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-tau_pow_smul_mem_ainfLattice_of_chi) · [引理 4.1.3.2.3.2.1.2.A4](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-wittPairing_constantAt_and_thirdPairing) · [命题 4.1.3.2.3.2.3.1.1.A8](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_inclKer_eq_of_projTriv_eq_zero) (**AI 测试中提供**) · [命题 4.1.3.2.3.2.3.A5](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-phi_pow_smul_mem_pointsOver)
 
 [打开附录 A](../../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-1-2)
+
+**引用的结果 (3)**
+
+引用了 3 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.3.2.3.2.1.2.A1](../../../../../../../../../../long_paper.md#a-Lift-Chart-z_eq_teichmuller) (引用) — Background result of Breuil–Kisin theory: the embedding 𝔖 → A_inf sends the Kummer variable to [ϖ^♭] (Kisin, Crystalline representations and F-crystals; Bhat…
+- [定理 4.1.3.2.3.2.1.2.A5](../../../../../../../../../../long_paper.md#a-Lift-Pairing-thirdPairing_equivariant) (引用) — Background result from the library of Galois lattices (standard property of the pairing attached to an extension class). It follows directly from the relatio…
+- [定理 4.1.3.2.3.2.1.2.A6](../../../../../../../../../../long_paper.md#a-Lift-teichmuller_mem_wittMaxIdeal) (引用) — Standard fact about Witt vectors: [x] has Witt components (x, 0, 0, …), and the non-units of O_{C^♭} form 𝔪^♭ (e.g. Serre, Local Fields, Ch. II §6; Fargues–F…
 
 </details>
 

@@ -16,7 +16,7 @@
 >
 > Each step needs a relation that reaches the higher depth at φ^a(E) within the allotted cost. When a is positive, counting may leave all the extra depth at E, so the length criterion cannot yet be applied. Deepening the error for free across an interval with no multiple of ℓ gives a power of E that the Frobenius congruence replaces by φ^a(E) modulo ℓ. A correction in the projection kernel absorbs the congruence error, and saturation cancels ℓ from the depth conditions.
 
-### Depends on (14)
+### Depends on (21)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -33,6 +33,18 @@
 [Lemma 4.1.3.2.3.2.3.1.1.A1](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-Hom-map_mem_withExponents) · [Lemma 4.1.3.2.3.2.3.1.1.A2](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-Hom-wittMap_mem_kisinLoc) · [Lemma 4.1.3.2.3.2.3.1.1.A3](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-frobEUnit_zpow_mem_withExponents) · [Lemma 4.1.3.2.3.2.3.1.1.A4](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-frobEUnit_zpow_smul_mem_kisinLoc) · [Lemma 4.1.3.2.3.2.3.1.1.A5](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_smul) · [Lemma 4.1.3.2.3.2.3.1.1.A6](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-smul_sub_mem_withExponents) · [Lemma 4.1.3.2.3.2.3.1.1.A7](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-Reaches-mem_of_stable) · [Proposition 4.1.3.2.3.2.3.1.1.A8](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_inclKer_eq_of_projTriv_eq_zero) (**given to the AI**) · [Lemma 4.1.3.2.3.2.3.1.1.A10](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-kerWithExponents_le_deepElements) · [Lemma 4.1.3.2.3.2.3.1.A4](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_le) · [Lemma 4.1.3.2.3.2.3.1.A5](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_deep) (**given to the AI**)
 
 [Open Appendix A](../../../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-3-1-1)
+
+**Cited results (7)**
+
+7 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.2.1.1.A10](../../../../../../../../../../../long_paper.md#a-relLength_eq_zero) (cited) — Standard: a module of length zero is zero
+- [Theorem 4.1.3.2.2.A3](../../../../../../../../../../../long_paper.md#a-relLength_comap) (cited) — Standard: second isomorphism theorem (e.g. Atiyah–Macdonald, Ch. 2 and 6)
+- [Theorem 4.1.3.2.3.2.2.1.A2](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-phi_pow_smul_z) (cited) — Part of the Breuil–Kisin set-up: the Frobenius on 𝔖 extends Frobenius on Λ and raises z to the ℓ-th power (Kisin, Crystalline representations and F-crystals,…
+- [Theorem 4.1.3.2.3.2.3.1.A1](../../../../../../../../../../../long_paper.md#a-Lift-relLength_trans) (cited) — Standard additivity of length along a filtration, as in any commutative algebra text
+- [Theorem 4.1.3.2.3.2.3.1.1.A11](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-not_frobE_dvd_p) (cited) — Standard fact on Breuil–Kisin/A_inf theory: φ^b(E) is a distinguished element and ℓ is not divisible by it (Bhatt–Morrow–Scholze, Integral p-adic Hodge theory)
+- [Theorem 4.1.3.2.3.2.3.1.A2](../../../../../../../../../../../long_paper.md#a-Lift-relLength_le_of_relations) (cited) — Standard length estimate over a discrete valuation ring. The successive quotients of L/(L∩L′) by powers of ℓ are F_ℓ-spaces of dimension at most m, and there…
+- [Theorem 4.1.3.2.A18](../../../../../../../../../../../long_paper.md#a-relLength_mono) (cited) — Standard: S/(S ∩ T) ≅ (S + T)/T
 
 ### Links
 
@@ -61,7 +73,7 @@
 >
 > 每一步都必须在给定代价内得到一个达到 φ^a(E) 处更高深度要求的关系式。当 a 为正时，计数可能只在 E 处增加深度，因而还无法应用长度判据。先跨过一个不含 ℓ 的倍数的区间，无代价地加深误差项，使它含有所需的 E 幂，再用 Frobenius 同余在模 ℓ 意义下把这个幂换成 φ^a(E)。用投影核中的元素吸收同余产生的误差，再由饱和性从深度条件中消去 ℓ。
 
-#### 依赖 (14)
+#### 依赖 (21)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -78,6 +90,18 @@
 [引理 4.1.3.2.3.2.3.1.1.A1](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-Hom-map_mem_withExponents) · [引理 4.1.3.2.3.2.3.1.1.A2](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-Hom-wittMap_mem_kisinLoc) · [引理 4.1.3.2.3.2.3.1.1.A3](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-frobEUnit_zpow_mem_withExponents) · [引理 4.1.3.2.3.2.3.1.1.A4](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-frobEUnit_zpow_smul_mem_kisinLoc) · [引理 4.1.3.2.3.2.3.1.1.A5](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_smul) · [引理 4.1.3.2.3.2.3.1.1.A6](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-smul_sub_mem_withExponents) · [引理 4.1.3.2.3.2.3.1.1.A7](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-Reaches-mem_of_stable) · [命题 4.1.3.2.3.2.3.1.1.A8](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-exists_inclKer_eq_of_projTriv_eq_zero) (**AI 测试中提供**) · [引理 4.1.3.2.3.2.3.1.1.A10](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-PairingSide-kerWithExponents_le_deepElements) · [引理 4.1.3.2.3.2.3.1.A4](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_le) · [引理 4.1.3.2.3.2.3.1.A5](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-JumpLattice-mem_withExponents_of_deep) (**AI 测试中提供**)
 
 [打开附录 A](../../../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-3-1-1)
+
+**引用的结果 (7)**
+
+引用了 7 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.2.1.1.A10](../../../../../../../../../../../long_paper.md#a-relLength_eq_zero) (引用) — Standard: a module of length zero is zero
+- [定理 4.1.3.2.2.A3](../../../../../../../../../../../long_paper.md#a-relLength_comap) (引用) — Standard: second isomorphism theorem (e.g. Atiyah–Macdonald, Ch. 2 and 6)
+- [定理 4.1.3.2.3.2.2.1.A2](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-phi_pow_smul_z) (引用) — Part of the Breuil–Kisin set-up: the Frobenius on 𝔖 extends Frobenius on Λ and raises z to the ℓ-th power (Kisin, Crystalline representations and F-crystals,…
+- [定理 4.1.3.2.3.2.3.1.A1](../../../../../../../../../../../long_paper.md#a-Lift-relLength_trans) (引用) — Standard additivity of length along a filtration, as in any commutative algebra text
+- [定理 4.1.3.2.3.2.3.1.1.A11](../../../../../../../../../../../long_paper.md#a-Lift-KummerChart-not_frobE_dvd_p) (引用) — Standard fact on Breuil–Kisin/A_inf theory: φ^b(E) is a distinguished element and ℓ is not divisible by it (Bhatt–Morrow–Scholze, Integral p-adic Hodge theory)
+- [定理 4.1.3.2.3.2.3.1.A2](../../../../../../../../../../../long_paper.md#a-Lift-relLength_le_of_relations) (引用) — Standard length estimate over a discrete valuation ring. The successive quotients of L/(L∩L′) by powers of ℓ are F_ℓ-spaces of dimension at most m, and there…
+- [定理 4.1.3.2.A18](../../../../../../../../../../../long_paper.md#a-relLength_mono) (引用) — Standard: S/(S ∩ T) ≅ (S + T)/T
 
 </details>
 

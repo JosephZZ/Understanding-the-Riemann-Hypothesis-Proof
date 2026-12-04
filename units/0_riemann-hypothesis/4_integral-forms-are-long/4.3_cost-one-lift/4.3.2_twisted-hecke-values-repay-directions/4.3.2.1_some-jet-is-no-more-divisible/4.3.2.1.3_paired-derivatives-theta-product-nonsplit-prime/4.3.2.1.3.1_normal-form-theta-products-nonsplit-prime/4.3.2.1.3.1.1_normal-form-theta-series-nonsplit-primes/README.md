@@ -16,7 +16,7 @@
 >
 > The proof hinges on making the higher terms of the rescaled exponent vanish modulo π before substituting S. Recovering the coefficients from derivatives involves two divisions by degree indices, which can undo the gain from rescaling and leave extra terms in the later Frobenius calculation. Coefficient valuation bounds in one residue class track when those indices are divisible by p, showing that for p ≥ 13 every higher coefficient in that class still has a factor of π.
 
-### Depends on (4)
+### Depends on (27)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -31,6 +31,34 @@
 [Lemma 4.3.2.1.3.1.1.A5](../../../../../../../../../long_paper.md#a-coeff_subst_tangent) · [Lemma 4.3.2.1.3.1.1.A6](../../../../../../../../../long_paper.md#a-exists_norm_eq_inv_pow_bounds) · [Lemma 4.3.2.1.3.1.1.A7](../../../../../../../../../long_paper.md#a-norm_coeff_le_of_deriv)
 
 [Open Appendix A](../../../../../../../../../long_paper.md#app-5-3-2-1-3-1-1)
+
+**Cited results (23)**
+
+23 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.A2](../../../../../../../../../long_paper.md#a-norm_p_eq_inv) (cited) — Standard fact about the normalised p-adic absolute value (any text on p-adic numbers, e.g. Koblitz, p-adic Numbers, p-adic Analysis, and Zeta-Functions)
+- [Theorem 2.3.4.A29](../../../../../../../../../long_paper.md#a-norm_p_lt_one) (cited) — Standard
+- [Theorem 4.1.2.A18](../../../../../../../../../long_paper.md#a-Nat-Coprime-norm_natCast_eq_one) (cited) — Standard
+- [Theorem 4.3.2.1.A2](../../../../../../../../../long_paper.md#a-CMLattice-deriv_translatedWpDeriv_zero) (cited) — Background result: Silverman, Advanced Topics in the Arithmetic of Elliptic Curves; Silverman, The Arithmetic of Elliptic Curves
+- [Theorem 4.3.2.1.2.A8](../../../../../../../../../long_paper.md#a-chiK_cases) (cited) — Standard property of the Kronecker symbol of the imaginary quadratic field ℚ(√−d) with prime discriminant divisor d (e.g. Ireland–Rosen, A Classical Introduc…
+- [Theorem 4.3.2.1.3.1.1.A1](../../../../../../../../../long_paper.md#a-IsAIC-exists_pow_eq) (cited) — Standard (Krasner's lemma); e.g. Robert, A Course in p-adic Analysis
+- [Theorem 4.3.2.1.3.1.1.A2](../../../../../../../../../long_paper.md#a-norm_lt_one_of_eq_mul_add_mul) (cited) — Immediate from the ultrametric inequality; standard. Cited in Birch, Weber's class invariants; J. Milne, Complex Multiplication (2020)
+- [Theorem 4.3.2.1.3.1.1.A3](../../../../../../../../../long_paper.md#a-map_sqrt_neg_sq) (cited) — ι is a field homomorphism; standard
+- [Theorem 4.3.2.1.3.1.1.A4](../../../../../../../../../long_paper.md#a-congruencePart_eq_sum) (cited) — Standard orthogonality of characters of ℤ/m (discrete Fourier inversion)
+- [Theorem 4.3.2.1.3.1.1.A8](../../../../../../../../../long_paper.md#a-CMLattice-mul_mem_of_quadInt) (cited) — Definition of complex multiplication by O_K; Silverman, Advanced Topics in the Arithmetic of Elliptic Curves, Ch. II; Silverman, The Arithmetic of Elliptic C…
+- [Theorem 4.3.2.1.3.1.1.A9](../../../../../../../../../long_paper.md#a-IsSeriesGenerator-of_mem) (cited) — Standard inversion of integral power series tangent to the identity; Birch, Weber's class invariants (1969); J. Milne, Complex Multiplication (2020)
+- [Theorem 4.3.2.1.3.1.1.A10](../../../../../../../../../long_paper.md#a-IsSeriesGenerator-exists_subst_inverse) (cited) — Standard Lagrange inversion over 𝔬; Birch, Weber's class invariants (1969); J. Milne, Complex Multiplication (2020)
+- [Theorem 4.3.2.1.3.1.1.A11](../../../../../../../../../long_paper.md#a-IsSeriesGenerator-smul_mem) (cited) — Immediate from the definition; Birch, Weber's class invariants (1969); J. Milne, Complex Multiplication (2020)
+- [Theorem 4.3.2.1.3.1.1.A12](../../../../../../../../../long_paper.md#a-IsSeriesGenerator-rescale_mem) (cited) — Composition of integral series; Birch, Weber's class invariants (1969); J. Milne, Complex Multiplication (2020)
+- [Theorem 4.3.2.1.3.1.1.A13](../../../../../../../../../long_paper.md#a-CMLattice-deriv_mem_phiSeriesRing) (cited) — Integrality of the invariant differential; Birch, Weber's class invariants (1969); J. Milne, Complex Multiplication (2020)
+- [Theorem 4.3.2.1.3.1.1.A14](../../../../../../../../../long_paper.md#a-CMLattice-taylorVia_translatedWp_mem_phiSeriesRing) (cited) — Integrality of the Weierstrass coordinate in the parameter φ; Birch, Weber's class invariants (1969); J. Milne, Complex Multiplication (2020)
+- [Theorem 4.3.2.1.3.1.1.A15](../../../../../../../../../long_paper.md#a-mem_normPairClosure_of_pow_eq) (cited) — ζ is a limit of images of high q-power iterates of elements of O_K; standard (Teichmüller lifts), cf. J. Milne, Complex Multiplication (2020)
+- [Theorem 4.3.2.1.3.1.1.A16](../../../../../../../../../long_paper.md#a-CMLattice-exists_unit_coeff_degree_le) (cited) — Height of the formal group of a CM curve: the reduction of an isogeny of degree q has inseparable degree at most q. Silverman, The Arithmetic of Elliptic Cur…
+- [Theorem 4.3.2.1.3.1.1.A17](../../../../../../../../../long_paper.md#a-CMLattice-one_le_norm_coeff_translatedWp_nonsplit) (cited) — Height of the formal group of a CM curve (the Hasse invariant vanishes exactly at nonsplit primes); Silverman, The Arithmetic of Elliptic Curves; Deuring; Gr…
+- [Theorem 4.3.2.1.3.1.1.A18](../../../../../../../../../long_paper.md#a-CMLattice-rescale_translate_eq_theta_pow_mul) (cited) — Integrality of torsion translates of CM theta functions (local heights and Tate's trick); standard CM theory, cf. J. Milne, Complex Multiplication (2020). Th…
+- [Theorem 4.3.2.1.A5](../../../../../../../../../long_paper.md#a-CMLattice-isSeriesGenerator_translatedWpDeriv) (cited) — Background result: Birch, Weber's class invariants (1969); Milne, Complex Multiplication (2020)
+- [Theorem 4.3.2.1.A6](../../../../../../../../../long_paper.md#a-CMLattice-translatedWpDeriv_zero) (cited) — Background result: Silverman, Advanced Topics in the Arithmetic of Elliptic Curves; Silverman, The Arithmetic of Elliptic Curves
+- [Theorem 4.3.2.1.A12](../../../../../../../../../long_paper.md#a-IsSeriesGenerator-exists_mul_eq_one) (cited) — Background result: Birch, Weber's class invariants (1969); Milne, Complex Multiplication (2020)
 
 ### Links
 
@@ -59,7 +87,7 @@
 >
 > 证明的关键是，在代入 S 之前，让缩放后的指数中高次项模 π 消失。由导数还原系数时，两次除以次数指标都可能抵消缩放带来的 p 进赋值增益，使后续的 Frobenius 计算中留下多余的项。把系数的赋值估计限制在一个同余类中，就能追踪这些指标何时被 p 整除，并证明当 p ≥ 13 时，该同余类中每个高次项的系数仍含有因子 π。
 
-#### 依赖 (4)
+#### 依赖 (27)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -74,6 +102,34 @@
 [引理 4.3.2.1.3.1.1.A5](../../../../../../../../../long_paper.md#a-coeff_subst_tangent) · [引理 4.3.2.1.3.1.1.A6](../../../../../../../../../long_paper.md#a-exists_norm_eq_inv_pow_bounds) · [引理 4.3.2.1.3.1.1.A7](../../../../../../../../../long_paper.md#a-norm_coeff_le_of_deriv)
 
 [打开附录 A](../../../../../../../../../long_paper.md#app-5-3-2-1-3-1-1)
+
+**引用的结果 (23)**
+
+引用了 23 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.A2](../../../../../../../../../long_paper.md#a-norm_p_eq_inv) (引用) — Standard fact about the normalised p-adic absolute value (any text on p-adic numbers, e.g. Koblitz, p-adic Numbers, p-adic Analysis, and Zeta-Functions)
+- [定理 2.3.4.A29](../../../../../../../../../long_paper.md#a-norm_p_lt_one) (引用) — Standard
+- [定理 4.1.2.A18](../../../../../../../../../long_paper.md#a-Nat-Coprime-norm_natCast_eq_one) (引用) — Standard
+- [定理 4.3.2.1.A2](../../../../../../../../../long_paper.md#a-CMLattice-deriv_translatedWpDeriv_zero) (引用) — Background result: Silverman, Advanced Topics in the Arithmetic of Elliptic Curves; Silverman, The Arithmetic of Elliptic Curves
+- [定理 4.3.2.1.2.A8](../../../../../../../../../long_paper.md#a-chiK_cases) (引用) — Standard property of the Kronecker symbol of the imaginary quadratic field ℚ(√−d) with prime discriminant divisor d (e.g. Ireland–Rosen, A Classical Introduc…
+- [定理 4.3.2.1.3.1.1.A1](../../../../../../../../../long_paper.md#a-IsAIC-exists_pow_eq) (引用) — Standard (Krasner's lemma); e.g. Robert, A Course in p-adic Analysis
+- [定理 4.3.2.1.3.1.1.A2](../../../../../../../../../long_paper.md#a-norm_lt_one_of_eq_mul_add_mul) (引用) — Immediate from the ultrametric inequality; standard. Cited in Birch, Weber's class invariants; J. Milne, Complex Multiplication (2020)
+- [定理 4.3.2.1.3.1.1.A3](../../../../../../../../../long_paper.md#a-map_sqrt_neg_sq) (引用) — ι is a field homomorphism; standard
+- [定理 4.3.2.1.3.1.1.A4](../../../../../../../../../long_paper.md#a-congruencePart_eq_sum) (引用) — Standard orthogonality of characters of ℤ/m (discrete Fourier inversion)
+- [定理 4.3.2.1.3.1.1.A8](../../../../../../../../../long_paper.md#a-CMLattice-mul_mem_of_quadInt) (引用) — Definition of complex multiplication by O_K; Silverman, Advanced Topics in the Arithmetic of Elliptic Curves, Ch. II; Silverman, The Arithmetic of Elliptic C…
+- [定理 4.3.2.1.3.1.1.A9](../../../../../../../../../long_paper.md#a-IsSeriesGenerator-of_mem) (引用) — Standard inversion of integral power series tangent to the identity; Birch, Weber's class invariants (1969); J. Milne, Complex Multiplication (2020)
+- [定理 4.3.2.1.3.1.1.A10](../../../../../../../../../long_paper.md#a-IsSeriesGenerator-exists_subst_inverse) (引用) — Standard Lagrange inversion over 𝔬; Birch, Weber's class invariants (1969); J. Milne, Complex Multiplication (2020)
+- [定理 4.3.2.1.3.1.1.A11](../../../../../../../../../long_paper.md#a-IsSeriesGenerator-smul_mem) (引用) — Immediate from the definition; Birch, Weber's class invariants (1969); J. Milne, Complex Multiplication (2020)
+- [定理 4.3.2.1.3.1.1.A12](../../../../../../../../../long_paper.md#a-IsSeriesGenerator-rescale_mem) (引用) — Composition of integral series; Birch, Weber's class invariants (1969); J. Milne, Complex Multiplication (2020)
+- [定理 4.3.2.1.3.1.1.A13](../../../../../../../../../long_paper.md#a-CMLattice-deriv_mem_phiSeriesRing) (引用) — Integrality of the invariant differential; Birch, Weber's class invariants (1969); J. Milne, Complex Multiplication (2020)
+- [定理 4.3.2.1.3.1.1.A14](../../../../../../../../../long_paper.md#a-CMLattice-taylorVia_translatedWp_mem_phiSeriesRing) (引用) — Integrality of the Weierstrass coordinate in the parameter φ; Birch, Weber's class invariants (1969); J. Milne, Complex Multiplication (2020)
+- [定理 4.3.2.1.3.1.1.A15](../../../../../../../../../long_paper.md#a-mem_normPairClosure_of_pow_eq) (引用) — ζ is a limit of images of high q-power iterates of elements of O_K; standard (Teichmüller lifts), cf. J. Milne, Complex Multiplication (2020)
+- [定理 4.3.2.1.3.1.1.A16](../../../../../../../../../long_paper.md#a-CMLattice-exists_unit_coeff_degree_le) (引用) — Height of the formal group of a CM curve: the reduction of an isogeny of degree q has inseparable degree at most q. Silverman, The Arithmetic of Elliptic Cur…
+- [定理 4.3.2.1.3.1.1.A17](../../../../../../../../../long_paper.md#a-CMLattice-one_le_norm_coeff_translatedWp_nonsplit) (引用) — Height of the formal group of a CM curve (the Hasse invariant vanishes exactly at nonsplit primes); Silverman, The Arithmetic of Elliptic Curves; Deuring; Gr…
+- [定理 4.3.2.1.3.1.1.A18](../../../../../../../../../long_paper.md#a-CMLattice-rescale_translate_eq_theta_pow_mul) (引用) — Integrality of torsion translates of CM theta functions (local heights and Tate's trick); standard CM theory, cf. J. Milne, Complex Multiplication (2020). Th…
+- [定理 4.3.2.1.A5](../../../../../../../../../long_paper.md#a-CMLattice-isSeriesGenerator_translatedWpDeriv) (引用) — Background result: Birch, Weber's class invariants (1969); Milne, Complex Multiplication (2020)
+- [定理 4.3.2.1.A6](../../../../../../../../../long_paper.md#a-CMLattice-translatedWpDeriv_zero) (引用) — Background result: Silverman, Advanced Topics in the Arithmetic of Elliptic Curves; Silverman, The Arithmetic of Elliptic Curves
+- [定理 4.3.2.1.A12](../../../../../../../../../long_paper.md#a-IsSeriesGenerator-exists_mul_eq_one) (引用) — Background result: Birch, Weber's class invariants (1969); Milne, Complex Multiplication (2020)
 
 </details>
 

@@ -16,7 +16,7 @@
 >
 > The proof hinges on getting right-invariance under the full group at the tame places and their conjugates. A change in the partner datum or a surviving character factor in the transformation law would leave a hypothesis of strong approximation unverified. The rank-zero specialization of the equivariant lift reads the given finite datum as the row datum of an empty matrix, so the group fixes the partner on its one-point space and the equivariance character is trivial.
 
-### Depends on (4)
+### Depends on (8)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -32,6 +32,15 @@
 [Proposition 4.2.1.1.1.1.2.A1](../../../../../../../../../long_paper.md#a-exists_constant_term_thetaLarge) (**given to the AI**) · [Proposition 4.2.1.1.1.A15](../../../../../../../../../long_paper.md#a-exists_isEquivariantLift) (**given to the AI**)
 
 [Open Appendix A](../../../../../../../../../long_paper.md#app-5-2-1-1-1-1-2)
+
+**Cited results (4)**
+
+4 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.1.A18](../../../../../../../../../long_paper.md#a-isVacuum_realVac) (cited) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [Theorem 4.2.1.1.1.1.2.A2](../../../../../../../../../long_paper.md#a-IsAutFunction-apply_eq_apply_one) (cited) — Strong approximation for isotropic unitary groups and their unipotent radicals; see Platonov–Rapinchuk, Algebraic Groups and Number Theory, Ch. 7. Key: Step …
+- [Theorem 4.2.1.1.1.1.A9](../../../../../../../../../long_paper.md#a-isRapidDatum_vacVector) (cited) — Standard (Gaussian moments are finite)
+- [Theorem 4.2.1.1.1.A10](../../../../../../../../../long_paper.md#a-isPartner_stdRowDatum_stdColDatum) (cited) — Elementary block-matrix computation from the definitions (block-partner algebra). Cited, not proved
 
 ### Links
 
@@ -60,7 +69,7 @@
 >
 > 证明的关键是得到对驯分歧处及其共轭处整个群的右不变性。若变换公式中配对数据发生变化，或仍有特征标因子，强逼近所需的右不变性就尚未得到验证。等变提升的秩零特化把给定的有限数据看作空矩阵的行数据，这样群作用固定单点空间上的配对数据，等变公式中的特征标也变得平凡。
 
-#### 依赖 (4)
+#### 依赖 (8)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -76,6 +85,15 @@
 [命题 4.2.1.1.1.1.2.A1](../../../../../../../../../long_paper.md#a-exists_constant_term_thetaLarge) (**AI 测试中提供**) · [命题 4.2.1.1.1.A15](../../../../../../../../../long_paper.md#a-exists_isEquivariantLift) (**AI 测试中提供**)
 
 [打开附录 A](../../../../../../../../../long_paper.md#app-5-2-1-1-1-1-2)
+
+**引用的结果 (4)**
+
+引用了 4 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.1.A18](../../../../../../../../../long_paper.md#a-isVacuum_realVac) (引用) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [定理 4.2.1.1.1.1.2.A2](../../../../../../../../../long_paper.md#a-IsAutFunction-apply_eq_apply_one) (引用) — Strong approximation for isotropic unitary groups and their unipotent radicals; see Platonov–Rapinchuk, Algebraic Groups and Number Theory, Ch. 7. Key: Step …
+- [定理 4.2.1.1.1.1.A9](../../../../../../../../../long_paper.md#a-isRapidDatum_vacVector) (引用) — Standard (Gaussian moments are finite)
+- [定理 4.2.1.1.1.A10](../../../../../../../../../long_paper.md#a-isPartner_stdRowDatum_stdColDatum) (引用) — Elementary block-matrix computation from the definitions (block-partner algebra). Cited, not proved
 
 </details>
 

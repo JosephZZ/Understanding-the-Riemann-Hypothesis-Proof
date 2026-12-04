@@ -16,7 +16,7 @@
 >
 > The proof needs a single cochain whose coboundary gives the scaled cup product and whose values are fixed by Frobenius, both modulo the small part. A Frobenius defect outside the small part would prevent those values from having constant representatives, blocking an exact identity in the original coefficients. The Artin–Schreier–Witt correction adds a coboundary that contributes zero to the cup-product calculation and is chosen using the second lift so that the Frobenius defect becomes a signed sum of safe pairings.
 
-### Depends on (2)
+### Depends on (19)
 
 **Lemmas (2)**
 
@@ -25,6 +25,28 @@
 [Lemma 4.1.3.2.3.2.1.1.A5](../../../../../../../../../../long_paper.md#a-Lift-Pairing-smul_wittPairing) · [Lemma 4.1.3.2.3.2.1.1.A6](../../../../../../../../../../long_paper.md#a-Lift-wittFst_smul)
 
 [Open Appendix A](../../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-1-1)
+
+**Cited results (17)**
+
+17 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.2.1.1.A1](../../../../../../../../../../long_paper.md#a-nsmul_quot_eq_zero) (cited) — Standard commutative algebra: ℓ^M ∈ (a) annihilates O/(a)
+- [Theorem 4.1.3.2.2.A6](../../../../../../../../../../long_paper.md#a-crysCocycles-coboundary_mem) (cited) — Standard: take y = 1 ⊗ b (Bloch–Kato, §3)
+- [Theorem 4.1.3.2.2.A9](../../../../../../../../../../long_paper.md#a-crysCocycles-apply_mul) (cited) — Standard: follows from 1 ⊗ a(g) = g·y − y (Bloch–Kato, §3)
+- [Theorem 4.1.3.2.3.1.A13](../../../../../../../../../../long_paper.md#a-isLocalGalois_padic) (cited) — Standard ramification theory (Serre, Local Fields, Ch. IV)
+- [Theorem 4.1.3.2.3.2.1.1.A1](../../../../../../../../../../long_paper.md#a-Lift-FrobGroup-phi_mul_comm) (cited) — Standard fact about direct products; background result
+- [Theorem 4.1.3.2.3.2.1.1.A2](../../../../../../../../../../long_paper.md#a-crysCocycles-eventually_eq_pow_smul) (cited) — Continuity of crystalline (continuous) cocycles; standard (Bloch–Kato)
+- [Theorem 4.1.3.2.3.2.1.1.A3](../../../../../../../../../../long_paper.md#a-isAdmissible_of_cyclotomicGp_zpow) (cited) — Standard: ℤ_ℓ(n) is crystalline (Fontaine)
+- [Theorem 4.1.3.2.3.2.1.1.A4](../../../../../../../../../../long_paper.md#a-Lift-Pairing-modPairing_rho) (cited) — Background result: immediate from the definition of a pairing modulo ℓ^m (gψ − ψ ∈ ℓ^m·(cocycle values))
+- [Theorem 4.1.3.2.3.2.1.1.A7](../../../../../../../../../../long_paper.md#a-Lift-TateTwist-smallPart_spec) (cited) — Artin–Schreier–Witt theory over the algebraically closed field C^♭ and continuity of the Galois action on W(C^♭) modulo W(𝔪^♭) (Fontaine; Herr). Key: the cor…
+- [Theorem 4.1.3.2.3.2.1.1.A8](../../../../../../../../../../long_paper.md#a-Lift-smul_mem_smallPart) (cited) — Background: W(𝔪^♭) is Galois stable and Γ acts on 1⊗1 through χ
+- [Theorem 4.1.3.2.3.2.1.1.A9](../../../../../../../../../../long_paper.md#a-isLocalGalois_localFieldOf) (cited) — Standard infinite Galois theory
+- [Theorem 4.1.3.2.3.2.1.1.A10](../../../../../../../../../../long_paper.md#a-nearOne_eq_nhds_one) (cited) — Standard topology of embeddings
+- [Theorem 4.1.3.2.3.2.1.1.A11](../../../../../../../../../../long_paper.md#a-isLocallyConstant_of_eventually_mul) (cited) — Standard point-set topology of topological groups
+- [Theorem 4.1.3.2.3.2.1.1.A12](../../../../../../../../../../long_paper.md#a-nsmul_zmodPowToUnits) (cited) — Standard; immediate from the definition of ζ
+- [Theorem 4.1.3.2.3.2.1.1.A13](../../../../../../../../../../long_paper.md#a-map_cyclotomicGp_smul) (cited) — Standard: definition of the cyclotomic character
+- [Theorem 4.1.3.2.3.2.1.1.A14](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-index_coprime) (cited) — Background result about Kummer charts (Breuil–Kisin theory; Kisin)
+- [Theorem 4.1.3.2.3.2.1.1.A15](../../../../../../../../../../long_paper.md#a-DiscreteModule-index_smul_eq_zero_of_resH2) (cited) — Standard: corestriction ∘ restriction = multiplication by the index (Neukirch–Schmidt–Wingberg, Cohomology of Number Fields, Prop. 1.5.7)
 
 ### Links
 
@@ -53,7 +75,7 @@
 >
 > 证明的难点是构造同一个上链，使它的上边界等于缩放后的杯积，同时使它的取值在弗罗贝尼乌斯作用下不变，这两个条件都只需模小量部分成立。若弗罗贝尼乌斯偏差落在小量部分之外，就无法用常数代表这些取值，从而无法在原系数中得到精确等式。Artin–Schreier–Witt 修正加入一个上边界，它在计算杯积时的贡献为零，而利用第二个提升来选取这一修正项，恰能使弗罗贝尼乌斯偏差化为安全配对值的带符号和。
 
-#### 依赖 (2)
+#### 依赖 (19)
 
 **引理 (2)**
 
@@ -62,6 +84,28 @@
 [引理 4.1.3.2.3.2.1.1.A5](../../../../../../../../../../long_paper.md#a-Lift-Pairing-smul_wittPairing) · [引理 4.1.3.2.3.2.1.1.A6](../../../../../../../../../../long_paper.md#a-Lift-wittFst_smul)
 
 [打开附录 A](../../../../../../../../../../long_paper.md#app-5-1-3-2-3-2-1-1)
+
+**引用的结果 (17)**
+
+引用了 17 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.2.1.1.A1](../../../../../../../../../../long_paper.md#a-nsmul_quot_eq_zero) (引用) — Standard commutative algebra: ℓ^M ∈ (a) annihilates O/(a)
+- [定理 4.1.3.2.2.A6](../../../../../../../../../../long_paper.md#a-crysCocycles-coboundary_mem) (引用) — Standard: take y = 1 ⊗ b (Bloch–Kato, §3)
+- [定理 4.1.3.2.2.A9](../../../../../../../../../../long_paper.md#a-crysCocycles-apply_mul) (引用) — Standard: follows from 1 ⊗ a(g) = g·y − y (Bloch–Kato, §3)
+- [定理 4.1.3.2.3.1.A13](../../../../../../../../../../long_paper.md#a-isLocalGalois_padic) (引用) — Standard ramification theory (Serre, Local Fields, Ch. IV)
+- [定理 4.1.3.2.3.2.1.1.A1](../../../../../../../../../../long_paper.md#a-Lift-FrobGroup-phi_mul_comm) (引用) — Standard fact about direct products; background result
+- [定理 4.1.3.2.3.2.1.1.A2](../../../../../../../../../../long_paper.md#a-crysCocycles-eventually_eq_pow_smul) (引用) — Continuity of crystalline (continuous) cocycles; standard (Bloch–Kato)
+- [定理 4.1.3.2.3.2.1.1.A3](../../../../../../../../../../long_paper.md#a-isAdmissible_of_cyclotomicGp_zpow) (引用) — Standard: ℤ_ℓ(n) is crystalline (Fontaine)
+- [定理 4.1.3.2.3.2.1.1.A4](../../../../../../../../../../long_paper.md#a-Lift-Pairing-modPairing_rho) (引用) — Background result: immediate from the definition of a pairing modulo ℓ^m (gψ − ψ ∈ ℓ^m·(cocycle values))
+- [定理 4.1.3.2.3.2.1.1.A7](../../../../../../../../../../long_paper.md#a-Lift-TateTwist-smallPart_spec) (引用) — Artin–Schreier–Witt theory over the algebraically closed field C^♭ and continuity of the Galois action on W(C^♭) modulo W(𝔪^♭) (Fontaine; Herr). Key: the cor…
+- [定理 4.1.3.2.3.2.1.1.A8](../../../../../../../../../../long_paper.md#a-Lift-smul_mem_smallPart) (引用) — Background: W(𝔪^♭) is Galois stable and Γ acts on 1⊗1 through χ
+- [定理 4.1.3.2.3.2.1.1.A9](../../../../../../../../../../long_paper.md#a-isLocalGalois_localFieldOf) (引用) — Standard infinite Galois theory
+- [定理 4.1.3.2.3.2.1.1.A10](../../../../../../../../../../long_paper.md#a-nearOne_eq_nhds_one) (引用) — Standard topology of embeddings
+- [定理 4.1.3.2.3.2.1.1.A11](../../../../../../../../../../long_paper.md#a-isLocallyConstant_of_eventually_mul) (引用) — Standard point-set topology of topological groups
+- [定理 4.1.3.2.3.2.1.1.A12](../../../../../../../../../../long_paper.md#a-nsmul_zmodPowToUnits) (引用) — Standard; immediate from the definition of ζ
+- [定理 4.1.3.2.3.2.1.1.A13](../../../../../../../../../../long_paper.md#a-map_cyclotomicGp_smul) (引用) — Standard: definition of the cyclotomic character
+- [定理 4.1.3.2.3.2.1.1.A14](../../../../../../../../../../long_paper.md#a-Lift-KummerChart-index_coprime) (引用) — Background result about Kummer charts (Breuil–Kisin theory; Kisin)
+- [定理 4.1.3.2.3.2.1.1.A15](../../../../../../../../../../long_paper.md#a-DiscreteModule-index_smul_eq_zero_of_resH2) (引用) — Standard: corestriction ∘ restriction = multiplication by the index (Neukirch–Schmidt–Wingberg, Cohomology of Number Fields, Prop. 1.5.7)
 
 </details>
 

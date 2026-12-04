@@ -16,7 +16,7 @@
 >
 > The proof hinges on carrying bounds from different line points to one tuple of roots of unity and all its required powers, with little loss. A choice that works for one polynomial can bring another too close to zero, making its valuation too high to give the needed Selmer or family-value bound. [Theorem 4.1.2.1.2](4.1.2.1.2_large-values-polynomials-points-1/) lets the proof choose a common parameter for all the lines, then replace the coordinates one at a time while controlling every required power.
 
-### Depends on (5)
+### Depends on (14)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -38,6 +38,20 @@ Also given to the AI: `IsPencil.length_le_of_drop_ties` · `exists_roots_of_unit
 [Lemma 4.1.2.1.A4](../../../../../../long_paper.md#a-IsPencil-pointChar_idOrConjInv) · [Lemma 4.1.2.1.A6](../../../../../../long_paper.md#a-dvd_one_add_mul_pow_sub_one)
 
 [Open Appendix A](../../../../../../long_paper.md#app-5-1-2-2)
+
+**Cited results (9)**
+
+9 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.1.A1](../../../../../../long_paper.md#a-CoeffRing-eventually_mem) (cited) — Standard fact about ℓ-adic coefficient rings (integral elements lie in the ring of integers of a finite extension); background result, no citation recorded
+- [Theorem 4.1.1.A21](../../../../../../long_paper.md#a-ellVal_le_ellVal) (cited) — Immediate from the definition of the (truncated) valuation; standard
+- [Theorem 4.1.2.1.A1](../../../../../../long_paper.md#a-CoeffRing-dvd_iff_norm_le) (cited) — Standard fact about discrete valuation rings (e.g. Serre, Local Fields, Ch. I–II)
+- [Theorem 4.1.2.1.A2](../../../../../../long_paper.md#a-CoeffRing-isUnit_iff_norm_eq_one) (cited) — Standard fact about discrete valuation rings (e.g. Serre, Local Fields, Ch. I)
+- [Theorem 4.1.2.1.A3](../../../../../../long_paper.md#a-CoeffRing-normLength_addVal) (cited) — Standard: v_ℓ = v_O·v_ℓ(ϖ) for a uniformiser ϖ of O (e.g. Serre, Local Fields)
+- [Theorem 4.1.2.1.A5](../../../../../../long_paper.md#a-continuous_conjGal) (cited) — Standard: conjugation and inversion are continuous in a profinite group
+- [Theorem 4.1.2.1.A8](../../../../../../long_paper.md#a-norm_eq_one_of_continuous) (cited) — Standard: the image under |·| is a compact subgroup of ℝ_{>0}, hence trivial; cf. S. W. Shin, Galois representations arising from some compact Shimura varieties
+- [Theorem 4.1.2.1.A9](../../../../../../long_paper.md#a-star_mem_placesDividing) (cited) — Standard: complex conjugation is an automorphism of E fixing ℓ
+- [Theorem 4.1.2.A8](../../../../../../long_paper.md#a-CoeffRing-normLength_mono) (cited) — Standard (division by the positive constant v_O(ℓ))
 
 ### Links
 
@@ -66,7 +80,7 @@ Also given to the AI: `IsPencil.length_le_of_drop_ties` · `exists_roots_of_unit
 >
 > 证明的难点是把在各条直线上分别得到的界，几乎无损地转移到同一组单位根及其所需的各次幂上。对一个多项式合适的取值，可能让另一个多项式的值过于接近零，使其赋值过高，无法给出所需的 Selmer 长度界或族值的赋值界。[定理 4.1.2.1.2](4.1.2.1.2_large-values-polynomials-points-1/) 使得证明可以先为各条直线选定同一个参数值，再逐个替换坐标，同时控制所需的各次幂。
 
-#### 依赖 (5)
+#### 依赖 (14)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -88,6 +102,20 @@ AI 测试中还提供了：`IsPencil.length_le_of_drop_ties` · `exists_roots_of
 [引理 4.1.2.1.A4](../../../../../../long_paper.md#a-IsPencil-pointChar_idOrConjInv) · [引理 4.1.2.1.A6](../../../../../../long_paper.md#a-dvd_one_add_mul_pow_sub_one)
 
 [打开附录 A](../../../../../../long_paper.md#app-5-1-2-2)
+
+**引用的结果 (9)**
+
+引用了 9 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.1.A1](../../../../../../long_paper.md#a-CoeffRing-eventually_mem) (引用) — Standard fact about ℓ-adic coefficient rings (integral elements lie in the ring of integers of a finite extension); background result, no citation recorded
+- [定理 4.1.1.A21](../../../../../../long_paper.md#a-ellVal_le_ellVal) (引用) — Immediate from the definition of the (truncated) valuation; standard
+- [定理 4.1.2.1.A1](../../../../../../long_paper.md#a-CoeffRing-dvd_iff_norm_le) (引用) — Standard fact about discrete valuation rings (e.g. Serre, Local Fields, Ch. I–II)
+- [定理 4.1.2.1.A2](../../../../../../long_paper.md#a-CoeffRing-isUnit_iff_norm_eq_one) (引用) — Standard fact about discrete valuation rings (e.g. Serre, Local Fields, Ch. I)
+- [定理 4.1.2.1.A3](../../../../../../long_paper.md#a-CoeffRing-normLength_addVal) (引用) — Standard: v_ℓ = v_O·v_ℓ(ϖ) for a uniformiser ϖ of O (e.g. Serre, Local Fields)
+- [定理 4.1.2.1.A5](../../../../../../long_paper.md#a-continuous_conjGal) (引用) — Standard: conjugation and inversion are continuous in a profinite group
+- [定理 4.1.2.1.A8](../../../../../../long_paper.md#a-norm_eq_one_of_continuous) (引用) — Standard: the image under |·| is a compact subgroup of ℝ_{>0}, hence trivial; cf. S. W. Shin, Galois representations arising from some compact Shimura varieties
+- [定理 4.1.2.1.A9](../../../../../../long_paper.md#a-star_mem_placesDividing) (引用) — Standard: complex conjugation is an automorphism of E fixing ℓ
+- [定理 4.1.2.A8](../../../../../../long_paper.md#a-CoeffRing-normLength_mono) (引用) — Standard (division by the positive constant v_O(ℓ))
 
 </details>
 

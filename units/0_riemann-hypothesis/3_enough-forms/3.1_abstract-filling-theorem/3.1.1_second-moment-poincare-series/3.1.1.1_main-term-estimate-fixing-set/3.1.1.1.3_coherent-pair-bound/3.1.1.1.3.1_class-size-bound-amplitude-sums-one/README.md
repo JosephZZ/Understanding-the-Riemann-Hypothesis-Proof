@@ -16,7 +16,7 @@
 >
 > The proof hinges on making both estimates fit the same class gauge, including the product of the two row indices. Taking absolute values loses cancellation, leaving a bound too loose when the discriminant size exceeds the scaled minor. **Splitting by the dominant quantity** preserves stability and keeps cancellation on the discriminant side, where both row indices are one. On the minor side, inversion preserves the normalized minor, so Cauchy–Schwarz pairs a double coset with its inverse to obtain the required product.
 
-### Depends on (8)
+### Depends on (11)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -34,6 +34,14 @@ Also given to the AI: `Filling.tsum_amplitudeAbs_class_le`
 [Lemma 3.1.1.1.3.1.A1](../../../../../../../../long_paper.md#a-Filling-IsNear-mul_of_mem_besselU0) · [Lemma 3.1.1.1.3.1.A2](../../../../../../../../long_paper.md#a-Filling-amplitudeAbs_sq_le) · [Lemma 3.1.1.1.3.1.A3](../../../../../../../../long_paper.md#a-Filling-amplitudeSum_eq_zero_of_not_agrees) · [Lemma 3.1.1.1.3.1.A4](../../../../../../../../long_paper.md#a-Filling-enorm_amplitude_le) · [Lemma 3.1.1.1.3.1.A5](../../../../../../../../long_paper.md#a-Filling-frameDisc_frameGram_besselU_mul) · [Lemma 3.1.1.1.3.A11](../../../../../../../../long_paper.md#a-Filling-termsOver-mul)
 
 [Open Appendix A](../../../../../../../../long_paper.md#app-4-1-1-1-3-1)
+
+**Cited results (3)**
+
+3 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 3.1.1.1.3.1.A6](../../../../../../../../long_paper.md#a-Filling-leadingMinor_frameGram_besselU_mul) (cited) — Standard linear algebra: the change is by unitriangular row and column operations, which preserve leading principal minors (see, e.g., Horn–Johnson, Matrix A…
+- [Theorem 3.1.1.1.3.1.A7](../../../../../../../../long_paper.md#a-colLattice_le) (cited) — Background fact on lattices; cf. Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra
+- [Theorem 3.1.1.1.3.1.A8](../../../../../../../../long_paper.md#a-col_mem_colLattice) (cited) — Background fact on lattices; cf. Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra
 
 ### Links
 
@@ -62,7 +70,7 @@ Also given to the AI: `Filling.tsum_amplitudeAbs_class_le`
 >
 > 证明的难点在于让两种估计都符合由同一个类尺度给出的上界，连两个行指标的乘积也要对上。取绝对值会丢掉振幅之间的抵消，当判别式的大小超过缩放后的子式时，所得上界就太松。**按主导量拆分**既保持了稳定性，也在判别式占优的一侧保留了抵消，而这一侧的两个行指标都等于一。在子式主导的一侧，取逆保持归一化子式不变，因此用柯西–施瓦茨不等式将双陪集与其逆配对，恰好得到所需的行指标乘积。
 
-#### 依赖 (8)
+#### 依赖 (11)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -80,6 +88,14 @@ AI 测试中还提供了：`Filling.tsum_amplitudeAbs_class_le`
 [引理 3.1.1.1.3.1.A1](../../../../../../../../long_paper.md#a-Filling-IsNear-mul_of_mem_besselU0) · [引理 3.1.1.1.3.1.A2](../../../../../../../../long_paper.md#a-Filling-amplitudeAbs_sq_le) · [引理 3.1.1.1.3.1.A3](../../../../../../../../long_paper.md#a-Filling-amplitudeSum_eq_zero_of_not_agrees) · [引理 3.1.1.1.3.1.A4](../../../../../../../../long_paper.md#a-Filling-enorm_amplitude_le) · [引理 3.1.1.1.3.1.A5](../../../../../../../../long_paper.md#a-Filling-frameDisc_frameGram_besselU_mul) · [引理 3.1.1.1.3.A11](../../../../../../../../long_paper.md#a-Filling-termsOver-mul)
 
 [打开附录 A](../../../../../../../../long_paper.md#app-4-1-1-1-3-1)
+
+**引用的结果 (3)**
+
+引用了 3 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 3.1.1.1.3.1.A6](../../../../../../../../long_paper.md#a-Filling-leadingMinor_frameGram_besselU_mul) (引用) — Standard linear algebra: the change is by unitriangular row and column operations, which preserve leading principal minors (see, e.g., Horn–Johnson, Matrix A…
+- [定理 3.1.1.1.3.1.A7](../../../../../../../../long_paper.md#a-colLattice_le) (引用) — Background fact on lattices; cf. Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra
+- [定理 3.1.1.1.3.1.A8](../../../../../../../../long_paper.md#a-col_mem_colLattice) (引用) — Background fact on lattices; cf. Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra
 
 </details>
 

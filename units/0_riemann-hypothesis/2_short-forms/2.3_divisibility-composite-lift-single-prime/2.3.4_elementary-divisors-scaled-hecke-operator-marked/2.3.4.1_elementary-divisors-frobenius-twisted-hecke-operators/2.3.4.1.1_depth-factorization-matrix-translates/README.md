@@ -16,7 +16,7 @@
 >
 > The proof hinges on getting extra powers of w for coefficients with large excess from the depth-weighted divisibility. The depth factor can account for all the known powers of w, so inspecting coefficients individually gives no such gain. Minimization with truncated divisibility orders adds depth minus half the excess to the capped order shared across translates. If the minimum fell short, its order would be below the cap, and the Root Lemma would force nonpositive excess, making the original depth bound sufficient.
 
-### Depends on (6)
+### Depends on (10)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -29,6 +29,15 @@ Also given to the AI: [Theorem 2.3.4.1.3.1.1 · The root lemma](../2.3.4.1.3_dim
 [Lemma 2.3.4.1.1.A5](../../../../../../../long_paper.md#a-TwistingData-card_le_finrank_translatesIn) · [Lemma 2.3.4.1.A2](../../../../../../../long_paper.md#a-TwistingData-w_ne_zero) · [Lemma 2.3.4.1.3.1.A2](../../../../../../../long_paper.md#a-TwistingData-excessWeight_mem_Icc) · [Lemma 2.3.4.1.3.1.A4](../../../../../../../long_paper.md#a-TwistingData-p_dvd_letterMatrix_of_mem_parahoric) · [Lemma 2.3.4.1.3.1.A5](../../../../../../../long_paper.md#a-TwistingData-polyAction_polyOfCoeffs) · [Lemma 2.3.4.A14](../../../../../../../long_paper.md#a-TwistingData-diagonal_pow_depth)
 
 [Open Appendix A](../../../../../../../long_paper.md#app-3-3-4-1-1)
+
+**Cited results (4)**
+
+4 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.3.4.1.1.A1](../../../../../../../long_paper.md#a-IsValuationPair-hermite) (cited) — Standard: valuation domains are elementary divisor rings (I. Kaplansky, Elementary divisors and modules, Trans. AMS 66 (1949)). Proof by column reduction, ch…
+- [Theorem 2.3.4.1.1.A2](../../../../../../../long_paper.md#a-IsValuationPair-smith_normal_form) (cited) — Standard; cited in the source after R. Howe, θ-series and invariant theory, and T. Tamagawa, On the zeta functions of a division algebra. Proof: repeatedly m…
+- [Theorem 2.3.4.1.1.A3](../../../../../../../long_paper.md#a-isValuationPair_top) (cited) — Standard: this is the setting in which Lemmas A.1 and A.2 are proved
+- [Theorem 2.3.4.1.1.A4](../../../../../../../long_paper.md#a-kroneckerPi_mul) (cited) — Standard multilinear algebra: the (α,β) entry of both sides is ∏_s Σ_{γ_s}(A_s)_{α_sγ_s}(B_s)_{γ_sβ_s}, expanded by distributivity
 
 ### Links
 
@@ -57,7 +66,7 @@ Also given to the AI: [Theorem 2.3.4.1.3.1.1 · The root lemma](../2.3.4.1.3_dim
 >
 > 证明的关键是从按深度加权后的整除性中，推出超额较大的项的系数还能被更高次的 w 整除。已知的 w 的幂次可能全由深度因子提供，逐个考察系数便得不到额外的整除性。截断整除阶的极小化方法先将各个平移下的共同整除阶截断，再加上深度减去超额的一半，取所得分数的最小值。若最小值低于所需下界，达到最小值的项的整除阶就尚未触及截断上限，根引理便迫使该项的超额非正，此时原有的深度整除界已足以达到所需下界。
 
-#### 依赖 (6)
+#### 依赖 (10)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -70,6 +79,15 @@ AI 测试中还提供了：[定理 2.3.4.1.3.1.1 · 根引理](../2.3.4.1.3_dime
 [引理 2.3.4.1.1.A5](../../../../../../../long_paper.md#a-TwistingData-card_le_finrank_translatesIn) · [引理 2.3.4.1.A2](../../../../../../../long_paper.md#a-TwistingData-w_ne_zero) · [引理 2.3.4.1.3.1.A2](../../../../../../../long_paper.md#a-TwistingData-excessWeight_mem_Icc) · [引理 2.3.4.1.3.1.A4](../../../../../../../long_paper.md#a-TwistingData-p_dvd_letterMatrix_of_mem_parahoric) · [引理 2.3.4.1.3.1.A5](../../../../../../../long_paper.md#a-TwistingData-polyAction_polyOfCoeffs) · [引理 2.3.4.A14](../../../../../../../long_paper.md#a-TwistingData-diagonal_pow_depth)
 
 [打开附录 A](../../../../../../../long_paper.md#app-3-3-4-1-1)
+
+**引用的结果 (4)**
+
+引用了 4 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.3.4.1.1.A1](../../../../../../../long_paper.md#a-IsValuationPair-hermite) (引用) — Standard: valuation domains are elementary divisor rings (I. Kaplansky, Elementary divisors and modules, Trans. AMS 66 (1949)). Proof by column reduction, ch…
+- [定理 2.3.4.1.1.A2](../../../../../../../long_paper.md#a-IsValuationPair-smith_normal_form) (引用) — Standard; cited in the source after R. Howe, θ-series and invariant theory, and T. Tamagawa, On the zeta functions of a division algebra. Proof: repeatedly m…
+- [定理 2.3.4.1.1.A3](../../../../../../../long_paper.md#a-isValuationPair_top) (引用) — Standard: this is the setting in which Lemmas A.1 and A.2 are proved
+- [定理 2.3.4.1.1.A4](../../../../../../../long_paper.md#a-kroneckerPi_mul) (引用) — Standard multilinear algebra: the (α,β) entry of both sides is ∏_s Σ_{γ_s}(A_s)_{α_sγ_s}(B_s)_{γ_sβ_s}, expanded by distributivity
 
 </details>
 

@@ -16,7 +16,7 @@
 >
 > The proof hinges on the weighted integral vanishing exactly at every point where |F| is near its maximum. The carrier approximation controls the error in the test function, but even one theta term beyond the prescribed pairings could leave a contribution that blocks the isolation estimate. The stable-range reproducing formula gives an exact expansion: the tableau polynomials span the compact translates of the seed, and single-class tables identify the resulting pairings as conjugates of the prescribed zero pairings.
 
-### Depends on (15)
+### Depends on (33)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -34,6 +34,29 @@
 [Lemma 4.3.1.2.A1](../../../../../../long_paper.md#a-AuxPair-FitsParams-exists_isJointHarmonic) · [Lemma 4.3.1.2.A2](../../../../../../long_paper.md#a-AuxPair-realPairWeil_harmonicPoly) · [Proposition 4.3.1.2.A3](../../../../../../long_paper.md#a-Data-auxLift_injective) (**given to the AI**) · [Lemma 4.3.1.2.A4](../../../../../../long_paper.md#a-Data-conjHolWeight_kernelWeight_bounds) · [Lemma 4.3.1.2.A6](../../../../../../long_paper.md#a-Data-exists_theta_to_principalForms) · [Lemma 4.3.1.2.A7](../../../../../../long_paper.md#a-Data-fitsParams_auxPair) · [Lemma 4.3.1.2.A8](../../../../../../long_paper.md#a-Data-goodForms_mem_rapidOfLevel) · [Lemma 4.3.1.2.A9](../../../../../../long_paper.md#a-Data-isPosFirstOrder_orderW) · [Proposition 4.3.1.2.A10](../../../../../../long_paper.md#a-Data-mul_fNatural_mem_rapidOfLevel_and_hol) (**given to the AI**) · [Lemma 4.3.1.2.A11](../../../../../../long_paper.md#a-Data-paramW_lt_of_orderW_lt) · [Lemma 4.3.1.2.A25](../../../../../../long_paper.md#a-realPairWeil_fockLetters)
 
 [Open Appendix A](../../../../../../long_paper.md#app-5-3-1-2)
+
+**Cited results (18)**
+
+18 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.1.A18](../../../../../../long_paper.md#a-isVacuum_realVac) (cited) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [Theorem 2.3.2.1.A8](../../../../../../long_paper.md#a-sum_schur_smul_nablaBasis) (cited) — Standard: the action of z on the tensor product of Weyl modules in the standard basis (straightening of bitableaux); see Désarménien–Kung–Rota (1978), Akin–B…
+- [Theorem 2.3.4.A16](../../../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (cited) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [Theorem 4.2.1.A29](../../../../../../long_paper.md#a-WeilData-hasWeight_upsilonU1_pow) (cited) — Standard property of the splitting character; background result
+- [Theorem 4.3.1.2.A12](../../../../../../long_paper.md#a-IsHolOfWeight-sum) (cited) — Standard: holomorphy of a given weight is a linear condition
+- [Theorem 4.3.1.2.A13](../../../../../../long_paper.md#a-WeilData-hasWeight_upsilonU1_zpow) (cited) — Standard property of powers of a Hecke character
+- [Theorem 4.3.1.2.A14](../../../../../../long_paper.md#a-exists_near_max) (cited) — Siegel's argument; Poor–Yuen, Math. Ann. 318 (2000), Thm. 1.3. This is Theorem 4.1, and the core idea names it
+- [Theorem 4.3.1.2.A15](../../../../../../long_paper.md#a-integral_mul_sum_const_mul) (cited) — Standard linearity of the integral (cited in Davidson 1987)
+- [Theorem 4.3.1.2.A16](../../../../../../long_paper.md#a-isAdelicHol_pairTheta) (cited) — Literature: Davidson 1987
+- [Theorem 4.3.1.2.A18](../../../../../../long_paper.md#a-letterPoly_highestVector_holomorphic) (cited) — Literature: Böcherer, Math. Z. 183 (1983); J.-S. Li, Crelle 428 (1992); Bargmann's reproducing formula
+- [Theorem 4.3.1.2.A19](../../../../../../long_paper.md#a-mem_holomorphicData_of_highestVector) (cited) — Literature: Kashiwara–Vergne, as used in Davidson 1987
+- [Theorem 4.3.1.2.A20](../../../../../../long_paper.md#a-mul_modKernel_mem_rapidOfLevel) (cited) — Literature: Davidson 1987
+- [Theorem 4.3.1.2.A21](../../../../../../long_paper.md#a-mul_sum_mem_rapidOfLevel) (cited) — Standard (cited in Davidson 1987)
+- [Theorem 4.3.1.2.A22](../../../../../../long_paper.md#a-prod_mem_holomorphicData) (cited) — Literature: Davidson 1987
+- [Theorem 4.3.1.2.A23](../../../../../../long_paper.md#a-prod_tableauPoly_mem_nabla) (cited) — Standard theory of Schur modules
+- [Theorem 4.3.1.2.A24](../../../../../../long_paper.md#a-range_toPoly) (cited) — Standard theory of Schur modules
+- [Theorem 4.3.1.2.A26](../../../../../../long_paper.md#a-reproducing_formula_modKernel) (cited) — Böcherer, Math. Z. 183 (1983); J.-S. Li, Crelle 428 (1992); Bargmann's reproducing formula. This is Theorem 5.1, and the core idea names it
+- [Theorem 4.3.1.2.A27](../../../../../../long_paper.md#a-star_mem_rapidOfLevel) (cited) — Standard (cited in Davidson 1987)
 
 ### Links
 
@@ -62,7 +85,7 @@
 >
 > 证明的关口在于，凡是 |F| 接近最大值的点，加权积分都必须恰好为零。载体 theta 形式的逼近只控制测试函数的误差，展开中哪怕有一项超出给定配对的范围，也可能留下无法控制的贡献，使隔离估计无法应用。稳定范围内的再生公式给出精确展开，其中种子多项式在紧群作用下的平移都落在杨表多项式的张成空间内，而只支撑在单个类上的表保证展开所得的配对恰是已知为零的配对的复共轭。
 
-#### 依赖 (15)
+#### 依赖 (33)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -80,6 +103,29 @@
 [引理 4.3.1.2.A1](../../../../../../long_paper.md#a-AuxPair-FitsParams-exists_isJointHarmonic) · [引理 4.3.1.2.A2](../../../../../../long_paper.md#a-AuxPair-realPairWeil_harmonicPoly) · [命题 4.3.1.2.A3](../../../../../../long_paper.md#a-Data-auxLift_injective) (**AI 测试中提供**) · [引理 4.3.1.2.A4](../../../../../../long_paper.md#a-Data-conjHolWeight_kernelWeight_bounds) · [引理 4.3.1.2.A6](../../../../../../long_paper.md#a-Data-exists_theta_to_principalForms) · [引理 4.3.1.2.A7](../../../../../../long_paper.md#a-Data-fitsParams_auxPair) · [引理 4.3.1.2.A8](../../../../../../long_paper.md#a-Data-goodForms_mem_rapidOfLevel) · [引理 4.3.1.2.A9](../../../../../../long_paper.md#a-Data-isPosFirstOrder_orderW) · [命题 4.3.1.2.A10](../../../../../../long_paper.md#a-Data-mul_fNatural_mem_rapidOfLevel_and_hol) (**AI 测试中提供**) · [引理 4.3.1.2.A11](../../../../../../long_paper.md#a-Data-paramW_lt_of_orderW_lt) · [引理 4.3.1.2.A25](../../../../../../long_paper.md#a-realPairWeil_fockLetters)
 
 [打开附录 A](../../../../../../long_paper.md#app-5-3-1-2)
+
+**引用的结果 (18)**
+
+引用了 18 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.1.A18](../../../../../../long_paper.md#a-isVacuum_realVac) (引用) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [定理 2.3.2.1.A8](../../../../../../long_paper.md#a-sum_schur_smul_nablaBasis) (引用) — Standard: the action of z on the tensor product of Weyl modules in the standard basis (straightening of bitableaux); see Désarménien–Kung–Rota (1978), Akin–B…
+- [定理 2.3.4.A16](../../../../../../long_paper.md#a-Space-hasFiniteType_of_isLevel) (引用) — Gross, Algebraic modular forms, Israel J. Math. 113 (1999), §4 (finiteness of the class set)
+- [定理 4.2.1.A29](../../../../../../long_paper.md#a-WeilData-hasWeight_upsilonU1_pow) (引用) — Standard property of the splitting character; background result
+- [定理 4.3.1.2.A12](../../../../../../long_paper.md#a-IsHolOfWeight-sum) (引用) — Standard: holomorphy of a given weight is a linear condition
+- [定理 4.3.1.2.A13](../../../../../../long_paper.md#a-WeilData-hasWeight_upsilonU1_zpow) (引用) — Standard property of powers of a Hecke character
+- [定理 4.3.1.2.A14](../../../../../../long_paper.md#a-exists_near_max) (引用) — Siegel's argument; Poor–Yuen, Math. Ann. 318 (2000), Thm. 1.3. This is Theorem 4.1, and the core idea names it
+- [定理 4.3.1.2.A15](../../../../../../long_paper.md#a-integral_mul_sum_const_mul) (引用) — Standard linearity of the integral (cited in Davidson 1987)
+- [定理 4.3.1.2.A16](../../../../../../long_paper.md#a-isAdelicHol_pairTheta) (引用) — Literature: Davidson 1987
+- [定理 4.3.1.2.A18](../../../../../../long_paper.md#a-letterPoly_highestVector_holomorphic) (引用) — Literature: Böcherer, Math. Z. 183 (1983); J.-S. Li, Crelle 428 (1992); Bargmann's reproducing formula
+- [定理 4.3.1.2.A19](../../../../../../long_paper.md#a-mem_holomorphicData_of_highestVector) (引用) — Literature: Kashiwara–Vergne, as used in Davidson 1987
+- [定理 4.3.1.2.A20](../../../../../../long_paper.md#a-mul_modKernel_mem_rapidOfLevel) (引用) — Literature: Davidson 1987
+- [定理 4.3.1.2.A21](../../../../../../long_paper.md#a-mul_sum_mem_rapidOfLevel) (引用) — Standard (cited in Davidson 1987)
+- [定理 4.3.1.2.A22](../../../../../../long_paper.md#a-prod_mem_holomorphicData) (引用) — Literature: Davidson 1987
+- [定理 4.3.1.2.A23](../../../../../../long_paper.md#a-prod_tableauPoly_mem_nabla) (引用) — Standard theory of Schur modules
+- [定理 4.3.1.2.A24](../../../../../../long_paper.md#a-range_toPoly) (引用) — Standard theory of Schur modules
+- [定理 4.3.1.2.A26](../../../../../../long_paper.md#a-reproducing_formula_modKernel) (引用) — Böcherer, Math. Z. 183 (1983); J.-S. Li, Crelle 428 (1992); Bargmann's reproducing formula. This is Theorem 5.1, and the core idea names it
+- [定理 4.3.1.2.A27](../../../../../../long_paper.md#a-star_mem_rapidOfLevel) (引用) — Standard (cited in Davidson 1987)
 
 </details>
 

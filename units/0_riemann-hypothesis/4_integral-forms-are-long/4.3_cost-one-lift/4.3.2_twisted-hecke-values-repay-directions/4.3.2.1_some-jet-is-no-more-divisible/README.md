@@ -16,7 +16,7 @@
 >
 > At a nonsplit prime, the proof hinges on getting enough gain from paired degrees within the degree limit of each variable. Katz’s estimate alone can give too small a p-adic lower bound after factorial normalization, and losses on the unpaired degrees can eat into the gain. [Theorem 4.3.2.1.2](4.3.2.1.2_frobenius-packings-nonsplit-prime/) fits the pairing to the degree limits and factorial losses, and [Theorem 4.3.2.1.3](4.3.2.1.3_paired-derivatives-theta-product-nonsplit-prime/) turns that pairing into a stronger coefficient bound by differentiating along Frobenius partners.
 
-### Depends on (17)
+### Depends on (40)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -41,6 +41,34 @@ Also given to the AI: [Theorem 2.2.1.1.1 · Tight frames give integral theta dat
 [Lemma 4.3.2.1.A7](../../../../../../long_paper.md#a-Data-nominalWeight_add_le) · [Lemma 4.3.2.1.A13](../../../../../../long_paper.md#a-Parameters-chiK_eq_one_of_dvd) · [Lemma 4.3.2.1.A14](../../../../../../long_paper.md#a-Parameters-chiK_eq_one_of_modEq_one) · [Lemma 4.3.2.1.A15](../../../../../../long_paper.md#a-Parameters-exists_algEquiv_norm_eq) · [Lemma 4.3.2.1.A16](../../../../../../long_paper.md#a-Parameters-exists_intVacuum_ne_zero) · [Lemma 4.3.2.1.A17](../../../../../../long_paper.md#a-Parameters-latticeModule_cmCurve) · [Lemma 4.3.2.1.A18](../../../../../../long_paper.md#a-Parameters-norm_intVacuum_le) · [Proposition 4.3.2.1.A19](../../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one) (**given to the AI**) · [Lemma 4.3.2.1.A20](../../../../../../long_paper.md#a-Parameters-norm_map_psi₀) · [Lemma 4.3.2.1.A21](../../../../../../long_paper.md#a-Parameters-norm_periodFactor_mul_conj_le_one) · [Lemma 4.3.2.1.A22](../../../../../../long_paper.md#a-Parameters-omega₀_mem_cmCurve_lattice)
 
 [Open Appendix A](../../../../../../long_paper.md#app-5-3-2-1)
+
+**Cited results (23)**
+
+23 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.2.1.1.A7](../../../../../../long_paper.md#a-CMLattice-θ_zero) (cited) — Standard normalization (Silverman, Advanced Topics in the Arithmetic of Elliptic Curves)
+- [Theorem 2.2.1.1.A10](../../../../../../long_paper.md#a-IsTightFrame-repeat_vectors) (cited) — Immediate from the definition of a tight frame
+- [Theorem 2.2.1.1.A16](../../../../../../long_paper.md#a-QuadField-area_eq_of_eq_scaledIdeal) (cited) — Standard (Silverman, The Arithmetic of Elliptic Curves; Advanced Topics, Ch. II)
+- [Theorem 2.2.1.1.A19](../../../../../../long_paper.md#a-constantCoeff_linearSeries) (cited) — Immediate
+- [Theorem 2.2.1.1.A27](../../../../../../long_paper.md#a-thetaShift_zero) (cited) — Immediate from the definition
+- [Theorem 2.2.1.A16](../../../../../../long_paper.md#a-Space-rho_finVec) (cited) — Heisenberg group law (Weil, Acta Math. 1964)
+- [Theorem 2.3.2.1.A6](../../../../../../long_paper.md#a-norm_natCast_eq_inv_pow_padicValNat) (cited) — Standard property of the p-adic absolute value; also recorded in J. Milne, Complex Multiplication (2020), and Birch, 'Weber's class invariants' (1969)
+- [Theorem 2.3.2.1.A7](../../../../../../long_paper.md#a-padicValNat_factorial_mem_Icc) (cited) — Legendre's formula, a standard fact; also recorded in J. Milne, Complex Multiplication (2020), and Birch, 'Weber's class invariants' (1969)
+- [Theorem 2.3.2.A13](../../../../../../long_paper.md#a-instIsStdProdHomStdSpace) (cited) — Standard construction of hermitian spaces
+- [Theorem 4.1.2.A18](../../../../../../long_paper.md#a-Nat-Coprime-norm_natCast_eq_one) (cited) — Standard
+- [Theorem 4.3.2.1.A1](../../../../../../long_paper.md#a-CMLattice-analyticAt_translatedWpDeriv_zero) (cited) — Background result: Silverman, Advanced Topics in the Arithmetic of Elliptic Curves; Silverman, The Arithmetic of Elliptic Curves
+- [Theorem 4.3.2.1.A2](../../../../../../long_paper.md#a-CMLattice-deriv_translatedWpDeriv_zero) (cited) — Background result: Silverman, Advanced Topics in the Arithmetic of Elliptic Curves; Silverman, The Arithmetic of Elliptic Curves
+- [Theorem 4.3.2.1.A3](../../../../../../long_paper.md#a-CMLattice-differentiable_θ) (cited) — Background result: Silverman, Advanced Topics in the Arithmetic of Elliptic Curves; Silverman, The Arithmetic of Elliptic Curves
+- [Theorem 4.3.2.1.A5](../../../../../../long_paper.md#a-CMLattice-isSeriesGenerator_translatedWpDeriv) (cited) — Background result: Birch, Weber's class invariants (1969); Milne, Complex Multiplication (2020)
+- [Theorem 4.3.2.1.A6](../../../../../../long_paper.md#a-CMLattice-translatedWpDeriv_zero) (cited) — Background result: Silverman, Advanced Topics in the Arithmetic of Elliptic Curves; Silverman, The Arithmetic of Elliptic Curves
+- [Theorem 4.3.2.1.A8](../../../../../../long_paper.md#a-HasLargeSplit-mono) (cited) — Elementary background lemma; no citation recorded
+- [Theorem 4.3.2.1.A9](../../../../../../long_paper.md#a-HasLargeSplit-mul) (cited) — Elementary background lemma; no citation recorded
+- [Theorem 4.3.2.1.A10](../../../../../../long_paper.md#a-IsCarriedBy-mul) (cited) — Elementary background lemma (ultrametric inequality); no citation recorded
+- [Theorem 4.3.2.1.A11](../../../../../../long_paper.md#a-IsLowestTerm-mul) (cited) — Elementary background lemma; no citation recorded
+- [Theorem 4.3.2.1.A12](../../../../../../long_paper.md#a-IsSeriesGenerator-exists_mul_eq_one) (cited) — Background result: Birch, Weber's class invariants (1969); Milne, Complex Multiplication (2020)
+- [Theorem 4.3.2.1.A23](../../../../../../long_paper.md#a-exists_heis_vacElem_eq_sum_modDatum) (cited) (**given to the AI**) — Background result on the Weil representation (Davidson, 1987)
+- [Theorem 4.3.2.1.A24](../../../../../../long_paper.md#a-exists_monomial_max_norm_coeff) (cited) — Elementary background lemma (ultrametric inequality and truncation); no citation recorded
+- [Theorem 4.3.2.1.A25](../../../../../../long_paper.md#a-expSubst_add) (cited) — Standard fact
 
 ### Links
 
@@ -69,7 +97,7 @@ Also given to the AI: [Theorem 2.2.1.1.1 · Tight frames give integral theta dat
 >
 > 在非分裂素数处，证明的关键是在各变量的次数限制内，从配对部分取得足够的增益。单靠 Katz 的估计，乘上阶乘后所得的 p 进绝对值下界可能太小，而未配对部分的损失又可能抵消一部分增益。[定理 4.3.2.1.2](4.3.2.1.2_frobenius-packings-nonsplit-prime/) 使配对兼顾次数限制和阶乘带来的损失，[定理 4.3.2.1.3](4.3.2.1.3_paired-derivatives-theta-product-nonsplit-prime/) 则沿 Frobenius 配对方向求导，把配对转化为更强的系数下界。
 
-#### 依赖 (17)
+#### 依赖 (40)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -94,6 +122,34 @@ AI 测试中还提供了：[定理 2.2.1.1.1 · 紧框架给出整 theta 数据]
 [引理 4.3.2.1.A7](../../../../../../long_paper.md#a-Data-nominalWeight_add_le) · [引理 4.3.2.1.A13](../../../../../../long_paper.md#a-Parameters-chiK_eq_one_of_dvd) · [引理 4.3.2.1.A14](../../../../../../long_paper.md#a-Parameters-chiK_eq_one_of_modEq_one) · [引理 4.3.2.1.A15](../../../../../../long_paper.md#a-Parameters-exists_algEquiv_norm_eq) · [引理 4.3.2.1.A16](../../../../../../long_paper.md#a-Parameters-exists_intVacuum_ne_zero) · [引理 4.3.2.1.A17](../../../../../../long_paper.md#a-Parameters-latticeModule_cmCurve) · [引理 4.3.2.1.A18](../../../../../../long_paper.md#a-Parameters-norm_intVacuum_le) · [命题 4.3.2.1.A19](../../../../../../long_paper.md#a-Parameters-norm_iota_periodFactor_eq_one) (**AI 测试中提供**) · [引理 4.3.2.1.A20](../../../../../../long_paper.md#a-Parameters-norm_map_psi₀) · [引理 4.3.2.1.A21](../../../../../../long_paper.md#a-Parameters-norm_periodFactor_mul_conj_le_one) · [引理 4.3.2.1.A22](../../../../../../long_paper.md#a-Parameters-omega₀_mem_cmCurve_lattice)
 
 [打开附录 A](../../../../../../long_paper.md#app-5-3-2-1)
+
+**引用的结果 (23)**
+
+引用了 23 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.2.1.1.A7](../../../../../../long_paper.md#a-CMLattice-θ_zero) (引用) — Standard normalization (Silverman, Advanced Topics in the Arithmetic of Elliptic Curves)
+- [定理 2.2.1.1.A10](../../../../../../long_paper.md#a-IsTightFrame-repeat_vectors) (引用) — Immediate from the definition of a tight frame
+- [定理 2.2.1.1.A16](../../../../../../long_paper.md#a-QuadField-area_eq_of_eq_scaledIdeal) (引用) — Standard (Silverman, The Arithmetic of Elliptic Curves; Advanced Topics, Ch. II)
+- [定理 2.2.1.1.A19](../../../../../../long_paper.md#a-constantCoeff_linearSeries) (引用) — Immediate
+- [定理 2.2.1.1.A27](../../../../../../long_paper.md#a-thetaShift_zero) (引用) — Immediate from the definition
+- [定理 2.2.1.A16](../../../../../../long_paper.md#a-Space-rho_finVec) (引用) — Heisenberg group law (Weil, Acta Math. 1964)
+- [定理 2.3.2.1.A6](../../../../../../long_paper.md#a-norm_natCast_eq_inv_pow_padicValNat) (引用) — Standard property of the p-adic absolute value; also recorded in J. Milne, Complex Multiplication (2020), and Birch, 'Weber's class invariants' (1969)
+- [定理 2.3.2.1.A7](../../../../../../long_paper.md#a-padicValNat_factorial_mem_Icc) (引用) — Legendre's formula, a standard fact; also recorded in J. Milne, Complex Multiplication (2020), and Birch, 'Weber's class invariants' (1969)
+- [定理 2.3.2.A13](../../../../../../long_paper.md#a-instIsStdProdHomStdSpace) (引用) — Standard construction of hermitian spaces
+- [定理 4.1.2.A18](../../../../../../long_paper.md#a-Nat-Coprime-norm_natCast_eq_one) (引用) — Standard
+- [定理 4.3.2.1.A1](../../../../../../long_paper.md#a-CMLattice-analyticAt_translatedWpDeriv_zero) (引用) — Background result: Silverman, Advanced Topics in the Arithmetic of Elliptic Curves; Silverman, The Arithmetic of Elliptic Curves
+- [定理 4.3.2.1.A2](../../../../../../long_paper.md#a-CMLattice-deriv_translatedWpDeriv_zero) (引用) — Background result: Silverman, Advanced Topics in the Arithmetic of Elliptic Curves; Silverman, The Arithmetic of Elliptic Curves
+- [定理 4.3.2.1.A3](../../../../../../long_paper.md#a-CMLattice-differentiable_θ) (引用) — Background result: Silverman, Advanced Topics in the Arithmetic of Elliptic Curves; Silverman, The Arithmetic of Elliptic Curves
+- [定理 4.3.2.1.A5](../../../../../../long_paper.md#a-CMLattice-isSeriesGenerator_translatedWpDeriv) (引用) — Background result: Birch, Weber's class invariants (1969); Milne, Complex Multiplication (2020)
+- [定理 4.3.2.1.A6](../../../../../../long_paper.md#a-CMLattice-translatedWpDeriv_zero) (引用) — Background result: Silverman, Advanced Topics in the Arithmetic of Elliptic Curves; Silverman, The Arithmetic of Elliptic Curves
+- [定理 4.3.2.1.A8](../../../../../../long_paper.md#a-HasLargeSplit-mono) (引用) — Elementary background lemma; no citation recorded
+- [定理 4.3.2.1.A9](../../../../../../long_paper.md#a-HasLargeSplit-mul) (引用) — Elementary background lemma; no citation recorded
+- [定理 4.3.2.1.A10](../../../../../../long_paper.md#a-IsCarriedBy-mul) (引用) — Elementary background lemma (ultrametric inequality); no citation recorded
+- [定理 4.3.2.1.A11](../../../../../../long_paper.md#a-IsLowestTerm-mul) (引用) — Elementary background lemma; no citation recorded
+- [定理 4.3.2.1.A12](../../../../../../long_paper.md#a-IsSeriesGenerator-exists_mul_eq_one) (引用) — Background result: Birch, Weber's class invariants (1969); Milne, Complex Multiplication (2020)
+- [定理 4.3.2.1.A23](../../../../../../long_paper.md#a-exists_heis_vacElem_eq_sum_modDatum) (引用) (**AI 测试中提供**) — Background result on the Weil representation (Davidson, 1987)
+- [定理 4.3.2.1.A24](../../../../../../long_paper.md#a-exists_monomial_max_norm_coeff) (引用) — Elementary background lemma (ultrametric inequality and truncation); no citation recorded
+- [定理 4.3.2.1.A25](../../../../../../long_paper.md#a-expSubst_add) (引用) — Standard fact
 
 </details>
 

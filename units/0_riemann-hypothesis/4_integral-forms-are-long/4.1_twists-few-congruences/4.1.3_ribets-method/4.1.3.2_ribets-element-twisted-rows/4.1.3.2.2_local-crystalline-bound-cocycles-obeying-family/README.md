@@ -16,7 +16,7 @@
 >
 > The proof hinges on showing that the cup products needed for local Tate duality are coboundaries. The family’s linear relations leave open whether the cocycle has a crystalline lift in L, so orthogonality on L leaves these cup products uncontrolled. The Artin–Rees graph construction makes the matrix projection injective, so one can check on the matrix component alone that a nonzero multiple is a coboundary. This gives a crystalline representative on a lattice in 𝒬, where the assumed orthogonality supplies the required vanishing.
 
-### Depends on (2)
+### Depends on (15)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -31,6 +31,24 @@
 [Lemma 4.1.3.2.2.A1](../../../../../../../long_paper.md#a-IsPotCrys-relIndex_dvd_of_orthogonal)
 
 [Open Appendix A](../../../../../../../long_paper.md#app-5-1-3-2-2)
+
+**Cited results (13)**
+
+13 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 4.1.2.1.1.A1](../../../../../../../long_paper.md#a-nsmul_quot_eq_zero) (cited) — Standard commutative algebra: ℓ^M ∈ (a) annihilates O/(a)
+- [Theorem 4.1.2.1.1.1.A20](../../../../../../../long_paper.md#a-length_le_of_card_dvd_or_le) (cited) — Standard: #X = q^{len X} for finite O-modules, with q the residue cardinality
+- [Theorem 4.1.2.1.1.A3](../../../../../../../long_paper.md#a-instFiniteQuotSpanOfHasFiniteQuotientsOfNeZero) (cited) — Standard property of the coefficient ring (a discrete valuation ring with finite residue field): O/(ϖ^r) has finite length r with finite graded pieces
+- [Theorem 4.1.3.2.2.A3](../../../../../../../long_paper.md#a-relLength_comap) (cited) — Standard: second isomorphism theorem (e.g. Atiyah–Macdonald, Ch. 2 and 6)
+- [Theorem 4.1.3.2.2.A4](../../../../../../../long_paper.md#a-comp_mem_obeying) (cited) — Standard: reduction is O-linear and commutes with matrices
+- [Theorem 4.1.3.2.2.A5](../../../../../../../long_paper.md#a-exists_perfect_pairing) (cited) — Standard: trace form and inverse different (Serre, Local Fields, III; Milne, Arithmetic Duality Theorems)
+- [Theorem 4.1.3.2.2.A6](../../../../../../../long_paper.md#a-crysCocycles-coboundary_mem) (cited) — Standard: take y = 1 ⊗ b (Bloch–Kato, §3)
+- [Theorem 4.1.3.2.2.A7](../../../../../../../long_paper.md#a-crysCocycles-continuous_comp) (cited) — Bloch–Kato, §3 (continuity of crystalline cocycles and of their reductions)
+- [Theorem 4.1.3.2.2.A8](../../../../../../../long_paper.md#a-crysCocycles-of_smul) (cited) — Bloch–Kato, §3: Z_f is saturated because B_cris ⊗ T is torsion-free and ℚ_ℓ-linear
+- [Theorem 4.1.3.2.2.A9](../../../../../../../long_paper.md#a-crysCocycles-apply_mul) (cited) — Standard: follows from 1 ⊗ a(g) = g·y − y (Bloch–Kato, §3)
+- [Theorem 4.1.3.2.2.A10](../../../../../../../long_paper.md#a-Lift-InClass-dual) (cited) — Standard p-adic Hodge theory: duality of potentially crystalline representations and of their Hodge–Tate weights (Fontaine; Bloch–Kato, §3)
+- [Theorem 4.1.3.2.2.A11](../../../../../../../long_paper.md#a-Lift-InClass-of_jointly_injective) (cited) — Standard p-adic Hodge theory: potentially crystalline representations and their inertia types and Hodge–Tate jumps are stable under subrepresentations of dir…
+- [Theorem 4.1.3.2.A18](../../../../../../../long_paper.md#a-relLength_mono) (cited) — Standard: S/(S ∩ T) ≅ (S + T)/T
 
 ### Links
 
@@ -59,7 +77,7 @@
 >
 > 证明的关键是验证局部 Tate 对偶所要求的杯积都是上边界。表示族的线性关系并不能确定该上循环在 L 中是否有晶体提升，因此仅凭 L 上的正交性无法控制这些杯积。Artin–Rees 图像构造使到矩阵分量的投影成为单射，因此只需在矩阵分量上验证图像中的上循环的某个非零倍数是上边界。这样就在 𝒬 中的一个格上得到了晶体代表，从而可用假设中的正交性推出所需的杯积类消失。
 
-#### 依赖 (2)
+#### 依赖 (15)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -74,6 +92,24 @@
 [引理 4.1.3.2.2.A1](../../../../../../../long_paper.md#a-IsPotCrys-relIndex_dvd_of_orthogonal)
 
 [打开附录 A](../../../../../../../long_paper.md#app-5-1-3-2-2)
+
+**引用的结果 (13)**
+
+引用了 13 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 4.1.2.1.1.A1](../../../../../../../long_paper.md#a-nsmul_quot_eq_zero) (引用) — Standard commutative algebra: ℓ^M ∈ (a) annihilates O/(a)
+- [定理 4.1.2.1.1.1.A20](../../../../../../../long_paper.md#a-length_le_of_card_dvd_or_le) (引用) — Standard: #X = q^{len X} for finite O-modules, with q the residue cardinality
+- [定理 4.1.2.1.1.A3](../../../../../../../long_paper.md#a-instFiniteQuotSpanOfHasFiniteQuotientsOfNeZero) (引用) — Standard property of the coefficient ring (a discrete valuation ring with finite residue field): O/(ϖ^r) has finite length r with finite graded pieces
+- [定理 4.1.3.2.2.A3](../../../../../../../long_paper.md#a-relLength_comap) (引用) — Standard: second isomorphism theorem (e.g. Atiyah–Macdonald, Ch. 2 and 6)
+- [定理 4.1.3.2.2.A4](../../../../../../../long_paper.md#a-comp_mem_obeying) (引用) — Standard: reduction is O-linear and commutes with matrices
+- [定理 4.1.3.2.2.A5](../../../../../../../long_paper.md#a-exists_perfect_pairing) (引用) — Standard: trace form and inverse different (Serre, Local Fields, III; Milne, Arithmetic Duality Theorems)
+- [定理 4.1.3.2.2.A6](../../../../../../../long_paper.md#a-crysCocycles-coboundary_mem) (引用) — Standard: take y = 1 ⊗ b (Bloch–Kato, §3)
+- [定理 4.1.3.2.2.A7](../../../../../../../long_paper.md#a-crysCocycles-continuous_comp) (引用) — Bloch–Kato, §3 (continuity of crystalline cocycles and of their reductions)
+- [定理 4.1.3.2.2.A8](../../../../../../../long_paper.md#a-crysCocycles-of_smul) (引用) — Bloch–Kato, §3: Z_f is saturated because B_cris ⊗ T is torsion-free and ℚ_ℓ-linear
+- [定理 4.1.3.2.2.A9](../../../../../../../long_paper.md#a-crysCocycles-apply_mul) (引用) — Standard: follows from 1 ⊗ a(g) = g·y − y (Bloch–Kato, §3)
+- [定理 4.1.3.2.2.A10](../../../../../../../long_paper.md#a-Lift-InClass-dual) (引用) — Standard p-adic Hodge theory: duality of potentially crystalline representations and of their Hodge–Tate weights (Fontaine; Bloch–Kato, §3)
+- [定理 4.1.3.2.2.A11](../../../../../../../long_paper.md#a-Lift-InClass-of_jointly_injective) (引用) — Standard p-adic Hodge theory: potentially crystalline representations and their inertia types and Hodge–Tate jumps are stable under subrepresentations of dir…
+- [定理 4.1.3.2.A18](../../../../../../../long_paper.md#a-relLength_mono) (引用) — Standard: S/(S ∩ T) ≅ (S + T)/T
 
 </details>
 

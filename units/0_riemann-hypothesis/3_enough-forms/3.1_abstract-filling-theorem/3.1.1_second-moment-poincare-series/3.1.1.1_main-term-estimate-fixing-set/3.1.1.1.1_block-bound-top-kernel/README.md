@@ -16,7 +16,7 @@
 >
 > The proof hinges on showing that packets with the same left class and X₀-coordinates occupy disjoint parts of the local energy integral. If two packets in that group overlap, adding their contributions could count the same energy twice and invalidate the bound. Floor-group rigidity uses the matching orbit data and the level congruence to put the quotient of the rational representatives in two subgroups whose only common element is the identity. The matching coset labels then give the same reduction, so the two packets must coincide.
 
-### Depends on (21)
+### Depends on (29)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -34,6 +34,19 @@
 [Lemma 3.1.1.1.1.A1](../../../../../../../long_paper.md#a-Level-IntermediateGroup-exists_coset) · [Lemma 3.1.1.1.1.A2](../../../../../../../long_paper.md#a-Level-isMulRightInvariant_groupMeasure) · [Lemma 3.1.1.1.1.A4](../../../../../../../long_paper.md#a-Filling-termPosition_floorGroup_spec) · [Lemma 3.1.1.1.1.A5](../../../../../../../long_paper.md#a-Membership-mem-map_mem_unitriangularOn) · [Lemma 3.1.1.1.1.A6](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-mem_principalLevel_iff) · [Lemma 3.1.1.1.1.A7](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-reduction_eq_iff) · [Lemma 3.1.1.1.1.A8](../../../../../../../long_paper.md#a-Filling-exists_toPlaces_eq) · [Lemma 3.1.1.1.1.A9](../../../../../../../long_paper.md#a-Level-measureH_spec) · [Lemma 3.1.1.1.1.A10](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-card_reducedImage_mul) · [Lemma 3.1.1.1.1.A11](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-g_pow_mul_unipotentMass) · [Lemma 3.1.1.1.1.A12](../../../../../../../long_paper.md#a-Filling-card_reducedImage_besselS) · [Lemma 3.1.1.1.1.A13](../../../../../../../long_paper.md#a-IntegralPlace-unitaryLevel_le_unitaryLevel_one) · [Lemma 3.1.1.1.1.A14](../../../../../../../long_paper.md#a-IntegralPlace-IsStdLevel-groupMeasure_ne_top) · [Lemma 3.1.1.1.1.A15](../../../../../../../long_paper.md#a-IntegralPlace-IsStdLevel-massRatio_ne_zero_and_ne_top) · [Lemma 3.1.1.1.1.A18](../../../../../../../long_paper.md#a-Filling-N_prime) · [Proposition 3.1.1.1.1.A25](../../../../../../../long_paper.md#a-Filling-eq_and_mem_classUnip_of_besselS) (**given to the AI**) · [Lemma 3.1.1.1.1.A28](../../../../../../../long_paper.md#a-IntegralPlace-IsStdLevel-lintegral_energy_le_topKernel)
 
 [Open Appendix A](../../../../../../../long_paper.md#app-4-1-1-1-1)
+
+**Cited results (8)**
+
+8 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 3.1.1.1.1.A3](../../../../../../../long_paper.md#a-floorGroup_apply) (cited) — Background fact on floor groups of a hermitian space; definition-level linear algebra, no specific source recorded
+- [Theorem 3.1.1.1.1.A16](../../../../../../../long_paper.md#a-Membership-mem-isIntMatrix) (cited) — Background (Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra)
+- [Theorem 3.1.1.1.1.A17](../../../../../../../long_paper.md#a-mulVec_mem_intVectors_iff) (cited) — Background (Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra)
+- [Theorem 3.1.1.1.1.A20](../../../../../../../long_paper.md#a-mem_unitriGroup_of_mem_floorGroup) (cited) — Background fact on floor groups (linear algebra of the Bruhat cell); no specific source recorded
+- [Theorem 3.1.1.1.1.A21](../../../../../../../long_paper.md#a-inv_mul_mem_of_orbitPoint_eq) (cited) — Background fact on floor groups; no specific source recorded
+- [Theorem 3.1.1.1.1.A22](../../../../../../../long_paper.md#a-unitriGroup_inf_floorGroup_last) (cited) — Background fact on floor groups; no specific source recorded
+- [Theorem 3.1.1.1.1.A23](../../../../../../../long_paper.md#a-unipotentBelow_eq_besselU) (cited) — Background fact on floor groups; no specific source recorded
+- [Theorem 3.1.1.1.1.A24](../../../../../../../long_paper.md#a-eq_one_of_mem_floorGroup_inf) (cited) — Background fact on floor groups; no specific source recorded
 
 ### Links
 
@@ -62,7 +75,7 @@
 >
 > 证明的关键是，左类和 X₀ 坐标都相同的各个包在局部能量积分中必须互不重叠。若同一组内的两个包有重叠，相加时就可能把同一份能量算两次，使上界失去依据。层群刚性利用相同的轨道数据和给定层的同余条件，迫使两个有理代表元之商同时落在两个子群中，而它们的交集只有单位元。相同的陪集标签又保证约化结果一致，因此发生重叠的两个包必是同一个包。
 
-#### 依赖 (21)
+#### 依赖 (29)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -80,6 +93,19 @@
 [引理 3.1.1.1.1.A1](../../../../../../../long_paper.md#a-Level-IntermediateGroup-exists_coset) · [引理 3.1.1.1.1.A2](../../../../../../../long_paper.md#a-Level-isMulRightInvariant_groupMeasure) · [引理 3.1.1.1.1.A4](../../../../../../../long_paper.md#a-Filling-termPosition_floorGroup_spec) · [引理 3.1.1.1.1.A5](../../../../../../../long_paper.md#a-Membership-mem-map_mem_unitriangularOn) · [引理 3.1.1.1.1.A6](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-mem_principalLevel_iff) · [引理 3.1.1.1.1.A7](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-reduction_eq_iff) · [引理 3.1.1.1.1.A8](../../../../../../../long_paper.md#a-Filling-exists_toPlaces_eq) · [引理 3.1.1.1.1.A9](../../../../../../../long_paper.md#a-Level-measureH_spec) · [引理 3.1.1.1.1.A10](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-card_reducedImage_mul) · [引理 3.1.1.1.1.A11](../../../../../../../long_paper.md#a-Filling-IsFillingLevel-g_pow_mul_unipotentMass) · [引理 3.1.1.1.1.A12](../../../../../../../long_paper.md#a-Filling-card_reducedImage_besselS) · [引理 3.1.1.1.1.A13](../../../../../../../long_paper.md#a-IntegralPlace-unitaryLevel_le_unitaryLevel_one) · [引理 3.1.1.1.1.A14](../../../../../../../long_paper.md#a-IntegralPlace-IsStdLevel-groupMeasure_ne_top) · [引理 3.1.1.1.1.A15](../../../../../../../long_paper.md#a-IntegralPlace-IsStdLevel-massRatio_ne_zero_and_ne_top) · [引理 3.1.1.1.1.A18](../../../../../../../long_paper.md#a-Filling-N_prime) · [命题 3.1.1.1.1.A25](../../../../../../../long_paper.md#a-Filling-eq_and_mem_classUnip_of_besselS) (**AI 测试中提供**) · [引理 3.1.1.1.1.A28](../../../../../../../long_paper.md#a-IntegralPlace-IsStdLevel-lintegral_energy_le_topKernel)
 
 [打开附录 A](../../../../../../../long_paper.md#app-4-1-1-1-1)
+
+**引用的结果 (8)**
+
+引用了 8 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 3.1.1.1.1.A3](../../../../../../../long_paper.md#a-floorGroup_apply) (引用) — Background fact on floor groups of a hermitian space; definition-level linear algebra, no specific source recorded
+- [定理 3.1.1.1.1.A16](../../../../../../../long_paper.md#a-Membership-mem-isIntMatrix) (引用) — Background (Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra)
+- [定理 3.1.1.1.1.A17](../../../../../../../long_paper.md#a-mulVec_mem_intVectors_iff) (引用) — Background (Howe, θ-series and invariant theory; T. Tamagawa, On the zeta functions of a division algebra)
+- [定理 3.1.1.1.1.A20](../../../../../../../long_paper.md#a-mem_unitriGroup_of_mem_floorGroup) (引用) — Background fact on floor groups (linear algebra of the Bruhat cell); no specific source recorded
+- [定理 3.1.1.1.1.A21](../../../../../../../long_paper.md#a-inv_mul_mem_of_orbitPoint_eq) (引用) — Background fact on floor groups; no specific source recorded
+- [定理 3.1.1.1.1.A22](../../../../../../../long_paper.md#a-unitriGroup_inf_floorGroup_last) (引用) — Background fact on floor groups; no specific source recorded
+- [定理 3.1.1.1.1.A23](../../../../../../../long_paper.md#a-unipotentBelow_eq_besselU) (引用) — Background fact on floor groups; no specific source recorded
+- [定理 3.1.1.1.1.A24](../../../../../../../long_paper.md#a-eq_one_of_mem_floorGroup_inf) (引用) — Background fact on floor groups; no specific source recorded
 
 </details>
 

@@ -14,7 +14,7 @@
 >
 > The proof hinges on pulling apart the chain’s Gram determinant with a controlled scalar cost, then matching each factor across two groups. In the composite Gram form, later lifts intervene between a lift and its adjoint, and even the same Hecke operator can have different determinants on different spaces. [Theorem 4.2.1](4.2.1_triangle-lifts-descents/) supplies the triangle’s descents, adjoint to the first lifts on base forms, and tracks the cost of swapping a lift and a descent in each square, while [Theorem 4.2.3](4.2.3_trace-transfer-good-forms/) lets the same traces of powers determine both determinants.
 
-### Depends on (26)
+### Depends on (29)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -39,6 +39,14 @@
 [Lemma 2.3.3.A6](../../../../long_paper.md#a-Data-hasWeight_liftChar) · [Lemma 4.1.A9](../../../../long_paper.md#a-Data-lifts_auxLift) · [Lemma 4.2.A1](../../../../long_paper.md#a-Data-CostsSquares-mul) · [Proposition 4.2.1.A10](../../../../long_paper.md#a-Data-hasSum_inner_triLift) (**given to the AI**) · [Lemma 4.2.A2](../../../../long_paper.md#a-Data-CostsSquares-of_norm_sq_eq_mul_card_zpow) · [Lemma 4.2.A3](../../../../long_paper.md#a-Data-TameChar-ψ_eq_one) · [Lemma 4.2.A4](../../../../long_paper.md#a-Data-algFormRep_iota) · [Lemma 4.2.A5](../../../../long_paper.md#a-Data-auxLift_injective_and_hasSum_inner) · [Lemma 4.2.A6](../../../../long_paper.md#a-Data-auxLift_principalRep) · [Lemma 4.2.A8](../../../../long_paper.md#a-Data-exists_isSphericalWith_iota) · [Lemma 4.2.A9](../../../../long_paper.md#a-Data-hasParahoricType_chosenGLRep) · [Lemma 4.2.A10](../../../../long_paper.md#a-Data-inner_iotaAtLevel) · [Lemma 4.2.A11](../../../../long_paper.md#a-Data-omega_zpow_mul_pow_eq_one) · [Lemma 4.2.A12](../../../../long_paper.md#a-Data-omega_zpow_ne_one) · [Lemma 4.2.A13](../../../../long_paper.md#a-Data-stdLevelIndex_lastResLevel_eq) · [Lemma 4.2.A15](../../../../long_paper.md#a-normDet_sq_eq_pow_mul_det) · [Proposition 4.3.1.2.A3](../../../../long_paper.md#a-Data-auxLift_injective) (**given to the AI**) · [Proposition 4.4.1.A5](../../../../long_paper.md#a-IsTriangle-eq_zero_of_weightedChain) (**given to the AI**)
 
 [Open Appendix A](../../../../long_paper.md#app-5-2)
+
+**Cited results (3)**
+
+3 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.A19](../../../../long_paper.md#a-relIndex_ne_zero_of_isLevel) (cited) — Standard: K₀ is compact and the subgroup is open. See V. Platonov, A. Rapinchuk, Algebraic groups and number theory
+- [Theorem 2.3.4.1.3.1.A1](../../../../long_paper.md#a-Function-Injective-of_ker) (cited) — Standard linear algebra (if f(x) = f(y) then f(x − y) = 0, so x = y); found in any textbook on linear algebra
+- [Theorem 4.1.3.A15](../../../../long_paper.md#a-charpoly_eq_mul_of_trace_pow_add) (cited) — Standard algebra (Newton's identities)
 
 ### Links
 
@@ -65,7 +73,7 @@
 >
 > 证明的难点在于，既要拆开整条链的 Gram 行列式并控制引入的标量代价，又要把所得因子在两个群之间逐一对应起来。在复合提升的 Gram 形式中，后续提升夹在一次提升及其伴随之间，而同一个 Hecke 算子在不同空间上的行列式也可能不同。[定理 4.2.1](4.2.1_triangle-lifts-descents/) 给出三角形中的下降算子（它们在基底形式的配对中与各行首个提升互为伴随），并记录在每个方格中交换提升与下降次序的代价，而[定理 4.2.3](4.2.3_trace-transfer-good-forms/) 让两边的行列式都能由同一组算子幂的迹确定。
 
-#### 依赖 (26)
+#### 依赖 (29)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -90,6 +98,14 @@
 [引理 2.3.3.A6](../../../../long_paper.md#a-Data-hasWeight_liftChar) · [引理 4.1.A9](../../../../long_paper.md#a-Data-lifts_auxLift) · [引理 4.2.A1](../../../../long_paper.md#a-Data-CostsSquares-mul) · [命题 4.2.1.A10](../../../../long_paper.md#a-Data-hasSum_inner_triLift) (**AI 测试中提供**) · [引理 4.2.A2](../../../../long_paper.md#a-Data-CostsSquares-of_norm_sq_eq_mul_card_zpow) · [引理 4.2.A3](../../../../long_paper.md#a-Data-TameChar-ψ_eq_one) · [引理 4.2.A4](../../../../long_paper.md#a-Data-algFormRep_iota) · [引理 4.2.A5](../../../../long_paper.md#a-Data-auxLift_injective_and_hasSum_inner) · [引理 4.2.A6](../../../../long_paper.md#a-Data-auxLift_principalRep) · [引理 4.2.A8](../../../../long_paper.md#a-Data-exists_isSphericalWith_iota) · [引理 4.2.A9](../../../../long_paper.md#a-Data-hasParahoricType_chosenGLRep) · [引理 4.2.A10](../../../../long_paper.md#a-Data-inner_iotaAtLevel) · [引理 4.2.A11](../../../../long_paper.md#a-Data-omega_zpow_mul_pow_eq_one) · [引理 4.2.A12](../../../../long_paper.md#a-Data-omega_zpow_ne_one) · [引理 4.2.A13](../../../../long_paper.md#a-Data-stdLevelIndex_lastResLevel_eq) · [引理 4.2.A15](../../../../long_paper.md#a-normDet_sq_eq_pow_mul_det) · [命题 4.3.1.2.A3](../../../../long_paper.md#a-Data-auxLift_injective) (**AI 测试中提供**) · [命题 4.4.1.A5](../../../../long_paper.md#a-IsTriangle-eq_zero_of_weightedChain) (**AI 测试中提供**)
 
 [打开附录 A](../../../../long_paper.md#app-5-2)
+
+**引用的结果 (3)**
+
+引用了 3 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.A19](../../../../long_paper.md#a-relIndex_ne_zero_of_isLevel) (引用) — Standard: K₀ is compact and the subgroup is open. See V. Platonov, A. Rapinchuk, Algebraic groups and number theory
+- [定理 2.3.4.1.3.1.A1](../../../../long_paper.md#a-Function-Injective-of_ker) (引用) — Standard linear algebra (if f(x) = f(y) then f(x − y) = 0, so x = y); found in any textbook on linear algebra
+- [定理 4.1.3.A15](../../../../long_paper.md#a-charpoly_eq_mul_of_trace_pow_add) (引用) — Standard algebra (Newton's identities)
 
 </details>
 

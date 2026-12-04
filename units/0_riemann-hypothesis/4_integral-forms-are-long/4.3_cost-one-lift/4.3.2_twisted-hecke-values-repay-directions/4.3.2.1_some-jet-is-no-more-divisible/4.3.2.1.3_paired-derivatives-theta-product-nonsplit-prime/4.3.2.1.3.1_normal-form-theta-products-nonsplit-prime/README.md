@@ -16,7 +16,7 @@
 >
 > The proof hinges on reducing the frame sums in the exponent to the couplings that vanish on the null cone. Any extra pairing could leave too little divisibility to absorb the exponential’s factorial denominators. **Frobenius-twisted frame orthogonality** moves a conjugated frame entry to the place selected by Frobenius, so orthogonality cancels every other pairing. At an inert prime this uses odd iterates, and with unit scaling the matched coefficients survive reduction, determining exactly which monomials occur in the reduced derivative.
 
-### Depends on (5)
+### Depends on (12)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -35,6 +35,18 @@
 [Lemma 2.3.4.A2](../../../../../../../../long_paper.md#a-Parameters-thirteen_le_of_chiK_ne_one) · [Lemma 4.3.2.1.3.1.A2](../../../../../../../../long_paper.md#a-coeff_sum_frob_ne_zero_iff) · [Lemma 4.3.2.1.3.1.A5](../../../../../../../../long_paper.md#a-sum_pow_eq_zero_of_null)
 
 [Open Appendix A](../../../../../../../../long_paper.md#app-5-3-2-1-3-1)
+
+**Cited results (7)**
+
+7 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.A2](../../../../../../../../long_paper.md#a-norm_p_eq_inv) (cited) — Standard fact about the normalised p-adic absolute value (any text on p-adic numbers, e.g. Koblitz, p-adic Numbers, p-adic Analysis, and Zeta-Functions)
+- [Theorem 2.2.1.1.A19](../../../../../../../../long_paper.md#a-constantCoeff_linearSeries) (cited) — Immediate
+- [Theorem 2.3.4.1.A1](../../../../../../../../long_paper.md#a-CharP-of_eq_zero) (cited) — Standard fact: the characteristic divides p and is not 1. See any standard algebra text, e.g. Lang, Algebra, Ch. II
+- [Theorem 4.3.2.1.1.A3](../../../../../../../../long_paper.md#a-isUnit_integer_iff_norm_eq_one) (cited) — Standard fact about valuation rings of non-archimedean fields
+- [Theorem 4.3.2.1.1.A4](../../../../../../../../long_paper.md#a-rpow_le_norm_factorial) (cited) — Standard: Legendre's formula v_p(n!) = (n − s_p(n))/(p − 1) ≤ n/(p − 1)
+- [Theorem 4.3.2.1.3.1.A3](../../../../../../../../long_paper.md#a-expSubst_sum) (cited) — Standard identity of formal exponentials; cited after Birch, Weber's class invariants (1969), and J. Milne, Complex Multiplication (2020)
+- [Theorem 4.3.2.1.3.1.A4](../../../../../../../../long_paper.md#a-instCharPResidueFieldSubtypePadicComplexMemSubringValRingCp) (cited) — Standard fact on ℂ_p; see e.g. Robert, A Course in p-adic Analysis, Ch. 3
 
 ### Links
 
@@ -63,7 +75,7 @@
 >
 > 证明的难点在于把指数中沿标架求和得到的项化为在零锥上消失的耦合项。若有额外的配对项留下，指数的整除性就可能不足以抵消指数级数中的阶乘分母。**Frobenius 扭转的标架正交性**借助 Frobenius 将取过复共轭的标架系数移到扭转指定的位，再用正交性消去其余配对。在惰性素数处，这一步用的是奇数次迭代，而单位缩放使匹配项的系数在约化后仍非零，从而准确判定导数约化后出现哪些单项式。
 
-#### 依赖 (5)
+#### 依赖 (12)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -82,6 +94,18 @@
 [引理 2.3.4.A2](../../../../../../../../long_paper.md#a-Parameters-thirteen_le_of_chiK_ne_one) · [引理 4.3.2.1.3.1.A2](../../../../../../../../long_paper.md#a-coeff_sum_frob_ne_zero_iff) · [引理 4.3.2.1.3.1.A5](../../../../../../../../long_paper.md#a-sum_pow_eq_zero_of_null)
 
 [打开附录 A](../../../../../../../../long_paper.md#app-5-3-2-1-3-1)
+
+**引用的结果 (7)**
+
+引用了 7 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.A2](../../../../../../../../long_paper.md#a-norm_p_eq_inv) (引用) — Standard fact about the normalised p-adic absolute value (any text on p-adic numbers, e.g. Koblitz, p-adic Numbers, p-adic Analysis, and Zeta-Functions)
+- [定理 2.2.1.1.A19](../../../../../../../../long_paper.md#a-constantCoeff_linearSeries) (引用) — Immediate
+- [定理 2.3.4.1.A1](../../../../../../../../long_paper.md#a-CharP-of_eq_zero) (引用) — Standard fact: the characteristic divides p and is not 1. See any standard algebra text, e.g. Lang, Algebra, Ch. II
+- [定理 4.3.2.1.1.A3](../../../../../../../../long_paper.md#a-isUnit_integer_iff_norm_eq_one) (引用) — Standard fact about valuation rings of non-archimedean fields
+- [定理 4.3.2.1.1.A4](../../../../../../../../long_paper.md#a-rpow_le_norm_factorial) (引用) — Standard: Legendre's formula v_p(n!) = (n − s_p(n))/(p − 1) ≤ n/(p − 1)
+- [定理 4.3.2.1.3.1.A3](../../../../../../../../long_paper.md#a-expSubst_sum) (引用) — Standard identity of formal exponentials; cited after Birch, Weber's class invariants (1969), and J. Milne, Complex Multiplication (2020)
+- [定理 4.3.2.1.3.1.A4](../../../../../../../../long_paper.md#a-instCharPResidueFieldSubtypePadicComplexMemSubringValRingCp) (引用) — Standard fact on ℂ_p; see e.g. Robert, A Course in p-adic Analysis, Ch. 3
 
 </details>
 

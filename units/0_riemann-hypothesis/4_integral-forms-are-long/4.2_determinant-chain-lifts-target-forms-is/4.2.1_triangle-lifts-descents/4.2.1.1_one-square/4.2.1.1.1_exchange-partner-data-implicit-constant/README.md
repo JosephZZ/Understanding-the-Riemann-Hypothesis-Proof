@@ -16,7 +16,7 @@
 >
 > The proof hinges on finding a starting comparison that carries the equal-rank factor and yields the prescribed real datum on the small side after descent to W. The extension to all partners varies only the finite data, so with the wrong real slice the identity would compare the wrong theta integrals. The proof works backward from the required slice and uses [Theorem 4.2.1.1.1.1](4.2.1.1.1.1_top-tower/) to build that requirement into the comparison at the top of the tower.
 
-### Depends on (8)
+### Depends on (25)
 
 *Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.*
 
@@ -37,6 +37,28 @@
 [Lemma 4.2.1.1.1.A5](../../../../../../../long_paper.md#a-exists_rapid_with_realSlice) · [Lemma 4.2.1.1.1.A6](../../../../../../../long_paper.md#a-slice_zero_comp) · [Proposition 4.2.1.1.1.A15](../../../../../../../long_paper.md#a-exists_isEquivariantLift) (**given to the AI**) · [Lemma 4.2.1.1.1.A19](../../../../../../../long_paper.md#a-isForm_neg_iff_and_integral_neg)
 
 [Open Appendix A](../../../../../../../long_paper.md#app-5-2-1-1-1)
+
+**Cited results (17)**
+
+17 results cited from the background library (src/Lib), from the literature or standard; stated, not proved here.
+
+- [Theorem 2.1.1.1.1.A18](../../../../../../../long_paper.md#a-isVacuum_realVac) (cited) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [Theorem 2.2.1.1.A26](../../../../../../../long_paper.md#a-stdLattice-isVacuum_finVac) (cited) — Standard (lattice model of the Heisenberg representation)
+- [Theorem 4.2.1.1.1.A1](../../../../../../../long_paper.md#a-Heisenberg-IsVacuum-measurePreserving_equiv) (cited) — Standard fact about Gaussian measures on Fock models (Folland, Harmonic Analysis in Phase Space). Cited, not proved
+- [Theorem 4.2.1.1.1.A2](../../../../../../../long_paper.md#a-Std-vac_realEquiv) (cited) — Background property of standard isometries of the Weil representation (A. Weil, Sur certains groupes d'opérateurs unitaires, 1964). Cited, not proved
+- [Theorem 4.2.1.1.1.A3](../../../../../../../long_paper.md#a-instIsBaseAdaptedSymm) (cited) — Elementary property of adapted Witt decompositions (Kudla–Rallis). Cited, not proved
+- [Theorem 4.2.1.1.1.A4](../../../../../../../long_paper.md#a-instIsBaseAdaptedSumComp) (cited) — Elementary property of adapted Witt decompositions (Kudla–Rallis). Cited, not proved
+- [Theorem 4.2.1.1.1.A7](../../../../../../../long_paper.md#a-star_normNegOne_mul_self) (cited) — Part of the fixed Weil data; the local existence of a unit of norm −1 is standard local class field theory. Cited, not proved
+- [Theorem 4.2.1.1.1.A8](../../../../../../../long_paper.md#a-TameLocalChar-norm_eq_one) (cited) — Standard: a character of a compact group is unitary. Cited, not proved
+- [Theorem 4.2.1.1.1.A9](../../../../../../../long_paper.md#a-isPrimitiveMatrix_firstCols) (cited) — Elementary linear algebra over local rings. Cited, not proved
+- [Theorem 4.2.1.1.1.A10](../../../../../../../long_paper.md#a-isPartner_stdRowDatum_stdColDatum) (cited) — Elementary block-matrix computation from the definitions (block-partner algebra). Cited, not proved
+- [Theorem 4.2.1.1.1.A11](../../../../../../../long_paper.md#a-stdColDatum_mem_schwartzBruhat) (cited) — Elementary: it is locally constant and supported on integral matrices. Cited, not proved
+- [Theorem 4.2.1.1.1.A12](../../../../../../../long_paper.md#a-IsPartner-right_mul) (cited) — Elementary consequence of the definition of partners (block-partner algebra). Cited, not proved
+- [Theorem 4.2.1.1.1.A13](../../../../../../../long_paper.md#a-ReadsAt-star) (cited) — Elementary bookkeeping of adelic coordinates. Cited, not proved
+- [Theorem 4.2.1.1.1.A14](../../../../../../../long_paper.md#a-ReadsAt-isSchwartzBruhat) (cited) — Elementary property of restricted tensor products of Schwartz–Bruhat spaces. Cited, not proved
+- [Theorem 4.2.1.1.1.A16](../../../../../../../long_paper.md#a-IsEquivariantLift-comp_mul_mem_ker) (cited) — Immediate from the equivariance law in the definition of an equivariant lift. Cited, not proved
+- [Theorem 4.2.1.1.1.A18](../../../../../../../long_paper.md#a-exists_pairTheta_flip) (cited) — Classical seesaw/flip identity for theta kernels of a dual pair (S. Kudla, Splitting metaplectic covers of dual reductive pairs, 1994; Harris–Kudla–Sweet, 19…
+- [Theorem 4.2.1.A32](../../../../../../../long_paper.md#a-negCount_sumElim) (cited) — Elementary counting; background result
 
 ### Links
 
@@ -65,7 +87,7 @@
 >
 > 证明的关键是，起始的比较既要带有等秩因子，又要在降到 W 后得到小侧预先指定的实数据。推广到所有配对时只改变有限处的数据，因此实切片一旦选错，所得恒等式比较的就是别的 theta 积分。证明从所需的切片倒推，用[定理 4.2.1.1.1.1](4.2.1.1.1.1_top-tower/) 把这一要求纳入塔顶的比较。
 
-#### 依赖 (8)
+#### 依赖 (25)
 
 *标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。*
 
@@ -86,6 +108,28 @@
 [引理 4.2.1.1.1.A5](../../../../../../../long_paper.md#a-exists_rapid_with_realSlice) · [引理 4.2.1.1.1.A6](../../../../../../../long_paper.md#a-slice_zero_comp) · [命题 4.2.1.1.1.A15](../../../../../../../long_paper.md#a-exists_isEquivariantLift) (**AI 测试中提供**) · [引理 4.2.1.1.1.A19](../../../../../../../long_paper.md#a-isForm_neg_iff_and_integral_neg)
 
 [打开附录 A](../../../../../../../long_paper.md#app-5-2-1-1-1)
+
+**引用的结果 (17)**
+
+引用了 17 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。
+
+- [定理 2.1.1.1.1.A18](../../../../../../../long_paper.md#a-isVacuum_realVac) (引用) — Standard fact on the Schrödinger model (Folland, Harmonic Analysis in Phase Space, Ch. 1)
+- [定理 2.2.1.1.A26](../../../../../../../long_paper.md#a-stdLattice-isVacuum_finVac) (引用) — Standard (lattice model of the Heisenberg representation)
+- [定理 4.2.1.1.1.A1](../../../../../../../long_paper.md#a-Heisenberg-IsVacuum-measurePreserving_equiv) (引用) — Standard fact about Gaussian measures on Fock models (Folland, Harmonic Analysis in Phase Space). Cited, not proved
+- [定理 4.2.1.1.1.A2](../../../../../../../long_paper.md#a-Std-vac_realEquiv) (引用) — Background property of standard isometries of the Weil representation (A. Weil, Sur certains groupes d'opérateurs unitaires, 1964). Cited, not proved
+- [定理 4.2.1.1.1.A3](../../../../../../../long_paper.md#a-instIsBaseAdaptedSymm) (引用) — Elementary property of adapted Witt decompositions (Kudla–Rallis). Cited, not proved
+- [定理 4.2.1.1.1.A4](../../../../../../../long_paper.md#a-instIsBaseAdaptedSumComp) (引用) — Elementary property of adapted Witt decompositions (Kudla–Rallis). Cited, not proved
+- [定理 4.2.1.1.1.A7](../../../../../../../long_paper.md#a-star_normNegOne_mul_self) (引用) — Part of the fixed Weil data; the local existence of a unit of norm −1 is standard local class field theory. Cited, not proved
+- [定理 4.2.1.1.1.A8](../../../../../../../long_paper.md#a-TameLocalChar-norm_eq_one) (引用) — Standard: a character of a compact group is unitary. Cited, not proved
+- [定理 4.2.1.1.1.A9](../../../../../../../long_paper.md#a-isPrimitiveMatrix_firstCols) (引用) — Elementary linear algebra over local rings. Cited, not proved
+- [定理 4.2.1.1.1.A10](../../../../../../../long_paper.md#a-isPartner_stdRowDatum_stdColDatum) (引用) — Elementary block-matrix computation from the definitions (block-partner algebra). Cited, not proved
+- [定理 4.2.1.1.1.A11](../../../../../../../long_paper.md#a-stdColDatum_mem_schwartzBruhat) (引用) — Elementary: it is locally constant and supported on integral matrices. Cited, not proved
+- [定理 4.2.1.1.1.A12](../../../../../../../long_paper.md#a-IsPartner-right_mul) (引用) — Elementary consequence of the definition of partners (block-partner algebra). Cited, not proved
+- [定理 4.2.1.1.1.A13](../../../../../../../long_paper.md#a-ReadsAt-star) (引用) — Elementary bookkeeping of adelic coordinates. Cited, not proved
+- [定理 4.2.1.1.1.A14](../../../../../../../long_paper.md#a-ReadsAt-isSchwartzBruhat) (引用) — Elementary property of restricted tensor products of Schwartz–Bruhat spaces. Cited, not proved
+- [定理 4.2.1.1.1.A16](../../../../../../../long_paper.md#a-IsEquivariantLift-comp_mul_mem_ker) (引用) — Immediate from the equivariance law in the definition of an equivariant lift. Cited, not proved
+- [定理 4.2.1.1.1.A18](../../../../../../../long_paper.md#a-exists_pairTheta_flip) (引用) — Classical seesaw/flip identity for theta kernels of a dual pair (S. Kudla, Splitting metaplectic covers of dual reductive pairs, 1994; Harris–Kudla–Sweet, 19…
+- [定理 4.2.1.A32](../../../../../../../long_paper.md#a-negCount_sumElim) (引用) — Elementary counting; background result
 
 </details>
 
