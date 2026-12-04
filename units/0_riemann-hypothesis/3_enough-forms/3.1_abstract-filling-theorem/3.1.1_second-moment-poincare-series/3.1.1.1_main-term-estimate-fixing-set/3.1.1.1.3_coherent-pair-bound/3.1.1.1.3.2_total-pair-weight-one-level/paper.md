@@ -57,7 +57,7 @@ For a rational element γ we write E_γ = (e₁, …, e_ϱ, γe₁, …, γe_ϱ)
 
 *Classes.* The classes c are the double cosets U(X₀)(E) \ U(X₀)(𝔸_f) / K_c; there are finitely many. For each class we fix a representative h_c ∈ U(X₀)(𝔸_f), extended to V by the identity on X, Ez and X*. In particular, h_c fixes every frame vector and every e_a, and preserves h.
 
-*Adapted basis.* The standard lattice Λ₀ has an *adapted basis*: the rational basis with the distinguished vector e_{k₀} of X₀ replaced by e_{k₀}/π̄ + z/N. Let B₀ be the matrix whose columns are the adapted basis written in the rational basis. Then B₀ acts within W and fixes e_a, e\*_a and z.
+*Adapted basis.* The standard lattice Λ₀ has an *adapted basis*: the rational basis with the distinguished vector e_{k₀} of X₀ replaced by e_{k₀}/π + z/N (π the CM conjugate of π̄). Let B₀ be the matrix whose columns are the adapted basis written in the rational basis. Then B₀ acts within W and fixes e_a, e\*_a and z.
 
 *Class coordinates.* The lattice of c is h_cΛ₀, with basis h_cB₀. Its class coordinates are
 

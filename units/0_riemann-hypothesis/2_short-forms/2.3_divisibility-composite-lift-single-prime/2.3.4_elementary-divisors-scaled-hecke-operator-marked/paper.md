@@ -78,7 +78,7 @@ Here 𝔯 = 𝔯(p) is the least natural number with m ≤ p^𝔯. For a prime l
 
 The Theorem will be deduced from the following result.
 
-**Theorem 2.3.4.1** (elementary divisors of Frobenius-twisted Hecke operators; proved in the section on twisted Hecke operators). Let 𝒲 be a discrete valuation ring and R a commutative ring. Suppose we are given twisting data over 𝒲 with values in R:
+**Theorem 2.3.4.1** (elementary divisors of Frobenius-twisted Hecke operators; proved in the section on twisted Hecke operators). Let 𝒲 be a commutative local ring and R a commutative domain which is a valuation ring of characteristic 0. Suppose we are given twisting data over 𝒲 with values in R:
 
 - a prime p and an exponent o with P = p^o ≥ 5;
 - ring homomorphisms ι_j : 𝒲 → R for the letters j ∈ ℤ/N;

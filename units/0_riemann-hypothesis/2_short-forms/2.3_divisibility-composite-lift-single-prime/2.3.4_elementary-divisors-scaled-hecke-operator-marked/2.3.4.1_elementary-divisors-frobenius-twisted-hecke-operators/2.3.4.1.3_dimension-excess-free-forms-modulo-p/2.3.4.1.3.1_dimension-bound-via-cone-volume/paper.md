@@ -26,7 +26,7 @@ Consequently, reading the coefficients of the translates at the points of m(C∩
 
 **1. Setting and statement**
 
-Throughout, T is twisting data over a discrete valuation ring W, with maximal ideal 𝔪 and finite residue field 𝔽 = W/𝔪, taking values in a field K of characteristic p. Explicitly:
+Throughout, T is twisting data over a commutative local ring W, with maximal ideal 𝔪 and finite residue field 𝔽 = W/𝔪, taking values in a field K of characteristic p. Explicitly:
 - p is a prime and P = p^{o₀} ≥ 5;
 - q = P^N = #𝔽;
 - for each letter s ∈ ℤ/N there is a ring homomorphism ι_s : W → K;
