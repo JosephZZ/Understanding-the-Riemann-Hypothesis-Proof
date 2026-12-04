@@ -67,6 +67,44 @@ def load_json(p):
         return None
 
 
+
+ISSUES_LEAD = (
+    "Below are 32 places in the original Lean proof where the name or the docstring of a declaration says something other than "
+    "what the Lean code actually states. For example, `Lift.KummerChart.differentExp` reads as the exponent of the different, but "
+    "is defined as a proxy (0 if e = 1, and v_p(e)+1 otherwise).\n\n"
+    "None of them is an error: the proof compiles with only the standard axioms, and an independent kernel recheck found nothing "
+    "wrong (nanoda checked 209,630 declarations with no type errors; leanchecker replayed 794 modules). They matter for people "
+    "reading the code.\n\n"
+    "We say an issue **misleads a reader of the proof** when a step of the argument works only with what the code actually states: "
+    "read with the meaning the name suggests, that step would be false, so a reader who trusts the name would think the proof has a "
+    "gap. 6 of the 32 mislead in this sense; for the other 26 the difference does not affect any step.\n\n"
+    "How we found them: we rebuilt each theorem's proof in Lean from our own mathematical text, with a prover that could not see "
+    "the original proof. Wherever the original code did not match our text, the prover reported it: 600 reports over the 113 "
+    "theorems, merged into 532 cases. Two blind judges classified each case as our error, a misleading statement in the original, "
+    "both, or a documented convention, with a third call settling disagreements. The 32 cases on the original's side (or both) are "
+    "listed here, each checked against the original source. Two further judges assigned each issue a category and decided whether "
+    "it misleads a reader of the proof (agreement 31/32 and 28/32; the rest settled by one adjudication). Each entry ends with a "
+    "suggested fix, offered only as a suggestion. We list them in the hope that they are useful to the authors.\n\n")
+
+
+def issues_md(t):
+    """Plain-language intro and labels for the issues list (the source file keeps the internal process wording)."""
+    head, sep, rest = t.partition('## Counts')
+    title = head.split('\n', 1)[0]
+    t = title + '\n\n' + ISSUES_LEAD + sep + rest
+    t = t.replace('| Load-bearing |', '| Misleads about a step |').replace('**Load-bearing:**', '**Misleads a reader of the proof?**')
+    t = t.replace('6 of the 32 issues are load-bearing.', '6 of the 32 mislead a reader about a step of the proof.')
+    t = t.replace('147 of them are load-bearing.', '147 of them affected a step of the argument.')
+    LB = json.loads((WORK / 'longpaper' / 'labels.json').read_text())['units']
+    def units(m):
+        out, seen = [], set()
+        for u in re.findall(r'TR\d+/(U0(?:\.\d+)*)', m.group(1)):
+            if u in LB and u not in seen:
+                seen.add(u); out.append(LB[u]['label'] + ' · ' + LB[u]['title'])
+        return '- **In our explanation:** ' + ('; '.join(out) or '—')
+    t = re.sub(r'^- \*\*Units:\*\* (.*)$', units, t, flags=re.M)
+    return t
+
 def main():
     S = placement.Store()
     T = treemod.ExplanationTree(S, defaultdict(list))
@@ -624,7 +662,7 @@ SITE_SKIP = {'build_site.py', 'site_report.json', '_check'}
 ORIGINAL_RELEASE = 'https://alpo.ge'   # original release (2026-11-20), with the note remark.pdf
 ORIGINAL_REPO = 'https://github.com/lsernau/grh-lean'   # the compact version we use (grh-compact)
 PAGES = 'https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/'
-METHOD_REPO = 'https://github.com/JosephZZ/Lean-Proofs-To-Human-Language'
+METHOD_REPO = 'https://github.com/JosephZZ/Lean-Proofs-To-Math'
 
 
 def write_root_readme(T, folder, L, S):
@@ -660,7 +698,7 @@ def write_root_readme(T, folder, L, S):
             shutil.copy2(p, t)
     (OUT / 'docs' / '.nojekyll').write_text('')
     if ISSUES.exists():
-        (OUT / 'ORIGINAL_PROOF_ISSUES.md').write_text(redact(ISSUES.read_text()))
+        (OUT / 'ORIGINAL_PROOF_ISSUES.md').write_text(redact(issues_md(ISSUES.read_text())))
     c = json.loads(COUNTS.read_text()) if COUNTS.exists() else {}
     o = c.get('original_side_issues', {})
     live = [u for u in S.units if S.units[u]['status'] in ('passed', 'skeleton')]
@@ -778,7 +816,7 @@ axioms, run `lake env lean` on a file containing `import units` and
 ## Method
 
 How the theorems were found and checked (the AI explanation method) is described in
-[Lean-Proofs-To-Human-Language]({METHOD_REPO}).
+[Lean-Proofs-To-Math]({METHOD_REPO}).
 
 ## Citation
 

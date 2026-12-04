@@ -49,7 +49,7 @@
 
 **陈述：**在 p 处某个标记集的分裂素数 l 处，初始空间上的 Hecke 算子 T_{l,𝔯} 经链的前 j+1 次 theta 提升推送并乘以 p^{δ_p} 后，等于目标上 Hecke 算子的组合 ∑_{i≤𝔯} c_i T_{l,i}，其系数与链项无关，且当 j < m 时是 p 进整的。
 
-**为什么需要：**这一步让证明能够调整操作的顺序，同时把代价控制在所需范围内。在可用标记的素数处，父节点在归纳中把缩放后的源 Hecke 算子移过提升链的前一段，再把它的作用改写为当前提升数据的 Hecke 平移的整系数线性组合。如果控制不了这些系数，改写造成的整除性损失就可能超过归纳所允许的范围。
+**为什么需要：**这一步让证明能够调整操作的顺序，同时把代价控制在所需范围内。在可用标记的素数处，父节点在归纳中把缩放后的源 Hecke 算子移过提升链的前一段，再把它的作用改写为当前提升数据的 Hecke 平移的线性组合，其中各系数在 p 进意义下都是整的。如果控制不了这些系数，改写造成的整除性损失就可能超过归纳所允许的范围。
 
 **怎么证** (*AI 测试所用的总结原文*)：在 l 和 l̄ 处，[Data.mem_integralAfter] 给出支撑在整点上的平移，因此 [Data.projOn_translateDatum] 给出局部真空，而 [AutChar.HasWeight.charUnramifiedAt] 由两处的驯平凡性推出非分歧性，再由 [CharUnramifiedAt.det_maxCompactAt_eq_one] 得出 [pairWeil_eq_smul_of_projOn_eq] 中的行列式作用是平凡的。借助 [Kernel.lift_equivariant] 给出的等变性，[hecke_transfer_of_pairing] 按提升逐一转移球形 Hecke 多项式，而 [Data.spaceChar_rankTwist] 给出的共同基变换使各次重标度相继抵消，得到一个与平移无关且常数项为一的 p-整系数因子。对于由一致化元构成的伊代尔 y，[AutChar.HasWeight.norm_padic_eq_prod] 给出 y/ȳ 上的带符号权重和，[Data.IsMarked.sum_inducedPlace_sub_star_eq_zero] 使该和为零，从而使基变换的取值都是 p-进单位。[sum_coeff_invOfUnit_smul_eq] 通过对该因子求逆并提取 𝔯 次项来分离出转移后的算子，而剩余域次数和秩的界保证在 j < m 时，p^{δ_p} 清除源端归一化的分母。
 

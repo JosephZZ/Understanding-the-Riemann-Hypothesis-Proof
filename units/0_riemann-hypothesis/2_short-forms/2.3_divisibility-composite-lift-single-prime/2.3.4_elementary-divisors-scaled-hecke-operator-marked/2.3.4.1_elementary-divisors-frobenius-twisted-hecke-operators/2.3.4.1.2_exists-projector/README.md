@@ -6,7 +6,7 @@
 
 **Statement:** For every level θ and every c ≥ 0, this section builds a matrix Z and divided-power weights b such that every ZF satisfies the excess condition at level θ modulo w^c. Against any form satisfying the excess condition at level θ−(4c+2), diag(b)Z acts as the scalar p^{(k+k²)o₀N²} modulo w^c, and diag(b) intertwines ρ(γᵀ) with ρ(γ)ᵀ.
 
-**Why it is needed:** This step lets the proof count the exceptions that can make its bound larger. The parent uses the weighted transpose identity to put the Hecke sum in pairing form. The pairing lemma then needs the auxiliary pairing to agree with a scalar matrix modulo w^c to associate each exceptional elementary divisor with an excess-free residue form, with the resulting forms linearly independent.
+**Why it is needed:** This step lets the proof count the exceptions that can make its bound larger. In Step 3, the projector makes the auxiliary pairing agree with a scalar matrix modulo w^c, meeting the pairing lemma’s requirement modulo w^{c−1} so it can assign each exceptional elementary divisor an excess-free residue form and ensure the forms are linearly independent. In Step 5, the parent uses the weighted transpose identity to identify the pairing expression with the Hecke operator.
 
 **How it is proved** (*the summary given to the AI, verbatim*): Apply a Levi-invariant class mean letter by letter to the polynomial entries of the generic Frobenius operator: the mean that sees all weights returns p^{k²o₀N²} times the value at the identity, which is the identity matrix, and subtracting a second mean that agrees with it above a weight threshold makes the values obey the excess condition, while divided-power diagonal weights b supply the missing p^{ko₀N²} and intertwine ρ(γᵀ) with ρ(γ)ᵀ. Every correction term vanishes modulo w^c, because a coefficient of the Frobenius operator is divisible by w^c as soon as the monomial's weight lies far from the excess of its row.
 
@@ -50,7 +50,7 @@
 
 **陈述：**对每个水平 θ 和每个 c ≥ 0，本节构造矩阵 Z 和除幂权 b，使得每个 ZF 都在模 w^c 意义下满足水平 θ 的超额条件；对任何满足水平 θ−(4c+2) 的超额条件的形式，diag(b)Z 在模 w^c 意义下作用为标量 p^{(k+k²)o₀N²}；并且 diag(b) 将 ρ(γᵀ) 与 ρ(γ)ᵀ 缠结起来。
 
-**为什么需要：**这一步让证明能够数清可能使上界变大的例外。父节点用加权转置恒等式把 Hecke 和写成配对的形式。配对引理需要辅助配对矩阵在模 w^c 意义下与某个数量矩阵同余，才能为每个例外初等因子配上一个无超额剩余形式，并保证所得形式线性无关。
+**为什么需要：**这一步让证明能够数清可能使上界变大的例外。第 3 步中，投影算子使辅助配对矩阵模 w^c 与一个标量矩阵同余，满足配对引理模 w^{c−1} 的要求，从而为每个例外初等因子配上一个无超额剩余形式，并保证所得形式线性无关。第 5 步中，父节点用加权转置恒等式证明配对表达式对应于 Hecke 算子。
 
 **怎么证** (*AI 测试所用的总结原文*)：对一般 Frobenius 算子的多项式元素逐字母地施加一个 Levi 不变的类平均：看到所有权的平均返回 p^{k²o₀N²} 乘以在单位元处的值，即单位矩阵；减去另一个在某权阈值以上与之一致的平均，可使这些值满足超出条件，而除幂对角权 b 补足所缺的 p^{ko₀N²}，并使 ρ(γᵀ) 与 ρ(γ)ᵀ 相互缠结。每个修正项模 w^c 均为零，因为一旦单项式的权远离其所在行的超出量，Frobenius 算子的系数便被 w^c 整除。
 

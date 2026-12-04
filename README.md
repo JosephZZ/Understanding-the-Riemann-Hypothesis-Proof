@@ -97,7 +97,7 @@ axioms, run `lake env lean` on a file containing `import units` and
 ## Method
 
 How the theorems were found and checked (the AI explanation method) is described in
-[Lean-Proofs-To-Human-Language](https://github.com/JosephZZ/Lean-Proofs-To-Human-Language).
+[Lean-Proofs-To-Math](https://github.com/JosephZZ/Lean-Proofs-To-Math).
 
 ## Citation
 

@@ -6,7 +6,7 @@
 
 **Statement:** At a prime p that does not split in K, a theta product rescaled by ϖ with |ϖ| = p^{−ρ_p} factors as exp(κΨ)·V with Ψ, V integral; it stays integral on the null cone of the Frobenius couplings, and in the inert unit-scaling case the reduction of ∂Ψ/∂z_x is supported exactly on the monomials z_y^{p^j} with j odd and (−p^j)y = x.
 
-**Why it is needed:** This step shows where each repeated operation gets its gain and which terms can carry that gain through the calculation. The parent uses the normal form to extract the same scalar at each partner differentiation, then uses the exact list of monomials in the reduced derivatives of Ψ to compare their weights. Without that list, the packing argument could not single out a unique lowest term at each step and thereby certify a unit coefficient.
+**Why it is needed:** This step shows where each repeated operation gets its gain and which terms can carry that gain through the calculation. In Step 1, the parent uses the exact list of monomials in the reduced derivatives of Ψ to compare their weights and identify the unique lowest term, then in Step 2 it uses the normal form to extract the same scalar at each partner differentiation and applies the lowest-term result. Without that list, the packing argument could not single out a unique lowest term at each step and thereby certify a unit coefficient.
 
 **How it is proved** (*the summary given to the AI, verbatim*): Each factor of a theta product is a one-variable theta translate evaluated along a frame line, so the one-variable normal form exp(κψ)·(integral), with ψ ≡ u₀X² + u₁S^{p+1} + u₂S^{p+p^e} built from a Lubin–Tate series S − S^{p^e} ≡ X, sums up to Θ(ϖz) = exp(κΨ)·V. Modulo π the tight-frame identity Σ_i z_{σ,i}^{p^j} z_{σ′,i} = β^{p^j+1}M·[σ′ = (−p^j)σ] (Frobenius at a nonsplit prime acts as the place −p^j) controls Ψ: on the null cone it kills Ψ, so exp(κΨ) stays integral because |κπ| = p^{−1/(p−1)} absorbs the factorials, and in the inert case it reduces ∂_xΨ to a unit times Σ_i t_i^p z_{x,i}, whose monomials are exactly the z_y^{p^j}, j odd, (−p^j)y = x.
 
@@ -53,7 +53,7 @@
 
 **陈述：**在 K 中不分裂的素数 p 处，用满足 |ϖ| = p^{−ρ_p} 的 ϖ 重新缩放后的 theta 乘积分解为 exp(κΨ)·V，其中 Ψ、V 是整的；它在 Frobenius 耦合的零锥上保持为整的，并且在惰性单位缩放情形，∂Ψ/∂z_x 的约化恰好支撑在满足 j 为奇数且 (−p^j)y = x 的单项式 z_y^{p^j} 上。
 
-**为什么需要：**这一步说明每次重复操作的增益从何而来，以及哪些项能让这一增益保留到计算结束。上一级证明利用标准形，在每次沿配对变量求导时提出同一个标量，再根据 Ψ 的约化偏导数中出现的全部单项式比较权重。缺少这份精确的列表，就无法利用配置条件在每一步选出唯一的最低项，从而保证所追踪的系数是单位。
+**为什么需要：**这一步说明每次重复操作的增益从何而来，以及哪些项能让这一增益保留到计算结束。上一级证明在第 1 步根据 Ψ 的约化偏导数中出现的全部单项式比较权重，找出唯一的最低项，随后在第 2 步利用标准形，在每次沿配对变量求导时提出同一个标量，并用到第 1 步关于最低项的结论。缺少这份精确的列表，就无法利用配置条件在每一步选出唯一的最低项，从而保证所追踪的系数是单位。
 
 **怎么证** (*AI 测试所用的总结原文*)：theta 乘积的每个因子都是沿某条框架直线求值的单变量 theta 平移，因此单变量正规形式 exp(κψ)·(整)，其中 ψ ≡ u₀X² + u₁S^{p+1} + u₂S^{p+p^e} 由 Lubin–Tate 级数 S − S^{p^e} ≡ X 构造，求和后得到 Θ(ϖz) = exp(κΨ)·V。模 π，紧框架恒等式 Σ_i z_{σ,i}^{p^j} z_{σ′,i} = β^{p^j+1}M·[σ′ = (−p^j)σ]（非分裂素数处的 Frobenius 作用为位 −p^j）控制 Ψ：在零锥上它使 Ψ 消失，因此 exp(κΨ) 保持整性，因为 |κπ| = p^{−1/(p−1)} 吸收了阶乘；在惰性情形，它将 ∂_xΨ 化为一个单位乘以 Σ_i t_i^p z_{x,i}，其单项式恰为 z_y^{p^j}，j 为奇数，(−p^j)y = x。
 

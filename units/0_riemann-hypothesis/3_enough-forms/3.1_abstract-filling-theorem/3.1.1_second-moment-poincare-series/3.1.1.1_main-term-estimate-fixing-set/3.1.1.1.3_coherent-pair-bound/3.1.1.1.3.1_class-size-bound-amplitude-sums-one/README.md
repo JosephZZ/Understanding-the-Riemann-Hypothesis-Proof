@@ -6,7 +6,7 @@
 
 **Statement:** For a stable set T of level-j terms, the cut amplitude sum A_T(c, s, c′) vanishes when s does not agree. When s agrees, its norm is at most ν·Σ cs_j(G_j(γ)), summed over the near class representatives γ, where the class gauge G_j(γ) takes the larger of the term discriminant size ∏_v|𝗀(γ)|_v and the minor size N^f·Δ_j(γ), divided by two row indices.
 
-**Why it is needed:** This step puts a limit on how much each group can contribute. When the parent squares the sum of the link-block norms, it uses this bound to control the contribution outside the selected diagonal pairs by products of class sizes for terms with the same reduction. The link-pairing estimate needs those products to turn the remaining contribution into a bound in terms of pair weights.
+**Why it is needed:** This step puts a limit on how much each group can contribute. When the parent squares the sum of the link-block norms, it uses this bound to control the contribution outside the selected diagonal pairs by products of class sizes for terms with the same reduction. In [§4](../../../../../../4_integral-forms-are-long/)(c), the parent uses the pair inequality from [§3](../../../../../) to bound those products by pair weights and thereby control the remaining contribution.
 
 **How it is proved** (*the summary given to the AI, verbatim*): Unipotent character equivariance forces vanishing unless s agrees, and unitriangular invariance of the discriminant and leading minors makes the split by the dominant gauge term stable. When the discriminant norm strictly dominates the scaled minor, the terms lie in the top-level open cell, where both row indices are one and [Theorem 3.1.1.1.3.1.1 · Open-cell bound for amplitude sums](3.1.1.1.3.1.1_open-cell-bound-amplitude-sums/) gives the bound with the discriminant norm as the gauge. Otherwise, bound the norm by the sum of absolute amplitudes, use the Schur estimate and boxed support to retain only near terms, and use `Filling.tsum_amplitudeAbs_class_le` on each double coset through its chosen representative, which is near and has the same reduction because the frame-fixing class unipotents preserve both.
 
@@ -52,7 +52,7 @@ Also given to the AI: `Filling.tsum_amplitudeAbs_class_le`
 
 **陈述：**对 j 层项的稳定集 T，当 s 不相符时截断振幅和 A_T(c, s, c′) 为零；当 s 相符时，其范数至多为 ν·Σ cs_j(G_j(γ))，求和遍历近类代表元 γ，其中类规度 G_j(γ) 取项判别式大小 ∏_v|𝗀(γ)|_v 与子式大小 N^f·Δ_j(γ) 中的较大者，再除以两个行指标。
 
-**为什么需要：**这一步限制了每一组能有多大的贡献。上一步把各链接块的范数之和平方时，用这个估计将所选对角项以外的贡献控制为具有相同约化的项所对应的类大小乘积。链接配对估计正是借助这些乘积，用配对权重控制余下的贡献。
+**为什么需要：**这一步限制了每一组能有多大的贡献。在父定理的证明中，把各链接块的范数之和平方时，用这个估计将所选对角项以外的贡献控制为具有相同约化的项所对应的类大小乘积。父定理的证明在 [§4](../../../../../../4_integral-forms-are-long/)(c) 中利用 [§3](../../../../../) 得到的配对不等式，用配对权重给这些乘积建立上界，从而控制余下的贡献。
 
 **怎么证** (*AI 测试所用的总结原文*)：幺幂特征等变性迫使各项在 s 不相符时消失，而判别式和顺序主子式在单位三角变换下的不变性使按占主导地位的规函数项所作的划分保持稳定。当判别式的范数严格大于经缩放的子式时，各项位于最高层的开胞腔中，其中两个行指标均为一，且 [Filling.enorm_amplitudeSum_le_classSize_top] 给出以判别式的范数为规函数的上界。否则，用各振幅的绝对值之和控制范数，利用 Schur 估计和盒状支撑仅保留邻近项，并通过选定的代表元对每个双陪集应用 [Filling.tsum_amplitudeAbs_class_le]，该代表元是邻近的且具有相同的约化，因为该类中固定标架的幺幂元保持这两种性质。
 

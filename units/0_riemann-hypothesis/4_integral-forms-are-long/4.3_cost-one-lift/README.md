@@ -6,7 +6,7 @@
 
 **Statement:** For a regular family of twists θ and each lift index 1 ≤ j ≤ m, the family of ratios λ_j(1)/λ_j(θ_ι^j), comparing the untwisted and twisted determinants det(u*u) of the j-th good theta lift, has height at most D_r·k·(B₀·log b − U).
 
-**Why it is needed:** This step works out how much each stage contributes to the final lower bound. After factoring the chain determinant ratio into single-lift ratios, the parent proof uses these estimates to bound the height of the reciprocal squared ratio. Without the contributions from the individual lifts, the product-formula argument would lose its negative leading term.
+**Why it is needed:** This step works out how much each stage contributes to the final lower bound. In Claim 4c, the parent proof first bounds the product’s height by combining Theorem 4.3’s height bounds for the single-lift determinant ratios with a separate height bound for the twist-dependent scalar factor, then uses Theorem 4.2’s factorization to show that this product equals the reciprocal of the squared chain determinant ratio. Without the contributions from the individual lifts, the product-formula argument would lose its negative leading term.
 
 **How it is proved** (*the summary given to the AI, verbatim*): The comparison forms [Theorem 4.3.1 · Comparison forms: for the j-th lift there are integral forms Ξ_ϑ on V_j …](4.3.1_comparison-forms/) isolate the Hecke-value dependence in a scalar, so [Lemma 4.3.A2](../../../../long_paper.md#a-Data-det_compressedGramOp) factors the untwisted-to-twisted lift determinant ratio as the twisted-to-untwisted compressed Gram determinant ratio times the untwisted-to-twisted Hecke-value ratio raised to D_r, the image dimension by lift injectivity and `Data.finrank_rows_eq_finrank_goodForms`. Use the untwisted Gram determinant as the height witness, with [Proposition 4.3.A3](../../../../long_paper.md#a-Data-norm_det_compressedGramOp_arch_le) bounding its conjugates and [Proposition 4.3.A4](../../../../long_paper.md#a-Data-norm_det_compressedGramOp_padic_le) bounding the twisted determinants ℓ-adically using regularity’s denominator bounds and the integrality from modulus coprimality, giving Gram-ratio height at most 3D_r·r·B₀. The inverse Hecke-value estimate [Theorem 4.3.2 · Twisted Hecke values repay the directions](4.3.2_twisted-hecke-values-repay-directions/) contributes the term −kU per dimension, and the admissible scales absorb the remaining errors to give D_r·k·(B₀·log b − U).
 
@@ -57,7 +57,7 @@ Also given to the AI: `Data.finrank_rows_eq_finrank_goodForms`
 
 **陈述：**对于正则的扭曲族 θ 以及每个提升指标 1 ≤ j ≤ m，比较第 j 个好 theta 提升的未扭曲行列式与扭曲行列式 det(u*u) 的比值族 λ_j(1)/λ_j(θ_ι^j)，其高度至多为 D_r·k·(B₀·log b − U)。
 
-**为什么需要：**这一步算出每个环节对最终下界的贡献。上一级证明把提升链的行列式之比分解为各步提升的行列式之比，再用这些估计给该比值平方的倒数的高度定出上界。若缺少各步提升的贡献，运用乘积公式时就会失去带负号的主项。
+**为什么需要：**这一步算出每个环节对最终下界的贡献。上一级证明在断言 4c 中先结合定理 4.3 给出的各步提升的行列式比值的高度上界，以及单独求得的依赖于扭曲的标量因子的高度上界，得到乘积的高度上界，再用定理 4.2 的分解公式说明该乘积等于提升链的行列式比值平方的倒数。若缺少各步提升的贡献，运用乘积公式时就会失去带负号的主项。
 
 **怎么证** (*AI 测试所用的总结原文*)：比较形式 [exists_comparison_forms] 将对 Hecke 值的依赖集中在一个标量中，因此 [Data.det_compressedGramOp] 将未扭曲与扭曲提升的行列式之比写成扭曲与未扭曲压缩 Gram 行列式之比乘以未扭曲与扭曲 Hecke 值之比的 D_r 次幂，由提升的单射性和 [Data.finrank_rows_eq_finrank_goodForms]，D_r 是像的维数。以未扭曲 Gram 行列式作为高度见证，由 [Data.norm_det_compressedGramOp_arch_le] 约束其共轭，并由 [Data.norm_det_compressedGramOp_padic_le] 利用正则性给出的分母界和模数互素所保证的整性，在 ℓ-进意义下约束扭曲行列式，从而得到至多为 3D_r·r·B₀ 的 Gram 比值高度。Hecke 值倒数的估计 [Data.heightLe_inv_heckeValueProd_div] 在每一维贡献 −kU 项，而容许的尺度吸收其余误差，得到 D_r·k·(B₀·log b − U)。
 

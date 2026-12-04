@@ -6,7 +6,7 @@
 
 **Statement:** For a marked prime l above an inert prime p, the scaled Hecke operator Y_l = p^{A_l}T_{l,𝔯} preserves the lattice 𝒜 of integral source forms, and modulo every p^s its image has index in 𝒜 dividing p^c with c ≤ (128A_l log b/(mp) + s/x^{14} + x^{40})·dim V.
 
-**Why it is needed:** This step controls the cost of narrowing the range of inputs. At a served prime, the parent adds the scaled Hecke image at a full mark to a prime-power multiple of the integral lattice and bounds the index of that sum by adding the index exponents for the individual Hecke factors. Without those individual estimates, the parent could obtain divisibility on the restricted source forms but would have no bound on the index cost of that restriction.
+**Why it is needed:** This step controls the cost of narrowing the range of inputs. At a served prime, the parent adds the scaled Hecke image at a full mark to a prime-power multiple of the integral lattice and bounds the index of that sum by adding the index exponents for the individual Hecke factors. Without those individual estimates, the parent could still obtain divisibility on the restricted source forms and get the coarser index bound p^{j_p·dim} from p^{j_p}M ⊆ S, leaving the sharper bound required by Theorem 2.3 unproved.
 
 **How it is proved** (*the summary given to the AI, verbatim*): The a-places inducing l or its conjugate form an alternating orbit of length N under −p^{o₀}, and conjugating the odd embeddings makes successive embeddings of the localization at l differ by P-power Frobenius modulo pO, where P=p^{o₀} and the residue field has size P^N. Left-multiplying the Hecke coset representatives by the inverse target l-component in the local maximal compact contained in the source level gives a factorization whose one-row transpose formula absorbs the scaling into a monomial-depth diagonal between twisted symmetric powers of the inverse right factor and inverse parahoric representative, with integral invertible factors off the orbit. Gauge invariance and [Proposition 2.3.4.A12](../../../../../long_paper.md#a-Data-classAut_columnLevel_eq_bot) give unrestricted integral arrays, diagonal conjugation and trivial stabilizers give reverse-coset injectivity, and m∣o₀N from non-shortness and conductor divisibility combines with the weight and scale estimates to verify the size conditions for [Theorem 2.3.4.1 · Elementary divisors of Frobenius-twisted Hecke operators](2.3.4.1_elementary-divisors-frobenius-twisted-hecke-operators/), which gives lattice preservation and the index bound.
 
@@ -53,7 +53,7 @@
 
 **陈述：**对惰性素数 p 之上的标记素数 l，缩放 Hecke 算子 Y_l = p^{A_l}T_{l,𝔯} 保持整源形式构成的格 𝒜，并且对每个 p^s，其像在模 p^s 意义下于 𝒜 中的指标整除 p^c，其中 c ≤ (128A_l log b/(mp) + s/x^{14} + x^{40})·dim V。
 
-**为什么需要：**这一步控制了缩小输入范围的代价。在可用标记的素数处，父节点把完整标记处的缩放 Hecke 像与整格的一个素数幂倍数相加，再把各个 Hecke 因子对应的指数上界按 p 的幂次相加，以控制所得子模的指数。缺少逐因子的估计，即使能在缩小后的源形式空间上得到所需的整除性，也无法控制这一限制带来的指数代价。
+**为什么需要：**这一步控制了缩小输入范围的代价。在可用标记的素数处，父节点把完整标记处的缩放 Hecke 像与整格的一个素数幂倍数相加，再把各个 Hecke 因子给出的 p 的指数上界相加，每个因子的上界计入 m 次，以控制所得子模的指数。缺少逐因子的估计，仍可在缩小后的源形式空间上得到所需的整除性，并由 p^{j_p}M ⊆ S 得到较粗的指数上界 p^{j_p·dim}，定理 2.3 所需的更紧上界则仍待证明。
 
 **怎么证** (*AI 测试所用的总结原文*)：诱导 l 或其共轭的 a-位在 −p^{o₀} 的作用下形成一个长度为 N 的交替轨道。对奇数位的嵌入取共轭后，l 处局部化的相邻嵌入模 pO 相差一个 P 次幂 Frobenius，其中 P=p^{o₀}，剩余域的大小为 P^N。目标的 l-分量属于源级别所含的局部极大紧子群，用该分量的逆左乘 Hecke 陪集代表元，得到一个分解。其单行转置公式把缩放吸收到一个以单项式表示深度的对角矩阵中，该对角矩阵位于右因子的逆与拟抛物代表元的逆各自的扭曲对称幂之间，轨道外的因子则整且可逆。规范不变性和 [Data.classAut_columnLevel_eq_bot] 给出不受限制的整系数阵列，对角共轭和平凡稳定子给出反向陪集映射的单射性。由非短性和导子整除性得到的 m∣o₀N，连同权重和缩放估计，验证了 [TwistingData.hasType_twisted_hecke] 所需的大小条件，由该结果得到格的保持性和指数界。
 

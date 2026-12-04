@@ -57,20 +57,19 @@ header.sh-hdr .sh-lmenu button[aria-checked="true"] .sh-lck{visibility:visible}
 html:not([data-sitelang="en"]) .sh-en{display:none!important}html:not([data-sitelang="zh"]) .sh-zh{display:none!important}
 </style><script>(function(){var L=["en", "zh"],q=new URLSearchParams(location.search).get('lang'),l=null;try{l=localStorage.getItem('rh-lang')}catch(e){}
 if(L.indexOf(q)>=0)l=q;if(L.indexOf(l)<0)l=L[0];try{localStorage.setItem('rh-lang',l)}catch(e){}document.documentElement.setAttribute('data-sitelang',l);})();</script></head>
-<body><header class="sh-hdr top"><a class="sh-brand" href="index.html"><span class="sh-bt"><span class="sh-en">Understanding the Proof of RH</span><span class="sh-zh">理解 RH 的证明</span></span><span class="sh-tag"><span class="sh-en">Designed by Joseph in a Carbon Brain. Assembled by AI in a Silicon Mind.</span><span class="sh-zh">由 Joseph 以碳基大脑设计，由 AI 以硅基心智组装</span></span></a><nav class="sh-nav"><a href="overview.html"><span class="sh-en">Proof Overview</span><span class="sh-zh">证明概览</span></a><a href="reader.html"><span class="sh-en">Explanation Graph</span><span class="sh-zh">解释图</span></a><a href="journal.html"><span class="sh-en">Full Proof</span><span class="sh-zh">完整证明</span></a><a href="issues.html" class="on"><span class="sh-en">Detected Issues in the Original Proof</span><span class="sh-zh">原证明中检测到的问题</span></a><a href="method/index.html"><span class="sh-en">AI Explanation Method</span><span class="sh-zh">AI 解释方法</span></a></nav><span class="sh-sp"></span><span class="sh-extra"><span class="sh-lm"><button type="button" class="sh-lbtn" aria-haspopup="menu" aria-expanded="false" aria-controls="sh-lmenu" title="Language / 语言" aria-label="Language / 语言: English"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sh-lcur">English</span><span class="sh-lcar" aria-hidden="true">▾</span></button><ul class="sh-lmenu" id="sh-lmenu" role="menu" aria-label="Language / 语言" hidden><li role="none"><button type="button" role="menuitemradio" aria-checked="true" data-l="en" data-label="English" lang="en"><span class="sh-lck" aria-hidden="true">✓</span>English</button></li><li role="none"><button type="button" role="menuitemradio" aria-checked="false" data-l="zh" data-label="中文" lang="zh"><span class="sh-lck" aria-hidden="true">✓</span>中文</button></li></ul></span></span></header>
+<body><header class="sh-hdr top"><a class="sh-brand" href="index.html"><span class="sh-bt"><span class="sh-en">Understanding the Proof of RH</span><span class="sh-zh">理解 RH 的证明</span></span><span class="sh-tag"><span class="sh-en">Designed by Joseph in a Carbon Brain. Assembled by AI in a Silicon Mind.</span><span class="sh-zh">由周自横以碳基大脑设计，由 AI 以硅基心智组装</span></span></a><nav class="sh-nav"><a href="overview.html"><span class="sh-en">Proof Overview</span><span class="sh-zh">证明概览</span></a><a href="reader.html"><span class="sh-en">Explanation Graph</span><span class="sh-zh">解释图</span></a><a href="journal.html"><span class="sh-en">Full Proof</span><span class="sh-zh">完整证明</span></a><a href="issues.html" class="on"><span class="sh-en">Detected Issues</span><span class="sh-zh">检测到的问题</span></a><a href="method/index.html"><span class="sh-en">AI Explanation Method</span><span class="sh-zh">AI 解释方法</span></a></nav><span class="sh-sp"></span><span class="sh-extra"><span class="sh-lm"><button type="button" class="sh-lbtn" aria-haspopup="menu" aria-expanded="false" aria-controls="sh-lmenu" title="Language / 语言" aria-label="Language / 语言: English"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sh-lcur">English</span><span class="sh-lcar" aria-hidden="true">▾</span></button><ul class="sh-lmenu" id="sh-lmenu" role="menu" aria-label="Language / 语言" hidden><li role="none"><button type="button" role="menuitemradio" aria-checked="true" data-l="en" data-label="English" lang="en"><span class="sh-lck" aria-hidden="true">✓</span>English</button></li><li role="none"><button type="button" role="menuitemradio" aria-checked="false" data-l="zh" data-label="中文" lang="zh"><span class="sh-lck" aria-hidden="true">✓</span>中文</button></li></ul></span></span></header>
 <main>
 <h1>Detected Issues in the Original Proof</h1>
-<p>These are the issues we detected in the original Lean proof: 32 places, in five categories, where a name or docstring reads differently from what the Lean code states; 6 of them are load-bearing for reading the proof. The original proof compiles and was independently rechecked (nanoda checked 209,630 declarations with no type errors; leanchecker replayed 794 modules), and we found no logical errors; none of these issues affects correctness. Each issue comes with a suggested fix, offered only as a suggestion.</p><p class="lead">How we detected and judged these issues:</p><p>We detected them while translating the proof back into mathematics and checking each unit with a Lean round trip. All 113 live Lean-passed units are covered (1 of them passed without a report and contributed no records; TR1/U0.3.1.2, which passed in an earlier run but was later merged away in the live tree, is excluded). Their reports gave 600 raw records, which were deduplicated into 532 clusters.</p>
-<p class="lead">Each cluster was labelled by two blind judges (Claude Opus and Claude Sonnet) as original-side, ours, both or convention, with disagreements adjudicated with written reasons (manual/). The 32 clusters whose final side is original or both are listed here. Each was checked against the original source, and the declaration and docstring are quoted below. Two further blind judges then put each issue into exactly one of five categories and decided whether it is load-bearing (the proof depends on the difference between the misleading reading and what Lean says): Claude Opus, and Codex gpt-6.2-sol at medium reasoning effort. They agreed on the category for 31 of 32 issues (Cohen&#x27;s κ = 0.96) and on load-bearing for 28 of 32 (κ = 0.67). The 5 issues with a disagreement were settled by one Opus adjudication call, which gave a reason for each.</p>
+<p>Below are 32 places in the original Lean proof where the name or the docstring of a declaration says something other than what the Lean code actually states. For example, <code>Lift.KummerChart.differentExp</code> reads as the exponent of the different, but is defined as a proxy (0 if e = 1, and v_p(e)+1 otherwise).</p><p>None of them is an error: the proof compiles, and an independent kernel recheck found nothing wrong (nanoda checked 209,630 declarations with no type errors; leanchecker replayed 794 modules). They matter for people reading the code.</p><p>We say an issue <b>misleads a reader of the proof</b> when a step of the argument works only with what the code actually states: read with the meaning the name suggests, that step would be false, so a reader who trusts the name would think the proof has a gap. 6 of the 32 mislead in this sense; for the other 26 the difference does not affect any step. None affects correctness: Lean checks the actual definitions, not the names.</p><p>Each entry gives the location, what the name or docstring suggests, what Lean actually states (with the code quoted), whether it misleads a reader of the proof, and the theorem of our explanation where it occurs, followed by a suggested fix, offered only as a suggestion. We list them in the hope that they are useful to the authors.</p><p class="lead">How we found and judged them:</p><p>We rebuilt each theorem's proof in Lean from our own mathematical text, with a prover that could not see the original proof. Wherever the original code did not match our text, the prover reported it: 600 reports over the 113 theorems, merged into 532 cases. Two blind judges classified each case as our error, a misleading statement in the original, both, or a documented convention, with a third call settling disagreements. The 32 cases on the original's side (or both) are listed here, each checked against the original source, with the declaration and docstring quoted. Two further judges assigned each issue a category and decided whether it misleads a reader of the proof: they agreed on the category for 31 of 32 and on whether it misleads for 28 of 32; the rest were settled by one adjudication.</p>
 <h2>Counts</h2>
-<table><thead><tr><th>#</th><th>Category</th><th class="n">Issues</th><th class="n">Load-bearing</th></tr></thead><tbody>
+<table><thead><tr><th>#</th><th>Category</th><th class="n">Issues</th><th class="n">Misleads about a step</th></tr></thead><tbody>
 <tr><td>1</td><td><a href="#c1">Name does not match content</a></td><td class="n">6</td><td class="n">3</td></tr>
 <tr><td>2</td><td><a href="#c2">Boundary default values left unexcluded</a></td><td class="n">10</td><td class="n">1</td></tr>
 <tr><td>3</td><td><a href="#c3">Docstring and statement do not match</a></td><td class="n">7</td><td class="n">2</td></tr>
 <tr><td>4</td><td><a href="#c4">Redundant or duplicate</a></td><td class="n">5</td><td class="n">0</td></tr>
 <tr><td>5</td><td><a href="#c5">Conditions hidden in definitions</a></td><td class="n">4</td><td class="n">0</td></tr>
 <tr><td></td><td><b>Total</b></td><td class="n"><b>32</b></td><td class="n"><b>6</b></td></tr></tbody></table>
-<p>25 issues are original-side only. In 7 more, our text repeated or added to the original&#x27;s misleading wording (&#x27;both&#x27;). 6 of the 32 issues are load-bearing.</p>
+<p>25 issues are original-side only. In 7 more, our text repeated or added to the original&#x27;s misleading wording (&#x27;both&#x27;). 6 of the 32 mislead a reader about a step of the proof.</p>
 <h2 id="c1">1. Name does not match content (6)</h2>
 <p class="desc">The name (or the standard term it borrows) denotes something other than what the definition says.</p>
 <h3>1.1 <code>Lift.KummerChart.differentExp</code></h3>
@@ -82,8 +81,8 @@ if(L.indexOf(q)>=0)l=q;if(L.indexOf(l)<0)l=L[0];try{localStorage.setItem('rh-lan
 <pre><code>/-- The number d = 0 if the index e of the chart is 1, and d = v_p(e) + 1 otherwise. -/
 def Lift.KummerChart.differentExp := if k.e = 1 then 0 else padicValNat p k.e + 1</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="yes">yes</span>. Step 6 bounds differentExp by 1 at every tame index, false for the genuine different exponent e − 1 once e &gt; 2.</dd>
-<dt>Units</dt><dd>TR2/U0.5.1.3.2.2.2.1, TR3/U0.5.1.3.2.2.2.2.2 (<code>F4523a8c2b0b3</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="yes">yes</span>. Step 6 bounds differentExp by 1 at every tame index, false for the genuine different exponent e − 1 once e &gt; 2.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.5.1.3.2.2.2.1">Theorem 4.1.3.2.3.1 · Tame types: an exponent independent of the ramification index</a>; <a href="reader.html?unit=U0.5.1.3.2.2.2.2.2">Theorem 4.1.3.2.3.2.2 · Exponent bounds by cuts</a></dd>
 <dt>Suggestion</dt><dd>One option: rename (e.g. <code>differentBound</code> or <code>kummerDefectExp</code>) and add to the docstring that it is an upper bound used in place of the different exponent.</dd>
 </dl>
 <h3>1.2 <code>Space.firstMinimum</code></h3>
@@ -97,8 +96,8 @@ def Lift.KummerChart.differentExp := if k.e = 1 then 0 else padicValNat p k.e + 
 noncomputable def Space.firstMinimum :=
   sInf (insert 1 ((‖V.archCoords ·‖) &#x27;&#x27; {y ∈ V.baseLattice | y ≠ 0}))</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="yes">yes</span>. The separation argument uses firstMinimum ≤ 1, which holds only because of the cap.</dd>
-<dt>Units</dt><dd>TR2/U0.3.2.1.1, TR2/U0.5.3.2.3.1.1.2 (<code>F75cb4747d385</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="yes">yes</span>. The separation argument uses firstMinimum ≤ 1, which holds only because of the cap.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.3.2.1.1">Theorem 2.2.1 · Galois conjugates of theta jets</a>; <a href="reader.html?unit=U0.5.3.2.3.1.1.2">Theorem 4.3.2.2.1.1.2 · Descents up a tower of hyperbolic planes</a></dd>
 <dt>Suggestion</dt><dd>One option: rename to <code>firstMinimumCapped</code> (or <code>minOneFirstMinimum</code>).</dd>
 </dl>
 <h3>1.3 <code>StablyUnram</code></h3>
@@ -111,8 +110,8 @@ noncomputable def Space.firstMinimum :=
 of unity of order 5040 = 7!. -/
 class StablyUnram [IsCMField E] where exists_primitive_root : ∃ ζ : E, IsPrimitiveRoot ζ 5040</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="yes">yes</span>. Both counting inputs need the root-of-unity instance; the unramified reading is not what the proof uses.</dd>
-<dt>Units</dt><dd>TR3/U0.4.1.1.1.5.2 (<code>F257a829316ac</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="yes">yes</span>. Both counting inputs need the root-of-unity instance; the unramified reading is not what the proof uses.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.4.1.1.1.5.2">Theorem 3.1.1.1.3.2 · Total pair weight at one level</a></dd>
 <dt>Suggestion</dt><dd>One option: rename to something like <code>HasPrimitiveRoot5040</code>, or keep the name and say in every docstring that uses <code>[StablyUnram E]</code> that this is a root-of-unity hypothesis.</dd>
 </dl>
 <h3>1.4 <code>Space.quotMeasure</code></h3>
@@ -125,8 +124,8 @@ class StablyUnram [IsCMField E] where exists_primitive_root : ∃ ζ : E, IsPrim
 weighted by a chosen cutoff for counting measure on Γ. -/
 abbrev Space.quotMeasure (V : Space E n s) := V.Γ.qms</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. It is only used to compute quotient integrals of left-invariant functions, exactly what the name suggests.</dd>
-<dt>Units</dt><dd>TR2/U0.5.4.1.1 (<code>F583970c20e6c</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. It is only used to compute quotient integrals of left-invariant functions, exactly what the name suggests.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.5.4.1.1">Theorem 4.4.1 · Twisted lift pairings are stage-0 grid periods</a></dd>
 <dt>Suggestion</dt><dd>One option: rename to <code>quotCutoffMeasure</code> or <code>fundDomainMeasure</code>, or add &quot;(a measure on G, not on Γ\G)&quot; to the first line of the docstring.</dd>
 </dl>
 <h3>1.5 <code>StdTableau</code></h3>
@@ -142,8 +141,8 @@ def StdTableau m N k := {T // T ∈ epsilon (@IsStdTableauSet m N k)} deriving F
 ring, and Σ_{T∈s} x^T times a_0(x) equals a_l(x), … -/
 def IsStdTableauSet (s : Finset (Tableau m N k)) := …</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. Only the basis, spanning and alternant properties are used, never ordering conditions.</dd>
-<dt>Units</dt><dd>TR3/U0.3.3.2.1.1 (<code>Fe1b0e085ffcc</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. Only the basis, spanning and alternant properties are used, never ordering conditions.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.3.3.2.1.1">Theorem 2.3.2.1 · Divisibility of Schur jets at a non-split prime</a></dd>
 <dt>Suggestion</dt><dd>One option: rename to <code>ChosenBasisTableau</code> (or similar), and say in the docstring that the set is chosen by property and need not be the classical standard tableaux.</dd>
 </dl>
 <h3>1.6 <code>submoduleIndex</code></h3>
@@ -156,8 +155,8 @@ def IsStdTableauSet (s : Finset (Tableau m N k)) := …</code></pre>
 noncomputable abbrev submoduleIndex (M M&#x27; : Submodule R (m → A)) :=
   M.toAddSubgroup.relIndex M&#x27;.toAddSubgroup</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. Every lattice pair in the proof is nested, so the general and nested indices agree.</dd>
-<dt>Units</dt><dd>TR3/U0.4.1.1.1.5.3 (<code>F7904dd479417</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. Every lattice pair in the proof is nested, so the general and nested indices agree.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.4.1.1.1.5.3">Theorem 3.1.1.1.3.3 · The lifting lemma</a></dd>
 <dt>Suggestion</dt><dd>One option: none needed for the definition; callers that use it as a genuine index should say where nesting and finiteness come from.</dd>
 </dl>
 <h2 id="c2">2. Boundary default values left unexcluded (10)</h2>
@@ -172,8 +171,8 @@ noncomputable abbrev submoduleIndex (M M&#x27; : Submodule R (m → A)) :=
 `Lift.KummerChart.differentExp`. -/
 def Lift.KummerChart.cost a n := padicValInt p n + (differentExp + 3 * a)</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="yes">yes</span>. The raising intervals can contain 0, and the finite cost bound there relies on v_p(0) = 0.</dd>
-<dt>Units</dt><dd>TR3/U0.5.1.3.2.2.2.2.2 (<code>F4e5b642e5003</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="yes">yes</span>. The raising intervals can contain 0, and the finite cost bound there relies on v_p(0) = 0.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.5.1.3.2.2.2.2.2">Theorem 4.1.3.2.3.2.2 · Exponent bounds by cuts</a></dd>
 <dt>Suggestion</dt><dd>One option: keep the docstring note and mention it where the bound is used (<code>Lift.sum_twoWindows_le</code>), or exclude n = 0 explicitly.</dd>
 </dl>
 <h3>2.2 <code>ArrowPair (field string_spec)</code></h3>
@@ -188,8 +187,8 @@ structure ArrowPair where
   …
   string_spec : Odd s ∧ s&#x27; = s - 1 ∧ s&#x27;&#x27; = s&#x27; - 1 ∧ Y&#x27;.c = Y.c</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. The proof uses only the length equalities and parity; the truncation is never exploited.</dd>
-<dt>Units</dt><dd>TR3/U0.3.1.4 (<code>Fecd0b54f9686</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. The proof uses only the length equalities and parity; the truncation is never exploited.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.3.1.4">Theorem 2.1.2 · The seesaw for one arrow pair</a></dd>
 <dt>Suggestion</dt><dd>One option: require <code>3 ≤ s</code> (or <code>s′ ≠ 0</code>) if the degenerate case is not intended, or note it in the docstring.</dd>
 </dl>
 <h3>2.3 <code>card_le_torsion_of_isotropic</code></h3>
@@ -203,8 +202,8 @@ c-invariant on zH, and ρ(g) = α, ρ(cg)⁻¹ = α&#x27; are scalars, then |W| 
 lemma card_le_torsion_of_isotropic … {W} (x : W → G → _ →+ QZ) … :
     Nat.card W ≤ .card (torsionBy O (n → O ⧸ I) (α - χ (c g) * α&#x27;))</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. The inequality is used directly as a count; no step uses the Nat.card W = 0 case.</dd>
-<dt>Units</dt><dd>TR2/U0.5.1.2.3.1.1, TR2/U0.5.1.2.3.1.1.1 (<code>Fa840dff04418</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. The inequality is used directly as a count; no step uses the Nat.card W = 0 case.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.5.1.2.3.1.1">Theorem 4.1.2.1.1.1 · The mirror lemma</a>; <a href="reader.html?unit=U0.5.1.2.3.1.1.1">Theorem 4.1.2.1.1.1.1 · Isotropy lemma: dual homomorphisms whose pairing with a cocycle having a unit …</a></dd>
 <dt>Suggestion</dt><dd>One option: add &quot;(|W| = 0 if W is infinite)&quot; to the docstring, or conclude <code>Finite W ∧ …</code>.</dd>
 </dl>
 <h3>2.4 <code>ClassMean.eq_top_of_eval_monomial</code></h3>
@@ -218,8 +217,8 @@ takes a unit value, … span everything over O. -/
 lemma ClassMean.eq_top_of_eval_monomial n {e d} (hd : d.IsHomogeneous e) (hW : n + e ≤ .card
     (ResidueField W)) …</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. The setting is finite; an infinite field would only make the hypothesis harder to meet.</dd>
-<dt>Units</dt><dd>TR3/U0.3.3.3.1.2.1 (<code>Fc421a2ba6617</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. The setting is finite; an infinite field would only make the hypothesis harder to meet.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.3.3.3.1.2.1">Theorem 2.3.4.1.2.1 · A Levi-invariant class mean</a></dd>
 <dt>Suggestion</dt><dd>One option: none needed beyond the existing note; optionally use <code>ENat.card</code> so infinite fields satisfy the hypothesis.</dd>
 </dl>
 <h3>2.5 <code>Data.CostsSquares</code></h3>
@@ -233,8 +232,8 @@ lemma ClassMean.eq_top_of_eval_monomial n {e d} (hd : d.IsHomogeneous e) (hW : n
 def CostsSquares := ∀ θ, D.IsFitFamily θ → HeightLe (n * (2 * D.t * D.x ^ 999)) fun ι ↦
   (‖c (θ ι) / c 1‖ ^ 2 :)⁻¹</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. Uses take c valued in ℂˣ (and the determinant formula forces c(1) ≠ 0), so the junk case is not used.</dd>
-<dt>Units</dt><dd>TR3/U0.5.2 (<code>F4e5b50db43e2</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. Uses take c valued in ℂˣ (and the determinant formula forces c(1) ≠ 0), so the junk case is not used.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.5.2">Theorem 4.2 · The determinant of the chain of lifts on the target forms is non-zero and …</a></dd>
 <dt>Suggestion</dt><dd>One option: add &quot;(c(1) ≠ 0 in all uses; otherwise the family is 0)&quot; to the docstring, or add <code>c 1 ≠ 0</code> to the definition.</dd>
 </dl>
 <h3>2.6 <code>exists_mFoldTwist_selmerLengthLe</code></h3>
@@ -247,8 +246,8 @@ def CostsSquares := ∀ θ, D.IsFitFamily θ → HeightLe (n * (2 * D.t * D.x ^ 
 lemma exists_mFoldTwist_selmerLengthLe … :
     … ∀ (p : D.Pair) s, p.IsRamified → ‖ιℓ (p.ratio ϑ s)⁻¹‖ ≤ exp (9 * crudeUnit ℓ D * log ℓ)</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. The proof derives the finite valuation bound before taking the reciprocal; the junk value at 0 is never used.</dd>
-<dt>Units</dt><dd>TR3/U0.5.1.2 (<code>Fed59211199ee</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. The proof derives the finite valuation bound before taking the reciprocal; the junk value at 0 is never used.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.5.1.2">Theorem 4.1.2 · The twisting theorem: for finitely many rows and any exponent M, one …</a></dd>
 <dt>Suggestion</dt><dd>One option: state the bound with <code>ellVal</code> as in the docstring (or add <code>p.ratio ϑ s ≠ 0</code>), or weaken the docstring to the inverse-norm form.</dd>
 </dl>
 <h3>2.7 <code>Filling.energy_le_of_level_pairs</code></h3>
@@ -262,8 +261,8 @@ variable … {C w : ℝ} … (hw : 0 ≤ w) …
 lemma Filling.energy_le_of_level_pairs j R … (h : linkEnergy T Ω R ≤ .ofReal (w * S.unipCovolume ^ 2)) :
   energy (S.amplitudeSum T) Ω ≤ w + C / S.b ^ 30 / 4 ^ j.rev.1</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. The separate 0 ≤ w excludes the clipped case, so no step uses the truncated value.</dd>
-<dt>Units</dt><dd>TR3/U0.4.1.1.1.5 (<code>F462a08f33839</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. The separate 0 ≤ w excludes the clipped case, so no step uses the truncated value.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.4.1.1.1.5">Theorem 3.1.1.1.3 · Coherent-pair bound: for a stable set of terms all of one level j, the energy …</a></dd>
 <dt>Suggestion</dt><dd>One option: add &quot;w ≥ 0&quot; to the docstring (and ideally make <code>hw</code> an explicit hypothesis of the lemma).</dd>
 </dl>
 <h3>2.8 <code>stepanov_count</code></h3>
@@ -277,8 +276,8 @@ non-zero polynomial Φ over R is divisible by (X − ι(x))^E for every x in W, 
 lemma stepanov_count (ι : W →+* R) {Φ} E (h0 : Φ ≠ 0) (h : ∀ x, X ^ E ∣ taylor (ι x) Φ) :
     E * .card (ResidueField W) ≤ Φ.natDegree</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. The application identifies the cardinality with a positive q, so the infinite-field default never applies.</dd>
-<dt>Units</dt><dd>TR2/U0.3.3.3.1.3.1.1 (<code>F868699d1a718</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. The application identifies the cardinality with a positive q, so the infinite-field default never applies.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.3.3.3.1.3.1.1">Theorem 2.3.4.1.3.1.1 · The root lemma</a></dd>
 <dt>Suggestion</dt><dd>One option: add &quot;(q = 0 if the residue field is infinite)&quot; to the docstring, as other declarations in the development do.</dd>
 </dl>
 <h3>2.9 <code>TwistingData.finrank_excessCond_le_volume</code></h3>
@@ -293,8 +292,8 @@ lemma TwistingData.finrank_excessCond_le_volume [CharP K T.p] (ha : a.1 + 1 = a&
     finrank K (T.excessCond n a a&#x27; ⊥ h) ≤ (parahoric W (↑)).relIndex (levi W (twoBlock k a&#x27;)) *
   volume.real (T.excessCone a&#x27; (h + N * (k + 1)) ∩ slab k fun _ ↦ n + k + 1)</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. The proof establishes finiteness itself (FiniteIndex instance + <code>isFiniteRelIndex_of_finiteIndex</code>), so the junk value 0 is never used.</dd>
-<dt>Units</dt><dd>TR1/U0.3.3.3.1.3.1, TR2/U0.3.3.3.1.3 (<code>F3f17a3ab61fa</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. The proof establishes finiteness itself (FiniteIndex instance + <code>isFiniteRelIndex_of_finiteIndex</code>), so the junk value 0 is never used.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.3.3.3.1.3.1">Theorem 2.3.4.1.3.1 · Dimension bound via a cone volume: over a field of characteristic p, the …</a>; <a href="reader.html?unit=U0.3.3.3.1.3">Theorem 2.3.4.1.3 · Dimension of excess-free forms modulo p: the index of the two-block parahoric …</a></dd>
 <dt>Suggestion</dt><dd>One option: add a <code>relIndex ≠ 0</code> (or <code>FiniteIndex</code>) remark to the docstring, or state the finiteness as a separate conjunct.</dd>
 </dl>
 <h3>2.10 <code>volume_inter_slab_eq_signed_sum</code></h3>
@@ -308,8 +307,8 @@ D and A_τ the permutation matrix. -/
 lemma volume_inter_slab_eq_signed_sum … :
   volume.real (Ω ∩ slab k D) = Δ id / k.factorial * (∑ τ : Perm (Fin k), τ.sign / Δ τ) * volume.real (slab k D)</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. Both sets are bounded, so the ∞ ↦ 0 conversion never applies.</dd>
-<dt>Units</dt><dd>TR3/U0.3.3.3.1.3.2.1 (<code>F3e5a67c33088</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. Both sets are bounded, so the ∞ ↦ 0 conversion never applies.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.3.3.3.1.3.2.1">Theorem 2.3.4.1.3.2 · The image of the interlacing cone under the Frobenius step map fills the same …</a></dd>
 <dt>Suggestion</dt><dd>One option: add &quot;(volumes are finite since Σ is bounded)&quot; to the docstring.</dd>
 </dl>
 <h2 id="c3">3. Docstring and statement do not match (7)</h2>
@@ -325,8 +324,8 @@ T(ϖX) = ϖS, S integral, S(0) = 0, S − S^q ≡ X mod π. If (p/d) ≠ 1, some
 lemma CMLattice.exists_formal_parameter … : ∃ e ϖ, ∃ (π : valRingCp p) (S E : (valRingCp p)⟦X⟧), (…) ∧
   (chiK d p ≠ 1 → 13 ≤ p → ∃ u₀ u₁ u₂ : valRingCp p, …)</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="yes">yes</span>. Step 3 uses the first clause at nonsplit primes below 13, which the docstring reading would exclude.</dd>
-<dt>Units</dt><dd>TR3/U0.5.3.2.2.1 (<code>F3aa098a4dc37</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="yes">yes</span>. Step 3 uses the first clause at nonsplit primes below 13, which the docstring reading would exclude.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.5.3.2.2.1">Theorem 4.3.2.1.1 · Sharpness of the divisibility of Taylor coefficients in the formal parameter</a></dd>
 <dt>Suggestion</dt><dd>One option: move &quot;p ≥ 13&quot; into the sentence &quot;If (p/d) ≠ 1 and p ≥ 13, some integral ψ …&quot;.</dd>
 </dl>
 <h3>3.2 <code>isolation</code></h3>
@@ -341,8 +340,8 @@ some K …, then |K₀(1)| ≤ (4B^{7m} + 1)ε. -/
 lemma isolation … (H : Integrable (holMinorsPi s w) → ∀ x, ‖F z‖ ≤ ‖F x‖ → ∃ K, … ∧
   ∫ h, star (F (x * (h, 1))) * K h * holMinorsPi s w h = 0) : ‖K₀ 1‖ ≤ 4 * ε * B ^ (7 * m) + ε</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="yes">yes</span>. The proof must supply the integrability premise before it can use H.</dd>
-<dt>Units</dt><dd>TR2/U0.5.3.1.4 (<code>Fad8d5d6121f2</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="yes">yes</span>. The proof must supply the integrability premise before it can use H.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.5.3.1.4">Theorem 4.3.1.2 · Products of theta forms detect good forms</a></dd>
 <dt>Suggestion</dt><dd>One option: add &quot;given that the minor product is integrable&quot; to the docstring.</dd>
 </dl>
 <h3>3.3 <code>Data.IsMarked.sum_inducedPlace_sub_star_eq_zero</code></h3>
@@ -357,8 +356,8 @@ lemma Data.IsMarked.sum_inducedPlace_sub_star_eq_zero (h : D.IsMarked Λ) j (G :
   ∑ τ, (ite (inducedPlace τ ∈ Λ) (G (D.w j τ) (inducedPlace τ)) 0 - ite (star (inducedPlace τ) ∈ Λ)
   (G (D.w j τ) (star (inducedPlace τ))) 0)</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. The G actually used already satisfies the support condition.</dd>
-<dt>Units</dt><dd>TR3/U0.3.3.2.1 (<code>Fa4b020eaee54</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. The G actually used already satisfies the support condition.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.3.3.2.1">Theorem 2.3.2 · Hecke translates of lift data at a marked set</a></dd>
 <dt>Suggestion</dt><dd>One option: reword the docstring: &quot;for any real G, the sums of G over the τ whose induced prime (resp. its conjugate) lies in Λ agree&quot;.</dd>
 </dl>
 <h3>3.4 <code>fittingIdeal.triangle</code></h3>
@@ -373,8 +372,8 @@ lemma fittingIdeal.triangle … r :
   (∀ j ∈ I, ∀ K ≥ N, ↑I ∩ .Iio j ⊆ v ⁻¹&#x27; K → r j • v j ∈ K) →
   ∃ K ≥ N, ↑I ⊆ v ⁻¹&#x27; K ∧ ∀ d ∈ fittingIdeal K, d * I.prod r ∈ fittingIdeal N</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. Step 2 uses only the containment and the Fitting inclusion, which the existential witness provides.</dd>
-<dt>Units</dt><dd>TR3/U0.5.1.3.2.1.2 (<code>F33dfc21e2bf8</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. Step 2 uses only the containment and the Fitting inclusion, which the existential witness provides.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.5.1.3.2.1.2">Theorem 4.1.3.2.1.2 · Ties at auxiliary primes arranged in a triangle put F·∏_{j∈I}X_j into the …</a></dd>
 <dt>Suggestion</dt><dd>One option: reword the docstring to &quot;some submodule K containing N and the v_j&quot; (the named version follows by monotonicity).</dd>
 </dl>
 <h3>3.5 <code>formsMod</code></h3>
@@ -386,8 +385,8 @@ lemma fittingIdeal.triangle … r :
 <pre><code>/-- The module of functions g ↦ Ψ(z_g), for O-linear maps Ψ: O^n → O/p that vanish on Φ⁻¹(N). -/
 def formsMod : Submodule O (G → Unit → QuotSpan p) := …</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. Evaluation at the point of Unit is an O-linear identification.</dd>
-<dt>Units</dt><dd>TR3/U0.5.1.3.2.1.2 (<code>Fb4e64ac41031</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. Evaluation at the point of Unit is an O-linear identification.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.5.1.3.2.1.2">Theorem 4.1.3.2.1.2 · Ties at auxiliary primes arranged in a triangle put F·∏_{j∈I}X_j into the …</a></dd>
 <dt>Suggestion</dt><dd>One option: mention the <code>Unit →</code> wrapper in the docstring, or drop it.</dd>
 </dl>
 <h3>3.6 <code>IndexDvd (in Data.exists_indexDvd_Bmu_divisible)</code></h3>
@@ -402,8 +401,8 @@ def IndexDvd := ∀ n (Φ : Fin n → V), (∀ k, Φ k ∈ M) → ∃ m, det m �
 /-- … some O_ι-module S of columns has index (`IndexDvd`) dividing p^l, l ≤ err(p)·dim, in the
 ι-integral columns, … -/</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. Intersecting S with the integral columns recovers the containment, so the difference is not exploited.</dd>
-<dt>Units</dt><dd>TR2/U0.3.3 (<code>F91b0b92332dd</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. Intersecting S with the integral columns recovers the containment, so the difference is not exploited.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.3.3">Theorem 2.3 · Divisibility of the composite lift at a single prime</a></dd>
 <dt>Suggestion</dt><dd>One option: rename to <code>RelIndexDvd</code> or add &quot;(N need not be contained in M)&quot; to the docstring of <code>IndexDvd</code> and of the theorem.</dd>
 </dl>
 <h3>3.7 <code>IsFrobPacking</code></h3>
@@ -417,8 +416,8 @@ y_t ≠ 0, j ≤ i_σ odd, −p^j t = σ*, then (t,j) = (σ,i_σ); p^{i_t}y_t + 
 def IsFrobPacking … := …
   (∀ σ t, ∀ j &lt; i σ, y σ ≠ 0 → y t ≠ 0 → Odd j → pr j t ≠ pr (i σ) σ) ∧ …</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. At j = i_σ cancellation forces t = σ, so the two readings are equivalent.</dd>
-<dt>Units</dt><dd>TR3/U0.5.3.2.2.2 (<code>Fffab51ff1a49</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. At j = i_σ cancellation forces t = σ, so the two readings are equivalent.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.5.3.2.2.2">Theorem 4.3.2.1.2 · Frobenius packings at a nonsplit prime</a></dd>
 <dt>Suggestion</dt><dd>One option: reword the docstring to the strict form &quot;for odd j &lt; i_σ, −p^j t ≠ σ*&quot;.</dd>
 </dl>
 <h2 id="c4">4. Redundant or duplicate (5)</h2>
@@ -432,8 +431,8 @@ def IsFrobPacking … := …
 <pre><code>/-- Let ρ(G) span all matrices, c be an involution, … -/
 lemma card_le_torsion_of_isotropic … {c : G →* G} (_hc : ∀ g, c (c g) = g) …</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. No step rewrites by <code>_hc</code>; the proof uses only that c is multiplicative and preserves H.</dd>
-<dt>Units</dt><dd>TR2/U0.5.1.2.3.1.1.1 (<code>F49317ee3efff</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. No step rewrites by <code>_hc</code>; the proof uses only that c is multiplicative and preserves H.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.5.1.2.3.1.1.1">Theorem 4.1.2.1.1.1.1 · Isotropy lemma: dual homomorphisms whose pairing with a cocycle having a unit …</a></dd>
 <dt>Suggestion</dt><dd>One option: remove <code>_hc</code> and &quot;c be an involution&quot; from the docstring.</dd>
 </dl>
 <h3>4.2 <code>Data.IsGoodDatum.exists_hecke_transfer (hypothesis hw)</code></h3>
@@ -447,8 +446,8 @@ structure Data.IsMarked where
   star_notMem : ∀ l ∈ Λ, star l ∉ Λ
   …</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. The hypothesis is implied by <code>hΛ.star_notMem</code>; nothing depends on it.</dd>
-<dt>Units</dt><dd>TR3/U0.3.3.2.2 (<code>F5b5ee7ccce93</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. The hypothesis is implied by <code>hΛ.star_notMem</code>; nothing depends on it.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.3.3.2.2">Theorem 2.3.3 · Hecke transfer through the chain at a marked prime</a></dd>
 <dt>Suggestion</dt><dd>One option: drop <code>hw</code> and derive it inside the proof.</dd>
 </dl>
 <h3>4.3 <code>exists_isPrimeTriangle</code></h3>
@@ -462,8 +461,8 @@ some finite ordered J … carries, for each ν ≥ 1, Taylor–Wiles places … 
 lemma exists_isPrimeTriangle … {W} (hW : ∀ ν g, ∃ δ, cycChar Ω ℓ δ = 1 ∧ W ∈ mostFrobeniiAt E (δ ^ ℓ ^ ν * g)) :
   ∃ J, … ∀ ν &gt; 0, ∃ Q : TaylorWilesPlaces E J (ℓ ^ ν), …</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. The redundant instance only adds an already implied hypothesis.</dd>
-<dt>Units</dt><dd>TR2/U0.5.1.3.1 (<code>F490631ea6556</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. The redundant instance only adds an already implied hypothesis.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.5.1.3.1">Theorem 4.1.3.1 · Taylor–Wiles places in a triangle</a></dd>
 <dt>Suggestion</dt><dd>One option: quantify the hypothesis over <code>ν &gt; 0</code> only.</dd>
 </dl>
 <h3>4.4 <code>Lift.KummerChart.PairingSide.exists_relLength_deepConstants_le (hypothesis hp)</code></h3>
@@ -476,8 +475,8 @@ lemma exists_isPrimeTriangle … {W} (hW : ∀ ν g, ∃ δ, cycChar Ω ℓ δ =
 /-- Unramified chart, p ≥ 5, jumps in the windows, p away from 0 and ±b_i: … -/
 lemma exists_relLength_deepConstants_le i : …</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. The bound follows from the other hypotheses, so the separate premise adds nothing.</dd>
-<dt>Units</dt><dd>TR3/U0.5.1.3.2.2.2.2.3.1 (<code>Fdb81ececf6bb</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. The bound follows from the other hypotheses, so the separate premise adds nothing.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.5.1.3.2.2.2.2.3.1">Theorem 4.1.3.2.3.2.3.1 · Length lost to depth over an unramified chart</a></dd>
 <dt>Suggestion</dt><dd>One option: drop <code>hp</code> (or note in the docstring that it is implied).</dd>
 </dl>
 <h3>4.5 <code>RiemannZetaZerosOnLine</code></h3>
@@ -489,8 +488,8 @@ lemma exists_relLength_deepConstants_le i : …</code></pre>
 <pre><code>def RiemannZetaZerosOnLine : Prop :=
   ∀ s : ℂ, riemannZeta s = 0 → (¬∃ n : ℕ, s = -2 * ((n : ℂ) + 1)) → s ≠ 1 → s.re = 1 / 2</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. Two names for one proposition change nothing in any proof.</dd>
-<dt>Units</dt><dd>TR2/U0 (<code>F5940e6110ab5</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. Two names for one proposition change nothing in any proof.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0">Main Theorem · The Riemann Hypothesis</a></dd>
 <dt>Suggestion</dt><dd>One option: add a comment &quot;definitionally equal to Mathlib&#x27;s <code>RiemannHypothesis</code>&quot; (or state the main theorem with <code>RiemannHypothesis</code> directly).</dd>
 </dl>
 <h2 id="c5">5. Conditions hidden in definitions (4)</h2>
@@ -507,8 +506,8 @@ lemma Filling.CharsAgree.exists_hasLevel {γ} (hr : S.CharsAgree γ) (h : S.term
 /-- γ has level j ≤ ϱ+1: … and 𝗀(γ) ≠ 0 exactly when j = ϱ+1. -/
 def Filling.HasLevel := IsNormalForm j.1 γ ∧ leadingMinor (S.frameProducts γ) j ≠ 0 ∧ (𝔰.ϱ &lt; j ↔ S.termDisc γ ≠ 0)</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. Given h, the HasLevel clause is equivalent to j ≤ ϱ; the difference is only presentation.</dd>
-<dt>Units</dt><dd>TR3/U0.4.1.1.1.4 (<code>F45b07ed6259d</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. Given h, the HasLevel clause is equivalent to j ≤ ϱ; the difference is only presentation.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.4.1.1.1.4">Theorem 3.1.1.1.2 · Existence of a level for coherent degenerate terms</a></dd>
 <dt>Suggestion</dt><dd>One option: state <code>∃ j ≤ ϱ, …</code> (or <code>∃ j, j.1 ≤ ϱ ∧ …</code>) explicitly, or say in the docstring where the bound comes from.</dd>
 </dl>
 <h3>5.2 <code>IsPrimeTriangle (field detect)</code></h3>
@@ -525,8 +524,8 @@ structure IsPrimeTriangle … where
   detect : ∃ s : Finset _, (card J + s.card) * h ≤ c ∧ ∀ (O : CoeffRing ℓ) e, ∀ z ∈ selmerModule
     (tateTwist ℓ E O e) (placesDividing E ℓ) ∅ (QuotSpan (ℓ ^ ν : ↑O)), (∀ g ∈ s, z g = 0) → z = 0</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. The reconstruction calls <code>detect</code> only at <code>e : Fin t</code>, so the extra generality is never used.</dd>
-<dt>Units</dt><dd>TR2/U0.5.1.3.2 (<code>F0269f1982a7d</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. The reconstruction calls <code>detect</code> only at <code>e : Fin t</code>, so the extra generality is never used.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.5.1.3.2">Theorem 4.1.3.2 · Ribet&#x27;s element for twisted rows</a></dd>
 <dt>Suggestion</dt><dd>One option: mention the detect clause in the docstring and restrict it to <code>e : Fin t</code> (the only values used), or say why all e are needed.</dd>
 </dl>
 <h3>5.3 <code>Shape</code></h3>
@@ -539,8 +538,8 @@ structure IsPrimeTriangle … where
 number ϱ, a finite index set κ for X₀, and one index k₀ in κ. -/
 structure Shape where (ϱ : ℕ) (κ : Type) [fintypeIndex : Fintype κ] (k₀ : κ)</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. The distinguished index k₀ and the resulting positivity are never used.</dd>
-<dt>Units</dt><dd>TR3/U0.4.1.1.1.5.1.3.1, TR3/U0.4.1.1.1.5.2.1 (<code>Ff8ee85e1581b</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. The distinguished index k₀ and the resulting positivity are never used.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.4.1.1.1.5.1.3.1">Theorem 3.1.1.1.3.1.2.1 · The frame-volume kernel</a>; <a href="reader.html?unit=U0.4.1.1.1.5.2.1">Theorem 3.1.1.1.3.2.1 · Lattice-point count of labelled terms</a></dd>
 <dt>Suggestion</dt><dd>One option: add &quot;(so k = |κ| ≥ 1)&quot; to the docstring.</dd>
 </dl>
 <h3>5.4 <code>SplitTameChar / StdExchange</code></h3>
@@ -556,12 +555,12 @@ structure SplitTameChar e where
 /-- v, y are rapid, and for some real C each tame character 𝔠 of weight μ has c with … -/
 def StdExchange … μ … := IsRapidDatum v ∧ IsRapidDatum y ∧ ∃ C, ∀ 𝔠 : SplitTameChar E μ, ∃ c : ℂ, …</code></pre>
 <dl>
-<dt>Load-bearing</dt><dd><span class="">no</span>. The descent works at arbitrary weight and uses a character only once one is given; the vacuous case is never exploited.</dd>
-<dt>Units</dt><dd>TR2/U0.5.2.1.1.1.1.2, TR3/U0.5.2.1.1.1.1.1, TR3/U0.5.2.1.1.1.1.1.2, TR3/U0.5.2.1.1.1.2 (<code>Fd7d153426140</code>)</dd>
+<dt>Misleads a reader of the proof?</dt><dd><span class="">no</span>. The descent works at arbitrary weight and uses a character only once one is given; the vacuous case is never exploited.</dd>
+<dt>In our explanation</dt><dd><a href="reader.html?unit=U0.5.2.1.1.1.1.2">Theorem 4.2.1.1.1.2 · Removing hyperbolic planes from a standard exchange</a>; <a href="reader.html?unit=U0.5.2.1.1.1.1.1">Theorem 4.2.1.1.1.1 · Top of the tower: if the big space is the equal-rank block W₁ plus as many …</a>; <a href="reader.html?unit=U0.5.2.1.1.1.1.1.2">Theorem 4.2.1.1.1.1.2 · Equal-rank constancy of the theta integral</a>; <a href="reader.html?unit=U0.5.2.1.1.1.2">Theorem 4.2.1.1.2 · The equal-rank ratio is independent of the character</a></dd>
 <dt>Suggestion</dt><dd>One option: add &quot;(μ &gt; 0; for other μ the condition on characters is vacuous)&quot; to the docstring of <code>StdExchange</code>.</dd>
 </dl>
 <h2>Context: our own errors and conventions</h2>
-<p>Most clusters are not about the original. 426 clusters (424 &#x27;ours&#x27; + 2 &#x27;ours_omission&#x27;) are errors or gaps in our own translation: wrong or imprecise statements, dropped hypotheses, slips in the papers, mismatches in the back-translations. 147 of them are load-bearing. They are not itemised here. 74 clusters are &#x27;convention&#x27;: a standard Lean encoding (a total function with a filler value, ℕ-valued truncation, an explicit hypothesis where a paper would use an instance, …) that is documented or self-evident in the original and correctly reflected in our text, so nobody made an error.</p>
+<p>Most clusters are not about the original. 426 clusters (424 &#x27;ours&#x27; + 2 &#x27;ours_omission&#x27;) are errors or gaps in our own translation: wrong or imprecise statements, dropped hypotheses, slips in the papers, mismatches in the back-translations. 147 of them affected a step of the argument. They are not itemised here. 74 clusters are &#x27;convention&#x27;: a standard Lean encoding (a total function with a filler value, ℕ-valued truncation, an explicit hypothesis where a paper would use an instance, …) that is documented or self-evident in the original and correctly reflected in our text, so nobody made an error.</p>
 <p class="desc">Data: FINAL_COUNTS.json, final/items.json (sources), final/judge_opus.json, final/judge_codex.json, final/adjudication.json; records.jsonl and SUMMARY.md for all clusters.</p>
 </main>
 <script>window.SITE_ONLANG=function(l){var p=l==="zh"?"issues_zh":"issues",h=(location.pathname.split("/").pop()||"").replace(/\.html$/,"");if(h!==p)location.replace(p+".html?lang="+encodeURIComponent(l)+location.hash);};</script><script>(function(){

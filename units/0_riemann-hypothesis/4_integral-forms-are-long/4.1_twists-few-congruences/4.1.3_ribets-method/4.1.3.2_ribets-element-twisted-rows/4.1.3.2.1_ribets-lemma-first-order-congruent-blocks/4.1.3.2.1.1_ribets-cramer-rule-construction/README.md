@@ -6,7 +6,7 @@
 
 **Statement:** Ribet's Cramer-rule construction: from row relations V(M_p) ∈ T + 𝔞V(w), it produces an element f of the function ring S that equals det(M)·tr u_x(h) wherever u_x(𝔞h) = 0 and satisfies f·β ∈ 𝒥, where β = det u(V(w)) is itself shown to lie in S.
 
-**Why it is needed:** This step turns several separate relations into a single quantity the proof can estimate. After assembling the blocks, the parent applies Cramer’s rule to show that the Ribet determinant belongs to the function ring and to turn each relation matrix into a multiplier that sends the determinant into the prescribed trace module. Without this construction, the block estimates would leave open whether the coefficient they control comes from a multiplier with the required trace property.
+**Why it is needed:** This step turns several separate relations into a single quantity the proof can estimate. After assembling the blocks, the parent invokes part (i) in Step 11, which establishes that the Ribet determinant β belongs to the function ring S by using Amitsur’s theorem and the characteristic-polynomial coefficients. It then invokes part (ii), which uses Cramer’s rule to turn each relation matrix into a multiplier that sends the determinant into the prescribed trace module. Without this construction, the block estimates would leave open whether the coefficient they control comes from a multiplier with the required trace property.
 
 **How it is proved** (*the summary given to the AI, verbatim*): Since the characteristic polynomials of the u(g) have coefficients in S, Amitsur's formula shows that every element of the group algebra over S, and every square matrix over it, has characteristic polynomial over S, so by Cayley–Hamilton the adjugates of V(w) and of the relation matrix M exist as polynomials in them with determinants in S. Multiplying the relations by the adjugate of M (Cramer's rule) writes (det M − m)·V(w), with m in 𝔞, as a combination of trace-ideal elements; f is the trace of (det M − m)·h, which equals det M·tr h wherever 𝔞h dies, and cyclicity of the trace together with the adjugate of V(w) shows that f·β is a sum of traces of trace-ideal elements, hence lies in 𝒥.
 
@@ -43,7 +43,7 @@
 
 **陈述：**Ribet 的 Cramer 法则构造：由行关系 V(M_p) ∈ T + 𝔞V(w) 出发，构造函数环 S 中的一个元素 f，它在 u_x(𝔞h) = 0 处等于 det(M)·tr u_x(h)，并满足 f·β ∈ 𝒥，其中 β = det u(V(w)) 本身也被证明属于 S。
 
-**为什么需要：**这一步把分头得到的几条关系合在一起，得到一个可供后续估计的量。上层定理拼合各块后应用 Cramer 法则，证明 Ribet 行列式属于函数环，并从每个关系矩阵构造一个乘子，使它与该行列式的乘积落入指定的迹模。缺少这一构造，即使各块的估计能控制指定系数，也无法确定该系数来自满足所需迹条件的乘子。
+**为什么需要：**这一步把分头得到的几条关系合在一起，得到一个可供后续估计的量。上层定理拼合各块后，在第 11 步引用第 (i) 部分的结论，即由特征多项式的系数借助 Amitsur 定理可知 Ribet 行列式 β 属于函数环 S。接着引用第 (ii) 部分，用 Cramer 法则从每个关系矩阵构造一个乘子，使它与该行列式的乘积落入指定的迹模。缺少这一构造，即使各块的估计能控制指定系数，也无法确定该系数来自满足所需迹条件的乘子。
 
 **怎么证** (*AI 测试所用的总结原文*)：由于 u(g) 的特征多项式系数在 S 中，Amitsur 公式表明 S 上群代数的每个元素以及其上的每个方阵都具有 S 上的特征多项式，因此由 Cayley–Hamilton，V(w) 与关系矩阵 M 的伴随矩阵作为它们的多项式存在，且行列式在 S 中。将关系乘以 M 的伴随矩阵（Cramer 法则），把 (det M − m)·V(w)（其中 m 属于 𝔞）写成迹理想元素的组合；f 是 (det M − m)·h 的迹，它在 𝔞h 消失之处等于 det M·tr h，而迹的循环性连同 V(w) 的伴随矩阵表明 f·β 是迹理想元素之迹的和，从而属于 𝒥。
 

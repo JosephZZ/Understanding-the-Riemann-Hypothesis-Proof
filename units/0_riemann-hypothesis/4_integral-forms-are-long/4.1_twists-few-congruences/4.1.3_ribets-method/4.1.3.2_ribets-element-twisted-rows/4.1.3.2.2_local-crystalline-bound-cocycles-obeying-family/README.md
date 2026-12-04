@@ -6,7 +6,7 @@
 
 **Statement:** Locally at ℓ, a mod-ℓ^m cocycle of ρ that obeys every linear relation among the matrices u_x(g) − 1 fails to obey the relations of the crystalline cocycles of L = O^d[ρ∘η] by a length at most λ(Z_f(L^∨(1)); L^{⊥𝒬}), the length of the crystalline cocycles of the Tate dual modulo those cup-orthogonal to the whole local class 𝒬.
 
-**Why it is needed:** This step puts a limit on one of the losses in the overall argument. When bounding the row and cyclotomic cocycles, the parent uses local Tate duality to account for the gap between the relations imposed by the family and the crystalline relations. Without this estimate, the parent would have a loss at ℓ it could not account for when bounding the valuation of the Ribet element’s coefficient.
+**Why it is needed:** This step puts a limit on one of the losses in the overall argument. In Step 4 of Claim 4.1.3.2a, the parent uses the local crystalline bound (I1), proved here using local Tate duality, to bound the gap between the family’s relations and the crystalline relations for each block by its local defect. Without this estimate, the parent would have a loss at ℓ it could not account for when bounding the valuation of the Ribet element’s coefficient.
 
 **How it is proved** (*the summary given to the AI, verbatim*): Crystalline reductions of the block obey its crystalline relations, so the defect is bounded by the relative length of the restricted cocycles modulo those reductions. The Artin–Rees graph [Proposition 4.1.3.2.2.A2](../../../../../../../long_paper.md#a-obeyingCocycles-exists_graph_subrepresentation) realizes each restricted cocycle as an equivariant image of a graph cocycle that is crystalline by saturation [Theorem 4.1.3.2.2.A8](../../../../../../../long_paper.md#a-crysCocycles-of_smul) because a nonzero multiple is a coboundary, and jointly injective columns put the graph lattice in the class [Theorem 4.1.3.2.2.A11](../../../../../../../long_paper.md#a-Lift-InClass-of_jointly_injective). The graph images and the block’s crystalline reductions are continuous cocycles by equivariance and [Theorem 4.1.3.2.2.A7](../../../../../../../long_paper.md#a-crysCocycles-continuous_comp), and integral lifts of their equivariant maps define pairings with the Tate dual modulo ℓ^m because the divided equivariance defects are crystalline by the same saturation, so cup-orthogonality to the class supplies the cup coboundaries needed for [Lemma 4.1.3.2.2.A1](../../../../../../../long_paper.md#a-IsPotCrys-relIndex_dvd_of_orthogonal) to give the required index divisibility.
 
@@ -49,7 +49,7 @@
 
 **陈述：**在 ℓ 处局部地看，ρ 的一个满足矩阵 u_x(g) − 1 之间所有线性关系的模 ℓ^m 上闭链，其偏离 L = O^d[ρ∘η] 的晶体上闭链所满足关系的程度，以长度计至多为 λ(Z_f(L^∨(1)); L^{⊥𝒬})，即 Tate 对偶的晶体上闭链模去其中与整个局部类 𝒬 杯积正交者之后所得的长度。
 
-**为什么需要：**这一步给整个论证中的一项损失设定了上限。上层定理在估计行块和分圆块的余循环时，用局部 Tate 对偶性来控制族所施加的关系与晶体关系之间的差距。缺少这一估计，上层定理在给 Ribet 元的系数赋值求上界时，就无法计入 ℓ 处的这项损失。
+**为什么需要：**这一步给整个论证中的一项损失设定了上限。在断言 4.1.3.2a 的第 4 步，上层定理引用本节借助局部 Tate 对偶性证明的局部晶体上界 (I1)，以每个块的局部缺陷为上界，控制该块中族所施加的关系与晶体关系之间的差距。缺少这一估计，上层定理在给 Ribet 元的系数赋值求上界时，就无法计入 ℓ 处的这项损失。
 
 **怎么证** (*AI 测试所用的总结原文*)：该块的晶体约化满足其晶体关系，因此缺陷以受限上闭链模这些约化的相对长度为上界。Artin–Rees 图 [obeyingCocycles.exists_graph_subrepresentation] 将每个受限上闭链实现为图上的一个上闭链的等变像。由于该图上的上闭链的一个非零倍数是上边界，饱和性 [crysCocycles.of_smul] 保证它是晶体的。各列映射联合单射，因此由 [Lift.InClass.of_jointly_injective] 可知图格属于该类。由等变性和 [crysCocycles.continuous_comp]，这些图上的上闭链的像与该块的晶体约化都是连续上闭链。其等变映射的整提升定义了与 Tate 对偶的模 ℓ^m 配对，因为由同一饱和性可知，对等变性缺陷取商后所得的量仍是晶体的。因此，与该类的杯积正交性给出所需的杯积上边界，从而由 [IsPotCrys.relIndex_dvd_of_orthogonal] 得到所需的指数整除性。
 
