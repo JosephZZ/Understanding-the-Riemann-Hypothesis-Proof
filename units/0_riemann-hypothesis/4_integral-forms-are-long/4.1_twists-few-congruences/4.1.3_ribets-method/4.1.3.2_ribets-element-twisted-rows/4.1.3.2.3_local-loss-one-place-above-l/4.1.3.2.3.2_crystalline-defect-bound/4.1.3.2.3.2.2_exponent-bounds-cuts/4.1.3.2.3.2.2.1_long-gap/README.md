@@ -2,7 +2,7 @@
 
 *How to build a point of depth A across a long gap?*
 
-`U0.5.1.3.2.2.2.2.2.1` · Journal tier: **technical**
+`U0.5.1.3.2.2.2.2.2.1` · Novelty: **technical**
 
 **Statement:** Over an unramified chart, suppose E^s kills the cokernel at the letter i, ℓ^κ kills it l ≥ 1 letters earlier at σ^{−l}(i), and the jumps at the l letters in between are at most g. Put N = s + g(1+ℓ+⋯+ℓ^{l−1}) and assume N < A ≤ ℓ^lδ and 3 ≤ ℓ^l. Then every class c has at i a point over ℓ^{κ+4δ}c with exponent min(A, −u−N) at E and depth A at E.
 
@@ -48,7 +48,7 @@
 
 *如何跨长间隔构造深度为 A 的点？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**在某个非分歧图卡上，设 E^s 在字母 i 处零化余核，ℓ^κ 在早 l ≥ 1 个字母的 σ^{−l}(i) 处零化余核，且其间 l 个字母处的跳跃至多为 g。令 N = s + g(1+ℓ+⋯+ℓ^{l−1})，并假设 N < A ≤ ℓ^lδ 且 3 ≤ ℓ^l。则每个类 c 在 i 处都有一个位于 ℓ^{κ+4δ}c 之上的点，它在 E 处的指数为 min(A, −u−N)，在 E 处的深度为 A。
 

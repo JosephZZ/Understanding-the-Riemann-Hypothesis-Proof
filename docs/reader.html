@@ -391,7 +391,7 @@ const T={en:{outline:'Outline',graph:'Graph',read:'Read in order',single:'One se
   prev:'Previous',next:'Next',home:'Proof Overview',paper:'Detailed Proof',stale:'(English: the Chinese version of this field is being updated)',
   concise:'Concise',standard:'Standard',radial:'Radial',tree:'Tree',readhint:'All theorem cards in section order. The outline/graph on the left follows your position.',qtype:{why:'why',how:'how','how-to-construct':'construction',what:'what',which:'which',when:'when',other:'question'},
   legend:'depth',subs:'subsections',noq:'(question pending)',core:'Summary used by the agents',corenote:'The AI method distills the proof into this core idea. The receiver test gave the model this summary and the theorem statement.',
-  shownr:'Propositions',showspine:'Crux path',spinenote:'Crux path: from the root, follow the crux of each node down to the technique where it is decided (AI judgment).',showtier:'Journal tiers',tiers:{KEY:'key idea',TECHNICAL:'technical',ROUTINE:'routine'},tiernote:'Journal tiers (AI judgment): how much of the proof a journal version gives — key: full proof; technical: condensed proof; routine: a short sketch.',nr:'Proposition',nrs:'Propositions used in this section',nrlegend:'proposition',l1legend:'lemmas (appendix)',longer:'Longer explanation',coresum:'Summary used by the AI method',
+  shownr:'Propositions',showspine:'Crux path',spinenote:'Crux path: from the root, follow the crux of each node down to the technique where it is decided (AI judgment).',showtier:'Novelty',tiers:{KEY:'new idea',TECHNICAL:'technical',ROUTINE:'routine'},tiernote:'Novelty (AI judgment): new idea = a construction, identity or estimate a specialist would not reproduce from the statement alone; technical = needed and not standard, but clear once the method is named; routine = a specialist would fill it in. The Full Proof gives them a full proof, a condensed proof and a short sketch respectively.',nr:'Proposition',nrs:'Propositions used in this section',nrlegend:'proposition',l1legend:'lemmas (appendix)',longer:'Longer explanation',coresum:'Summary used by the AI method',
   l1tip:n=>n+' lemma'+(n===1?'':'s')+' (routine, proved in the appendix) used in this section',
   l1line:n=>'Lemmas: '+n+' routine result'+(n===1?'':'s')+' proved in the appendix of the Detailed Proof (not shown here).',
   proved:'Where it is proved',appx:(l,u)=>`Appendix A, entry ${l}, filed under ${u}`,insec:(u,s)=>`In the text of ${u}${s&&s!=='in the text'?', '+s:''}`,
@@ -405,13 +405,13 @@ const T={en:{outline:'Outline',graph:'Graph',read:'Read in order',single:'One se
   prev:'上一节',next:'下一节',home:'证明概览',paper:'详细证明',stale:'（英文：此字段的中文版正在更新）',
   concise:'简洁',standard:'标准',radial:'环形图',tree:'展开树',readhint:'按章节顺序排列全部定理卡片。左侧目录/图会跟随当前阅读位置。',qtype:{why:'为什么',how:'如何','how-to-construct':'构造',what:'是什么',which:'哪个',when:'何时',other:'问题'},
   legend:'深度',subs:'个子节',noq:'（问题待生成）',core:'Agent 使用的总结',corenote:'AI 方法用这段核心思路概括证明。接收者检验只给模型这段总结和定理命题。',
-  shownr:'命题',showspine:'难点主线',spinenote:'难点主线：从根节点起，沿每个节点的关键子问题往下，直到关键落在某个技巧上（AI 判断）。',showtier:'期刊分档',tiers:{KEY:'关键',TECHNICAL:'技术性',ROUTINE:'例行'},tiernote:'期刊分档（AI 判断）：期刊版对该定理写多少——关键：完整证明；技术性：压缩证明；例行：简短概述。',nr:'命题',nrs:'本节用到的命题',nrlegend:'命题',l1legend:'引理（附录）',longer:'更长的讲解',coresum:'AI 方法使用的总结',
+  shownr:'命题',showspine:'难点主线',spinenote:'难点主线：从根节点起，沿每个节点的关键子问题往下，直到关键落在某个技巧上（AI 判断）。',showtier:'新颖度',tiers:{KEY:'新想法',TECHNICAL:'技术性',ROUTINE:'例行'},tiernote:'新颖度（AI 判断）：新想法＝专家只看陈述想不出来的构造、恒等式或估计；技术性＝必要且不标准，但点明方法后思路就清楚；例行＝专家能自己补出。完整证明（Full Proof）对它们分别给出完整证明、压缩证明和简短概述。',nr:'命题',nrs:'本节用到的命题',nrlegend:'命题',l1legend:'引理（附录）',longer:'更长的讲解',coresum:'AI 方法使用的总结',
   l1tip:n=>'本节用到 '+n+' 条引理（常规结果，在附录中证明）',
   l1line:n=>'引理：'+n+' 条常规结果，在详细证明的附录中证明（此处不显示）。',
   proved:'证明位置',appx:(l,u)=>`附录 A，条目 ${l}，归于 ${u}`,insec:(u,s)=>`在 ${u} 的正文中${s&&s!=='正文中'?'，'+s:''}`,
   openlp:'在详细证明中打开',usedby:'列出它的节',full:'完整陈述',back:'返回本节',nrnote:'命题：有名字但不单独成节的结果（值得命名，但分量不足以单独成节）。',
   nrnote2:'在完成总结检验时命名的命题；在本节正文中陈述并证明。',stmt:'陈述（一句话）'}};
-let lang='en', view='radial', mode='single', sel=ROOT, selNR=null, showNR=false, showTier=true, showSpine=false, cmode='standard';
+let lang='en', view='radial', mode='single', sel=ROOT, selNR=null, showNR=false, showTier=false, showSpine=false, cmode='standard';
 const SPINE=new Set(DATA.spine||[]);
 const NR=DATA.named||{};
 const gOpen=new Set([ROOT]);
@@ -677,7 +677,7 @@ mode=q.get('mode')||'single';
  $('#gcol').onclick=()=>{gOpen.clear();gOpen.add(ROOT);anc(sel).forEach(a=>gOpen.add(a));renderGraph();fitGraph();};
  $('#gfit').onclick=()=>fitGraph();
  const sb=$('#spineshow'),stg=$('#spinetog');if(sb&&SPINE.size){stg.hidden=false;showSpine=store.get('rh-reader-spine')==='1';sb.checked=showSpine;sb.addEventListener('change',()=>{showSpine=sb.checked;store.set('rh-reader-spine',showSpine?'1':'0');renderLeft();});}
- const tb=$('#tiershow'),tt=$('#tiertog');if(tb&&DATA.tier){tt.hidden=false;showTier=store.get('rh-reader-tier2')!=='0';tb.checked=showTier;tb.addEventListener('change',()=>{showTier=tb.checked;store.set('rh-reader-tier2',showTier?'1':'0');renderLeft();});}
+ const tb=$('#tiershow'),tt=$('#tiertog');if(tb&&DATA.tier){tt.hidden=false;showTier=store.get('rh-reader-tier3')==='1';tb.checked=showTier;tb.addEventListener('change',()=>{showTier=tb.checked;store.set('rh-reader-tier3',showTier?'1':'0');renderLeft();});}
  const cb=$('#nrshow');if(cb){cb.checked=showNR;cb.addEventListener('change',()=>{showNR=cb.checked;store.set('rh-reader-nr2',showNR?'1':'0');labels();renderLeft();history.replaceState(null,'',qs());});}
  $('#outline').addEventListener('click',e=>{const tg=e.target.closest('[data-tog]');if(tg){const id=tg.dataset.tog;olClosed.has(id)?olClosed.delete(id):olClosed.add(id);
    const nd=tg.closest('.ol-node');nd.classList.toggle('closed',olClosed.has(id));tg.textContent=olClosed.has(id)?'▸':'▾';return;}

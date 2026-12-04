@@ -2,7 +2,7 @@
 
 *How to tie the inertia trace to Frobenius at one place?*
 
-`U0.5.1.3.3.1` · Journal tier: **key idea**
+`U0.5.1.3.3.1` · Novelty: **new idea**
 
 **Statement:** At a single Taylor–Wiles place w, this section builds an integral local operator F = −S⁺B(v)S⁻ which, modulo ℓ^ν and up to the factor 2·n!, converts the inertia trace tr((N(τ)−1)N(g)) into N times the Frobenius trace tr((N(φ)−1)e(N(φ))N(g)), and which commutes with GL_n(k_w) up to multiples N·Z of the group sum with h(T)·N_all·Z = 0.
 
@@ -45,7 +45,7 @@
 
 *如何在单个位处把惯性迹联系到 Frobenius 迹？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**在单个 Taylor–Wiles 位 w 处，本节构造一个整的局部算子 F = −S⁺B(v)S⁻，它在模 ℓ^ν 且相差因子 2·n! 的意义下将惯性迹 tr((N(τ)−1)N(g)) 转化为 N 乘以 Frobenius 迹 tr((N(φ)−1)e(N(φ))N(g))，并且与 GL_n(k_w) 交换，误差为群和的倍数 N·Z，其中 h(T)·N_all·Z = 0。
 

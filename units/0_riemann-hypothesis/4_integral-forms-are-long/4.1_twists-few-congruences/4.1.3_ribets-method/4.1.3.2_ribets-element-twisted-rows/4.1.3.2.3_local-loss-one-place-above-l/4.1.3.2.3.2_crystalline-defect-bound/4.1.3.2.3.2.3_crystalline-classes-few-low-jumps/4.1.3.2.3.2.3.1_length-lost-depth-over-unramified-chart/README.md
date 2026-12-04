@@ -2,7 +2,7 @@
 
 *How much length is lost by lifting constants to deep points?*
 
-`U0.5.1.3.2.2.2.2.3.1` · Journal tier: **technical**
+`U0.5.1.3.2.2.2.2.3.1` · Novelty: **technical**
 
 **Statement:** Over an unramified Kummer chart with jumps confined to a low window and one far window per letter, and ℓ dividing no nonzero integer near 0 and ±b_j, the constants at a letter i that lift to deep points of the Breuil–Kisin localisation have colength at most (2a+1)n_i + 3(W+1)r_{σ⁻¹i} + 6a·n_{σ⁻¹i} in all constants K_i.
 
@@ -52,7 +52,7 @@
 
 *常数提升到深点会损失多少长度?*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**在非分歧 Kummer 坐标卡上，若每个字母的跳跃都限制在一个低窗口和一个远窗口之内，且 ℓ 不整除 0 及 ±b_j 附近的任何非零整数，则字母 i 处能够提升到 Breuil–Kisin 局部化中深点的常数，在全体常数 K_i 中的余长度至多为 (2a+1)n_i + 3(W+1)r_{σ⁻¹i} + 6a·n_{σ⁻¹i}。
 

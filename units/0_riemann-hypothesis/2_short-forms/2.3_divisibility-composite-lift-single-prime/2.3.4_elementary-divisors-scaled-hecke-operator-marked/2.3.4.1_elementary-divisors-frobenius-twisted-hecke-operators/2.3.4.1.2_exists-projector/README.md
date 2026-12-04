@@ -2,7 +2,7 @@
 
 *How to build an approximate projector onto excess-condition forms modulo w^c?*
 
-`U0.3.3.3.1.2` · Journal tier: **key idea**
+`U0.3.3.3.1.2` · Novelty: **new idea**
 
 **Statement:** For every level θ and every c ≥ 0, this section builds a matrix Z and divided-power weights b such that every ZF satisfies the excess condition at level θ modulo w^c. Against any form satisfying the excess condition at level θ−(4c+2), diag(b)Z acts as the scalar p^{(k+k²)o₀N²} modulo w^c, and diag(b) intertwines ρ(γᵀ) with ρ(γ)ᵀ.
 
@@ -46,7 +46,7 @@
 
 *如何构造模 w^c 下到满足超额条件的形式上的近似投影算子？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**对每个水平 θ 和每个 c ≥ 0，本节构造矩阵 Z 和除幂权 b，使得每个 ZF 都在模 w^c 意义下满足水平 θ 的超额条件；对任何满足水平 θ−(4c+2) 的超额条件的形式，diag(b)Z 在模 w^c 意义下作用为标量 p^{(k+k²)o₀N²}；并且 diag(b) 将 ρ(γᵀ) 与 ρ(γ)ᵀ 缠结起来。
 

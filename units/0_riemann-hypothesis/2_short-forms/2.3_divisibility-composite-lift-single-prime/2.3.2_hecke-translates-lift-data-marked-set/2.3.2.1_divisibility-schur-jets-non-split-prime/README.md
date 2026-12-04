@@ -2,7 +2,7 @@
 
 *How small does null-cone integrality force each Schur jet of Θ?*
 
-`U0.3.3.2.1.1` · Journal tier: **key idea**
+`U0.3.3.2.1.1` · Novelty: **new idea**
 
 **Statement:** If a p-adic power series Θ in the entries of matrices x_τ has integral Taylor coefficients up to degree B after substituting ϖZ for every integral family Z on the null cone of the Frobenius couplings, then each jet of Θ along an entry of the Schur matrix S_κ(x) satisfies |J_{i'i}| ≤ p^{m}·p^{−B/(p−1)}·|ϖ|^{−B}·|θ|^{−Σc}·p^{|Φ|N³(⌊log_p B⌋+1)}.
 
@@ -37,7 +37,7 @@
 
 *零锥整性迫使 Θ 的每个 Schur 射流小到何种程度？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**若矩阵 x_τ 的元素的 p 进幂级数 Θ 满足：对 Frobenius 耦合零锥上的每个整族 Z，代入 ϖZ 后其直到 B 次的 Taylor 系数都是整的，则 Θ 沿 Schur 矩阵 S_κ(x) 的每个元素的射流满足 |J_{i'i}| ≤ p^{m}·p^{−B/(p−1)}·|ϖ|^{−B}·|θ|^{−Σc}·p^{|Φ|N³(⌊log_p B⌋+1)}。
 

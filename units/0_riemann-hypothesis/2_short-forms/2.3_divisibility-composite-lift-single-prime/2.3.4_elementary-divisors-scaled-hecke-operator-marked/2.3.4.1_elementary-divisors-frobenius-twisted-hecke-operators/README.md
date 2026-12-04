@@ -2,7 +2,7 @@
 
 *How far from surjective mod p^m is a Frobenius-twisted Hecke operator?*
 
-`U0.3.3.3.1` · Journal tier: **key idea**
+`U0.3.3.3.1` · Novelty: **new idea**
 
 **Statement:** An endomorphism Y presented by a Frobenius-twisted Hecke operator A on O^{X×I} preserves the image lattice 𝒜, and for every m the index of Y(𝒜) + p^m𝒜 in 𝒜 divides p^l with l ≤ (z + κm + y)|X||I|.
 
@@ -52,7 +52,7 @@
 
 *Frobenius 扭曲 Hecke 算子模 p^m 离满射有多远？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**由 O^{X×I} 上的 Frobenius 扭曲 Hecke 算子 A 所表示的自同态 Y 保持像格 𝒜，并且对每个 m，Y(𝒜) + p^m𝒜 在 𝒜 中的指数整除 p^l，其中 l ≤ (z + κm + y)|X||I|。
 

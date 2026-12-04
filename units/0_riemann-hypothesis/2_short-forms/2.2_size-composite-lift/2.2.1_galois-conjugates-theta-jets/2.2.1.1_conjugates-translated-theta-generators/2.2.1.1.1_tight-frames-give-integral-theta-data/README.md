@@ -2,7 +2,7 @@
 
 *How to build an integral theta datum from a tight frame?*
 
-`U0.3.2.1.1.1.1` · Journal tier: **key idea**
+`U0.3.2.1.1.1.1` · Novelty: **new idea**
 
 **Statement:** From a tight frame (w_i, m_i) of E and a CM lattice C whose area is normalized to A = |ϖ|²M√d/(2N), the product of CM theta monomials pulled back along the linear forms L_{i,k}(z) = (b/s)Σ_τ conj τ(w_i) z_{τ,k} is the theta function of a datum F of the finite part. The global translates of F factor as products of translated CM monomials, F is p-adically integral at every finite adelic point, and F admits a vacuum expansion.
 
@@ -39,7 +39,7 @@
 
 *如何由紧框架构造整的 theta 数据？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**由 E 的一个紧框架 (w_i, m_i) 和一个面积正规化为 A = |ϖ|²M√d/(2N) 的 CM 格 C 出发，将 CM theta 单项式沿线性型 L_{i,k}(z) = (b/s)Σ_τ conj τ(w_i) z_{τ,k} 拉回后的乘积，是有限部分的某个数据 F 的 theta 函数。F 的整体平移分解为平移后的 CM 单项式的乘积，F 在每个有限 adèle 点处都是 p 进整的，并且 F 允许真空展开。
 

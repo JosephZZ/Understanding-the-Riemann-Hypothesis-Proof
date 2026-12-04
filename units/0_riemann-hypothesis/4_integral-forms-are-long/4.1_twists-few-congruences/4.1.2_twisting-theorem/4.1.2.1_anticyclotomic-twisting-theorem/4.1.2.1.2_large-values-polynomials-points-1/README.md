@@ -2,7 +2,7 @@
 
 *Why are all the F_k large at a common ζ − 1?*
 
-`U0.5.1.2.3.4` · Journal tier: **key idea**
+`U0.5.1.2.3.4` · Novelty: **new idea**
 
 **Statement:** If 0 < r < 1 and |ℓ| < r^{ℓ−1}, then for N large and any sufficiently large coefficient ring O, finitely many polynomials F_k ∈ O[X] with Gauss norm ‖F_k‖_r ≥ y_k all satisfy |F_k(ζ − 1)| ≥ r·y_k at one common root of unity ζ with ζ^{ℓ^N} = 1, regardless of their degrees.
 
@@ -29,7 +29,7 @@
 
 *为何所有 F_k 在同一 ζ − 1 处都取大值?*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**若 0 < r < 1 且 |ℓ| < r^{ℓ−1}，则当 N 充分大、且系数环 O 充分大时，有限多个满足 Gauss 范数 ‖F_k‖_r ≥ y_k 的多项式 F_k ∈ O[X]，无论其次数如何，都在某个共同的满足 ζ^{ℓ^N} = 1 的单位根 ζ 处满足 |F_k(ζ − 1)| ≥ r·y_k。
 

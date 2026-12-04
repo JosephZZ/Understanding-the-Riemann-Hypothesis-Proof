@@ -2,7 +2,7 @@
 
 *How highly is the composite lift divisible by p?*
 
-`U0.3.3` · Journal tier: **key idea** · on the crux path
+`U0.3.3` · Novelty: **new idea** · on the crux path
 
 **Statement:** For each prime p there is an 𝒪-module S of source forms, of index dividing p^{err(p)·dim} relative to the integral forms, on which the composite lift B is divisible by p^β for every integer β < G(p) − err(p) + 1, where G(p) = gain(p) if p is a non-split prime below x₁ and G(p) = 0 otherwise; this holds for every twist of modulus prime to p and every good chain datum.
 
@@ -61,7 +61,7 @@ Also given to the AI: [Claim 2.3a](paper.md#l-3-3a) · [Lemma 2.3h](paper.md#l-3
 
 *复合提升能被 p 的多高次幂整除？*
 
-期刊分档：**关键** · 在难点主线上
+新颖度：**新想法** · 在难点主线上
 
 **陈述：**对每个素数 p，存在一个源形式的 𝒪-模 S，其相对于整形式的指标整除 p^{err(p)·dim}，并且在 S 上，对每个满足 β < G(p) − err(p) + 1 的整数 β，复合提升 B 都被 p^β 整除，其中当 p 是 x₁ 以下的非分裂素数时 G(p) = gain(p)，否则 G(p) = 0；这一结论对每个模与 p 互素的扭曲以及每个好的链数据都成立。
 

@@ -2,7 +2,7 @@
 
 *How does unfolding bound the amplitude sum on the open cell?*
 
-`U0.4.1.1.1.5.1.1` · Journal tier: **technical**
+`U0.4.1.1.1.5.1.1` · Novelty: **technical**
 
 **Statement:** For a stable set T of terms with nonzero discriminant 𝗀, the cut amplitude sum A_T(c, s, c′) has norm at most Σ_γ ν·cs_{ϱ+1}(∏_v|𝗀(γ)|_v), summed over the near class representatives γ.
 
@@ -49,7 +49,7 @@
 
 *开胞上的振幅和如何经展开得界？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**对判别式 𝗀 非零的稳定项集 T，截断振幅和 A_T(c, s, c′) 的范数至多为 Σ_γ ν·cs_{ϱ+1}(∏_v|𝗀(γ)|_v)，其中求和遍历近类代表元 γ。
 

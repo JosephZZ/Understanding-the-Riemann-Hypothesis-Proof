@@ -2,7 +2,7 @@
 
 *How to fill the missing directions with forms having integral, bounded lifts?*
 
-`U0.5.4.1` · Journal tier: **key idea**
+`U0.5.4.1` · Novelty: **new idea**
 
 **Statement:** The forms of principal level on Y₀ are spanned by explicit forms y whose twisted chains of lifts, rescaled by a single scalar c(ϑ)/c(1) costing 2m² squares, are integral at every place prime to the ramification of ϑ, and whose untwisted chains have every Galois conjugate of every value of squared norm at most exp(x₁²b²).
 
@@ -60,7 +60,7 @@ Also given to the AI: [Lemma 4.3.2.1a](../4.3_cost-one-lift/4.3.2_twisted-hecke-
 
 *如何用提升整且有界的形式补足缺失方向？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**Y₀ 上的主水平形式由显式形式 y 张成：它们的扭曲提升链在以单个标量 c(ϑ)/c(1)（代价为 2m² 个平方）重新标度后，在每个与 ϑ 的分歧互素的位处都是整的；而它们的非扭曲链的每个值的每个 Galois 共轭的范数平方至多为 exp(x₁²b²)。
 

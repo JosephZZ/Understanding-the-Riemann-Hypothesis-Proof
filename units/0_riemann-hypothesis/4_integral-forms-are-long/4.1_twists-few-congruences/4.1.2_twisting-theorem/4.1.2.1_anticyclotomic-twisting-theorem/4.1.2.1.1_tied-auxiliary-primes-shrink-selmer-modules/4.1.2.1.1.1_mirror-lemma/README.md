@@ -2,7 +2,7 @@
 
 *Why does the mirror condition bound a tied Selmer module by β?*
 
-`U0.5.1.2.3.1.1` · Journal tier: **key idea**
+`U0.5.1.2.3.1.1` · Novelty: **new idea**
 
 **Statement:** If a tied Selmer module X(J) modulo a contains a class with a unit entry and satisfies the mirror condition at every admissible new prime, then len X(J) ≤ β, the balance of the representation.
 
@@ -49,7 +49,7 @@
 
 *为何镜像条件使绑定 Selmer 模长度不超过 β？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**若模 a 的绑定 Selmer 模 X(J) 含有一个具有单位元分量的类，并且在每个可容许的新素数处满足镜像条件，则 len X(J) ≤ β，即该表示的平衡值。
 

@@ -2,7 +2,7 @@
 
 *How large is the defect when L has few low jumps?*
 
-`U0.5.1.3.2.2.2.2.3` · Journal tier: **key idea**
+`U0.5.1.3.2.2.2.2.3` · Novelty: **new idea**
 
 **Statement:** When the Hodge–Tate jumps of a crystalline lattice L and of a class 𝒬 of crystalline lattices lie, letter by letter, in opposite low-plus-far windows, and ℓ ≥ 5 is far from the multiples near 0 and ±b_i over an unramified chart, the crystalline classes of L are cup-orthogonal to 𝒬 either completely (no jumps in [−a,0), or L has only jumps in [−η,0]) or up to an O-length of at most 11f(m(a+1)+rk(L)(W+1))·length(O/ℓO).
 
@@ -55,7 +55,7 @@ Also given to the AI: [Theorem 4.1.3.2.3.2.1 · The walk along cuts](../4.1.3.2.
 
 *L 的低跳跃很少时，缺陷有多大？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**当晶体格 L 与一类晶体格 𝒬 的 Hodge–Tate 跳跃逐字母地落在相反的“低加远”窗口中，且在非分歧图卡上 ℓ ≥ 5 远离 0 及 ±b_i 附近的倍数时，L 的晶体类与 𝒬 杯积正交：要么完全正交（没有跳跃落在 [−a,0) 中，或 L 只有落在 [−η,0] 中的跳跃），要么在至多 11f(m(a+1)+rk(L)(W+1))·length(O/ℓO) 的 O-长度误差内正交。
 

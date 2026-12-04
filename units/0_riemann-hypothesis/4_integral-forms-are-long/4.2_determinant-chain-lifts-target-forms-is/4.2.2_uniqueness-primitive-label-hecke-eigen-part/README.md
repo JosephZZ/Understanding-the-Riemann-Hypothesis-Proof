@@ -2,7 +2,7 @@
 
 *Why does a Hecke eigen-part carry at most one primitive label?*
 
-`U0.5.2.2` · Journal tier: **technical**
+`U0.5.2.2` · Novelty: **technical**
 
 **Statement:** At a chosen place x, the forms in one Hecke eigen-part of V carry at most one primitive label of degree r, because the label can be read off the action of a tame inertia element through the single Galois representation attached to the common eigensystem.
 
@@ -39,7 +39,7 @@
 
 *为何一个 Hecke 特征部分至多含一个本原标签？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**在选定的位 x 处，V 的同一个 Hecke 特征部分中的形式至多带有一个 r 次本原标签，因为该标签可以通过附着于共同特征系的单个 Galois 表示，从一个驯顺惯性元素的作用上读出。
 

@@ -2,7 +2,7 @@
 
 *How do comparison forms isolate the twist in one scalar?*
 
-`U0.5.3.1` · Journal tier: **key idea** · on the crux path
+`U0.5.3.1` · Novelty: **new idea** · on the crux path
 
 **Statement:** For each lift index j, the comparison maps Ξ_ϑ from tables to forms on V_j satisfy u_ϑ*Ξ_ϑ = γ_ϑ·A with one nonzero scalar γ_ϑ = conj(κ_1/κ_ϑ), |γ_ϑ/γ_1|² = Γ_j(ϑ)/Γ_j(1), and A = u_1*Ξ_1 onto the good forms on U(W_j). Moreover Ξ_ϑ(A*y) is orthogonal to false lifts, Ξ_ϑ is integral away from the conductor of ϑ, and Ξ_1 has controlled size.
 
@@ -54,7 +54,7 @@ Also given to the AI: [Proposition 4.2.1.1.1.1a](../../4.2_determinant-chain-lif
 
 *比较形式如何把扭曲的影响归结为一个标量？*
 
-期刊分档：**关键** · 在难点主线上
+新颖度：**新想法** · 在难点主线上
 
 **陈述：**对每个提升指标 j，从表到 V_j 上形式的比较映射 Ξ_ϑ 满足 u_ϑ*Ξ_ϑ = γ_ϑ·A，其中 γ_ϑ = conj(κ_1/κ_ϑ) 是单个非零标量，|γ_ϑ/γ_1|² = Γ_j(ϑ)/Γ_j(1)，且 A = u_1*Ξ_1 满射到 U(W_j) 上的好形式。此外，Ξ_ϑ(A*y) 与伪提升正交，Ξ_ϑ 在 ϑ 的导子之外是整的，且 Ξ_1 的大小受到控制。
 

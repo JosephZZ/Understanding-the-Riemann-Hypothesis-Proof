@@ -2,7 +2,7 @@
 
 *Why do safe pairings make the scaled cup product vanish?*
 
-`U0.5.1.3.2.2.2.2.1.1` · Journal tier: **key idea**
+`U0.5.1.3.2.2.2.2.1.1` · Novelty: **new idea**
 
 **Statement:** This section proves the safety criterion: if lifts x, w of ℓ^{e₁}c and x′ of ℓ^{e₂}c′ to W(C^♭)-tensored extension lattices make four explicit pairings e₃-safe on Γ′, then the cup-product cochain f(g,h) = ζ(⟨α(c)(g), g·ℓ^e α′(c′)(h)⟩) is a continuous coboundary for every e ≥ e₁+e₂+e₃.
 
@@ -39,7 +39,7 @@
 
 *为何安全配对迫使缩放杯积消失？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**本节证明安全性判据：若 ℓ^{e₁}c 的提升 x、w 与 ℓ^{e₂}c′ 的提升 x′（提升到与 W(C^♭) 作张量的扩张格中）使四个显式配对在 Γ′ 上是 e₃-安全的，则对每个 e ≥ e₁+e₂+e₃，杯积上链 f(g,h) = ζ(⟨α(c)(g), g·ℓ^e α′(c′)(h)⟩) 是一个连续上边缘。
 

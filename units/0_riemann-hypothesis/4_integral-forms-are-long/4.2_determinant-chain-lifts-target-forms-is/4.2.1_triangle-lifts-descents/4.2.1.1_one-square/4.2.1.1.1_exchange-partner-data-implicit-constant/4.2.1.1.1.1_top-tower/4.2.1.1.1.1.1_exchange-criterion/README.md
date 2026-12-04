@@ -1,6 +1,6 @@
 # Theorem 4.2.1.1.1.1.1 · The exchange criterion
 
-`U0.5.2.1.1.1.1.1.1` · Journal tier: **key idea**
+`U0.5.2.1.1.1.1.1.1` · Novelty: **new idea**
 
 **Statement:** If, for every real group element h, there is a translate of h by U(V′) × U(W₁) at which the [U(W₁)]-integral of the theta functional of a large-side real slice of v equals ρ(h)·l(𝔠)/(ν_E(z)|z|^{n/2}) times the small-side theta functional of a slice of v′ (period hypothesis (4)), and either the slices of v are supported on Gram matrices represented by the signs t′ of V′ or t′ is all negative (hypothesis (5)), then the theta integrals over U(L), L = V′ ⊕ W₁, and over U(V′) satisfy the standard exchange with factor |l(𝔠)|²/Π𝔠(n/2), n = rk W₁.
 
@@ -48,7 +48,7 @@ Also given to the AI: `thetaTerm_stdDatum_spec` · [Theorem 4.2.1.1.1.1.1.A4](..
 
 #### 定理 4.2.1.1.1.1.1 · The exchange criterion
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**If, for every real group element h, there is a translate of h by U(V′) × U(W₁) at which the [U(W₁)]-integral of the theta functional of a large-side real slice of v equals ρ(h)·l(𝔠)/(ν_E(z)|z|^{n/2}) times the small-side theta functional of a slice of v′ (period hypothesis (4)), and either the slices of v are supported on Gram matrices represented by the signs t′ of V′ or t′ is all negative (hypothesis (5)), then the theta integrals over U(L), L = V′ ⊕ W₁, and over U(V′) satisfy the standard exchange with factor |l(𝔠)|²/Π𝔠(n/2), n = rk W₁.
 

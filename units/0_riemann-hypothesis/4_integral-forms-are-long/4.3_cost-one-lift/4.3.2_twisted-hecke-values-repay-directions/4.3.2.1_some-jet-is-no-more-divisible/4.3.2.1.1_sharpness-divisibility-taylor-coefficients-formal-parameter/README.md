@@ -2,7 +2,7 @@
 
 *Why is the divisibility of n!·f_n sharp in every degree?*
 
-`U0.5.3.2.2.1` · Journal tier: **technical**
+`U0.5.3.2.2.1` · Novelty: **technical**
 
 **Statement:** For every degree n there is an integral power series f in the formal parameter φ̂ of the CM curve whose normalised Taylor coefficient satisfies |n!·f_n| ≥ p^{λn} with λ = ρ_p − 1/(p−1), so the expected divisibility |n!·f_n| ≤ p^{λn} cannot be improved at any single degree.
 
@@ -43,7 +43,7 @@ Also given to the AI: [Theorem 4.3.2.1.3.1.1 · Normal form of theta series at n
 
 *为何 n!·f_n 的整除性在每个次数都无法改进？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**对每个次数 n，存在 CM 曲线形式参数 φ̂ 的一个整幂级数 f，其规范化 Taylor 系数满足 |n!·f_n| ≥ p^{λn}，其中 λ = ρ_p − 1/(p−1)；因此预期的整除性 |n!·f_n| ≤ p^{λn} 在任何单一次数上都无法改进。
 

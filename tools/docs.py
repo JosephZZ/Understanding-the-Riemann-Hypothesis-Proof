@@ -284,7 +284,7 @@ SITE_TEXT = {
                       'results it cites, and had to rebuild the proof route from them.',
                lemmaNote=lambda n: f'{n} routine result{"" if n == 1 else "s"} used here, proved in Appendix A of the '
                                    'Detailed Proof.',
-               lemmaAll='Open Appendix A', tier='Journal tier', tiers=dict(KEY='key idea', TECHNICAL='technical', ROUTINE='routine'),
+               lemmaAll='Open Appendix A', tier='Novelty', tiers=dict(KEY='new idea', TECHNICAL='technical', ROUTINE='routine'),
                links='Links', card='Explanation Graph card', journal='Full Proof (journal style)',
                journalT='this theorem in the Full Proof', formal='Detailed Proof', formalT='this theorem\'s section',
                lp='in the whole Detailed Proof', lean='Lean', leanT='see Files below', mainline='crux path',
@@ -295,7 +295,7 @@ SITE_TEXT = {
                givenNote='\u6807“AI \u6d4b\u8bd5\u4e2d\u63d0\u4f9b”\u7684\uff1a\u63a5\u6536\u8005\u6d4b\u8bd5\u4e2d\uff0cAI \u62ff\u5230\u4e86\u5b50\u5b9a\u7406\u548c\u8fd9\u51e0\u6761\u7ed3\u679c\u7684\u9648\u8ff0\uff0c\u5176\u4f59\u90fd\u6ca1\u6709\u3002',
                aiNote='\u63a5\u6536\u8005\u6d4b\u8bd5\u4e2d\uff0cAI \u53ea\u62ff\u5230\u8fd9\u6bb5\u603b\u7ed3\u3001\u5b9a\u7406\u9648\u8ff0\u548c\u5b83\u5f15\u7528\u7684\u7ed3\u679c\u7684\u9648\u8ff0\uff0c\u8981\u636e\u6b64\u91cd\u5efa\u8bc1\u660e\u8def\u7ebf\u3002',
                lemmaNote=lambda n: f'\u672c\u8282\u7528\u5230 {n} \u4e2a\u5e38\u89c4\u7ed3\u679c\uff0c\u5728\u8be6\u7ec6\u8bc1\u660e\u7684\u9644\u5f55 A \u4e2d\u8bc1\u660e\u3002',
-               lemmaAll='\u6253\u5f00\u9644\u5f55 A', tier='\u671f\u520a\u5206\u6863', tiers=dict(KEY='\u5173\u952e', TECHNICAL='\u6280\u672f\u6027', ROUTINE='\u4f8b\u884c'),
+               lemmaAll='\u6253\u5f00\u9644\u5f55 A', tier='\u65b0\u9896\u5ea6', tiers=dict(KEY='\u65b0\u60f3\u6cd5', TECHNICAL='\u6280\u672f\u6027', ROUTINE='\u4f8b\u884c'),
                links='\u94fe\u63a5', card='\u89e3\u91ca\u56fe\u5361\u7247', journal='\u5b8c\u6574\u8bc1\u660e\uff08\u671f\u520a\u5f0f\uff09', journalT='\u5b8c\u6574\u8bc1\u660e\u4e2d\u7684\u672c\u5b9a\u7406',
                formal='\u8be6\u7ec6\u8bc1\u660e', formalT='\u672c\u5b9a\u7406\u4e00\u8282', lp='\u5728\u5b8c\u6574\u7684\u8be6\u7ec6\u8bc1\u660e\u4e2d', lean='Lean', leanT='\u89c1\u4e0b\u65b9 Files',
                mainline='\u96be\u70b9\u4e3b\u7ebf', spineNote='\u5728\u96be\u70b9\u4e3b\u7ebf\u4e0a'),

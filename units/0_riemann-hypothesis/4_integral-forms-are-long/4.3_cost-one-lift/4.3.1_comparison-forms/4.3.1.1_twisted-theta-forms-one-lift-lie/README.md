@@ -2,7 +2,7 @@
 
 *Why is F♮ a scalar multiple of each twisted kernel sum?*
 
-`U0.5.3.1.1` · Journal tier: **technical** · on the crux path
+`U0.5.3.1.1` · Novelty: **technical** · on the crux path
 
 **Statement:** For a fixed lift index j, the twist-independent carrier theta form F♮_i on U(W_j) equals, for every twist ϑ, one scalar c_ϑ times the twisted coset kernel sum 𝒦_ϑ(w; y_{ϑ,i}) whose coefficients are the line multipliers, with |c_ϑ|² = C/Γ_j(ϑ) and C independent of ϑ.
 
@@ -47,7 +47,7 @@
 
 *为何 F♮ 是每个扭曲核和的标量倍？*
 
-期刊分档：**技术性** · 在难点主线上
+新颖度：**技术性** · 在难点主线上
 
 **陈述：**对固定的提升指标 j，U(W_j) 上与扭无关的载体 theta 形式 F♮_i 对每个扭 ϑ 都等于一个标量 c_ϑ 乘以带扭陪集核和 𝒦_ϑ(w; y_{ϑ,i})（其系数为线乘子），其中 |c_ϑ|² = C/Γ_j(ϑ)，且 C 与 ϑ 无关。
 

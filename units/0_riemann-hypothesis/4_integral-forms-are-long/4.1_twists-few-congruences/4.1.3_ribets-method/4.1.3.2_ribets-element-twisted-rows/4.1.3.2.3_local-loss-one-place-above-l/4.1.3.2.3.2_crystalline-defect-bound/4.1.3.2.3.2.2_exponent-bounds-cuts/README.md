@@ -2,7 +2,7 @@
 
 *Why does a rank-free power of ℓ kill every cup product?*
 
-`U0.5.1.3.2.2.2.2.2` · Journal tier: **key idea**
+`U0.5.1.3.2.2.2.2.2` · Novelty: **new idea**
 
 **Statement:** When the Hodge–Tate jumps of two paired sides S, S′ lie in opposite low-plus-far windows and the letters are organised by cuts at most 2J+1 steps apart, a power ℓ^e with e ≥ 51κ makes every cup product of a class of S with a class of S′ a coboundary, where κ is an explicit polynomial in J, 𝔡, log_ℓ b and the window widths and does not depend on the rank.
 
@@ -55,7 +55,7 @@ Also given to the AI: [Theorem 4.1.3.2.3.2.1 · The walk along cuts](../4.1.3.2.
 
 *为何与秩无关的 ℓ 幂消去所有杯积？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**当两个配对侧 S、S′ 的 Hodge–Tate 跳跃位于相反的“低端加远端”窗口中，且字母按相邻间隔至多 2J+1 步的切口组织时，幂 ℓ^e（e ≥ 51κ）使 S 的类与 S′ 的类的每个杯积都成为上边缘，其中 κ 是关于 J、𝔡、log_ℓ b 以及窗口宽度的显式多项式，且与秩无关。
 

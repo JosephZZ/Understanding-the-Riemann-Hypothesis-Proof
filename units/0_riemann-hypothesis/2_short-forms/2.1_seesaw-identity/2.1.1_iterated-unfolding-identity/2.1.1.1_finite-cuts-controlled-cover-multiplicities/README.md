@@ -2,7 +2,7 @@
 
 *How to choose a finite cut with weights integral away from n?*
 
-`U0.3.1.3.1` · Journal tier: **technical**
+`U0.3.1.3.1` · Novelty: **technical**
 
 **Statement:** At each stage k there is a compact open subgroup A ⊇ ι(K_k) of G = U(Y_k)(𝔸_f) such that, for every twist ϑ, a finite set T of 𝒥-cosets exists that is stable under B_k ∩ A, consists of points integral away from the conductor norm n (and in K(g) when k = 0), and on which, as well as on the support of every stage-k unfolded function, the cover multiplicity divides a power of n.
 
@@ -50,7 +50,7 @@
 
 *如何选取权重仅含 n 幂分母的有限切割?*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**在每个阶段 k，存在 G = U(Y_k)(𝔸_f) 的紧开子群 A ⊇ ι(K_k)，使得对每个扭曲 ϑ，都存在一个由 𝒥-陪集组成的有限集 T：它在 B_k ∩ A 下稳定，由在导子范数 n 之外为整的点组成（当 k = 0 时还位于 K(g) 中），并且在 T 上以及在每个第 k 阶段展开函数的支集上，覆盖重数都整除 n 的某个幂。
 

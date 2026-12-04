@@ -2,7 +2,7 @@
 
 *When does an equivariant lift kill all standard column data?*
 
-`U0.5.2.1.1.1.1.1.1.1` · Journal tier: **key idea**
+`U0.5.2.1.1.1.1.1.1.1` · Novelty: **new idea**
 
 **Statement:** An equivariant lift 𝒟 from Schwartz–Bruhat data at the tame places S to automorphic functions on U(X) kills every standard column datum Ψ_z, as soon as the centre coefficients of the single function 𝒟Ψ₀ (Ψ₀ the frame datum) vanish at two kinds of base points: Levi points coming from the unimodular lattice of a fixed hermitian space V′ at index ȷJ′, and invertible indices not represented by the signs of V′ at some real place.
 
@@ -48,7 +48,7 @@ Also given to the AI: [Theorem 4.2.1.1.1.1.1.1.A13](../../../../../../../../../.
 
 *等变提升何时零化全部标准列数据？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**从温顺位集 S 处的 Schwartz–Bruhat 数据到 U(X) 上自守函数的等变提升 𝒟，只要单个函数 𝒟Ψ₀（Ψ₀ 为框架数据）的中心系数在两类基点处为零——即在指标 ȷJ′ 处来自固定 hermite 空间 V′ 的幺模格的 Levi 点，以及在某个实位处不被 V′ 的符号所表示的可逆指标——就会消去每一个标准列数据 Ψ_z。
 

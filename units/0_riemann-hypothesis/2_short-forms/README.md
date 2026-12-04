@@ -2,7 +2,7 @@
 
 *How can target forms be short yet integral up to small index?*
 
-`U0.3` · Journal tier: **technical** · on the crux path
+`U0.3` · Novelty: **technical** · on the crux path
 
 **Statement:** A single positive rational multiple B_s = q·𝔓_s of the projected Poincaré maps sends a spanning set of integral ramified source forms to target forms whose untwisted chains of lifts have size at most exp(h_main − m·rem + 𝓑 log b) at every conjugate, and every finite family of images of integral ramified source forms has index at most |t|·dim 𝒞·𝓑.
 
@@ -52,7 +52,7 @@
 
 *目标形式如何既短又在相差小指标的意义下为整？*
 
-期刊分档：**技术性** · 在难点主线上
+新颖度：**技术性** · 在难点主线上
 
 **陈述：**投影 Poincaré 映射的单个正有理倍数 B_s = q·𝔓_s 把一个由整的分歧源形式组成的张成集映为目标形式，其未扭曲提升链在每个共轭处的大小至多为 exp(h_main − m·rem + 𝓑 log b)；并且整的分歧源形式的像的每个有限族的指数至多为 |t|·dim 𝒞·𝓑。
 

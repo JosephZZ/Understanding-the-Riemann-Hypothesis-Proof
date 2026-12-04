@@ -2,7 +2,7 @@
 
 *Why can't all projected translates crowd into one subspace F?*
 
-`U0.4.1` · Journal tier: **technical**
+`U0.4.1` · Novelty: **technical**
 
 **Statement:** This section proves the abstract filling theorem: if unitary translates of the source vectors Qe_ι have Gram correlations equal to a positive multiple of the amplitude sums, and the central projection R = ρ(g₀⊗g₁) has small bad share (Re(1−g_i)(1) ≤ b⁻⁸/2) and rank at most the mass bound (dim R(V) ≤ |𝖦|·deg·mass(r)), then for every subspace F ⊆ R(V) of share φ some projected translate Rρ(s)Q pulls F back to at most a ((1+φ)/2 + 19/(2b⁴)) share of the source space.
 
@@ -50,7 +50,7 @@
 
 *为何投影平移不能全挤进同一子空间 F？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**本节证明抽象填充定理：若源向量 Qe_ι 的酉平移的 Gram 相关等于振幅和的一个正倍数，且中心投影 R = ρ(g₀⊗g₁) 的坏占比很小（Re(1−g_i)(1) ≤ b⁻⁸/2）、秩不超过质量界（dim R(V) ≤ |𝖦|·deg·mass(r)），则对每个占比为 φ 的子空间 F ⊆ R(V)，存在某个投影平移 Rρ(s)Q，使 F 的拉回至多占源空间的 ((1+φ)/2 + 19/(2b⁴)) 比例。
 

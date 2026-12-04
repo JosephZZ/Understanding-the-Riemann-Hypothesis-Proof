@@ -2,7 +2,7 @@
 
 *How are all frame-volume ratios dominated by one integrable kernel?*
 
-`U0.4.1.1.1.5.1.3.1` · Journal tier: **key idea**
+`U0.4.1.1.1.5.1.3.1` · Novelty: **new idea**
 
 **Statement:** For y in the real unitary group G₁ with Bessel size at most θ, every frame-volume ratio (Δ(y)/Δ(γ⁻¹y))^{k+n} counts as admissible when γ has frame Gram matrix Z, is in normal form from index j, and has X₀-part V + A R ι_σ* ζ on the first j frame vectors; all admissible ratios are bounded by one kernel K(A) = c₀·det(1 + G(A)*G(A))^{−(k+n)}, with G(A) = AS + c affine in A, and Hua's determinant integral bounds the mass of K.
 
@@ -39,7 +39,7 @@
 
 *如何用一个可积核控制所有框架体积比？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**对实酉群 G₁ 中 Bessel 尺度至多为 θ 的 y，当 γ 具有标架 Gram 矩阵 Z、自指标 j 起处于正规形、且在前 j 个标架向量上的 X₀ 部分为 V + A R ι_σ* ζ 时，相应的标架体积比 (Δ(y)/Δ(γ⁻¹y))^{k+n} 记为容许的；所有容许比值都以同一个核 K(A) = c₀·det(1 + G(A)*G(A))^{−(k+n)} 为界，其中 G(A) = AS + c 关于 A 是仿射的，而 Hua 行列式积分给出 K 的质量界。
 

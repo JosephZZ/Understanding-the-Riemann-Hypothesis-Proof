@@ -2,7 +2,7 @@
 
 *How is the second moment of the translates bounded?*
 
-`U0.4.1.1` · Journal tier: **key idea**
+`U0.4.1.1` · Novelty: **new idea**
 
 **Statement:** A nonnegative function Θ of positive type on the finite group 𝖦 whose mass on every subset Ω is at most the energy E(Ω) of the amplitude sums has total mass at most (1 + 9b⁻⁴)·𝖽, improved by a factor b^{−6k} for each chosen place above q₀ at which Θ is supported on the fixer of a nonzero frame vector.
 
@@ -50,7 +50,7 @@
 
 *平移族的二阶矩如何被控制？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**有限群 𝖦 上的非负正型函数 Θ，若其在每个子集 Ω 上的质量至多为振幅和的能量 E(Ω)，则其总质量至多为 (1 + 9b⁻⁴)·𝖽；并且对于每个选定的、位于 q₀ 之上且 Θ 在该处支撑于某个非零标架向量的稳定集上的位，此界改进一个因子 b^{−6k}。
 

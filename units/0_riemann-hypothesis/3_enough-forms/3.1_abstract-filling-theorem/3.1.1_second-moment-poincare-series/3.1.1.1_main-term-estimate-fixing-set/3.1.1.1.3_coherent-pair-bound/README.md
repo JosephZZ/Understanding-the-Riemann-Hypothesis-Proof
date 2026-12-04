@@ -2,7 +2,7 @@
 
 *Why does level-j energy barely exceed the link energy?*
 
-`U0.4.1.1.1.5` · Journal tier: **key idea**
+`U0.4.1.1.1.5` · Novelty: **new idea**
 
 **Statement:** For a stable set T of rational elements all of one level j, and a set Ω of reductions satisfying the fixing condition with norm at least X, if the link energy of T over Ω and a chosen set R of links is at most wν², then the energy of T over Ω is at most w + C/(b³⁰·4^{ϱ+1−j}), provided C dominates 𝖽₁ and, in the relevant cases, τ²⁰𝖽₁ and τ¹²𝖽/X^k.
 
@@ -56,7 +56,7 @@ Also given to the AI: [Proposition 3.1.1.1.3.4.A9](../../../../../../../long_pap
 
 *为何 j 层能量几乎不超过链能量？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**对于全部属于同一层级 j 的有理元构成的稳定集 T，截断振幅和在约化集合 Ω 上的能量超出任意选定的链接集合 R 所承载的链接能量的部分至多为 C/(b³⁰·4^{ϱ+1−j})。
 

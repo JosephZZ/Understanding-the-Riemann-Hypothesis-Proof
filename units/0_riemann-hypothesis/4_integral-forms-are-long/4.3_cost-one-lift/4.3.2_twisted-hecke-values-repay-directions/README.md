@@ -2,7 +2,7 @@
 
 *How do twisted Hecke L-values repay the cost of each direction?*
 
-`U0.5.3.2` · Journal tier: **key idea**
+`U0.5.3.2` · Novelty: **new idea**
 
 **Statement:** For a regular family of twists θ and each lift index j, the inverse ratio Γ_j(1)/Γ_j(θ_ι^j) of untwisted to twisted products of squared Hecke L-values on the three line pairs of index j has height at most 10m·x^999 + k(6B₀ − U). The k/2 rank-one points on the main line are each bounded by 6B₀ − U via Claim 4.3.2a, and the 5m ramified points are each bounded by x^999; squaring doubles the total to k(6B₀ − U) + 10m·x^999.
 
@@ -59,7 +59,7 @@ Also given to the AI: [Lemma 4.3.1.3a](../4.3.1_comparison-forms/4.3.1.3_integra
 
 *扭曲 Hecke L 值如何偿还每个方向的代价？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**对于正则的扭曲族 θ 及每个提升指标 j，在指标为 j 的三个线对上，Hecke L 值平方的未扭乘积与扭曲乘积之逆比 Γ_j(1)/Γ_j(θ_ι^j) 的高度至多为 10m·x^999 + k(6B₀ − U)。主线上 k/2 个秩一点中的每一点由断言 4.3.2a 界定为 6B₀ − U，5m 个分歧点中的每一点界定为 x^999；平方使总量加倍，得到 k(6B₀ − U) + 10m·x^999。
 

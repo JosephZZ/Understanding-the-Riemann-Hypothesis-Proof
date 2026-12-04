@@ -2,7 +2,7 @@
 
 *How large can the conjugates of the composite lift get?*
 
-`U0.3.2` · Journal tier: **technical**
+`U0.3.2` · Novelty: **technical**
 
 **Statement:** For the trivial twist, every Galois conjugate of every value of the composite lift B^Ψφ of a source form φ is bounded by the size of φ times exp(h₀ + 2Σ_{p∈𝒩} gain(p) log p + 𝓑), where 𝓑 = f·a·(log b)³.
 
@@ -52,7 +52,7 @@ Also given to the AI: [Lemma 2.1.1.1a](../2.1_seesaw-identity/2.1.1_iterated-unf
 
 *复合提升的共轭值最大能有多大？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**对平凡扭曲，源形式 φ 的复合提升 B^Ψφ 的每个值的每个 Galois 共轭都以 φ 的尺寸乘以 exp(h₀ + 2Σ_{p∈𝒩} gain(p) log p + 𝓑) 为界，其中 𝓑 = f·a·(log b)³。
 

@@ -2,7 +2,7 @@
 
 *How to build the exchange at the top of the tower?*
 
-`U0.5.2.1.1.1.1.1` · Journal tier: **key idea**
+`U0.5.2.1.1.1.1.1` · Novelty: **new idea**
 
 **Statement:** When the big space X is W₁ (of even rank n = 2j) plus b = rk V′ hyperbolic planes, every rapid real datum v of (W₁, V′) and every rapid real datum v₁ of (W₁, W₁) yield rapid real data Φ of (X, V′⊕W₁) and Φ′ of (X, V′), with Φ′ having zero term v along D^∨, that satisfy the standard exchange for (X, V′⊕W₁, V′) with factor R_𝔠(v₁) = |λ_𝔠(v₁)|²/Π_𝔠(j).
 
@@ -50,7 +50,7 @@
 
 *如何在塔顶构造标准交换？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**在交换塔的顶端，即 X = W₁ ⊕ b 个双曲平面、b = rk V′ 时，可以从 (W₁, V′) 的任意速降数据 v 和 (W₁, W₁) 的任意速降数据 v₁ 出发，构造 (X, V′⊕W₁) 的速降数据 Φ 和 (X, V′) 的速降数据 Φ′，使得 Φ′ 的零项为 v，且 (Φ, Φ′) 满足标准交换，其因子为等秩比值 R_𝔠(v₁) = |λ_𝔠(v₁)|²/Π_𝔠(j)。
 

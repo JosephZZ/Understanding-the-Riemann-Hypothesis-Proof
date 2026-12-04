@@ -2,7 +2,7 @@
 
 *Why is the archimedean factor relating a square's two routes family-independent?*
 
-`U0.5.2.1.1` · Journal tier: **key idea**
+`U0.5.2.1.1` · Novelty: **new idea**
 
 **Statement:** For one square of theta edges (U₁ → A → U₂ on top, U₁ → A′ → U₂ on the bottom, with indicator data of single matrices modulo 𝔪), the functions L(x) = l(u_i(x)f) and L′(y) = l(v_i(y)f) satisfy the square law for χ_i with constant κ/c_i. Here |c_i|² = C·Λ_{S_i}(ν_i, e), and κ is the same for every member i of the family.
 
@@ -48,7 +48,7 @@ Also given to the AI: [Lemma 4.1.3.2.3a](../../../4.1_twists-few-congruences/4.1
 
 *为何方格两路径间的阿基米德因子与族无关？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**对于由 theta 边构成的单个方块（上路径为 U₁ → A → U₂，下路径为 U₁ → A′ → U₂，示性数据是模 𝔪 的单个矩阵），函数 L(x) = l(u_i(x)f) 与 L′(y) = l(v_i(y)f) 满足关于 χ_i、常数为 κ/c_i 的方块律。其中 |c_i|² = C·Λ_{S_i}(ν_i, e)，且 κ 对族中每个成员 i 都相同。
 

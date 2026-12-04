@@ -2,7 +2,7 @@
 
 *Why is the equal-rank theta integral constant in g?*
 
-`U0.5.2.1.1.1.1.1.2` · Journal tier: **routine**
+`U0.5.2.1.1.1.1.1.2` · Novelty: **routine**
 
 **Statement:** For a hermitian space X of even rank n with an adapted hyperbolic plane, the large-side theta integral Θ = Θ_L(v, Φ_χ) of the equal-rank pair (X, X), built from a rapidly decreasing real datum v and the finite datum Φ_χ(y) = χ(det y)⁻¹ on GL_n(O_S), satisfies Θ(g) = Θ(1) for all g ∈ U(X)(𝔸).
 
@@ -46,7 +46,7 @@
 
 *为何等秩 theta 积分与 g 无关？*
 
-期刊分档：**例行**
+新颖度：**例行**
 
 **陈述：**对于带有适配双曲平面的偶数秩 n 的 hermitian 空间 X，由速降实数据 v 与 GL_n(O_S) 上的有限数据 Φ_χ(y) = χ(det y)⁻¹ 构造的等秩对 (X, X) 的大侧 theta 积分 Θ = Θ_L(v, Φ_χ) 满足：对所有 g ∈ U(X)(𝔸)，Θ(g) = Θ(1)。
 

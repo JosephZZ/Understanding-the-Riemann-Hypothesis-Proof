@@ -2,7 +2,7 @@
 
 *How do twisted lift pairings become stage-0 grid periods?*
 
-`U0.5.4.1.1` · Journal tier: **technical**
+`U0.5.4.1.1` · Novelty: **technical**
 
 **Statement:** After multiplying by the level index [K₀ : K_Y(ϑ, m)], the pairing of any form Ξ on Y_m with the twisted chain of lifts L_ϑ(rφ) equals a fixed constant α times a stage-0 grid period P₀(Λ; ϑ, Ξ, φ; g) with tidy data Λ(ϑ) of order 4m on path 0, where r : G_m → 𝒜₀ is a single surjection, independent of the twist, from grid-level forms at node (0, m) of the bordered grid onto forms of principal level on Y₀.
 
@@ -52,7 +52,7 @@ Also given to the AI: [Theorem 4.2.1 · The triangle of lifts and descents](../.
 
 *扭提升配对如何化为第0阶网格周期？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**乘以水平指数 [K₀ : K_Y(ϑ, m)] 之后，Y_m 上任意形式 Ξ 与扭提升链 L_ϑ(rφ) 的配对，等于一个固定常数 α 乘以路径 0 上、带有 4m 阶整齐数据 Λ(ϑ) 的第 0 阶段网格周期 P₀(Λ; ϑ, Ξ, φ; g)；其中 r : G_m → 𝒜₀ 是一个与扭无关的单一满射，将带边网格节点 (0, m) 处的网格水平形式映到 Y₀ 上的主水平形式。
 

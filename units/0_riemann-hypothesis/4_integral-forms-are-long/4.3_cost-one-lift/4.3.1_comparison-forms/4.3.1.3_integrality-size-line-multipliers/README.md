@@ -2,7 +2,7 @@
 
 *How does a single β₁ make line multipliers integral and small?*
 
-`U0.5.3.1.7.1` · Journal tier: **technical**
+`U0.5.3.1.7.1` · Novelty: **technical**
 
 **Statement:** For each lift index j there is a single nonzero constant β₁, independent of the choice i, the twist ϑ and the point h, such that conj(β₁·y^{ϑ,j}_{Q_i}(h)) has p-adic gauge at most 1 at h for every prime p prime to N(Q), and, when Q = ∅, has squared Weyl norm at most exp(r·B₀) under every automorphism of ℂ.
 
@@ -51,7 +51,7 @@
 
 *单个 β₁ 如何使线乘子既是整的又是小的？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**一个仅依赖于提升指标 j 的非零常数 β₁，使得对所有与 N(Q) 互素的素数 p，每个共轭线乘子 conj(β₁·y^{ϑ,j}_{Q_i}(h)) 在 h 处的规范下都是 p 进整的；并且当 Q = ∅ 时，它在每个共轭处的 Weyl 范数平方至多为 exp(r·B₀)。
 

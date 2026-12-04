@@ -2,7 +2,7 @@
 
 *How do torsion translates of θ factor at a nonsplit prime?*
 
-`U0.5.3.2.2.3.1.1` · Journal tier: **key idea**
+`U0.5.3.2.2.3.1.1` · Novelty: **new idea**
 
 **Statement:** After rescaling by a ϖ with |ϖ| = p^{−ρ_p}, the inverse of a μ_Q-equivariant coordinate T ∈ B becomes Y = ϖ^{−1}Z(ϖX) ≡ X − X^q modulo π = ϖ^Q, and the inverse S of Y satisfies S − S^q = X + πE. At a nonsplit prime p ≥ 13, for every n prime to p and every y with ny ∈ Λ, (U_yθ)^(ϖX) = (exp(κψ)·V)(NX) with |N| = 1, V integral and ψ ≡ u₀X² + u₁S^{p+1} + u₂S^{p+q} mod π.
 
@@ -45,7 +45,7 @@
 
 *非分裂素数处 θ 的挠平移如何分解？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**用满足 |ϖ| = p^{−ρ_p} 的 ϖ 缩放后，μ_Q 等变坐标 T ∈ B 的逆变为 Y = ϖ^{−1}Z(ϖX) ≡ X − X^q 模 π = ϖ^Q，且 Y 的逆 S 满足 S − S^q = X + πE。在不分裂素数 p ≥ 13 处，对每个与 p 互素的 n 及每个满足 ny ∈ Λ 的 y，有 (U_yθ)^(ϖX) = (exp(κψ)·V)(NX)，其中 |N| = 1，V 是整的，且 ψ ≡ u₀X² + u₁S^{p+1} + u₂S^{p+q} mod π。
 

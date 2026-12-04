@@ -2,7 +2,7 @@
 
 *How does the period of the k-fold theta lift become algebraic?*
 
-`U0.3.1.3` · Journal tier: **key idea**
+`U0.3.1.3` · Novelty: **new idea**
 
 **Statement:** At every stage k ≤ m, the Petersson period of the k-fold theta lift Θ^{(k)}(𝒫φ) of a Poincaré series against an arbitrary form z on U(Y_k) equals κ·L(w). Here κ is independent of the twist, z, φ and L, and w is a level-invariant admissible combination, of size at most N^k = (g^{f𝗇²})^k, of values S([y]) of any function S whose pairings L(S([y])) describe the stage-k unfolded Bessel periods of z.
 
@@ -54,7 +54,7 @@
 
 *k 重 theta 提升的周期如何化为代数形式？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**在每一阶段 k ≤ m，Poincaré 级数的 k 重 theta 提升 Θ^{(k)}(𝒫φ) 与 U(Y_k) 上任意形式 z 的 Petersson 周期等于 κ·L(w)。这里 κ 与扭曲、z、φ 和 L 无关，而 w 是一个水平不变的容许组合，其大小至多为 N^k = (g^{f𝗇²})^k，由任意函数 S 的值 S([y]) 组成，只要 S 的配对 L(S([y])) 刻画 z 的第 k 阶段展开 Bessel 周期。
 

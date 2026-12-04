@@ -2,7 +2,7 @@
 
 *How to build a nontrivial reciprocity law with prescribed zeros?*
 
-`U0.5.1.3.1.1` · Journal tier: **key idea**
+`U0.5.1.3.1.1` · Novelty: **new idea**
 
 **Statement:** Let E be a CM field containing a primitive 5040-th root of unity and having at least 4 infinite places, K = E⁺, and let φ_1,…,φ_n be Frobenius data of E split at level r over pairwise distinct primes of K, and y_1,…,y_k ∈ Γ_E with k ≤ n. Then there are a finite set T of primes of K and a law z : Γ_E → ℤ/ℓ^r of type e at level r relative to Φ = {φ_1,…,φ_n} and T with these properties: z vanishes at every y_β; z(g) is a unit for some g ∈ Γ_E fixing μ_{ℓ^r}; and z obeys a reciprocity law. The reciprocity law says that for split Frobenius data ψ_j over primes off T with z(ψ_j) = 0 for j ≠ j₀, z bounds the tame value at j₀ of every even class that vanishes at the φ_i.
 
@@ -39,7 +39,7 @@
 
 *如何构造有指定零点的非平凡互反律？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**设 E 是含有本原 5040 次单位根且至少有 4 个无穷位的 CM 域，K = E⁺；设 φ_1,…,φ_n 是 E 在 r 级上分裂、位于 K 的两两不同素点之上的 Frobenius 数据，y_1,…,y_k ∈ Γ_E，其中 k ≤ n。则存在 K 的素点的有限集 T，以及一个相对于 Φ = {φ_1,…,φ_n} 和 T 的 r 级 e 型的律 z : Γ_E → ℤ/ℓ^r，具有以下性质：z 在每个 y_β 处为零；对某个固定 μ_{ℓ^r} 的 g ∈ Γ_E，z(g) 是单位；并且 z 满足一个互反律。该互反律是说：对位于 T 之外素点之上、且当 j ≠ j₀ 时 z(ψ_j) = 0 的分裂 Frobenius 数据 ψ_j，z 控制每个在 φ_i 处为零的偶类在 j₀ 处的驯顺值。
 

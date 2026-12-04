@@ -2,7 +2,7 @@
 
 *How do short Selmer modules yield a small Ribet element?*
 
-`U0.5.1.3.2` · Journal tier: **key idea**
+`U0.5.1.3.2` · Novelty: **new idea**
 
 **Statement:** If labelled columns u_x have, on a subset 𝓧, the trace of a twisted row ψR_x plus the cyclotomic string 1 + χ + … + χ^{t−1}, and the twisted rows have short Selmer modules, then β(x) = det Σ_g ω(g)(u_x(g) − 1), built from a normalised group-algebra element ω, is a Ribet element at π whose coefficient d satisfies v_ℓ(Mk³·d) ≤ r'·β_ℓ, where r' is the rank of the row.
 
@@ -53,7 +53,7 @@ Also given to the AI: [Lemma 4.1.2a](../../4.1.2_twisting-theorem/paper.md#l-5-1
 
 *短 Selmer 模如何给出小的 Ribet 元？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**若带标记的列 u_x 在子集 𝓧 上的迹等于扭曲行 ψR_x 的迹加上分圆串 1 + χ + … + χ^{t−1}，且这些扭曲行具有短 Selmer 模，则由一个规范化的群代数元素 ω 构造的 β(x) = det Σ_g ω(g)(u_x(g) − 1) 是 π 处的 Ribet 元，其系数 d 满足 v_ℓ(Mk³·d) ≤ r'·β_ℓ，其中 r' 是该行的秩。
 

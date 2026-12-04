@@ -2,7 +2,7 @@
 
 *How to construct a tight frame with a vector cancelling s₁?*
 
-`U0.5.3.2.2.4` · Journal tier: **technical**
+`U0.5.3.2.2.4` · Novelty: **technical**
 
 **Statement:** For every sufficiently large length M ≥ (d·N)⁶(R+1), the CM field E = K(ζ) carries a tight frame of length M in the lattice E ∩ αÔ, with all multiplicities at least R, containing a vector v with |ι(s₁·conj τ(v))|_p = 1 for every τ in the CM type.
 
@@ -45,7 +45,7 @@
 
 *如何构造含抵消 s₁ 向量的紧框架？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**对每个充分大的长度 M ≥ (d·N)⁶(R+1)，CM 域 E = K(ζ) 中都存在格 E ∩ αÔ 里长度为 M 的紧框架，其所有重数至少为 R，且含有一个向量 v，使得对 CM 类型中的每个 τ 都有 |ι(s₁·conj τ(v))|_p = 1。
 

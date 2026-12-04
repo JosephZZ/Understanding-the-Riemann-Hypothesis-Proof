@@ -2,7 +2,7 @@
 
 *What fraction of each slab does the cone's Φ-image fill?*
 
-`U0.3.3.3.1.3.2.1` · Journal tier: **key idea**
+`U0.3.3.3.1.3.2.1` · Novelty: **new idea**
 
 **Statement:** The image Φ(C) of the interlacing cone under the Frobenius step map occupies the fraction Δ(id)/k! · ∑_{π∈S_k} sgn π/Δ(π) of every slab Σ_D, where Δ(π) = |det(1 − q^{−1}A_π)| = ∏_{cycles of π}(1 − q^{−ℓ}) and q = P^N.
 
@@ -39,7 +39,7 @@
 
 *交错锥的 Φ 像占每个板块多大比例？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**交错锥在 Frobenius 步进映射下的像 Φ(C) 在每个平板 Σ_D 中所占比例为 Δ(id)/k! · ∑_{π∈S_k} sgn π/Δ(π)，其中 Δ(π) = |det(1 − q^{−1}A_π)| = ∏_{cycles of π}(1 − q^{−ℓ})，且 q = P^N。
 

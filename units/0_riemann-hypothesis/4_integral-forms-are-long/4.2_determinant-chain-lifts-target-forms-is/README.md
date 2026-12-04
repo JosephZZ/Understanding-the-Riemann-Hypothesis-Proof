@@ -1,6 +1,6 @@
 # Theorem 4.2 · Factorization of the chain
 
-`U0.5.2` · Journal tier: **technical**
+`U0.5.2` · Novelty: **technical**
 
 **Statement:** For every m-fold twist ϑ, the determinant 𝔷(ϑ) = det(Θ_ϑ^*Θ_ϑ) of the chain of m theta lifts Y₀ → Y_m, restricted to the target forms R, is non-zero and equals |c(ϑ)|^D ∏_{j=1}^m λ_j(ϑ^j), where λ_j(ϑ^j) is the determinant of the j-th single lift from W_j at the twist ϑ^j, D = dim R, and c costs at most m² squares.
 
@@ -51,7 +51,7 @@
 
 #### 定理 4.2 · Factorization of the chain
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**For every m-fold twist ϑ, the determinant 𝔷(ϑ) = det(Θ_ϑ^*Θ_ϑ) of the chain of m theta lifts Y₀ → Y_m, restricted to the target forms R, is non-zero and equals |c(ϑ)|^D ∏_{j=1}^m λ_j(ϑ^j), where λ_j(ϑ^j) is the determinant of the j-th single lift from W_j at the twist ϑ^j, D = dim R, and c costs at most m² squares.
 

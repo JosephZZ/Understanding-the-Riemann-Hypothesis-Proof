@@ -2,7 +2,7 @@
 
 *How much can raising depth at φ^a(E) shrink deep constants?*
 
-`U0.5.1.3.2.2.2.2.3.1.1` · Journal tier: **technical**
+`U0.5.1.3.2.2.2.2.3.1.1` · Novelty: **technical**
 
 **Statement:** Over an unramified Kummer chart, raising a depth system c to c′ only at the factor φ^a(E) shrinks the module of deep constants Δ_i(c) by a length of at most A·r_{i′} + B·n_{i′}, where A (plus B on the low jumps |u| ≤ η) bounds the total step cost Σ cost(a,s) crossed on each line (a,u).
 
@@ -47,7 +47,7 @@
 
 *在 φ^a(E) 处提高深度，深常数至多损失多少？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**在非分歧 Kummer 坐标卡上，仅在因子 φ^a(E) 处把深度系统 c 提升为 c′，会使深常数模 Δ_i(c) 缩小至多 A·r_{i′} + B·n_{i′} 的长度，其中 A（在低跳 |u| ≤ η 上再加 B）界住每条线 (a,u) 上所跨越的总步代价 Σ cost(a,s)。
 

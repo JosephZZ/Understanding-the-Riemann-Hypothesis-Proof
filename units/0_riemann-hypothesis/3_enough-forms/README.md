@@ -2,7 +2,7 @@
 
 *How do few translates span almost all target forms?*
 
-`U0.4` · Journal tier: **technical**
+`U0.4` · Novelty: **technical**
 
 **Statement:** For admissible data both the source space 𝒞 and the target space ℛ are non-zero. A set t ⊆ 𝖦 of translates with #t·dim 𝒞 ≤ 5·D_r·log(1 + b²) already makes the images 𝔓_s(𝒞^ram), s ∈ t, span at least (1 − 4/b²)·D_r dimensions of ℛ.
 
@@ -54,7 +54,7 @@ Also given to the AI: [Lemma 2.3.4.1.3.1.1a](../2_short-forms/2.3_divisibility-c
 
 *少量平移如何张成几乎全部目标形式？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**对容许数据，源空间 𝒞 与目标空间 ℛ 都非零。一个满足 #t·dim 𝒞 ≤ 5·D_r·log(1 + b²) 的平移集 t ⊆ 𝖦 就已足以使像 𝔓_s(𝒞^ram)（s ∈ t）张成 ℛ 中至少 (1 − 4/b²)·D_r 维。
 

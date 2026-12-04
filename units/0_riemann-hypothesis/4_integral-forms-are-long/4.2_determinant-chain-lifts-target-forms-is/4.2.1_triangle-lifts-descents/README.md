@@ -2,7 +2,7 @@
 
 *How to build descents that commute with lifts up to scalars?*
 
-`U0.5.2.1` · Journal tier: **technical**
+`U0.5.2.1` · Novelty: **technical**
 
 **Statement:** Along each of the two grids of definite hermitian spaces, the paper constructs theta descents from row i to row i+1 so that the first-row theta lifts, these descents and the weights w_n = #GL_{ρ_n}(O_E/𝔪) satisfy a square law up to a scalar (costing one square in the first grid, with an adjoint law costing nothing), and so that the first lift of each row is adjoint to the first descent and injective on base forms.
 
@@ -54,7 +54,7 @@
 
 *如何构造在相差标量意义下与提升交换的下降？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**沿两个定号 Hermite 空间网格中的每一个，本文构造了从第 i 行到第 i+1 行的 theta 下降，使得第一行的 theta 提升、这些下降以及权重 w_n = #GL_{ρ_n}(O_E/𝔪) 在相差一个标量的意义下满足方格律（在第一个网格中代价为一个方格，另有代价为零的伴随律），并使每一行的第一个提升与第一个下降互为伴随，且在基形式上是单射。
 

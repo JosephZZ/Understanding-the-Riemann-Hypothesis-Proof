@@ -2,7 +2,7 @@
 
 *How do paired derivatives of Θ force a large six-fold split?*
 
-`U0.5.3.2.2.3` · Journal tier: **technical**
+`U0.5.3.2.2.3` · Novelty: **technical**
 
 **Statement:** At a prime p not split in K, differentiating Θ(ϖz) once along the Frobenius partner variable z_{σ*} for each of the y_σ slots of a Frobenius packing yields one exponent b = D + τ ≤ n with |b| = Σ y_σ(p^{i_σ}+1) that has a six-fold split of size p^{(1−1/(p−1))|τ| + ρ_p|b| + Σ v_p(τ_σ!)}.
 
@@ -45,7 +45,7 @@
 
 *Θ 的成对求导如何给出大的六重分拆？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**在 K 中不分裂的素数 p 处，对 Frobenius 装填的每个 y_σ 槽位，沿 Frobenius 伙伴变量 z_{σ*} 对 Θ(ϖz) 各求一次导数，便得到一个指数 b = D + τ ≤ n，满足 |b| = Σ y_σ(p^{i_σ}+1)，且其六重分裂的大小为 p^{(1−1/(p−1))|τ| + ρ_p|b| + Σ v_p(τ_σ!)}。
 

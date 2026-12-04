@@ -2,7 +2,7 @@
 
 *How to choose one ψ controlling Selmer lengths and family values?*
 
-`U0.5.1.2.3` · Journal tier: **key idea**
+`U0.5.1.2.3` · Novelty: **new idea**
 
 **Statement:** This section proves the anticyclotomic twisting theorem: one character ψ, tamely ramified at a bounded set of auxiliary primes and coming from U(1), is chosen so that for each power ψ^d (1 ≤ d ≤ m) the Selmer modules of the twisted balanced representations ψ^dρ_i modulo ℓ^M have normalised length at most B_i + η, while the valuations of the family values val_k(I, ψ^d) exceed v_ℓ(val_k(∅, 1)) by at most 8c₀ + η.
 
@@ -52,7 +52,7 @@ Also given to the AI: `IsPencil.length_le_of_drop_ties` · `exists_roots_of_unit
 
 *如何选取同时控制 Selmer 长度与族值的 ψ？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**本节证明反分圆扭转定理：选取一个特征 ψ，它来自 U(1)，在一个有界的辅助素数集合处驯顺分歧，使得对每个幂 ψ^d（1 ≤ d ≤ m），扭转后的平衡表示 ψ^dρ_i 在模 ℓ^M 下的 Selmer 模的正规化长度至多为 B_i + η，而族值 val_k(I, ψ^d) 的赋值至多比 v_ℓ(val_k(∅, 1)) 多出 8c₀ + η。
 

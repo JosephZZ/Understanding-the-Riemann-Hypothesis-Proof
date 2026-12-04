@@ -2,7 +2,7 @@
 
 *How to turn a Ribet element into an integral Hecke operator?*
 
-`U0.5.1.3.3` · Journal tier: **technical**
+`U0.5.1.3.3` · Novelty: **technical**
 
 **Statement:** From a Ribet element b with witness f at one auxiliary Taylor–Wiles level Q, this section builds s = A^{|J|+1}·f_o in the integral Hecke algebra with v_ℓ(m·s(π)) ≤ γ, such that d·c·diag(s)y is integral whenever y is the part of a base-level form l (with d·l integral) supported on the lifts.
 
@@ -45,7 +45,7 @@
 
 *如何把 Ribet 元化为整 Hecke 算子？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**从一个在某个辅助 Taylor–Wiles 水平 Q 上带有见证 f 的 Ribet 元 b 出发，本节在整 Hecke 代数中构造 s = A^{|J|+1}·f_o，使得 v_ℓ(m·s(π)) ≤ γ，并且只要 y 是基水平形式 l（d·l 为整）支撑在提升上的部分，d·c·diag(s)y 就为整。
 

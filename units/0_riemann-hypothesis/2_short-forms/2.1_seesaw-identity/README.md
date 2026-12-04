@@ -2,7 +2,7 @@
 
 *Why does the lifted Poincaré series equal a composite lift?*
 
-`U0.3.1` · Journal tier: **technical**
+`U0.3.1` · Novelty: **technical**
 
 **Statement:** There is one non-zero constant c, the same for every twist ϑ, such that the chain of m theta lifts along the indefinite spaces Y₀ → ⋯ → Y_m applied to the Poincaré series of cφ equals the composite lift of φ along the definite spaces X₀ → ⋯ → X_m restricted to Y_m, with a good chain datum Ψ for ϑ: ι_ϑ(𝒫(cφ)) = B^Ψ_ϑ(φ).
 
@@ -60,7 +60,7 @@ Also given to the AI: [Claim 2.1a](paper.md#l-3-1a) · [Claim 2.1b](paper.md#l-3
 
 *为何提升后的 Poincaré 级数等于复合提升？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**存在一个非零常数 c，对每个扭曲 ϑ 都相同，使得作用于 cφ 的 Poincaré 级数、沿不定空间 Y₀ → ⋯ → Y_m 的 m 次 theta 提升链，等于 φ 沿定空间 X₀ → ⋯ → X_m 的复合提升限制到 Y_m 上，其中所用的是关于 ϑ 的好链资料 Ψ：ι_ϑ(𝒫(cφ)) = B^Ψ_ϑ(φ)。
 

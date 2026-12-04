@@ -2,7 +2,7 @@
 
 *Why do theta Fourier coefficients vanish at non-negative indices?*
 
-`U0.5.2.1.1.1.1.1.1.3` · Journal tier: **technical**
+`U0.5.2.1.1.1.1.1.1.3` · Novelty: **technical**
 
 **Statement:** When Y has a positive sign, q(Y) = b + q(Z), and the weight of ν stays below p(Z) at every infinite place, the Fourier coefficient at ȷT of the theta integral θ(f) for (X, Y) with characters (νυ₁^b, νυ₁^b) vanishes for every invertible T that fails to be negative semidefinite at some infinite place.
 
@@ -29,7 +29,7 @@
 
 *为何 theta 积分在非负指标处 Fourier 系数为零？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**当 Y 具有一个正符号、q(Y) = b + q(Z)，且在每个无穷位处 ν 的权都小于 p(Z) 时，(X, Y) 的、特征为 (νυ₁^b, νυ₁^b) 的 theta 积分 θ(f) 在 ȷT 处的 Fourier 系数，对每个在某个无穷位处不是半负定的可逆 T 都为零。
 

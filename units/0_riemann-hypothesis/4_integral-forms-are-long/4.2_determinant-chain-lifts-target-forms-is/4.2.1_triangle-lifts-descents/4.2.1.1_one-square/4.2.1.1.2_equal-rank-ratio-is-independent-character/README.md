@@ -2,7 +2,7 @@
 
 *Why can the equal-rank ratio be made character-independent?*
 
-`U0.5.2.1.1.1.2` · Journal tier: **key idea**
+`U0.5.2.1.1.1.2` · Novelty: **new idea**
 
 **Statement:** For a hermitian space W of rank 2k + 2q with q negative signs and weight μ ≥ k at every infinite place, a suitable rapidly decreasing real datum v makes the equal-rank ratio R_{ℍ⊕W}(𝔠, v) = |λ|²/Π_𝔠(rk/2) the same non-zero number for every split tame character 𝔠 of weight μ.
 
@@ -47,7 +47,7 @@ Also given to the AI: [Theorem 4.2.1.1.1 · Exchange for partner data with an im
 
 *为何等秩比可取为与特征无关？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**对于秩为 2k + 2q、有 q 个负号且在每个无穷位处权 μ ≥ k 的 hermitian 空间 W，选取适当的速降实数据 v，可使等秩比值 R_{ℍ⊕W}(𝔠, v) = |λ|²/Π_𝔠(rk/2) 对每个权为 μ 的分裂驯顺特征 𝔠 都等于同一个非零数。
 

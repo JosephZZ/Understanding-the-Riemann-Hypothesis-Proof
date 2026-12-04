@@ -2,7 +2,7 @@
 
 *How is a period moved from path 0 to path j?*
 
-`U0.5.4.1.2` · Journal tier: **key idea**
+`U0.5.4.1.2` · Novelty: **new idea**
 
 **Statement:** For every j ≤ m there is a route of cost 2j² from path 0 to path j. Tidy data on the first path of the two grids 𝒱 and 𝒵 can be traded for tidy data on path j, of order larger by 2j². If the stage-j diagonal periods of the new data are proportional to a function T of the triple, then the stage-0 periods of the old data are proportional to T/d(ϑ) for a single scalar d(ϑ) costing 2j² squares.
 
@@ -51,7 +51,7 @@ Also given to the AI: [Theorem 4.2.1.1 · One square](../../4.2_determinant-chai
 
 *如何把周期从路径 0 移到路径 j？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**对每个 j ≤ m，存在一条从路径 0 到路径 j、代价为 2j² 的路线。两个网格 𝒱 和 𝒵 的第一条路径上的整齐数据可以换成路径 j 上的整齐数据，其阶增大 2j²。若新数据的第 j 阶段对角周期与三元组的某个函数 T 成比例，则旧数据的第 0 阶段周期与 T/d(ϑ) 成比例，其中 d(ϑ) 是单个代价为 2j² 个方格的标量。
 

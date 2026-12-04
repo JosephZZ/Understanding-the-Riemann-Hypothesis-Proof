@@ -2,7 +2,7 @@
 
 *Why do boundedly many tied primes cut Selmer modules to balance?*
 
-`U0.5.1.2.3.1` · Journal tier: **technical**
+`U0.5.1.2.3.1` · Novelty: **technical**
 
 **Statement:** For finitely many balanced representations ρ_i and a divisor a of ℓ^M, there is a bound J₀ independent of the level N such that at every level N some pencil of at most J₀ tied auxiliary primes makes each tied Selmer module X_i(J, x; a) have O-length at most its balance β_i.
 
@@ -50,7 +50,7 @@
 
 *为何有界个绑定辅助素数足以把 Selmer 模压到平衡？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**对有限多个平衡表示 ρ_i 和 ℓ^M 的一个因子 a，存在一个与水平 N 无关的界 J₀，使得在每个水平 N 上，某一束至多 J₀ 个绑定辅助素数使每个绑定 Selmer 模 X_i(J, x; a) 的 O-长度至多为其平衡值 β_i。
 

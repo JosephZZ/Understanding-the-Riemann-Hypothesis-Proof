@@ -2,7 +2,7 @@
 
 *How to pair places so the p-adic loss stays within L?*
 
-`U0.5.3.2.2.2` · Journal tier: **key idea**
+`U0.5.3.2.2.2` · Novelty: **new idea**
 
 **Statement:** At a prime p that does not split in K, and for degrees n_σ lying between the nominal weights w(σ) and w(σ) + x^{42}, one can pair each place σ of E with a Frobenius partner σ* = [−p^{i_σ}]σ and a loan y_σ, within the budgets n_t, so that the total p-adic loss is at most L = F(p) + Σ_σ v_p(Λ(n_σ)).
 
@@ -43,7 +43,7 @@ Also given to the AI: `Data.ne_d_of_placeClass_eq`
 
 *如何将各个位配对，使 p 进损失不超过 L？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**在 K 中不分裂的素数 p 处，对介于名义权 w(σ) 与 w(σ) + x^{42} 之间的次数 n_σ，可以在预算 n_t 之内，为 E 的每个位 σ 配上一个 Frobenius 伙伴 σ* = [−p^{i_σ}]σ 及借额 y_σ，使总 p 进损失至多为 L = F(p) + Σ_σ v_p(Λ(n_σ))。
 

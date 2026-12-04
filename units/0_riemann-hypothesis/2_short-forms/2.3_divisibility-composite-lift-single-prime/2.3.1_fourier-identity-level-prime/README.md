@@ -2,7 +2,7 @@
 
 *How does the paired-lift chain at N reduce to F^{ϱ+1}φ?*
 
-`U0.3.3.1.1` · Journal tier: **key idea**
+`U0.3.3.1.1` · Novelty: **new idea**
 
 **Statement:** At the level prime N, a chain of ϱ+1 paired theta lifts whose pair data are sums of paired translates at N, applied to a ramified source form φ, equals a constant t, with |ι_N(t)|_N ≤ N^{2mfb}, times the chain of m = 2(ϱ+1) single lifts with data cut to last column ≡ e mod N and moved by the diagonal points, applied to F^{ϱ+1}φ.
 
@@ -46,7 +46,7 @@
 
 *N 处的配对提升链如何化归为 F^{ϱ+1}φ？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**在水平素数 N 处，由 ϱ+1 个成对 theta 提升构成、其对资料为 N 处成对平移之和的链，作用于分歧源形式 φ，等于一个满足 |ι_N(t)|_N ≤ N^{2mfb} 的常数 t，乘以作用于 F^{ϱ+1}φ 的由 m = 2(ϱ+1) 个单提升构成的链，其中各单提升的资料被截断为最后一列 ≡ e mod N 并经对角点移动。
 

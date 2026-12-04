@@ -2,7 +2,7 @@
 
 *How far can crystalline cocycles fail to be cup-orthogonal?*
 
-`U0.5.1.3.2.2.2.2` · Journal tier: **key idea**
+`U0.5.1.3.2.2.2.2` · Novelty: **new idea**
 
 **Statement:** When the Hodge–Tate jumps of a crystalline lattice L and of a class 𝒬 of crystalline lattices lie in opposite low-plus-far windows, the crystalline cocycles Z_f(L) fail to be cup-orthogonal to 𝒬 by a normalised length of at most ι·10⁵(rk L·⌊2λ/Q⌋·m + μλ), where ι is the local index, λ = λ_ℓ(h,b) is the factorial loss and μ bounds the number of low jumps of L.
 
@@ -52,7 +52,7 @@
 
 *晶体余圈偏离杯积正交至多多远？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**当晶体格 L 与一类晶体格 𝒬 的 Hodge–Tate 跳跃位于相对的“低端加远端”窗口中时，晶体上闭链 Z_f(L) 偏离与 𝒬 杯积正交的程度，以正规化长度计，至多为 ι·10⁵(rk L·⌊2λ/Q⌋·m + μλ)，其中 ι 是局部指标，λ = λ_ℓ(h,b) 是阶乘损失，μ 是 L 的低跳跃个数的上界。
 

@@ -2,7 +2,7 @@
 
 *Why is the index-weighted count of labelled terms bounded?*
 
-`U0.4.1.1.1.5.2.1` · Journal tier: **technical**
+`U0.4.1.1.1.5.2.1` · Novelty: **technical**
 
 **Statement:** For a fixed level j, class c and label t, the weighted sum Σ ω(κ_p)^{−k} over labelled terms is at most b^{2000n⁶(s+1)f}, provided T ⊆ X₀ has codimension ≤ s and each ω(κ_p) is a multiple of the frame-value index I_T(κ_p).
 
@@ -46,7 +46,7 @@
 
 *为何指数加权的标记项计数有界？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**对固定的层级 j、类 c 和标签 t，只要 T ⊆ X₀ 的余维数 ≤ s 且每个 ω(κ_p) 都是框架值指数 I_T(κ_p) 的倍数，则对带标签项的加权和 Σ ω(κ_p)^{−k} 至多为 b^{2000n⁶(s+1)f}。
 

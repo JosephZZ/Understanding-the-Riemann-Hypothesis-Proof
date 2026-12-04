@@ -2,7 +2,7 @@
 
 *How do complementary-rank theta integrals compare for partner data?*
 
-`U0.5.2.1.1.1.1` · Journal tier: **technical**
+`U0.5.2.1.1.1.1` · Novelty: **technical**
 
 **Statement:** For a hermitian space W of even rank n = b + r that becomes ℍ ⊕ X after adding p ≥ 1 hyperbolic planes, the theta integral over [U(V)] (rank r) of a datum with S-component Φ equals c times the theta integral over [U(U)] (rank b) of a datum with S-component Ψ, for every partner pair (Φ, Ψ) for χ with Ψ locally constant; the constant satisfies C|c|² = Π_𝔠(r − n/2)·R_𝔠(ℍ ⊕ X, z) with C independent of the character 𝔠.
 
@@ -51,7 +51,7 @@
 
 *伙伴数据的互补秩 theta 积分如何比较？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**设 Hermite 空间 W 的秩 n = b + r 为偶数，并且在添加 p ≥ 1 个双曲平面后成为 ℍ ⊕ X；则对每个关于 χ 的伙伴对 (Φ, Ψ)（其中 Ψ 局部常值），S-分量为 Φ 的数据在 [U(V)]（秩 r）上的 theta 积分等于 c 乘以 S-分量为 Ψ 的数据在 [U(U)]（秩 b）上的 theta 积分；常数满足 C|c|² = Π_𝔠(r − n/2)·R_𝔠(ℍ ⊕ X, z)，其中 C 与特征 𝔠 无关。
 

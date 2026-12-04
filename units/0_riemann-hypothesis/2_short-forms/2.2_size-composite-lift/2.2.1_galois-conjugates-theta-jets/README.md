@@ -2,7 +2,7 @@
 
 *How does σ act on Taylor jets of theta functions?*
 
-`U0.3.2.1.1` · Journal tier: **technical**
+`U0.3.2.1.1` · Novelty: **technical**
 
 **Statement:** For each automorphism σ of ℂ fixing K, a σ-semilinear operator L on theta data realises σ on Taylor series of theta functions of the finite part. The new series are taken at a period t with |t|² = 1/Ω and with the infinite places permuted. L commutes with the finite Weil representation up to the unimodular ratio σΔ/Δ, sends vacuum data to c·ω(z)(conjugated vacuum data) with c ≠ 0, and keeps every translated integral vacuum below exp(C_P(N₁n+1)²).
 
@@ -45,7 +45,7 @@
 
 *σ 如何作用于 theta 函数的 Taylor 级数？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**对 ℂ 的每个固定 K 的自同构 σ，theta 数据上的一个 σ-半线性算子 L 在有限部分 theta 函数的 Taylor 级数上实现了 σ。新的级数取在满足 |t|² = 1/Ω 的周期 t 处，并且无穷位经过置换。L 与有限 Weil 表示在相差模为一的比值 σΔ/Δ 的意义下交换，把真空数据映为 c·ω(z)（共轭真空数据），其中 c ≠ 0，并使每个平移后的整真空保持在 exp(C_P(N₁n+1)²) 以下。
 

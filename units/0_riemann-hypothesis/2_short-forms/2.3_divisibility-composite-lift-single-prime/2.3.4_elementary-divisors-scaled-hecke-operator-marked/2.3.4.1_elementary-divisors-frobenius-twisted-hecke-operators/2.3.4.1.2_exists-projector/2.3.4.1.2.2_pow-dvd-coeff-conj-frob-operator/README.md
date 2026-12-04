@@ -2,7 +2,7 @@
 
 *Why does w^c divide Frobenius coefficients far from the excess?*
 
-`U0.3.3.3.1.2.2` · Journal tier: **technical**
+`U0.3.3.3.1.2.2` · Novelty: **technical**
 
 **Statement:** In every row β of the Frobenius operator F built from the conjugated, Frobenius-twisted generic matrices ψ(s,d), the coefficient of a monomial X^ν is divisible by w^c whenever ν is balanced (row weight equals column weight) at every letter j ≠ i and |E_{i+ℓ}(β) − R_i(ν)| > 2c+1.
 
@@ -45,7 +45,7 @@
 
 *为何远离超额的 Frobenius 系数被 w^c 整除？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**设 F 是由经共轭和 Frobenius 扭转的通用矩阵 ψ(s,d) 构造的 Frobenius 算子，则在 F 的每一行 β 中，只要 ν 在每个字母 j ≠ i 处平衡（行权等于列权）且 |E_{i+ℓ}(β) − R_i(ν)| > 2c+1，单项式 X^ν 的系数就被 w^c 整除。
 

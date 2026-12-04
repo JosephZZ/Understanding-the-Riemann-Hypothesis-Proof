@@ -2,7 +2,7 @@
 
 *How does tidy data cross a square at cost two?*
 
-`U0.5.4.1.2.1` · Journal tier: **key idea**
+`U0.5.4.1.2.1` · Novelty: **new idea**
 
 **Statement:** Given functions M_j (incoming route) and L_j (outgoing route) around a square that satisfy the square law with character χ and constant C, a grid datum Λ tidy of order n for edges containing the incoming edges (p,v), (Q,U) can be replaced by a datum Φ tidy of order n + 2 for the edges with the outgoing edges (U,R), (v,r) in their place, so that Λ applied to the first route and Fourier transformed in the block T equals C·Φ applied to the second route.
 
@@ -45,7 +45,7 @@
 
 *整齐数据如何以代价 2 越过一个方格？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**设某方块周围的函数 M_j（入路线）与 L_j（出路线）满足带特征 χ 和常数 C 的方块律，则对包含入边 (p,v)、(Q,U) 的边 n 阶整齐的网格数据 Λ，可以替换为对以出边 (U,R)、(v,r) 取代入边后的边 n + 2 阶整齐的数据 Φ，使得 Λ 作用于第一条路线并在块 T 中作 Fourier 变换，等于 C·Φ 作用于第二条路线。
 

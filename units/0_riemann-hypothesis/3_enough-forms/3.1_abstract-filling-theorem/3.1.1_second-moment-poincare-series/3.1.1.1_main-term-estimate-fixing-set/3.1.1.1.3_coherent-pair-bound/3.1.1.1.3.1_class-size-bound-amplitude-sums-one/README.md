@@ -2,7 +2,7 @@
 
 *How are amplitude sums at a single level bounded by class sizes?*
 
-`U0.4.1.1.1.5.1` · Journal tier: **technical**
+`U0.4.1.1.1.5.1` · Novelty: **technical**
 
 **Statement:** For a stable set T of level-j terms, the cut amplitude sum A_T(c, s, c′) vanishes when s does not agree. When s agrees, its norm is at most ν·Σ cs_j(G_j(γ)), summed over the near class representatives γ, where the class gauge G_j(γ) takes the larger of the term discriminant size ∏_v|𝗀(γ)|_v and the minor size N^f·Δ_j(γ), divided by two row indices.
 
@@ -48,7 +48,7 @@ Also given to the AI: `Filling.tsum_amplitudeAbs_class_le`
 
 *单一层级的振幅和如何由类大小给出上界？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**对 j 层项的稳定集 T，当 s 不相符时截断振幅和 A_T(c, s, c′) 为零；当 s 相符时，其范数至多为 ν·Σ cs_j(G_j(γ))，求和遍历近类代表元 γ，其中类规度 G_j(γ) 取项判别式大小 ∏_v|𝗀(γ)|_v 与子式大小 N^f·Δ_j(γ) 中的较大者，再除以两个行指标。
 

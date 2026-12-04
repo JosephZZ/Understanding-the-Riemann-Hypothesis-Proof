@@ -2,7 +2,7 @@
 
 *How to choose Taylor–Wiles places forming a prime triangle?*
 
-`U0.5.1.3.1` · Journal tier: **key idea**
+`U0.5.1.3.1` · Novelty: **new idea**
 
 **Statement:** For every level ℓ^ν one can choose, one at a time from a generic set W of Frobenius data, a finite ordered family of Taylor–Wiles places indexed by pairs (twist e, detecting point i). Taken in order, they bound the tame values of even classes. They force every even class vanishing at their Frobenii to become a coboundary after multiplication by χ(γ)^e − 1. Their total cost is at most y^{22}h.
 
@@ -45,7 +45,7 @@
 
 *如何选取构成素三角的 Taylor–Wiles 位？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**对每个水平 ℓ^ν，可以从 Frobenius 数据的一般集合 W 中逐个选出一族有限的有序 Taylor–Wiles 位，以二元组（扭 e，检测点 i）为指标。按顺序取用时，它们给出偶类驯顺值的界。它们迫使每个在其 Frobenius 处为零的偶类在乘以 χ(γ)^e − 1 之后成为上边缘。其总代价至多为 y^{22}h。
 

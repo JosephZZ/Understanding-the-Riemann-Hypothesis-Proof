@@ -2,7 +2,7 @@
 
 *Why does averaging over classes save a power of N?*
 
-`U0.4.1.1.1.5.2.2` · Journal tier: **technical**
+`U0.4.1.1.1.5.2.2` · Novelty: **technical**
 
 **Statement:** For every s ≥ 0, the sum of disc(L_c ∩ T)^{−(k+1)} over all classes c ∈ 𝒞 and all subspaces T ⊆ X₀ of codimension s is at most #𝒞·N^{−kf}·τ^{s+1}, with τ = b^{kf/4}.
 
@@ -48,7 +48,7 @@
 
 *为何对类取平均能省出 N 的幂次？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**对每个 s ≥ 0，disc(L_c ∩ T)^{−(k+1)} 对所有类 c ∈ 𝒞 以及所有余维数为 s 的子空间 T ⊆ X₀ 求和，至多为 #𝒞·N^{−kf}·τ^{s+1}，其中 τ = b^{kf/4}。
 

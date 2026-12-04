@@ -2,7 +2,7 @@
 
 *How do deep points at cuts yield a scaled cup bound?*
 
-`U0.5.1.3.2.2.2.2.1` · Journal tier: **key idea**
+`U0.5.1.3.2.2.2.2.1` · Novelty: **new idea**
 
 **Statement:** Deep points chosen at the cut letters of a Kummer chart, together with third-side points over ℓ^κ, can be transported by Frobenius along each orbit of letters and summed into elements X, W, X′ that satisfy the four safety conditions (S0)–(S3), so the cup product of c with ℓ^E c′ is a continuous coboundary for every E ≥ e + e′ + κ.
 
@@ -51,7 +51,7 @@
 
 *割处的深点如何给出缩放杯积界？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**在 Kummer 坐标卡的切口字母处选取的深点，连同 ℓ^κ 之上的第三侧点，可以沿每条字母轨道用 Frobenius 传输并求和，得到满足四个安全性条件 (S0)–(S3) 的元素 X、W、X′，从而对每个 E ≥ e + e′ + κ，c 与 ℓ^E c′ 的杯积都是连续上边缘。
 

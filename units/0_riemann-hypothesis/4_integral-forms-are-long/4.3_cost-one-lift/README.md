@@ -2,7 +2,7 @@
 
 *How is the height cost of twisting one lift bounded?*
 
-`U0.5.3` · Journal tier: **routine** · on the crux path
+`U0.5.3` · Novelty: **routine** · on the crux path
 
 **Statement:** For a regular family of twists θ and each lift index 1 ≤ j ≤ m, the family of ratios λ_j(1)/λ_j(θ_ι^j), comparing the untwisted and twisted determinants det(u*u) of the j-th good theta lift, has height at most D_r·k·(B₀·log b − U).
 
@@ -53,7 +53,7 @@ Also given to the AI: `Data.finrank_rows_eq_finrank_goodForms`
 
 *扭转单个提升的高度代价如何控制？*
 
-期刊分档：**例行** · 在难点主线上
+新颖度：**例行** · 在难点主线上
 
 **陈述：**对于正则的扭曲族 θ 以及每个提升指标 1 ≤ j ≤ m，比较第 j 个好 theta 提升的未扭曲行列式与扭曲行列式 det(u*u) 的比值族 λ_j(1)/λ_j(θ_ι^j)，其高度至多为 D_r·k·(B₀·log b − U)。
 

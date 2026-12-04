@@ -2,7 +2,7 @@
 
 *Why does a term's leading minor bound its link's discriminant?*
 
-`U0.4.1.1.1.5.3` · Journal tier: **technical**
+`U0.4.1.1.1.5.3` · Novelty: **technical**
 
 **Statement:** Every basis v of the link of a level-j term γ with position κ can be rescaled by an adelic g so that vg lifts integrally to the lattice of the class c, with link discriminant d(v,g) bounded by d(v,g)·(i_j(κ)·i_j(κ⁻¹)·𝔡(κ))² ≤ Δ_j(γ)², and the three lattice indices are finite.
 
@@ -39,7 +39,7 @@
 
 *为何项的首主子式能界住其链接的判别式？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**对位置为 κ 的第 j 层项 γ 的链接的任意一组基 v，都可以用某个 adelic 的 g 重新缩放，使得 vg 整地提升到类 c 的格中，且链接判别式 d(v,g) 满足 d(v,g)·(i_j(κ)·i_j(κ⁻¹)·𝔡(κ))² ≤ Δ_j(γ)²，其中三个格指标均有限。
 

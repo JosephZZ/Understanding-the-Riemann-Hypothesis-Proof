@@ -2,7 +2,7 @@
 
 *How does a standard exchange survive removing hyperbolic planes?*
 
-`U0.5.2.1.1.1.1.2` · Journal tier: **technical**
+`U0.5.2.1.1.1.1.2` · Novelty: **technical**
 
 **Statement:** Taking constant terms along p hyperbolic planes turns a standard exchange for (W′ = ℍ^p ⊕ W, V′, U) into one for (W, V, U): the small side U and the factor ℓ are unchanged, the large-side datum becomes its cone integral, the small-side datum becomes its zero term, and every determinant vector for (W, V) lifts to one for (W′, V′).
 
@@ -49,7 +49,7 @@ Also given to the AI: [Theorem 4.2.1.1.1.1.1.A5](../../../../../../../../long_pa
 
 *去掉双曲平面后，标准交换如何保持？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**沿 p 个双曲平面取常数项，把 (W′ = ℍ^p ⊕ W, V′, U) 的标准交换变为 (W, V, U) 的标准交换：小侧 U 与因子 ℓ 不变，大侧数据变为其锥积分，小侧数据变为其零项，并且 (W, V) 的每个行列式向量都可提升为 (W′, V′) 的行列式向量。
 

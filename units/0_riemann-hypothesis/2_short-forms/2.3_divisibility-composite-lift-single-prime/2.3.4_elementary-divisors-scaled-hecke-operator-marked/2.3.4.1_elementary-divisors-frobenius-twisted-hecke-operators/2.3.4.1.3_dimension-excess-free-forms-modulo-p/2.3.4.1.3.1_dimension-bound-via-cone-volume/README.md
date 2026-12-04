@@ -2,7 +2,7 @@
 
 *How is the dimension of E bounded by a cone volume?*
 
-`U0.3.3.3.1.3.1` · Journal tier: **key idea**
+`U0.3.3.3.1.3.1` · Novelty: **new idea**
 
 **Statement:** Over a field of characteristic p, the space E of excess-free forms for the consecutive pair (a, a+1) has dim E ≤ [L : I∩L]·vol(C∩Σ), proved by a Stepanov-type auxiliary polynomial in which the Frobenius substitution x ↦ x^m replaces multiplicity.
 
@@ -45,7 +45,7 @@
 
 *如何用锥体积界定 E 的维数？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**在特征 p 的域上，关于相邻指标对 (a, a+1) 的无超出形式空间 E 满足 dim E ≤ [L : I∩L]·vol(C∩Σ)；证明使用 Stepanov 型辅助多项式，其中以 Frobenius 代换 x ↦ x^m 代替重数。
 

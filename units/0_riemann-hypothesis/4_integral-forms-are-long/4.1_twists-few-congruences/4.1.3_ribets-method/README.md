@@ -2,7 +2,7 @@
 
 *How do short Selmer modules bound the ℓ-adic denominator of lifts?*
 
-`U0.5.1.3` · Journal tier: **technical**
+`U0.5.1.3` · Novelty: **technical**
 
 **Statement:** If a space Z of forms on a descent pair is spanned by lifts whose twisted rows ψR have short Selmer modules modulo ℓ^M, then for d = dim Z, forms y_a integral at every embedding and tested ι-integral forms y′_b, one has |ι det⟨y_a, pr_Z y′_b⟩| ≤ exp(d·r·β·log ℓ).
 
@@ -53,7 +53,7 @@
 
 *短 Selmer 模如何控制提升空间的 ℓ-进分母？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**若下降对上的形式空间 Z 由这样一些提升张成，其扭曲行 ψR 具有模 ℓ^M 的短 Selmer 模，则对 d = dim Z、在每个嵌入处都整的形式 y_a 以及受检的 ι-整形式 y′_b，有 |ι det⟨y_a, pr_Z y′_b⟩| ≤ exp(d·r·β·log ℓ)。
 

@@ -2,7 +2,7 @@
 
 *How far from crystalline can cocycles obeying the family's relations be?*
 
-`U0.5.1.3.2.2.1` · Journal tier: **technical**
+`U0.5.1.3.2.2.1` · Novelty: **technical**
 
 **Statement:** Locally at ℓ, a mod-ℓ^m cocycle of ρ that obeys every linear relation among the matrices u_x(g) − 1 fails to obey the relations of the crystalline cocycles of L = O^d[ρ∘η] by a length at most λ(Z_f(L^∨(1)); L^{⊥𝒬}), the length of the crystalline cocycles of the Tate dual modulo those cup-orthogonal to the whole local class 𝒬.
 
@@ -45,7 +45,7 @@
 
 *满足族关系的上闭链离晶体条件多远？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**在 ℓ 处局部地看，ρ 的一个满足矩阵 u_x(g) − 1 之间所有线性关系的模 ℓ^m 上闭链，其偏离 L = O^d[ρ∘η] 的晶体上闭链所满足关系的程度，以长度计至多为 λ(Z_f(L^∨(1)); L^{⊥𝒬})，即 Tate 对偶的晶体上闭链模去其中与整个局部类 𝒬 杯积正交者之后所得的长度。
 

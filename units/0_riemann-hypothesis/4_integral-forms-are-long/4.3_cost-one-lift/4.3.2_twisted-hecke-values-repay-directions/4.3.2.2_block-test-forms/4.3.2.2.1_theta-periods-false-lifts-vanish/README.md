@@ -2,7 +2,7 @@
 
 *Why do theta periods of a false lift Ξ vanish?*
 
-`U0.5.3.2.3.1` · Journal tier: **technical**
+`U0.5.3.2.3.1` · Novelty: **technical**
 
 **Statement:** If a form Ξ on the definite unitary group U(I_n) is a false lift (it satisfies the hypotheses of Theorem 4.3.2.2.1.1), then every weighted class sum over a complementary block U(I_l) of the pairings of Ξ with point forms whose values are conjugated theta-kernel vectors vanishes.
 
@@ -51,7 +51,7 @@ Also given to the AI: [Theorem 4.3.2.2.1.A9](../../../../../../../long_paper.md#
 
 *为何伪提升 Ξ 的 theta 周期为零？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**若定酉群 U(I_n) 上的形式 Ξ 是伪提升（即满足定理 4.3.2.2.1.1 的假设），则在补块 U(I_l) 上，Ξ 与取值为共轭 theta 核向量的点形式之配对的每一个加权类和都为零。
 

@@ -2,7 +2,7 @@
 
 *Why does the top kernel bound all blocks with entry t?*
 
-`U0.4.1.1.1.3` · Journal tier: **technical**
+`U0.4.1.1.1.3` · Novelty: **technical**
 
 **Statement:** For a family of open-cell blocks sharing a common top entry t, the total of their squared coset sums Y_i is bounded, for every small enough compact open neighbourhood L of 0 at T, by (1+b⁻⁶)·C_pack·Re∑_{p,q}R_{pq}K_L(ω_p,ω_q)/(vol(L)·μ_Z), a quadratic form in the top kernel.
 
@@ -48,7 +48,7 @@
 
 *为何顶核能控制所有顶项为 t 的块？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**对于一族共享同一顶端分量 t 的开胞腔块，其陪集和平方 Y_i 的总和，对 T 处 0 的每个足够小的紧开邻域 L，都以 (1+b⁻⁶)·C_pack·Re∑_{p,q}R_{pq}K_L(ω_p,ω_q)/(vol(L)·μ_Z) 为界，这是顶核的一个二次型。
 

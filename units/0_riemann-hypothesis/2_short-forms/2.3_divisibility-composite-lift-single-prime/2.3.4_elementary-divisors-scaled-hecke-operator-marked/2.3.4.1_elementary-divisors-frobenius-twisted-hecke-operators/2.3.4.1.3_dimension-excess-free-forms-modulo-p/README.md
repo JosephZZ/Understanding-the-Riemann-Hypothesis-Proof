@@ -2,7 +2,7 @@
 
 *How is the dimension of excess-free forms mod p bounded?*
 
-`U0.3.3.3.1.3` · Journal tier: **technical**
+`U0.3.3.3.1.3` · Novelty: **technical**
 
 **Statement:** Over a field of characteristic p, the space E of excess-free forms of degree n at level h for the pair (a, a+1) satisfies [GL_k(W):𝒫]·dim E ≤ (1+κ)μ^N, where 𝒫 is the two-block parahoric subgroup and μ = C(n+k−1, k−1) is the number of degree-n monomials in k variables.
 
@@ -48,7 +48,7 @@ Also given to the AI: [Claim 2.3.1a](../../../2.3.1_fourier-identity-level-prime
 
 *模 p 无过剩形式的维数如何得到上界？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**在特征 p 的域上，对 (a, a+1) 在水平 h 处的 n 次无超额形式所成的空间 E 满足 [GL_k(W):𝒫]·dim E ≤ (1+κ)μ^N，其中 𝒫 是双块 parahoric 子群，μ = C(n+k−1, k−1) 是 k 个变量的 n 次单项式的个数。
 

@@ -2,7 +2,7 @@
 
 *How to choose one twist making all twisted Selmer modules short?*
 
-`U0.5.1.2` · Journal tier: **technical** · on the crux path
+`U0.5.1.2` · Novelty: **technical** · on the crux path
 
 **Statement:** For finitely many rows and any exponent M, one anticyclotomic m-fold twist τ, tamely ramified at auxiliary places of norm prime to ℓ, can be chosen so that for each power τ^d (1 ≤ d ≤ m) the Selmer modules modulo ℓ^M of all twisted rows have normalised length at most (10·f·n + 1)·cr_ℓ, and every L-value ratio of a ramified pair satisfies |ι ratio(p, τ^d, s)| ≥ ℓ^{−9cr_ℓ}.
 
@@ -47,7 +47,7 @@ Also given to the AI: `IsRow.eventually_isBalanced` · `Data.Pair.exists_isInteg
 
 *如何选一个扭使所有扭后 Selmer 模都短?*
 
-期刊分档：**技术性** · 在难点主线上
+新颖度：**技术性** · 在难点主线上
 
 **陈述：**对有限多行和任意指数 M，可以选取一个反分圆 m 重扭曲 τ，它在范数与 ℓ 互素的辅助位处驯顺分歧，使得对每个幂 τ^d（1 ≤ d ≤ m），所有扭曲后的行模 ℓ^M 的 Selmer 模的归一化长度至多为 (10·f·n + 1)·cr_ℓ，并且每个分歧对的每个 L 值比都满足 |ι ratio(p, τ^d, s)| ≥ ℓ^{−9cr_ℓ}。
 

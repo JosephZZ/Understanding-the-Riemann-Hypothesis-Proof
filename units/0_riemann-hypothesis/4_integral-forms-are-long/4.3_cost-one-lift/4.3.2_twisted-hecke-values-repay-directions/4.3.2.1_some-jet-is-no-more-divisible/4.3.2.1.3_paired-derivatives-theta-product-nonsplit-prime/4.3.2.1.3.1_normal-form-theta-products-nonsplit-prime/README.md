@@ -2,7 +2,7 @@
 
 *Why does a rescaled theta product stay integral on the null cone?*
 
-`U0.5.3.2.2.3.1` · Journal tier: **key idea**
+`U0.5.3.2.2.3.1` · Novelty: **new idea**
 
 **Statement:** At a prime p that does not split in K, a theta product rescaled by ϖ with |ϖ| = p^{−ρ_p} factors as exp(κΨ)·V with Ψ, V integral; it stays integral on the null cone of the Frobenius couplings, and in the inert unit-scaling case the reduction of ∂Ψ/∂z_x is supported exactly on the monomials z_y^{p^j} with j odd and (−p^j)y = x.
 
@@ -49,7 +49,7 @@
 
 *缩放后的 theta 乘积为何在零锥上仍是整的？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**在 K 中不分裂的素数 p 处，用满足 |ϖ| = p^{−ρ_p} 的 ϖ 重新缩放后的 theta 乘积分解为 exp(κΨ)·V，其中 Ψ、V 是整的；它在 Frobenius 耦合的零锥上保持为整的，并且在惰性单位缩放情形，∂Ψ/∂z_x 的约化恰好支撑在满足 j 为奇数且 (−p^j)y = x 的单项式 z_y^{p^j} 上。
 

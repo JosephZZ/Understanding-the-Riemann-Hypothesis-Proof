@@ -2,7 +2,7 @@
 
 *How to build a test form with an explicit kernel pairing?*
 
-`U0.5.3.2.3` · Journal tier: **key idea**
+`U0.5.3.2.3` · Novelty: **new idea**
 
 **Statement:** For a rank-one pair p, a twist ϑ with ℓ ∤ Nm(Q_ϑ), and flat pairs q, q₂, q₃ on blocks of ranks 2z − 20, 4, 4, this section builds an ℓ-integral form Ξ on U(2z), orthogonal to the false lifts, with S³·κ₀^{2z−12}·⟨Ξ, K_X(g)⟩ = C_α·A_q(1)·A_{q₃}(1)·A_{q₂}(ϑ)·θ_{1,b}[δ_{x₀}, x^α]\(g, 1) for every g ∈ U(1)(𝔸_f).
 
@@ -50,7 +50,7 @@
 
 *如何构造与核形式配对可显式算出的测试形式？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**For a rank-one pair p, a twist ϑ with ℓ ∤ Nm(Q_ϑ), and flat pairs q, q₂, q₃ on blocks of ranks 2z − 20, 4, 4, this section builds an ℓ-integral form Ξ on U(2z), orthogonal to the false lifts, with S³·κ₀^{2z−12}·⟨Ξ, K_X(g)⟩ = C_α·A_q(1)·A_{q₃}(1)·A_{q₂}(ϑ)·θ_{1,b}[δ_{x₀}, x^α]\(g, 1) for every g ∈ U(1)(𝔸_f).
 

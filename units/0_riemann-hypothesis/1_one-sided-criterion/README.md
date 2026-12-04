@@ -2,7 +2,7 @@
 
 *Why does a one-sided remainder bound force zero-freeness?*
 
-`U0.1` · Journal tier: **key idea**
+`U0.1` · Novelty: **new idea**
 
 **Statement:** Let β > 1/2 and let a be a unit mod M such that every prime in the class a mod M is ≡ 7 (mod 8) and prime to M; if the one-sided bound R_{M,d}(x) ≤ x^{β−1} on the smoothed remainder for non-split prime powers ≡ 1 mod M holds for all large x and every prime d ≡ a (mod M), then every Dirichlet L-function mod M is zero-free in Re s > β.
 
@@ -41,7 +41,7 @@
 
 *为何单侧余项上界就能推出无零点？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**设 β > 1/2，a 是模 M 的单位，使得剩余类 a mod M 中的每个素数都 ≡ 7 (mod 8) 且与 M 互素；若关于模 M 余 1 的非分裂素数幂的光滑化余项的单侧界 R_{M,d}(x) ≤ x^{β−1} 对所有充分大的 x 及每个素数 d ≡ a (mod M) 成立，则每个模 M 的 Dirichlet L 函数在 Re s > β 中无零点。
 

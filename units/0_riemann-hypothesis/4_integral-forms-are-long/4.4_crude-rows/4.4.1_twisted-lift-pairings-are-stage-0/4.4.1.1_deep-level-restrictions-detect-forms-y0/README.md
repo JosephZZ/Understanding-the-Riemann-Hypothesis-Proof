@@ -2,7 +2,7 @@
 
 *Why do translated deep-level restrictions detect forms on Y₀?*
 
-`U0.5.4.1.1.1` · Journal tier: **technical**
+`U0.5.4.1.1.1` · Novelty: **technical**
 
 **Statement:** There is a real point g of U(Z_{0,0}), with Z_{0,0} = Y₀ ⊕ ⟨1⟩, such that a form of principal level on Y₀ that is orthogonal to every translated restriction x ↦ φ((x ⊕ 1)g) of a grid-level form φ on Z_{0,0} must vanish.
 
@@ -51,7 +51,7 @@
 
 *为何平移后的深层级限制能检测 Y₀ 上的形式？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**存在 U(Z_{0,0}) 的一个实点 g（其中 Z_{0,0} = Y₀ ⊕ ⟨1⟩），使得 Y₀ 上主层级的形式若与 Z_{0,0} 上每个网格层级形式 φ 的每个平移限制 x ↦ φ((x ⊕ 1)g) 都正交，则必为零。
 

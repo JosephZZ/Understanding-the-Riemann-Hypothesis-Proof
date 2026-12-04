@@ -2,7 +2,7 @@
 
 *How is the total pair weight at one level bounded?*
 
-`U0.4.1.1.1.5.2` · Journal tier: **key idea**
+`U0.4.1.1.1.5.2` · Novelty: **new idea**
 
 **Statement:** At a fixed level j, the pair weights 𝔴_j(c, c′; γ, γ′), summed over all pairs of classes and all pairs of rational elements, total at most 2τ² with τ = b^{kf/4}; the bound comes from layering the pairs by the codimension m of their common link and showing each layer contributes at most 2^{−m}τ².
 
@@ -51,7 +51,7 @@
 
 *单一层级上的配对权重总和如何得到上界？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**在固定的第 j 层，对权重 𝔴_j(c, c′; γ, γ′) 对所有类对和所有有理元对求和，总和至多为 2τ²，其中 τ = b^{kf/4}；该界来自按公共链接的余维数 m 对项对分层，并证明每一层的贡献至多为 2^{−m}τ²。
 

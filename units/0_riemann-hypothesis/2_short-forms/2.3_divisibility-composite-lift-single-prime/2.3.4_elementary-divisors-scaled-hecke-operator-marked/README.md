@@ -2,7 +2,7 @@
 
 *How far is Y_l from surjective on integral forms mod p^s?*
 
-`U0.3.3.3` · Journal tier: **technical**
+`U0.3.3.3` · Novelty: **technical**
 
 **Statement:** For a marked prime l above an inert prime p, the scaled Hecke operator Y_l = p^{A_l}T_{l,𝔯} preserves the lattice 𝒜 of integral source forms, and modulo every p^s its image has index in 𝒜 dividing p^c with c ≤ (128A_l log b/(mp) + s/x^{14} + x^{40})·dim V.
 
@@ -49,7 +49,7 @@
 
 *Y_l 在整形式上模 p^s 离满射多远？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**对惰性素数 p 之上的标记素数 l，缩放 Hecke 算子 Y_l = p^{A_l}T_{l,𝔯} 保持整源形式构成的格 𝒜，并且对每个 p^s，其像在模 p^s 意义下于 𝒜 中的指标整除 p^c，其中 c ≤ (128A_l log b/(mp) + s/x^{14} + x^{40})·dim V。
 

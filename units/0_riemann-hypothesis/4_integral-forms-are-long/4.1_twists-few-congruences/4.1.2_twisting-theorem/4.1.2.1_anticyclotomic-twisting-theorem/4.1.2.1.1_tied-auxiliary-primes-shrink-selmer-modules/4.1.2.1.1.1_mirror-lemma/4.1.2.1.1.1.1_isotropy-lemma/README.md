@@ -2,7 +2,7 @@
 
 *Why does invariant pairing bound the dual family by d-torsion?*
 
-`U0.5.1.2.3.1.1.1` · Journal tier: **key idea**
+`U0.5.1.2.3.1.1.1` · Novelty: **new idea**
 
 **Statement:** A family of χ-equivariant dual-valued homomorphisms x_w on U, separated by their values and each pairing c-invariantly with a cocycle y along a coset zH, has at most |A[d]| members, where A = (O/I)^n and d = α − χ(c(g))α′.
 
@@ -29,7 +29,7 @@
 
 *为何不变配对使对偶族不超过 d-挠?*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**设 x_w 是 U 上一族 χ-等变、取值于对偶的同态，它们由各自的取值相互区分，且每一个都沿陪集 zH 与上闭链 y 作 c-不变配对；那么这一族至多有 |A[d]| 个成员，其中 A = (O/I)^n，d = α − χ(c(g))α′。
 

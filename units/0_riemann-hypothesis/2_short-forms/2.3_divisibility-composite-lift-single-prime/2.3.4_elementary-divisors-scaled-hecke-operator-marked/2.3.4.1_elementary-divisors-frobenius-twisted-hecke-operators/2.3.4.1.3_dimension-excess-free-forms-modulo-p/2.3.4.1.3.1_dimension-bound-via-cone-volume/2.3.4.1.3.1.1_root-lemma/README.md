@@ -2,7 +2,7 @@
 
 *Why does a least-weight exponent satisfy the Frobenius inequality?*
 
-`U0.3.3.3.1.3.1.1` · Journal tier: **key idea**
+`U0.3.3.3.1.3.1.1` · Novelty: **new idea**
 
 **Statement:** If an exponent α is a least term of every Levi translate of f, measured by w-adic order plus a weighting c, and its coefficient f_α is not divisible by w^{l+1}, then α satisfies the Frobenius inequality E·q ≤ M (excess ≤ 0) at every letter i for each pair of indices a ≠ a′ in one Levi block, provided the weight gaps c(u_s) − c(ū_s) lie in [2/5, 8/5].
 
@@ -43,7 +43,7 @@
 
 *为何最小权指数满足 Frobenius 不等式？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**若指数 α 在 f 的每个 Levi 平移的项中都具有最小权（w-进阶加 c-权），且其系数 f_α 模 w^{l+1} 非零，则只要权间隙 c(u_s) − c(ū_s) 落在 [2/5, 8/5] 中，对每个字母 i 以及同一 Levi 块中的每对不同指标 a, a′，α 都满足 Frobenius 不等式 E·q ≤ M（超额 ≤ 0）。
 

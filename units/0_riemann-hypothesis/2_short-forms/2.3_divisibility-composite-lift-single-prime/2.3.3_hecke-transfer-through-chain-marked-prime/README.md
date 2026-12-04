@@ -2,7 +2,7 @@
 
 *At what p-adic cost does a Hecke operator cross the lifts?*
 
-`U0.3.3.2.2` · Journal tier: **technical**
+`U0.3.3.2.2` · Novelty: **technical**
 
 **Statement:** At a split prime l of a marked set at p, the Hecke operator T_{l,𝔯} on the initial space, pushed through the first j+1 theta lifts of the chain and multiplied by p^{δ_p}, equals a combination ∑_{i≤𝔯} c_i T_{l,i} of Hecke operators on the target, with coefficients independent of the chain term and p-adically integral when j < m.
 
@@ -45,7 +45,7 @@
 
 *Hecke 算子穿过提升链需多少 p 进代价？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**在 p 处某个标记集的分裂素数 l 处，初始空间上的 Hecke 算子 T_{l,𝔯} 经链的前 j+1 次 theta 提升推送并乘以 p^{δ_p} 后，等于目标上 Hecke 算子的组合 ∑_{i≤𝔯} c_i T_{l,i}，其系数与链项无关，且当 j < m 时是 p 进整的。
 

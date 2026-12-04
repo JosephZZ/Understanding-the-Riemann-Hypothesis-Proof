@@ -2,7 +2,7 @@
 
 *Why does orthogonality to deep-level restrictions force y to vanish?*
 
-`U0.5.4.1.1.1.1` · Journal tier: **technical**
+`U0.5.4.1.1.1.1` · Novelty: **technical**
 
 **Statement:** Under the explicit size conditions (i)–(v) on the gap and order A, the parameters λ′, the constants β and m, and the level a (|Φ_w(a)| ≥ R), if a form y on U(V) of large-gap discrete-series type λ and of the chosen level 𝒦 is orthogonal to all restrictions h ↦ φ((h ⊕ 1)(ω,1)) of forms φ on U(V ⊕ ⟨1⟩) of type λ′ and deep principal level K_Z(a), where ω is a real point whose branching integrals I_w(ω_w) are bounded below by ν₀β^{−N} as in (vi), then y = 0.
 
@@ -47,7 +47,7 @@ Also given to the AI: [Theorem 4.4.1.1.1.A2](../../../../../../../long_paper.md#
 
 *为何与深层级限制正交迫使 y 为零？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**在关于间隙与阶 A、参数 λ′、常数 β 与 m 以及水平 a（|Φ_w(a)| ≥ R）的明确大小条件 (i)–(v) 下，设 ω 是一个实点，其分歧积分 I_w(ω_w) 如 (vi) 所示以 ν₀β^{−N} 为下界；若 U(V) 上一个具有大间隙离散序列型 λ 且属于所选水平 𝒦 的形式 y，与 U(V ⊕ ⟨1⟩) 上所有型为 λ′、深主水平为 K_Z(a) 的形式 φ 的限制 h ↦ φ((h ⊕ 1)(ω,1)) 都正交，则 y = 0。
 

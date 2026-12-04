@@ -2,7 +2,7 @@
 
 *Why do twisted apt labels make a column a row?*
 
-`U0.5.1.1.1` · Journal tier: **technical**
+`U0.5.1.1.1` · Novelty: **technical**
 
 **Statement:** A labelled column whose labels are the twisted labels of apt labels, with empty extra level and jumps of row type, satisfies the three local conditions at the level primes (a determinant bound, big image on every lattice, and a scalar inertia element of large residual order) and is therefore a row.
 
@@ -48,7 +48,7 @@ Also given to the AI: [Theorem 4.1.1.A25](../../../../../long_paper.md#a-frobeni
 
 *为何扭转的适配标签使列成为行?*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**一个带标签的列，若其标签是适配标签的扭转标签，额外水平为空且具有行型跳跃，则它在水平素数处满足三个局部条件（行列式界、每个格上的大像，以及一个具有大剩余阶的标量惯性元素），因而是一个行。
 

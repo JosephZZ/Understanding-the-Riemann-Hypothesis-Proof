@@ -2,7 +2,7 @@
 
 *Why are Hecke traces on good forms independent of the signs?*
 
-`U0.5.2.3` · Journal tier: **technical**
+`U0.5.2.3` · Novelty: **technical**
 
 **Statement:** For two hermitian spaces of rank r over the CM field E that satisfy the gap condition at infinity and have rigid labels, every Hecke operator away from the chosen places has the same trace on the good forms of principal level K(g), whatever the signs at the infinite places.
 
@@ -47,7 +47,7 @@ Also given to the AI: [Theorem 4.2.3.A8](../../../../../long_paper.md#a-Space-ex
 
 *为何好形式上的 Hecke 迹与符号无关？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**对 CM 域 E 上两个在无穷处满足间隙条件且具有刚性标签的秩 r hermitian 空间，无论无穷位处的符号如何，选定位之外的每个 Hecke 算子在主水平 K(g) 的好形式上都具有相同的迹。
 

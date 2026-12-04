@@ -2,7 +2,7 @@
 
 *How does coherence push shared flag vectors up the flag?*
 
-`U0.4.1.1.1.4.1` · Journal tier: **key idea**
+`U0.4.1.1.1.4.1` · Novelty: **new idea**
 
 **Statement:** For a coherent rational element γ, a vector lying in both the partial flag ⟨f_1,…,f_a⟩ and its γ-translate ⟨γf_1,…,γf_a⟩ with top coefficients (c, c′) forces |c|² = |c′|² and propagates to a shared vector with the same top coefficients at every higher index.
 
@@ -39,7 +39,7 @@
 
 *相干性如何将共享旗向量沿旗向上推?*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**对相容有理元 γ，若一个向量同时位于部分旗 ⟨f_1,…,f_a⟩ 及其 γ-平移 ⟨γf_1,…,γf_a⟩ 中，且最高系数为 (c, c′)，则必有 |c|² = |c′|²，并且它可以传播为每个更高指标处具有相同最高系数的共享向量。
 

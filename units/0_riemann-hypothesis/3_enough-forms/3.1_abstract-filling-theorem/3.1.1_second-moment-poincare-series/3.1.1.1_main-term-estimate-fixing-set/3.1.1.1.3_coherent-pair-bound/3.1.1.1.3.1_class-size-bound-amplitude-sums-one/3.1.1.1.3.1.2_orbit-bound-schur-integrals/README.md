@@ -2,7 +2,7 @@
 
 *How is the Schur-integral sum over an infinite orbit bounded?*
 
-`U0.4.1.1.1.5.1.3` · Journal tier: **technical**
+`U0.4.1.1.1.5.1.3` · Novelty: **technical**
 
 **Statement:** The sum of the Schur integrals S_{c,c′}(δ) over the whole infinite double coset 𝒪 = 𝖴⁰_c(g)γ𝖴⁰_{c′}(g) of a level-j term γ is at most ν·|ℬ|·τ²·(b⁴g)^{−mkf}·(i/√λ)^{k+1}, with m = min(ϱ, j), i = i_j(κ) the row index and λ = Δ_j(γ).
 
@@ -52,7 +52,7 @@
 
 *无限轨道上 Schur 积分之和的上界如何得到？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**j 层项 γ 的整个无限双陪集 𝒪 = 𝖴⁰_c(g)γ𝖴⁰_{c′}(g) 上 Schur 积分 S_{c,c′}(δ) 的总和至多为 ν·|ℬ|·τ²·(b⁴g)^{−mkf}·(i/√λ)^{k+1}，其中 m = min(ϱ, j)，i = i_j(κ) 为行指标，λ = Δ_j(γ)。
 

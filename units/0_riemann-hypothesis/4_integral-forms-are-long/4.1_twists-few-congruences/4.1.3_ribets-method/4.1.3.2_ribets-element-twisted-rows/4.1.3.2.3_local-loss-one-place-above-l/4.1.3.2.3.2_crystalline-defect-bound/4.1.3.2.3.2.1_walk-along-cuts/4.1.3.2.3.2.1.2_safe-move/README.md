@@ -2,7 +2,7 @@
 
 *How does an exponent inequality make kernel pairs κ-safe?*
 
-`U0.5.1.3.2.2.2.2.1.2` · Journal tier: **technical**
+`U0.5.1.3.2.2.2.2.1.2` · Novelty: **technical**
 
 **Statement:** If w and y are kernel elements (π(w) = 0, π′(y) = 0) of two paired sides, lying in exponent lattices with profiles o and o′ at a letter i, and the third side has a point n over ℓ^κ at the letter σ^{−l}i whose exponents o₂ are nonincreasing in the jump and satisfy o + o′ + (Frobenius transport of o₂) > 0 on all relevant jumps, then (δw, y) and (w, δy), with δ = zτ, are κ-safe, i.e. ℓ^κ zτ⟨w, y⟩_P lies in 𝒮 = W(𝔪^♭)·(1⊗1).
 
@@ -47,7 +47,7 @@
 
 *指数不等式如何使核元素对 κ-安全？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**设 w 与 y 是两条配对边上的核元素（π(w) = 0，π′(y) = 0），在字母 i 处分别位于轮廓为 o 和 o′ 的指数格中，并设第三边在字母 σ^{−l}i 处有一个位于 ℓ^κ 之上的点 n，其指数 o₂ 关于跳跃不增，且在所有相关跳跃上满足 o + o′ +（o₂ 的 Frobenius 传送）> 0；则 (δw, y) 与 (w, δy)（其中 δ = zτ）是 κ-安全的，即 ℓ^κ zτ⟨w, y⟩_P 落在 𝒮 = W(𝔪^♭)·(1⊗1) 中。
 

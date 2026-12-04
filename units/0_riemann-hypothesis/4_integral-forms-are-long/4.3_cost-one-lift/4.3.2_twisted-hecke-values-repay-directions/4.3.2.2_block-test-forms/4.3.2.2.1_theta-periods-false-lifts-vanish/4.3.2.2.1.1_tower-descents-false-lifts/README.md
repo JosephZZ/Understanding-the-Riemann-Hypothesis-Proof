@@ -2,7 +2,7 @@
 
 *Why do a false lift's theta descents vanish up the tower?*
 
-`U0.5.3.2.3.1.1` · Journal tier: **technical**
+`U0.5.3.2.3.1.1` · Novelty: **technical**
 
 **Statement:** If a form Ξ on the definite unitary group U(V), dim V = n, is killed by the theta lift θ to U(W), by the reflection sums at the chosen places and by the Hecke polynomial H_w(t_w) at a split place w, and n > 2r + 2p + 3, then every conjugated matrix coefficient Y_u of Ξ has vanishing theta descents to U(ℍ^N ⊕ W) with character aυ^p (p = |N|), for all data that are the vacuum at the places outside the level places and their conjugates.
 
@@ -46,7 +46,7 @@
 
 *为何伪提升的 theta 下降沿塔全部消失？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**若定酉群 U(V)（dim V = n）上的形式 Ξ 被到 U(W) 的 theta 提升 θ、选定位处的反射和以及分裂位 w 处的 Hecke 多项式 H_w(t_w) 零化，且 n > 2r + 2p + 3，则对于在水平位及其共轭之外的位处均为真空向量的所有数据，Ξ 的每个共轭矩阵系数 Y_u 以特征 aυ^p（p = |N|）到 U(ℍ^N ⊕ W) 的 theta 下降均为零。
 

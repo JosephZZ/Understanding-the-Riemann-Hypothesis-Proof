@@ -2,7 +2,7 @@
 
 *Why can't all normalized theta jets be divisible beyond p^{F(p)}?*
 
-`U0.5.3.2.2` · Journal tier: **key idea**
+`U0.5.3.2.2` · Novelty: **new idea**
 
 **Statement:** For degrees n_σ between the nominal weights w(σ) and w(σ) + x^{42}, there is one nonzero number t, independent of the modulus 𝔪, the prime p and the embedding ι and with all conjugates at most exp(fmb/k), such that some Taylor coefficient of total degree n_σ in each place σ of the rank-12 theta series of some indicator datum D_{𝔪,x₀}, multiplied by κ₀^{12}·∏_σ n_σ! and divided by t, has p-adic absolute value at least p^{−F(p)}.
 
@@ -55,7 +55,7 @@ Also given to the AI: [Theorem 2.2.1.1.1 · Tight frames give integral theta dat
 
 *为何归一化 theta 射流不能都被高于 p^{F(p)} 的幂整除?*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**对于介于名义权 w(σ) 与 w(σ) + x^{42} 之间的次数 n_σ，存在一个非零数 t，它与模 𝔪、素数 p 和嵌入 ι 无关，且所有共轭至多为 exp(fmb/k)，使得某个指示数据 D_{𝔪,x₀} 的秩 12 theta 级数的某个在每个位 σ 处总次数为 n_σ 的 Taylor 系数，乘以 κ₀^{12}·∏_σ n_σ! 并除以 t 之后，其 p-进绝对值至少为 p^{−F(p)}。
 

@@ -2,7 +2,7 @@
 
 *Why do all non-trivial zeros of ζ have real part 1/2?*
 
-`U0` · Journal tier: **key idea** · on the crux path
+`U0` · Novelty: **new idea** · on the crux path
 
 **Statement:** Every non-trivial zero of ζ has real part 1/2. The proof reduces RH to GRH for Dirichlet L-functions, then to a one-sided bound on a smoothed count of non-split prime powers, then to an arithmetic inequality m·rem ≤ (log b)²·𝓑 obtained by measuring integral automorphic forms on definite unitary groups.
 
@@ -54,7 +54,7 @@ Also given to the AI: [Claim 0a](paper.md#l-0a)
 
 *为何 ζ 的非平凡零点实部都是 1/2？*
 
-期刊分档：**关键** · 在难点主线上
+新颖度：**新想法** · 在难点主线上
 
 **陈述：**ζ 的每个非平凡零点的实部都等于 1/2。证明把 RH 归约为 Dirichlet L 函数的 GRH，再归约为不分裂素数幂的光滑化计数的一个单侧界，最后归约为一个算术不等式 m·rem ≤ (log b)²·𝓑，该不等式通过度量定酉群上的整自守形式得到。
 

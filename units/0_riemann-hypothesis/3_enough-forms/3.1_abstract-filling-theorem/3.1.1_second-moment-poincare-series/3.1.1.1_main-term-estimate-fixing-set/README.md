@@ -2,7 +2,7 @@
 
 *How small is the amplitude energy on the fixing set?*
 
-`U0.4.1.1.1` · Journal tier: **key idea**
+`U0.4.1.1.1` · Novelty: **new idea**
 
 **Statement:** For any set Σ of chosen places above the level prime q₀ and any fixed-vector data at those places, the energy of the amplitude sums over the fixing set Ω_Σ is at most (1 − b⁻⁴)(1 + 9b⁻⁴)·𝖽·b^{−6k|Σ|}, which is the identity contribution 𝖽 times a saving of b^{−6k} for each place where a nonzero vector is fixed.
 
@@ -79,7 +79,7 @@ Also given to the AI: `Filling.energy_le_of_linkEnergy_le` · [Claim 3.1.1.1b](p
 
 *固定集上的振幅能量有多小？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**对于层素数 q₀ 之上任意一个选定位集合 Σ 以及这些位处的任意固定向量数据，振幅和在固定集 Ω_Σ 上的能量至多为 (1 − b⁻⁴)(1 + 9b⁻⁴)·𝖽·b^{−6k|Σ|}，即单位元贡献 𝖽 乘以每个固定了非零向量的位所带来的节省因子 b^{−6k}。
 

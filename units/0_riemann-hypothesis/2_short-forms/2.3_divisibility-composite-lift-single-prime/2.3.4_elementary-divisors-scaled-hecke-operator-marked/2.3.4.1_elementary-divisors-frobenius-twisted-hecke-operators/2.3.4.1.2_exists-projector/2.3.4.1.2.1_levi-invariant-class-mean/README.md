@@ -2,7 +2,7 @@
 
 *How to average over Levi conjugates without dividing by p?*
 
-`U0.3.3.3.1.2.1` · Journal tier: **technical**
+`U0.3.3.3.1.2.1` · Novelty: **technical**
 
 **Statement:** For integers D < p^f with D + k < |F_W|, there is an O-linear form κ on polynomials in a generic k×k matrix with four properties: it is invariant under Levi conjugation; it kills monomials whose row weight differs from their column weight; on monomials whose row weight lies in P it equals p^{k²f}·(value at the identity) in degree ≤ D and 0 in degree > D; and it lies in the O-span of Levi conjugates of forms supported on row weights in P.
 
@@ -39,7 +39,7 @@
 
 *如何不除以 p 而对 Levi 共轭取平均？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**对满足 D < p^f 且 D + k < |F_W| 的整数，存在泛 k×k 矩阵的多项式上的 O-线性型 κ，具有四条性质：它在 Levi 共轭下不变；它把行权与列权不同的单项式映为零；在行权属于 P 的单项式上，次数 ≤ D 时它等于 p^{k²f}·（单位元处的值），次数 > D 时为 0；它属于支撑在 P 中行权上的线性型的 Levi 共轭所张成的 O-子模。
 

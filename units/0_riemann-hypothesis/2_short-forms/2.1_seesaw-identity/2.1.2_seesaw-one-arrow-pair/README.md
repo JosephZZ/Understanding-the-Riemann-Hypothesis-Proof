@@ -2,7 +2,7 @@
 
 *How do two constant terms merge into one theta functional?*
 
-`U0.3.1.4` · Journal tier: **key idea**
+`U0.3.1.4` · Novelty: **new idea**
 
 **Statement:** For an arrow pair 𝒴 → 𝒴′ → 𝒴″, the double Bessel integral over [B] × [B′] of a function P generic for 𝒴, against the two consecutive constant terms at the string maps T and T′, equals an iterated integral over the compact definite quotients [U(X)] × [U(X′)] of P(incl(x)t) times a fixed constant z times the theta functional θ(Ω_{a,b}(x, g, ιk) · ev ϱ(T_st)(f ⊠ f′)), where T_st = (T^♯, T′) is the stacked string map.
 
@@ -43,7 +43,7 @@ Also given to the AI: [Theorem 2.1.2.A6](../../../../../long_paper.md#a-theta_ar
 
 *两个常数项如何合并为一个 theta 泛函？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**对箭头对 𝒴 → 𝒴′ → 𝒴″，关于 𝒴 为 generic 的函数 P 与弦映射 T 和 T′ 处的两个相继常数项在 [B] × [B′] 上的二重 Bessel 积分，等于紧的定商 [U(X)] × [U(X′)] 上的迭代积分，其被积函数为 P(incl(x)t) 乘以一个固定常数 z 再乘以 theta 泛函 θ(Ω_{a,b}(x, g, ιk) · ev ϱ(T_st)(f ⊠ f′))，其中 T_st = (T^♯, T′) 为堆叠弦映射。
 

@@ -2,7 +2,7 @@
 
 *Where can the stage-k unfolded function P_k be non-zero?*
 
-`U0.3.1.3.1.1` · Journal tier: **technical**
+`U0.3.1.3.1.1` · Novelty: **technical**
 
 **Statement:** Wherever the stage-k unfolded function P_k of a ramified source form is non-zero at g, the string lines of the lattice of g_f sit exactly at their reference position at every finite place outside the conductor places Q ∪ Q̄ of the twist, and within k valuation steps of it at the places of Q ∪ Q̄.
 
@@ -50,7 +50,7 @@ Also given to the AI: [Claim 2.1b](../../../paper.md#l-3-1b)
 
 *第 k 步展开函数 P_k 何处可非零？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**凡是分歧源形式的阶段 k 展开函数 P_k 在 g 处非零之处，g_f 的格的弦线在扭曲的导子位 Q ∪ Q̄ 之外的每个有限位上恰好位于其参考位置，而在 Q ∪ Q̄ 的各位上与参考位置相差不超过 k 个赋值步长。
 

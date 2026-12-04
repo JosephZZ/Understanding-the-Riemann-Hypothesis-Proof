@@ -2,7 +2,7 @@
 
 *How much does Ribet's method lose at a place above ℓ?*
 
-`U0.5.1.3.2.2.2` · Journal tier: **technical**
+`U0.5.1.3.2.2.2` · Novelty: **technical**
 
 **Statement:** At a place v of E above ℓ, the local defect of a member L of the row-plus-cyclotomic family in the local class is at most [E_v:ℚ_ℓ]·rank(L)·loss_ℓ for the row lattice and that bound divided by t for each cyclotomic lattice; the proof splits along the two alternatives for the local class, using the tame-type theorem when ℓ is a level prime with tame inertia and the crystalline defect bound in the crystalline alternative.
 
@@ -52,7 +52,7 @@
 
 *Ribet 方法在 ℓ 上方的一个位处损失多少？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**在 E 位于 ℓ 上方的位点 v 处，局部类中“行加分圆”族的成员 L 的局部亏量，对行格至多为 [E_v:ℚ_ℓ]·rank(L)·loss_ℓ，对每个分圆格至多为该界除以 t；证明按局部类的两种情形分开：当 ℓ 是带驯顺惰性的水平素数时使用驯顺型定理，在晶体情形中使用晶体亏量界。
 

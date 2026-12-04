@@ -2,7 +2,7 @@
 
 *How much can Hecke translation at Λ raise p-adic gauges?*
 
-`U0.3.3.2.1` · Journal tier: **technical**
+`U0.3.3.2.1` · Novelty: **technical**
 
 **Statement:** Translating the j-th lift datum Φ_{x,j} by Hecke double cosets of depth ≤ 𝔯 at the primes of a marked set Λ raises p-adic gauges by at most p^{Σ_{l∈Λ}A_l + 𝔯·Σ_{σ∈ev(Λ)}low_j(σ) − J_p(j,ev(Λ))}, so the jet divisibility J_p survives the translation at a cost of at most 𝔯 per column of height ≠ 1 and one per height-one column at the places above Λ.
 
@@ -54,7 +54,7 @@ Also given to the AI: [Theorem 4.3.2.1.3.1 · Normal form of theta products at a
 
 *Λ 处 Hecke 平移至多使 p 进规范增大多少？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**用标记集 Λ 中素数处深度 ≤ 𝔯 的 Hecke 双陪集平移第 j 个提升数据 Φ_{x,j}，至多使 p 进规度增大 p^{Σ_{l∈Λ}A_l + 𝔯·Σ_{σ∈ev(Λ)}low_j(σ) − J_p(j,ev(Λ))}，因此喷整除性 J_p 在平移后得以保留，代价是在 Λ 上方的位处，每个高度 ≠ 1 的列至多为 𝔯，每个高度为一的列为一。
 

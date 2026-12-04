@@ -1,6 +1,6 @@
 # Theorem 3.1.1.1.3.4 · The link-pairing estimate
 
-`U0.4.1.1.1.5.4` · Journal tier: **key idea**
+`U0.4.1.1.1.5.4` · Novelty: **new idea**
 
 **Statement:** For a term γ of level j (whose reduction s agrees and satisfies the fixing condition with norm at least x) and any rational element γ′, link γ splits as a basis M of link γ ∩ link γ′ plus i complementary vectors y, with k ≤ dim T° + i + (j−ϱ)₊, and the transverse lattice spanned by y has integral lifts with (P(γ,γ′)·x′)²·d(y,v) ≤ G_j(γ)².
 
@@ -45,7 +45,7 @@ Also given to the AI: [Theorem 3.1.1.1.3.3 · The lifting lemma](../3.1.1.1.3.3_
 
 #### 定理 3.1.1.1.3.4 · The link-pairing estimate
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**For a term γ of level j (whose reduction s agrees and satisfies the fixing condition with norm at least x) and any rational element γ′, link γ splits as a basis M of link γ ∩ link γ′ plus i complementary vectors y, with k ≤ dim T° + i + (j−ϱ)₊, and the transverse lattice spanned by y has integral lifts with (P(γ,γ′)·x′)²·d(y,v) ≤ G_j(γ)².
 

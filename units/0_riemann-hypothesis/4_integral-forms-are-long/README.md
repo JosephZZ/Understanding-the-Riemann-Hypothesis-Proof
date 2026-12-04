@@ -2,7 +2,7 @@
 
 *Why must integral forms spanning the target be long?*
 
-`U0.5` · Journal tier: **key idea** · on the crux path
+`U0.5` · Novelty: **new idea** · on the crux path
 
 **Statement:** If all but at most 4D_r/b² dimensions of the target forms are spanned by an independent family of index at most δ whose untwisted lifts have squared covolume at most e^V at every archimedean conjugate, then D_r·(h_main − 3·log b·𝓑) ≤ V + 2δ.
 
@@ -54,7 +54,7 @@ Also given to the AI: `Data.heightLe_volume_rows`
 
 *为何张成目标空间的整形式必须很长？*
 
-期刊分档：**关键** · 在难点主线上
+新颖度：**新想法** · 在难点主线上
 
 **陈述：**若目标形式中除至多 4D_r/b² 维以外的全部由一个指标至多为 δ 的独立族张成，且其未扭曲提升在每个阿基米德共轭处的余体积平方至多为 e^V，则 D_r·(h_main − 3·log b·𝓑) ≤ V + 2δ。
 

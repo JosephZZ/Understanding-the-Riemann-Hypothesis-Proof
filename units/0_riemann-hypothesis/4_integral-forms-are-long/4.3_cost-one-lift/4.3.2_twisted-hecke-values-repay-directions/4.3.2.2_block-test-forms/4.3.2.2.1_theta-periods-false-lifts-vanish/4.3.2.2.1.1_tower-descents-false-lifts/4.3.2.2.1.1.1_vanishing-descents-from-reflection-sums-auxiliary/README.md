@@ -2,7 +2,7 @@
 
 *Why does vanishing for Υ extend to all level data?*
 
-`U0.5.3.2.3.1.1.1` · Journal tier: **technical**
+`U0.5.3.2.3.1.1.1` · Novelty: **technical**
 
 **Statement:** If the reflection sums at the places M kill the algebraic modular form y, the characters ψ_w at the twist places Q are non-trivial, and the theta descents of Y_y to U(W) vanish for the single family of data (polynomial Fock vector) ⊗ (auxiliary datum Υ), then the descents of Y_y vanish for every datum that is the vacuum at the finite places outside S ∪ S̄.
 
@@ -45,7 +45,7 @@
 
 *为何对 Υ 成立的消失性可推广到所有水平数据？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**若 M 中各位处的反射和消灭代数模形式 y，扭曲位 Q 处的特征 ψ_w 非平凡，且 Y_y 到 U(W) 的 theta 下降对单一数据族（多项式 Fock 向量）⊗（辅助数据 Υ）为零，则对于每一个在 S ∪ S̄ 之外的有限位处为真空的数据，Y_y 的下降均为零。
 

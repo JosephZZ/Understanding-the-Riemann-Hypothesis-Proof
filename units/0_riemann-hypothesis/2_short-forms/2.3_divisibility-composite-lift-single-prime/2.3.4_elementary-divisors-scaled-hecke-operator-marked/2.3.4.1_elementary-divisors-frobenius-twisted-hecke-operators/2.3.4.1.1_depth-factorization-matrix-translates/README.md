@@ -2,7 +2,7 @@
 
 *How does the matrix of translates factor, isolating its w-adic loss?*
 
-`U0.3.3.3.1.1` · Journal tier: **key idea**
+`U0.3.3.3.1.1` · Novelty: **new idea**
 
 **Statement:** The matrix J sending a family of forms φ to its depth-weighted translates w^{depth}·ρ(g_e)·φ(π(e)) factors as J = Q·d. Here Q is left-invertible with values satisfying the excess condition modulo w^c at every level h ≥ 2c, and det d divides w^{Σ_{τ<x} |X|·dim V̄_τ}.
 
@@ -43,7 +43,7 @@ Also given to the AI: [Theorem 2.3.4.1.3.1.1 · The root lemma](../2.3.4.1.3_dim
 
 *平移矩阵如何分解以隔离 w-进损失？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**将一族形式 φ 映到其深度加权平移 w^{depth}·ρ(g_e)·φ(π(e)) 的矩阵 J 分解为 J = Q·d。其中 Q 左可逆，其取值在每个层级 h ≥ 2c 上满足模 w^c 的超额条件，且 det d 整除 w^{Σ_{τ<x} |X|·dim V̄_τ}。
 

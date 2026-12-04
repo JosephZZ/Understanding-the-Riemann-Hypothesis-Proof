@@ -2,7 +2,7 @@
 
 *Why doesn't the tame-type exponent grow with the ramification index?*
 
-`U0.5.1.3.2.2.2.1` · Journal tier: **technical**
+`U0.5.1.3.2.2.2.1` · Novelty: **technical**
 
 **Statement:** When inertia acts on the lattices of a local class through a tame type with parameters (r, N), and the Hodge–Tate jumps of the class and of a dual lattice L lie in opposite low-plus-far windows, the fixed power p^H with H = 3κ + 150(η+W+1) and κ = r²(N+1)² carries every crystalline cocycle of L into the part cup-orthogonal to the class; H does not depend on the ramification index of the type.
 
@@ -47,7 +47,7 @@
 
 *为何驯顺型的指数不随分歧指数增长？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**当惯性通过参数为 (r, N) 的驯顺类型作用在某局部类的格上，且该类与对偶格 L 的 Hodge–Tate 跳跃位于相反的“低端加远端”窗口中时，固定幂 p^H（其中 H = 3κ + 150(η+W+1)，κ = r²(N+1)²）把 L 的每个晶体上闭链送入与该类杯积正交的部分；H 不依赖于该类型的分歧指标。
 

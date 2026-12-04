@@ -2,7 +2,7 @@
 
 *How do tied primes force a ∏X_j multiple into the Fitting ideal?*
 
-`U0.5.1.3.2.1.2` · Journal tier: **technical**
+`U0.5.1.3.2.1.2` · Novelty: **technical**
 
 **Statement:** If the module of forms 𝓕(N) attached to a submodule N ⊆ R^s (R = O[X_j : j ∈ J]) has triangle cost b, then Fitt(N) contains F·∏_{j∈I}X_j for some F ∈ R with v(F(0)) ≤ b + (|I| + |s|)·v(C).
 
@@ -29,7 +29,7 @@
 
 *绑定的辅助素数如何把 ∏X_j 的倍元放进 Fitting 理想？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**若与子模 N ⊆ R^s（R = O[X_j : j ∈ J]）相伴的形式模 𝓕(N) 具有三角代价 b，则 Fitt(N) 包含 F·∏_{j∈I}X_j，其中 F ∈ R 满足 v(F(0)) ≤ b + (|I| + |s|)·v(C)。
 

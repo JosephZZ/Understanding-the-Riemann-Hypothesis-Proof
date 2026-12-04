@@ -2,7 +2,7 @@
 
 *How to choose, for each ℓ, a twist with few congruences?*
 
-`U0.5.1` · Journal tier: **technical** · on the crux path
+`U0.5.1` · Novelty: **technical** · on the crux path
 
 **Statement:** For every prime ℓ and every ι : ℂ ≃ ℚ̄_ℓ one can choose a single anticyclotomic m-fold twist θ_ι whose modulus is prime to ℓ, at whose powers the good lifts and the rank-one lines have ι-adic denominators at most γ_ℓ = β_ℓ·log ℓ with Σ_ℓ γ_ℓ ≤ B₀, and at whose powers the inverse L-value ratios of ramified pairs have height at most x^999; this is a regular family of twists.
 
@@ -59,7 +59,7 @@ Also given to the AI: [Claim 4.1a](paper.md#l-5-1a)
 
 *如何对每个 ℓ 选取同余很少的扭?*
 
-期刊分档：**技术性** · 在难点主线上
+新颖度：**技术性** · 在难点主线上
 
 **陈述：**对每个素数 ℓ 和每个 ι : ℂ ≃ ℚ̄_ℓ，可以选取一个反分圆 m 重扭 θ_ι，其模与 ℓ 互素；在其各幂处，好提升与秩一线的 ι-进分母至多为 γ_ℓ = β_ℓ·log ℓ，且 Σ_ℓ γ_ℓ ≤ B₀；在其各幂处，分歧对的逆 L 值之比的高度至多为 x^999；这构成一个正则扭族。
 

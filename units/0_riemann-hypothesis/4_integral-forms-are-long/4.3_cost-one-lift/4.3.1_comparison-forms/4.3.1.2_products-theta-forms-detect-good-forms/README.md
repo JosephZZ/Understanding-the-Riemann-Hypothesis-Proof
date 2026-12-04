@@ -2,7 +2,7 @@
 
 *Why is a good form orthogonal to all theta products zero?*
 
-`U0.5.3.1.4` · Journal tier: **key idea** · on the crux path
+`U0.5.3.1.4` · Novelty: **new idea** · on the crux path
 
 **Statement:** For 1 ≤ j ≤ m, a good form F on U(W_j) whose pairings with all products F♮_i·θ°_ζ (carrier theta form times table theta series) vanish must be zero; in fact finitely many single-class families ζ already suffice.
 
@@ -48,7 +48,7 @@
 
 *为何与所有 theta 乘积正交的好形式为零？*
 
-期刊分档：**关键** · 在难点主线上
+新颖度：**新想法** · 在难点主线上
 
 **陈述：**当 1 ≤ j ≤ m 时，U(W_j) 上的好形式 F 若与所有乘积 F♮_i·θ°_ζ（载体 theta 形式乘以表 theta 级数）的配对都为零，则必为零；事实上，有限多个单类族 ζ 就已足够。
 

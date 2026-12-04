@@ -1,6 +1,6 @@
 # Theorem 4.1.3.2.1 · Ribet's lemma to first order for congruent blocks and tied auxiliary primes
 
-`U0.5.1.3.2.1` · Journal tier: **key idea**
+`U0.5.1.3.2.1` · Novelty: **new idea**
 
 **Statement:** If on a subset 𝓧 every representation u_x is block diagonal, a block ρ_x plus fixed characters ξ_0 = 1, ξ_1, …, ξ_{t−1}, then β(x) = det Σ_g ω_g(u_x(g) − 1) for the normalised combination ω = [γ_π a] − y_π[a] + p₀C·Σ n(g)[g] is a Ribet element at π. Its coefficient c satisfies v(c) ≤ b₀ + Σ_e b_e + t(Σ_w v(o_w(1)) + 2|s|v(C)) + (|J|+1)v(C).
 
@@ -34,7 +34,7 @@
 
 #### 定理 4.1.3.2.1 · Ribet's lemma to first order for congruent blocks and tied auxiliary primes
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**If on a subset 𝓧 every representation u_x is block diagonal, a block ρ_x plus fixed characters ξ_0 = 1, ξ_1, …, ξ_{t−1}, then β(x) = det Σ_g ω_g(u_x(g) − 1) for the normalised combination ω = [γ_π a] − y_π[a] + p₀C·Σ n(g)[g] is a Ribet element at π. Its coefficient c satisfies v(c) ≤ b₀ + Σ_e b_e + t(Σ_w v(o_w(1)) + 2|s|v(C)) + (|J|+1)v(C).
 

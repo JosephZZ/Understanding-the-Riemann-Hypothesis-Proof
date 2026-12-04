@@ -2,7 +2,7 @@
 
 *Why does vanishing of descents propagate up the hyperbolic tower?*
 
-`U0.5.3.2.3.1.1.2` · Journal tier: **technical**
+`U0.5.3.2.3.1.1.2` · Novelty: **technical**
 
 **Statement:** If all theta descents of an automorphic function Y on a totally definite unitary group U(V) to U(W) vanish at S, and H_w(X)Y = 0 at a split place w with |X| = q^{(r+2−2n)/2}, then all descents of Y to U(W ⊕ ℍ^p) with character twisted by υ_1^p also vanish at S, provided n > 2r + 2p + 3.
 
@@ -40,7 +40,7 @@ Also given to the AI: [Theorem 4.3.2.2.1.1.2.A3](../../../../../../../../../long
 
 *为何下降的消失能沿双曲平面塔向上传递？*
 
-期刊分档：**技术性**
+新颖度：**技术性**
 
 **陈述：**设全定酉群 U(V) 上的自守函数 Y 到 U(W) 的所有 theta 下降在 S 处为零，且在分裂位 w 处 H_w(X)Y = 0，其中 |X| = q^{(r+2−2n)/2}；则只要 n > 2r + 2p + 3，Y 到 U(W ⊕ ℍ^p)、特征扭以 υ_1^p 的所有下降在 S 处也为零。
 

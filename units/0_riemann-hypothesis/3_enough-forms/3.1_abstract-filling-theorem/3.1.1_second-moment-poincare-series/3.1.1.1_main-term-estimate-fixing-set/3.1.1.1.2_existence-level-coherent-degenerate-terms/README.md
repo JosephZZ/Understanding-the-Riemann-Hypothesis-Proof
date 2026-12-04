@@ -2,7 +2,7 @@
 
 *Why does a coherent degenerate term have a level j ≤ ϱ?*
 
-`U0.4.1.1.1.4` · Journal tier: **routine**
+`U0.4.1.1.1.4` · Novelty: **routine**
 
 **Statement:** If a rational element γ is coherent and its term discriminant 𝗀(γ) = |det Z(γ)|² − N²|D_ϱ|² vanishes, then the least index j from which γ is in normal form is a level for γ: D_j(Z(γ)) ≠ 0, and j ≤ ϱ.
 
@@ -45,7 +45,7 @@
 
 *为何相干退化项存在层级 j ≤ ϱ？*
 
-期刊分档：**例行**
+新颖度：**例行**
 
 **陈述：**若有理元 γ 是相干的，且其项判别式 𝗀(γ) = |det Z(γ)|² − N²|D_ϱ|² 为零，则使 γ 从该处起处于正规形的最小指标 j 是 γ 的一个层级：D_j(Z(γ)) ≠ 0，且 j ≤ ϱ。
 

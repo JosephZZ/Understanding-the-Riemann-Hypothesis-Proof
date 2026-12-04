@@ -2,7 +2,7 @@
 
 *How is the total dimension of deep forms bounded?*
 
-`U0.3.3.3.1.4` · Journal tier: **key idea**
+`U0.3.3.3.1.4` · Novelty: **new idea**
 
 **Statement:** Over a field K of characteristic p, the spaces V_d of forms all of whose GL_k(W)-translates contain only monomials of depth at least d satisfy ∑_{d<M} dim V_d ≤ (1+z)μ^N, where μ is the number of degree-n exponent vectors in k variables.
 
@@ -45,7 +45,7 @@
 
 *深形式的维数总和如何控制？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**在特征 p 的域 K 上，由所有 GL_k(W)-平移都只含深度至少为 d 的单项式的形式构成的空间 V_d 满足 ∑_{d<M} dim V_d ≤ (1+z)μ^N，其中 μ 是 k 个变量中次数为 n 的指数向量的个数。
 

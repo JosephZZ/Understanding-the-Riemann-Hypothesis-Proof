@@ -2,7 +2,7 @@
 
 *How to build a generator whose σ-conjugate jets are again theta jets?*
 
-`U0.3.2.1.1.1` · Journal tier: **key idea**
+`U0.3.2.1.1.1` · Novelty: **new idea**
 
 **Statement:** Using the tight frame of N-th roots of unity and the theta function of the CM curve C₀ = ℂ/Ω₀𝒪_K, one builds a generator F of the finite part whose translates have σ-conjugate Taylor series equal to Taylor series of translates of a second datum F′ at a period t with |t|² = 1/Ω, and a nonzero multiple c·vac of the vacuum whose values are p-adically integral with all conjugates bounded by exp(CN²)^r.
 
@@ -45,7 +45,7 @@
 
 *如何构造σ共轭后 jet 仍为 theta jet 的生成元？*
 
-期刊分档：**关键**
+新颖度：**新想法**
 
 **陈述：**利用 N 次单位根构成的紧框架以及 CM 曲线 C₀ = ℂ/Ω₀𝒪_K 的 theta 函数，构造有限部分的一个生成元 F，使其各平移的 σ-共轭 Taylor 级数等于第二个数据 F′ 的各平移在满足 |t|² = 1/Ω 的周期 t 处的 Taylor 级数；并构造真空的一个非零倍数 c·vac，其取值是 p-进整的，且所有共轭均以 exp(CN²)^r 为界。
 

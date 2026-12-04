@@ -2,7 +2,7 @@
 
 *How does Cramer's rule turn row relations into a function in S?*
 
-`U0.5.1.3.2.1.1` · Journal tier: **routine**
+`U0.5.1.3.2.1.1` · Novelty: **routine**
 
 **Statement:** Ribet's Cramer-rule construction: from row relations V(M_p) ∈ T + 𝔞V(w), it produces an element f of the function ring S that equals det(M)·tr u_x(h) wherever u_x(𝔞h) = 0 and satisfies f·β ∈ 𝒥, where β = det u(V(w)) is itself shown to lie in S.
 
@@ -39,7 +39,7 @@
 
 *Cramer 法则如何把行关系化为 S 中的函数？*
 
-期刊分档：**例行**
+新颖度：**例行**
 
 **陈述：**Ribet 的 Cramer 法则构造：由行关系 V(M_p) ∈ T + 𝔞V(w) 出发，构造函数环 S 中的一个元素 f，它在 u_x(𝔞h) = 0 处等于 det(M)·tr u_x(h)，并满足 f·β ∈ 𝒥，其中 β = det u(V(w)) 本身也被证明属于 S。
 
