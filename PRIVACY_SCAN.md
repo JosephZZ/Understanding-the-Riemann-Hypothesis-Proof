@@ -1,13 +1,18 @@
 # Privacy scan
 
-Scanned 1968 files of this repository (git-ignored `.lake/`, `.local/` and tool state excluded) and 0 files of the artifact package (the release archives member by member, plus its top-level files; the unpacked `units/` tree is the archive content).
+Scanned 1971 files of this repository (git-ignored `.lake/`, `.local/` and tool state excluded) and 0 files of the artifact package (the release archives member by member, plus its top-level files; the unpacked `units/` tree is the archive content).
 
 Every remaining hit is listed for review. Expected hits: the word "user" in pipeline prompts and in mathematical prose ("users of a lemma"); identifiers should be zero.
 
 | category | hits | files |
 |---|---|---|
+| username | 1 | 1 |
 | word: user | 18 | 7 |
 | word: users | 40 | 10 |
+
+## username (1)
+
+- `product/LICENSE:3` — Zi…(6 chars) (masked)
 
 ## word: user (18)
 
