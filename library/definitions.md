@@ -754,65 +754,71 @@ Code: [Lib/Weil/Periods/FiniteBesselGroup.lean:149](../Lib/Weil/Periods/FiniteBe
 
 Code: [Lib/Weil/Periods/BesselIntegral.lean:99](../Lib/Weil/Periods/BesselIntegral.lean#L99). First used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
-### [Definition 2.1.1.D22](../long_paper.md#d-Shape-middleGram) — `Shape.middleGram`
+### [Definition 2.1.1.D22](../long_paper.md#d-Grading-unfoldStep) — `Grading.unfoldStep`
+
+unfolding step：From a function f on the group of one grading, the function on the next group obtained by integrating the theta kernel against f over the unipotent radical, evaluated at the auxiliary point (ξ, y).
+
+Code: [Lib/Weil/Periods/UnfoldingStep.lean:147](../Lib/Weil/Periods/UnfoldingStep.lean#L147). First used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
+
+### [Definition 2.1.1.D23](../long_paper.md#d-Shape-middleGram) — `Shape.middleGram`
 
 Code: [Lib/General/LinearAlgebra/ExtendColumns.lean:92](../Lib/General/LinearAlgebra/ExtendColumns.lean#L92). First used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
-### [Definition 2.1.1.D23](../long_paper.md#d-Side) — `Side`
+### [Definition 2.1.1.D24](../long_paper.md#d-Side) — `Side`
 
 Code: [units/0_riemann-hypothesis/support/Filling/BesselSystem.lean:119](../units/0_riemann-hypothesis/support/Filling/BesselSystem.lean#L119). First used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
-### [Definition 2.1.1.D24](../long_paper.md#d-Space-rapidFunctions) — `Space.rapidFunctions`
+### [Definition 2.1.1.D25](../long_paper.md#d-Space-rapidFunctions) — `Space.rapidFunctions`
 
 Code: [Lib/Adelic/CuspForms/Definite.lean:57](../Lib/Adelic/CuspForms/Definite.lean#L57). First used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
-### [Definition 2.1.1.D25](../long_paper.md#d-agreeWithOneOn) — `agreeWithOneOn`
+### [Definition 2.1.1.D26](../long_paper.md#d-agreeWithOneOn) — `agreeWithOneOn`
 
 Code: [Lib/General/LinearAlgebra/ExtendColumns.lean:114](../Lib/General/LinearAlgebra/ExtendColumns.lean#L114). First used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
-### [Definition 2.1.1.D26](../long_paper.md#d-congruenceGL) — `congruenceGL`
+### [Definition 2.1.1.D27](../long_paper.md#d-congruenceGL) — `congruenceGL`
 
 Code: [Lib/General/Groups/ValuationPair.lean:166](../Lib/General/Groups/ValuationPair.lean#L166). First used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
-### [Definition 2.1.1.D27](../long_paper.md#d-coverMultiplicity) — `coverMultiplicity`
+### [Definition 2.1.1.D28](../long_paper.md#d-coverMultiplicity) — `coverMultiplicity`
 
 cover multiplicity：For a cut A of the finite Bessel group and a class t modulo a level, the number of rational Bessel points γ such that γ⁻¹A meets t.
 
 Code: [units/0_riemann-hypothesis/support/Seesaw/IntegralAsCosetSum.lean:109](../units/0_riemann-hypothesis/support/Seesaw/IntegralAsCosetSum.lean#L109). First used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
-### [Definition 2.1.1.D28](../long_paper.md#d-finRightRep) — `finRightRep`
+### [Definition 2.1.1.D29](../long_paper.md#d-finRightRep) — `finRightRep`
 
 Code: [Lib/Adelic/Reduction/Defs.lean:142](../Lib/Adelic/Reduction/Defs.lean#L142). First used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
-
-### [Definition 2.1.1.D29](../long_paper.md#d-formLift) — `formLift`
-
-Code: [Lib/Weil/Lift/Arrow.lean:17](../Lib/Weil/Lift/Arrow.lean#L17). First used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
 ### [Definition 2.1.1.D3](../long_paper.md#d-Data-cutBound) — `Data.cutBound`
 
 Code: [units/0_riemann-hypothesis/support/Seesaw/GradingsOfY_2.lean:543](../units/0_riemann-hypothesis/support/Seesaw/GradingsOfY_2.lean#L543). First used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
-### [Definition 2.1.1.D30](../long_paper.md#d-intGL) — `intGL`
+### [Definition 2.1.1.D30](../long_paper.md#d-formLift) — `formLift`
+
+Code: [Lib/Weil/Lift/Arrow.lean:17](../Lib/Weil/Lift/Arrow.lean#L17). First used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
+
+### [Definition 2.1.1.D31](../long_paper.md#d-intGL) — `intGL`
 
 Code: [Lib/General/Groups/ValuationPair.lean:143](../Lib/General/Groups/ValuationPair.lean#L143). First used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
-### [Definition 2.1.1.D31](../long_paper.md#d-orbitMeasure) — `orbitMeasure`
+### [Definition 2.1.1.D32](../long_paper.md#d-orbitMeasure) — `orbitMeasure`
 
 Code: [Lib/General/Measure/SubgroupIntegral.lean:30](../Lib/General/Measure/SubgroupIntegral.lean#L30). First used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
-### [Definition 2.1.1.D32](../long_paper.md#d-principalLevel) — `principalLevel`
+### [Definition 2.1.1.D33](../long_paper.md#d-principalLevel) — `principalLevel`
 
 Code: [Lib/Adelic/Unitary/CongruenceLevel.lean:61](../Lib/Adelic/Unitary/CongruenceLevel.lean#L61). First used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
-### [Definition 2.1.1.D33](../long_paper.md#d-reduceAt) — `reduceAt`
+### [Definition 2.1.1.D34](../long_paper.md#d-reduceAt) — `reduceAt`
 
 Code: [Lib/Adelic/Adeles/CoprimeValuation.lean:100](../Lib/Adelic/Adeles/CoprimeValuation.lean#L100). First used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
-### [Definition 2.1.1.D34](../long_paper.md#d-stdLevelIndex) — `stdLevelIndex`
+### [Definition 2.1.1.D35](../long_paper.md#d-stdLevelIndex) — `stdLevelIndex`
 
 Code: [Lib/Adelic/Unitary/SpaceDefs.lean:206](../Lib/Adelic/Unitary/SpaceDefs.lean#L206). First used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
-### [Definition 2.1.1.D35](../long_paper.md#d-Ô) — `Ô`
+### [Definition 2.1.1.D36](../long_paper.md#d-Ô) — `Ô`
 
 Code: [Lib/Adelic/Adeles/CoprimeValuation.lean:95](../Lib/Adelic/Adeles/CoprimeValuation.lean#L95). First used in: [Theorem 2.1.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity/2.1.1_iterated-unfolding-identity).
 
@@ -1034,125 +1040,127 @@ Code: [units/0_riemann-hypothesis/support/Seesaw/GradingsOfY_2.lean:536](../unit
 
 Code: [units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean:240](../units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean#L240). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D13](../long_paper.md#d-Data-translatedUpsilon) — `Data.translatedUpsilon`
+### [Definition 2.1.D13](../long_paper.md#d-Data-reducedVacuum) — `Data.reducedVacuum`
+
+reduced vacuum：reduced vacuum V(t): the pure tensor over the pairs i ≤ ϱ of the operator τ_N (at the places dividing π_N) applied to the tensor of the vacua translated by t for lifts 2i+1 and 2i+2.
+
+Code: [units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean:575](../units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean#L575). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Definition 2.1.D14](../long_paper.md#d-Data-translatedUpsilon) — `Data.translatedUpsilon`
 
 Code: [units/0_riemann-hypothesis/support/Seesaw/GradingsOfY_2.lean:546](../units/0_riemann-hypothesis/support/Seesaw/GradingsOfY_2.lean#L546). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D14](../long_paper.md#d-Data-π) — `Data.π`
+### [Definition 2.1.D15](../long_paper.md#d-Data-π) — `Data.π`
 
 Code: [units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean:382](../units/0_riemann-hypothesis/support/Seesaw/IndexTypes.lean#L382). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D15](../long_paper.md#d-Gf-atPlace) — `Gf.atPlace`
+### [Definition 2.1.D16](../long_paper.md#d-Gf-atPlace) — `Gf.atPlace`
 
 Code: [Lib/Adelic/Unitary/SpaceDefs.lean:146](../Lib/Adelic/Unitary/SpaceDefs.lean#L146). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D16](../long_paper.md#d-Grading) — `Grading`
+### [Definition 2.1.D17](../long_paper.md#d-Grading) — `Grading`
 
 Code: [Lib/Weil/Periods/DegreeAndUnipotent.lean:30](../Lib/Weil/Periods/DegreeAndUnipotent.lean#L30). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D17](../long_paper.md#d-Grading-besselGroup) — `Grading.besselGroup`
+### [Definition 2.1.D18](../long_paper.md#d-Grading-besselGroup) — `Grading.besselGroup`
 
 Bessel subgroup：The Bessel (Fourier–Jacobi) subgroup of U(V)(𝔸) attached to a grading: the unipotent radical of the parabolic stabilising the isotropic flag of the string, extended by U(X).
 
 Code: [Lib/Weil/Periods/DegreeAndUnipotent.lean:66](../Lib/Weil/Periods/DegreeAndUnipotent.lean#L66). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D18](../long_paper.md#d-Grading-gradeOf) — `Grading.gradeOf`
+### [Definition 2.1.D19](../long_paper.md#d-Grading-gradeOf) — `Grading.gradeOf`
 
 Code: [Lib/Weil/Periods/DegreeAndUnipotent.lean:42](../Lib/Weil/Periods/DegreeAndUnipotent.lean#L42). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
-
-### [Definition 2.1.D19](../long_paper.md#d-Grading-inclX) — `Grading.inclX`
-
-Code: [Lib/Weil/Periods/DegreeAndUnipotent.lean:58](../Lib/Weil/Periods/DegreeAndUnipotent.lean#L58). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
 ### [Definition 2.1.D2](../long_paper.md#d-Data-TameChar-pow) — `Data.TameChar.pow`
 
 Code: [units/0_riemann-hypothesis/support/Exchange/LValueRatio.lean:227](../units/0_riemann-hypothesis/support/Exchange/LValueRatio.lean#L227). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D20](../long_paper.md#d-Grading-inclXFin) — `Grading.inclXFin`
+### [Definition 2.1.D20](../long_paper.md#d-Grading-inclX) — `Grading.inclX`
+
+Code: [Lib/Weil/Periods/DegreeAndUnipotent.lean:58](../Lib/Weil/Periods/DegreeAndUnipotent.lean#L58). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Definition 2.1.D21](../long_paper.md#d-Grading-inclXFin) — `Grading.inclXFin`
 
 Code: [Lib/Weil/Periods/FiniteBesselGroup.lean:154](../Lib/Weil/Periods/FiniteBesselGroup.lean#L154). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D21](../long_paper.md#d-Grading-ratBessel) — `Grading.ratBessel`
+### [Definition 2.1.D22](../long_paper.md#d-Grading-ratBessel) — `Grading.ratBessel`
 
 Code: [Lib/Weil/Periods/DegreeAndUnipotent.lean:71](../Lib/Weil/Periods/DegreeAndUnipotent.lean#L71). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D22](../long_paper.md#d-IsAdmissibleComb) — `IsAdmissibleComb`
+### [Definition 2.1.D23](../long_paper.md#d-IsAdmissibleComb) — `IsAdmissibleComb`
 
 admissible combination：z is an admissible combination of the vectors v(x) if z = Σ_x r(x)·v(x) for coefficients r that are admissible (support, integrality away from the modulus, and size at most B at every conjugate). Here, with v(x) the translate ψ(½c₀ȷαᾱx*x)ϱ(αx)θ° of the integral vacuum, full support, no modulus and denominator 0, it means a combination of translated integral vacua with Σ_x |σ(r(x))| ≤ B for all σ.
 
 Code: [units/0_riemann-hypothesis/support/Seesaw/AdmissibleComb.lean:120](../units/0_riemann-hypothesis/support/Seesaw/AdmissibleComb.lean#L120). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D23](../long_paper.md#d-Kernel) — `Kernel`
+### [Definition 2.1.D24](../long_paper.md#d-Kernel) — `Kernel`
 
 Code: [Lib/Weil/CompactLift/BranchingPeriod.lean:45](../Lib/Weil/CompactLift/BranchingPeriod.lean#L45). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D24](../long_paper.md#d-Kernel-lift) — `Kernel.lift`
+### [Definition 2.1.D25](../long_paper.md#d-Kernel-lift) — `Kernel.lift`
 
 Code: [Lib/Weil/CompactLift/BranchingPeriod.lean:71](../Lib/Weil/CompactLift/BranchingPeriod.lean#L71). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D25](../long_paper.md#d-Kw) — `Kw`
+### [Definition 2.1.D26](../long_paper.md#d-Kw) — `Kw`
 
 Code: [Lib/Adelic/Unitary/SpaceDefs.lean:71](../Lib/Adelic/Unitary/SpaceDefs.lean#L71). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D26](../long_paper.md#d-Parameters-intVacuum) — `Parameters.intVacuum`
+### [Definition 2.1.D27](../long_paper.md#d-Parameters-intVacuum) — `Parameters.intVacuum`
 
 Code: [units/0_riemann-hypothesis/support/Curve/IntegralVacuum.lean:309](../units/0_riemann-hypothesis/support/Curve/IntegralVacuum.lean#L309). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D27](../long_paper.md#d-Parameters-ϖ) — `Parameters.ϖ`
+### [Definition 2.1.D28](../long_paper.md#d-Parameters-ϖ) — `Parameters.ϖ`
 
 Code: [units/0_riemann-hypothesis/support/Data/Different_2.lean:130](../units/0_riemann-hypothesis/support/Data/Different_2.lean#L130). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D28](../long_paper.md#d-Space-finHeisOp) — `Space.finHeisOp`
+### [Definition 2.1.D29](../long_paper.md#d-Space-finHeisOp) — `Space.finHeisOp`
 
 Code: [Lib/Weil/Construction/PairDefs.lean:139](../Lib/Weil/Construction/PairDefs.lean#L139). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
-
-### [Definition 2.1.D29](../long_paper.md#d-Space-quotMeasure) — `Space.quotMeasure`
-
-Code: [Lib/Adelic/Reduction/Defs.lean:38](../Lib/Adelic/Reduction/Defs.lean#L38). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
 ### [Definition 2.1.D3](../long_paper.md#d-Data-borderU) — `Data.borderU`
 
 Code: [units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean:416](../units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean#L416). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D30](../long_paper.md#d-Subgroup-qms) — `Subgroup.qms`
+### [Definition 2.1.D30](../long_paper.md#d-Space-quotMeasure) — `Space.quotMeasure`
+
+Code: [Lib/Adelic/Reduction/Defs.lean:38](../Lib/Adelic/Reduction/Defs.lean#L38). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Definition 2.1.D31](../long_paper.md#d-Subgroup-qms) — `Subgroup.qms`
 
 Code: [Lib/General/Measure/SubgroupIntegral.lean:44](../Lib/General/Measure/SubgroupIntegral.lean#L44). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D31](../long_paper.md#d-TensorChain-lift) — `TensorChain.lift`
+### [Definition 2.1.D32](../long_paper.md#d-TensorChain-lift) — `TensorChain.lift`
 
 Code: [Lib/Weil/GaussSum/LocalHomUnit.lean:127](../Lib/Weil/GaussSum/LocalHomUnit.lean#L127). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D32](../long_paper.md#d-TensorChain-liftInPairs) — `TensorChain.liftInPairs`
+### [Definition 2.1.D33](../long_paper.md#d-TensorChain-liftInPairs) — `TensorChain.liftInPairs`
 
 Code: [Lib/Weil/GaussSum/LocalHomUnit.lean:122](../Lib/Weil/GaussSum/LocalHomUnit.lean#L122). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D33](../long_paper.md#d-TensorChain-map) — `TensorChain.map`
+### [Definition 2.1.D34](../long_paper.md#d-TensorChain-map) — `TensorChain.map`
 
 Code: [Lib/Weil/GaussSum/LocalHomUnit.lean:137](../Lib/Weil/GaussSum/LocalHomUnit.lean#L137). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D34](../long_paper.md#d-TensorChain-pure) — `TensorChain.pure`
+### [Definition 2.1.D35](../long_paper.md#d-TensorChain-pure) — `TensorChain.pure`
 
 Code: [Lib/Weil/GaussSum/LocalHomUnit.lean:117](../Lib/Weil/GaussSum/LocalHomUnit.lean#L117). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D35](../long_paper.md#d-U-conj) — `U.conj`
+### [Definition 2.1.D36](../long_paper.md#d-U-conj) — `U.conj`
 
 Code: [Lib/General/Groups/ValuationPair.lean:234](../Lib/General/Groups/ValuationPair.lean#L234). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D36](../long_paper.md#d-USign) — `USign`
+### [Definition 2.1.D37](../long_paper.md#d-USign) — `USign`
 
 Code: [Lib/General/Groups/ValuationPair.lean:192](../Lib/General/Groups/ValuationPair.lean#L192). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D37](../long_paper.md#d-algFormCoeff) — `algFormCoeff`
+### [Definition 2.1.D38](../long_paper.md#d-algFormCoeff) — `algFormCoeff`
 
 Code: [Lib/GLn/SchurModule/SchurOrthogonality.lean:20](../Lib/GLn/SchurModule/SchurOrthogonality.lean#L20). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D38](../long_paper.md#d-arrowProduct) — `arrowProduct`
+### [Definition 2.1.D39](../long_paper.md#d-arrowProduct) — `arrowProduct`
 
 Code: [Lib/Weil/DualPair/TwoEdgesOnePair.lean:85](../Lib/Weil/DualPair/TwoEdgesOnePair.lean#L85). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
-
-### [Definition 2.1.D39](../long_paper.md#d-arrowTensor) — `arrowTensor`
-
-Code: [Lib/Weil/DualPair/TwoEdgesOnePair.lean:97](../Lib/Weil/DualPair/TwoEdgesOnePair.lean#L97). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
 ### [Definition 2.1.D4](../long_paper.md#d-Data-branchExp) — `Data.branchExp`
 
@@ -1160,75 +1168,79 @@ branching exponent：branching exponent n_τ: the exponent of τ(π̄_N) removed
 
 Code: [units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean:406](../units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean#L406). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D40](../long_paper.md#d-chain) — `chain`
+### [Definition 2.1.D40](../long_paper.md#d-arrowTensor) — `arrowTensor`
+
+Code: [Lib/Weil/DualPair/TwoEdgesOnePair.lean:97](../Lib/Weil/DualPair/TwoEdgesOnePair.lean#L97). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Definition 2.1.D41](../long_paper.md#d-chain) — `chain`
 
 chain of theta lifts：Chain of theta lifts: the composite X_0 → X_1 → … → X_m of single theta lifts, the j-th with a given datum v_j.
 
 Code: [units/0_riemann-hypothesis/support/Seesaw/NamesAtSplitLevel.lean:496](../units/0_riemann-hypothesis/support/Seesaw/NamesAtSplitLevel.lean#L496). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D41](../long_paper.md#d-compUpTo) — `compUpTo`
+### [Definition 2.1.D42](../long_paper.md#d-compUpTo) — `compUpTo`
 
 Code: [Lib/Weil/GaussSum/LocalHomUnit.lean:87](../Lib/Weil/GaussSum/LocalHomUnit.lean#L87). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D42](../long_paper.md#d-conjWeylRep) — `conjWeylRep`
+### [Definition 2.1.D43](../long_paper.md#d-conjWeylRep) — `conjWeylRep`
 
 Code: [Lib/GLn/SchurModule/WeightRepBasic.lean:23](../Lib/GLn/SchurModule/WeightRepBasic.lean#L23). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D43](../long_paper.md#d-integralAway) — `integralAway`
+### [Definition 2.1.D44](../long_paper.md#d-integralAway) — `integralAway`
 
 Code: [units/0_riemann-hypothesis/support/Seesaw/LatticeAndTorsionDefs.lean:88](../units/0_riemann-hypothesis/support/Seesaw/LatticeAndTorsionDefs.lean#L88). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D44](../long_paper.md#d-lastPair) — `lastPair`
+### [Definition 2.1.D45](../long_paper.md#d-lastPair) — `lastPair`
 
 Code: [units/0_riemann-hypothesis/support/Seesaw/EdgePair_2.lean:389](../units/0_riemann-hypothesis/support/Seesaw/EdgePair_2.lean#L389). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D45](../long_paper.md#d-localLevel) — `localLevel`
+### [Definition 2.1.D46](../long_paper.md#d-localLevel) — `localLevel`
 
 Code: [Lib/Adelic/Unitary/SpaceDefs.lean:172](../Lib/Adelic/Unitary/SpaceDefs.lean#L172). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D46](../long_paper.md#d-rankTwist) — `rankTwist`
+### [Definition 2.1.D47](../long_paper.md#d-rankTwist) — `rankTwist`
 
 rank twist of a character：for an automorphic character a of U(1) and a rank n, the character a·υ^{⌊n/2⌋}, where υ is the fixed splitting character restricted to norm-one ideles.
 
 Code: [Lib/Weil/Construction/PairDefs.lean:285](../Lib/Weil/Construction/PairDefs.lean#L285). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D47](../long_paper.md#d-residueOverN) — `residueOverN`
+### [Definition 2.1.D48](../long_paper.md#d-residueOverN) — `residueOverN`
 
 Code: [units/0_riemann-hypothesis/support/Seesaw/NamesAtSplitLevel.lean:259](../units/0_riemann-hypothesis/support/Seesaw/NamesAtSplitLevel.lean#L259). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D48](../long_paper.md#d-signMatrix) — `signMatrix`
+### [Definition 2.1.D49](../long_paper.md#d-signMatrix) — `signMatrix`
 
 Code: [Lib/General/Groups/ValuationPair.lean:116](../Lib/General/Groups/ValuationPair.lean#L116). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
-
-### [Definition 2.1.D49](../long_paper.md#d-stackedTFin) — `stackedTFin`
-
-Code: [units/0_riemann-hypothesis/support/Seesaw/EdgePair_2.lean:270](../units/0_riemann-hypothesis/support/Seesaw/EdgePair_2.lean#L270). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
 ### [Definition 2.1.D5](../long_paper.md#d-Data-branching) — `Data.branching`
 
 Code: [units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean:386](../units/0_riemann-hypothesis/support/Columns/ColumnDefs.lean#L386). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D50](../long_paper.md#d-translateSum) — `translateSum`
+### [Definition 2.1.D50](../long_paper.md#d-stackedTFin) — `stackedTFin`
+
+Code: [units/0_riemann-hypothesis/support/Seesaw/EdgePair_2.lean:270](../units/0_riemann-hypothesis/support/Seesaw/EdgePair_2.lean#L270). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
+
+### [Definition 2.1.D51](../long_paper.md#d-translateSum) — `translateSum`
 
 Code: [units/0_riemann-hypothesis/support/Seesaw/NamesAtSplitLevel.lean:572](../units/0_riemann-hypothesis/support/Seesaw/NamesAtSplitLevel.lean#L572). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D51](../long_paper.md#d-translations) — `translations`
+### [Definition 2.1.D52](../long_paper.md#d-translations) — `translations`
 
 Code: [units/0_riemann-hypothesis/support/Seesaw/LatticeAndTorsionDefs.lean:110](../units/0_riemann-hypothesis/support/Seesaw/LatticeAndTorsionDefs.lean#L110). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D52](../long_paper.md#d-twoKernelAction) — `twoKernelAction`
+### [Definition 2.1.D53](../long_paper.md#d-twoKernelAction) — `twoKernelAction`
 
 Code: [units/0_riemann-hypothesis/support/Seesaw/NamesAtSplitLevel.lean:512](../units/0_riemann-hypothesis/support/Seesaw/NamesAtSplitLevel.lean#L512). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D53](../long_paper.md#d-weightedTranslations) — `weightedTranslations`
+### [Definition 2.1.D54](../long_paper.md#d-weightedTranslations) — `weightedTranslations`
 
 Code: [units/0_riemann-hypothesis/support/Seesaw/LatticeAndTorsionDefs.lean:104](../units/0_riemann-hypothesis/support/Seesaw/LatticeAndTorsionDefs.lean#L104). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D54](../long_paper.md#d-weylRep) — `weylRep`
+### [Definition 2.1.D55](../long_paper.md#d-weylRep) — `weylRep`
 
 Code: [Lib/GLn/SchurModule/RationalRep.lean:9](../Lib/GLn/SchurModule/RationalRep.lean#L9). First used in: [Theorem 2.1](../units/0_riemann-hypothesis/2_short-forms/2.1_seesaw-identity).
 
-### [Definition 2.1.D55](../long_paper.md#d-zeroTermFin) — `zeroTermFin`
+### [Definition 2.1.D56](../long_paper.md#d-zeroTermFin) — `zeroTermFin`
 
 finite zero term：The finite part of the zero term of a theta datum along a splitting of the space: a linear map from finite data on V to finite data on its degree-zero part V₀.
 
@@ -3180,37 +3192,41 @@ denominator：den(a) = [R : R ∩ a⁻¹R], the index in R of the r ∈ R with a
 
 Code: [Lib/General/LinearAlgebra/AdelicRingDefs.lean:92](../Lib/General/LinearAlgebra/AdelicRingDefs.lean#L92). First used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
 
-### [Definition 3.1.1.1.D28](../long_paper.md#d-genIndex) — `genIndex`
+### [Definition 3.1.1.1.D28](../long_paper.md#d-finHeadWeight) — `finHeadWeight`
+
+Code: [units/0_riemann-hypothesis/support/Filling/EichlerFlag.lean:163](../units/0_riemann-hypothesis/support/Filling/EichlerFlag.lean#L163). First used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Definition 3.1.1.1.D29](../long_paper.md#d-genIndex) — `genIndex`
 
 generalised index：[R : aR] for a unit a: the inverse of the module of a, that is, the factor by which multiplication by a⁻¹ scales Haar measure. It is 0 on non-units.
 
 Code: [Lib/General/Measure/HaarModulus.lean:70](../Lib/General/Measure/HaarModulus.lean#L70). First used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
 
-### [Definition 3.1.1.1.D29](../long_paper.md#d-integralOff) — `integralOff`
-
-Code: [Lib/Adelic/Adeles/FinitePlaceDensity.lean:23](../Lib/Adelic/Adeles/FinitePlaceDensity.lean#L23). First used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
-
 ### [Definition 3.1.1.1.D3](../long_paper.md#d-Filling-charOnPlaces) — `Filling.charOnPlaces`
 
 Code: [units/0_riemann-hypothesis/support/Filling/GlobalSieve.lean:146](../units/0_riemann-hypothesis/support/Filling/GlobalSieve.lean#L146). First used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
 
-### [Definition 3.1.1.1.D30](../long_paper.md#d-normCorrelation) — `normCorrelation`
+### [Definition 3.1.1.1.D30](../long_paper.md#d-integralOff) — `integralOff`
+
+Code: [Lib/Adelic/Adeles/FinitePlaceDensity.lean:23](../Lib/Adelic/Adeles/FinitePlaceDensity.lean#L23). First used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
+
+### [Definition 3.1.1.1.D31](../long_paper.md#d-normCorrelation) — `normCorrelation`
 
 Code: [units/0_riemann-hypothesis/support/Filling/BesselSystem.lean:104](../units/0_riemann-hypothesis/support/Filling/BesselSystem.lean#L104). First used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
 
-### [Definition 3.1.1.1.D31](../long_paper.md#d-padTuple) — `padTuple`
+### [Definition 3.1.1.1.D32](../long_paper.md#d-padTuple) — `padTuple`
 
 Code: [Lib/DiscreteSeries/Bruhat/BigCell.lean:69](../Lib/DiscreteSeries/Bruhat/BigCell.lean#L69). First used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
 
-### [Definition 3.1.1.1.D32](../long_paper.md#d-translatePairing) — `translatePairing`
+### [Definition 3.1.1.1.D33](../long_paper.md#d-translatePairing) — `translatePairing`
 
 Code: [units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean:82](../units/0_riemann-hypothesis/support/RealPlace/LocalTheorem.lean#L82). First used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
 
-### [Definition 3.1.1.1.D33](../long_paper.md#d-unitOrOne) — `unitOrOne`
+### [Definition 3.1.1.1.D34](../long_paper.md#d-unitOrOne) — `unitOrOne`
 
 Code: [Lib/DiscreteSeries/Bruhat/BigCell.lean:73](../Lib/DiscreteSeries/Bruhat/BigCell.lean#L73). First used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
 
-### [Definition 3.1.1.1.D34](../long_paper.md#d-weylElem) — `weylElem`
+### [Definition 3.1.1.1.D35](../long_paper.md#d-weylElem) — `weylElem`
 
 Code: [Lib/DiscreteSeries/Bruhat/FloorGroups.lean:52](../Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L52). First used in: [Theorem 3.1.1.1](../units/0_riemann-hypothesis/3_enough-forms/3.1_abstract-filling-theorem/3.1.1_second-moment-poincare-series/3.1.1.1_main-term-estimate-fixing-set).
 
@@ -5054,19 +5070,23 @@ character of a space of rank k：For a character μ of [U(1)] and k ∈ ℕ: the
 
 Code: [Lib/Weil/Construction/PairDefs.lean:281](../Lib/Weil/Construction/PairDefs.lean#L281). First used in: [Theorem 4.2.1.1.1.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.1_top-tower/4.2.1.1.1.1.1_exchange-criterion).
 
-### [Definition 4.2.1.1.1.1.1.D10](../long_paper.md#d-adaptedFrame) — `adaptedFrame`
+### [Definition 4.2.1.1.1.1.1.D10](../long_paper.md#d-WeilData-scaleIdele) — `WeilData.scaleIdele`
+
+Code: [Lib/General/NumberTheory/UpsilonValues.lean:47](../Lib/General/NumberTheory/UpsilonValues.lean#L47). First used in: [Theorem 4.2.1.1.1.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.1_top-tower/4.2.1.1.1.1.1_exchange-criterion).
+
+### [Definition 4.2.1.1.1.1.1.D11](../long_paper.md#d-adaptedFrame) — `adaptedFrame`
 
 integral frame of an adapted splitting：For an adapted splitting, the finite parts at the tame places of its adelic frame (l, k, ι) and of the dual frame, as mutually inverse integral matrices (L | K | I), (L′ ; K′ ; I′).
 
 Code: [Lib/Weil/MixedModel/EquivariantCoefficients.lean:110](../Lib/Weil/MixedModel/EquivariantCoefficients.lean#L110). First used in: [Theorem 4.2.1.1.1.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.1_top-tower/4.2.1.1.1.1.1_exchange-criterion).
 
-### [Definition 4.2.1.1.1.1.1.D11](../long_paper.md#d-invOnUnits) — `invOnUnits`
+### [Definition 4.2.1.1.1.1.1.D12](../long_paper.md#d-invOnUnits) — `invOnUnits`
 
 inverse character on units：χ⁻¹: y ↦ χ(y)⁻¹ if y is a unit, 0 otherwise.
 
 Code: [Lib/General/Topology/LocalDefs.lean:63](../Lib/General/Topology/LocalDefs.lean#L63). First used in: [Theorem 4.2.1.1.1.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.1_top-tower/4.2.1.1.1.1.1_exchange-criterion).
 
-### [Definition 4.2.1.1.1.1.1.D12](../long_paper.md#d-vacuumFactor) — `vacuumFactor`
+### [Definition 4.2.1.1.1.1.1.D13](../long_paper.md#d-vacuumFactor) — `vacuumFactor`
 
 vacuum factor：For an adapted splitting: the normalising scalar relating the vacuum of the pair to its slice at zero in the mixed model of the splitting.
 
@@ -5100,21 +5120,21 @@ theta term：The contribution to the Fourier coefficient of a theta integral fro
 
 Code: [Lib/Weil/DualPair/FourierCoefficient.lean:78](../Lib/Weil/DualPair/FourierCoefficient.lean#L78). First used in: [Theorem 4.2.1.1.1.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.1_top-tower/4.2.1.1.1.1.1_exchange-criterion).
 
-### [Definition 4.2.1.1.1.1.1.D7](../long_paper.md#d-SplitTameChar) — `SplitTameChar`
+### [Definition 4.2.1.1.1.1.1.D7](../long_paper.md#d-Space-coordMatrix) — `Space.coordMatrix`
+
+Code: [Lib/Weil/DualPair/KernelDecay.lean:18](../Lib/Weil/DualPair/KernelDecay.lean#L18). First used in: [Theorem 4.2.1.1.1.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.1_top-tower/4.2.1.1.1.1.1_exchange-criterion).
+
+### [Definition 4.2.1.1.1.1.1.D8](../long_paper.md#d-SplitTameChar) — `SplitTameChar`
 
 split tame character: a split tame character of weight μ consists of an automorphic character ν of U(1) of weight μ, where μ is required to be positive at every infinite place, whose tame part ψ = (ψ_w) is non-trivial exactly on a non-empty finite set S of finite places, with S disjoint from its complex conjugate. Its finite character χ is the product of the ψ_w on the units of ∏_{w∈S} O_w. In particular, if μ vanishes at some infinite place, there are no split tame characters of weight μ.
 
 Code: [Lib/ClassField/HeckeCharacter/LineParabolic.lean:27](../Lib/ClassField/HeckeCharacter/LineParabolic.lean#L27). First used in: [Theorem 4.2.1.1.1.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.1_top-tower/4.2.1.1.1.1.1_exchange-criterion).
 
-### [Definition 4.2.1.1.1.1.1.D8](../long_paper.md#d-U-blockSumOne) — `U.blockSumOne`
+### [Definition 4.2.1.1.1.1.1.D9](../long_paper.md#d-U-blockSumOne) — `U.blockSumOne`
 
 block sum for identity forms：The homomorphism U_m × U_n → U_{m+n}, (g, h) ↦ diag(g, h), between unitary groups of identity forms.
 
 Code: [Lib/Adelic/Witt/SpaceOperations.lean:130](../Lib/Adelic/Witt/SpaceOperations.lean#L130). First used in: [Theorem 4.2.1.1.1.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.1_top-tower/4.2.1.1.1.1.1_exchange-criterion).
-
-### [Definition 4.2.1.1.1.1.1.D9](../long_paper.md#d-WeilData-scaleIdele) — `WeilData.scaleIdele`
-
-Code: [Lib/General/NumberTheory/UpsilonValues.lean:47](../Lib/General/NumberTheory/UpsilonValues.lean#L47). First used in: [Theorem 4.2.1.1.1.1.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.2_determinant-chain-lifts-target-forms-is/4.2.1_triangle-lifts-descents/4.2.1.1_one-square/4.2.1.1.1_exchange-partner-data-implicit-constant/4.2.1.1.1.1_top-tower/4.2.1.1.1.1.1_exchange-criterion).
 
 ### [Definition 4.2.1.1.1.1.2.D1](../long_paper.md#d-Gf-supportedOn) — `Gf.supportedOn`
 
@@ -6363,25 +6383,29 @@ Code: [Lib/Adelic/CuspForms/CuspStep.lean:60](../Lib/Adelic/CuspForms/CuspStep.l
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/support/Exchange/GridMove.lean:385](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/support/Exchange/GridMove.lean#L385). First used in: [Theorem 4.4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0).
 
-### [Definition 4.4.1.D10](../long_paper.md#d-Data-pointDescent) — `Data.pointDescent`
+### [Definition 4.4.1.D10](../long_paper.md#d-Data-nodeLevel) — `Data.nodeLevel`
+
+Code: [units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean:463](../units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean#L463). First used in: [Theorem 4.4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0).
+
+### [Definition 4.4.1.D11](../long_paper.md#d-Data-pointDescent) — `Data.pointDescent`
 
 point descent：The map from forms at node (0, b+1) to forms at node (0, b) of a grid given by the transposed theta lift whose finite datum is the indicator of the standard inclusion modulo the triangle modulus, multiplied by the triangle weight w_b at node (0, b).
 
 Code: [units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean:507](../units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean#L507). First used in: [Theorem 4.4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0).
 
-### [Definition 4.4.1.D11](../long_paper.md#d-Data-tupleBound) — `Data.tupleBound`
+### [Definition 4.4.1.D12](../long_paper.md#d-Data-tupleBound) — `Data.tupleBound`
 
 Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/support/Exchange/GridMove.lean:417](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/support/Exchange/GridMove.lean#L417). First used in: [Theorem 4.4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0).
 
-### [Definition 4.4.1.D12](../long_paper.md#d-Space-ModerateWeight) — `Space.ModerateWeight`
+### [Definition 4.4.1.D13](../long_paper.md#d-Space-ModerateWeight) — `Space.ModerateWeight`
 
 Code: [Lib/Weil/DualPair/Lift.lean:25](../Lib/Weil/DualPair/Lift.lean#L25). First used in: [Theorem 4.4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0).
 
-### [Definition 4.4.1.D13](../long_paper.md#d-Space-periodPairing) — `Space.periodPairing`
+### [Definition 4.4.1.D14](../long_paper.md#d-Space-periodPairing) — `Space.periodPairing`
 
 Code: [Lib/Weil/CompactLift/RallisFormula.lean:134](../Lib/Weil/CompactLift/RallisFormula.lean#L134). First used in: [Theorem 4.4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0).
 
-### [Definition 4.4.1.D14](../long_paper.md#d-weightedChain) — `weightedChain`
+### [Definition 4.4.1.D15](../long_paper.md#d-weightedChain) — `weightedChain`
 
 weighted chain：The composite of the first n arrows of a row of a triangle, the k-th multiplied by its weight w_k.
 
@@ -6421,9 +6445,9 @@ composite descent：composite descent ι_b：For a twist ϑ and a grid, the comp
 
 Code: [units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean:514](../units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean#L514). First used in: [Theorem 4.4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0).
 
-### [Definition 4.4.1.D9](../long_paper.md#d-Data-nodeLevel) — `Data.nodeLevel`
+### [Definition 4.4.1.D9](../long_paper.md#d-Data-legDescents) — `Data.legDescents`
 
-Code: [units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean:463](../units/0_riemann-hypothesis/support/Seesaw/PairTensorData.lean#L463). First used in: [Theorem 4.4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0).
+Code: [units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/support/Exchange/GridMove_2.lean:399](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/support/Exchange/GridMove_2.lean#L399). First used in: [Theorem 4.4.1](../units/0_riemann-hypothesis/4_integral-forms-are-long/4.4_crude-rows/4.4.1_twisted-lift-pairings-are-stage-0).
 
 ### [Definition 4.4.2.1.D1](../long_paper.md#d-Data-GridDatum-bind) — `Data.GridDatum.bind`
 

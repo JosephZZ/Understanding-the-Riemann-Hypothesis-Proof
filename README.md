@@ -18,7 +18,7 @@ background library `src/Lib` is cited, not translated or re-proved.
 3. The Full Proof ([HTML](docs/journal.html)) — the proof written as a concise journal-style paper.
 4. [long_paper.md](long_paper.md) — the Detailed Proof in Human Language, a precise translation of
    the Lean proof into mathematics ([HTML](docs/long_paper.html)): one section per theorem,
-   Appendix A for propositions, lemmas and cited results, Appendix D for the 1,363 definitions.
+   Appendix A for propositions, lemmas and cited results, Appendix D for the 1,368 definitions.
 5. [units/](units/) — one folder per theorem, nested like the Detailed Proof's sections: `README.md`
    (explanation), `paper.md` (the theorem's section of the Detailed Proof), and its Lean code.
 
