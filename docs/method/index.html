@@ -307,12 +307,12 @@ if(L.indexOf(q)>=0)l=q;if(L.indexOf(l)<0)l=L[0];try{localStorage.setItem('rh-lan
    Concise: statement, key idea, then one folded "More" with the rest. */
 (function(){
 const S={
- en:{stmt:'Statement',idea:'Key idea',why:'Why it is needed',interp:'interpretation',kids:'Sub-theorems',props:'Propositions',lemmas:'Lemmas',
+ en:{plain:'In plain words',stmt:'Statement',idea:'Key idea',why:'Why it is needed',interp:'interpretation',kids:'Sub-theorems',props:'Propositions',lemmas:'Lemmas',
   longer:'Longer explanation',core:'Summary used by the AI method',more:'More',formal:'Detailed Proof',lean:'Lean',
   formalT:'Open this section in the Detailed Proof',leanT:'Lean declaration',journal:'Full Proof',journalT:'Open this theorem in the Full Proof',
   lemmaNote:n=>n+' routine result'+(n===1?'':'s')+' used here, proved here, in Appendix A of the Detailed Proof.',lemmaAll:'Open Appendix A',cited:'Cited results',citedNote:n=>n+' result'+(n===1?'':'s')+' cited from the background library (src/Lib), from the literature or standard; stated, not proved here. Hover for the source.',citedTag:'cited',provedTag:'proved here',what:'What is the problem',whyw:'Why it is needed',deps:'Dependencies',aiTag:'the summary given to the AI, verbatim',givenTag:'given to the AI',givenExtra:'Also given to the AI:',givenNote:'Marked “given to the AI”: in the receiver test the AI got the statements of the sub-theorems and of exactly these cited results, nothing else.',aiNote:'In the receiver test the AI got exactly this summary, the statement, and the statements of the results it cites, and had to rebuild the proof route from them.',coreZh:'Chinese translation',how:'How it is proved',crux:'The crux',cruxT:'technique',cruxC:'sub-problem',others:'Other sub-problems',precise:'Precise statement',mainline:'crux path',
   stale:'(English: the Chinese version of this field is being updated)'},
- zh:{stmt:'陈述',idea:'关键想法',why:'为什么需要它',interp:'解读',kids:'子定理',props:'命题',lemmas:'引理',
+ zh:{plain:'通俗地说',stmt:'陈述',idea:'关键想法',why:'为什么需要它',interp:'解读',kids:'子定理',props:'命题',lemmas:'引理',
   longer:'更长的讲解',core:'AI 方法使用的总结',more:'更多',formal:'详细证明',lean:'Lean',
   formalT:'在详细证明中打开本节',leanT:'Lean 声明',journal:'完整证明',journalT:'在完整证明中打开本定理',
   lemmaNote:n=>'本节用到 '+n+' 个常规结果，由本文在详细证明的附录 A 中证明。',lemmaAll:'打开附录 A',cited:'引用的结果',citedNote:n=>'引用了 '+n+' 个背景库（src/Lib）中的结果，来自文献或属于标准结果；只给陈述，不在此证明。鼠标停留可看出处。',citedTag:'引用',provedTag:'本文证明',what:'要解决什么问题',whyw:'为什么需要',deps:'依赖',aiTag:'AI 测试所用的总结原文',givenTag:'AI 测试中提供',givenExtra:'AI 测试中还提供了：',givenNote:'标“AI 测试中提供”的：接收者测试中，AI 拿到了子定理和这几条结果的陈述，其余都没有。',aiNote:'接收者测试中，AI 只拿到这段总结、定理陈述和它引用的结果的陈述，要据此重建证明路线。',coreZh:'中文译文',how:'怎么证',crux:'关键',cruxT:'技巧',cruxC:'子问题',others:'其他子问题',precise:'精确陈述',mainline:'难点主线',
@@ -332,6 +332,7 @@ function html(c,o){
  if(c.lean&&c.lean.name)h+=`<div class="tc-leanline" hidden>${L.leanT}: <code>${e(c.lean.name)}</code>${c.lean.url?` · <a href="${e(c.lean.url)}" target="_blank" rel="noopener"><code>${e(c.lean.ufile||c.lean.file)}${c.lean.uline?':'+c.lean.uline:''}</code> ↗</a>`:(c.lean.file?` · <code>${e(c.lean.file)}${c.lean.line?':'+c.lean.line:''}</code>`:'')}</div>`;
  if(c.title&&c.title!==c.question)h+=`<div class="tc-title">${e(c.title)}</div>`;
  const W=c.wwh;
+ if(W&&W.plain)h+=`<div class="tc-f tc-plain"><div class="tc-k">${L.plain}</div><div>${r(W.plain)}</div></div>`;
  if(W){const lk=x=>`<a href="#${e(x.id)}" ${o.go?o.go(x.id):''}>${e(x.label)}</a>`;
   if(W.what)h+=`<div class="tc-f tc-w"><div class="tc-k">${L.what}${W.spine?` <span class="tc-spine">${L.mainline}</span>`:''}</div><div>${r(W.what)}</div></div>`;
   else h+=`<div class="tc-f tc-w"><div class="tc-k">${L.stmt}${W.spine?` <span class="tc-spine">${L.mainline}</span>`:''}</div><div>${r(c.statement||'')}${st('one_sentence')}</div></div>`;
@@ -393,6 +394,7 @@ const CSS=`.tc{border:1px solid var(--tc-line,#e3dfd6);border-radius:10px;backgr
 .tc-dsub{margin:4px 0 10px}.tc-core{font-size:15px}.tc-core a{text-decoration:none;border-bottom:1px dotted currentColor}
 .tc-cited{font:600 10.5px system-ui,sans-serif;color:#55504a;border:1px dashed #8a837a;border-radius:4px;padding:0 4px;margin-left:2px}
 .tc-given{font:600 10.5px system-ui,sans-serif;color:var(--tc-acc,#8a3b12);border:1px solid currentColor;border-radius:4px;padding:0 4px;margin-left:4px;white-space:nowrap;vertical-align:1px}
+.tc-plain{background:var(--tc-pl,rgba(18,122,110,.07));border-left:3px solid var(--tc-nr,#127a6e);border-radius:6px;padding:6px 10px;font-size:15.5px}
 .tc-crux{background:var(--tc-cx,rgba(199,110,50,.09));border-left:3px solid var(--tc-acc,#8a3b12);border-radius:6px;padding:6px 10px;margin:8px 0}
 .tc-ck{font:600 12px system-ui,sans-serif;color:var(--tc-acc,#8a3b12);margin-bottom:2px}.tc-ck b{font-weight:700}
 .tc-oth ul{margin:2px 0 0;padding-left:18px;font-size:14.5px}.tc-oth li{margin:3px 0}
@@ -429,6 +431,7 @@ window.ThmCard={html,CSS,S};
 .tc-dsub{margin:4px 0 10px}.tc-core{font-size:15px}.tc-core a{text-decoration:none;border-bottom:1px dotted currentColor}
 .tc-cited{font:600 10.5px system-ui,sans-serif;color:#55504a;border:1px dashed #8a837a;border-radius:4px;padding:0 4px;margin-left:2px}
 .tc-given{font:600 10.5px system-ui,sans-serif;color:var(--tc-acc,#8a3b12);border:1px solid currentColor;border-radius:4px;padding:0 4px;margin-left:4px;white-space:nowrap;vertical-align:1px}
+.tc-plain{background:var(--tc-pl,rgba(18,122,110,.07));border-left:3px solid var(--tc-nr,#127a6e);border-radius:6px;padding:6px 10px;font-size:15.5px}
 .tc-crux{background:var(--tc-cx,rgba(199,110,50,.09));border-left:3px solid var(--tc-acc,#8a3b12);border-radius:6px;padding:6px 10px;margin:8px 0}
 .tc-ck{font:600 12px system-ui,sans-serif;color:var(--tc-acc,#8a3b12);margin-bottom:2px}.tc-ck b{font-weight:700}
 .tc-oth ul{margin:2px 0 0;padding-left:18px;font-size:14.5px}.tc-oth li{margin:3px 0}

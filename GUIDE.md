@@ -2,6 +2,12 @@
 
 The Main Theorem is the Riemann Hypothesis. The core of the proof establishes GRH for Dirichlet L-functions; RH is the case of ζ. The proof consists of 113 theorems (one per section, Theorem 1, Theorem 3.2, …), 179 propositions (named results that are not sections), 713 lemmas (routine results, in the appendix of the Detailed Proof in Human Language) and 867 cited results (Mathlib and the literature).
 
+## The idea in plain words
+
+In one sentence: the proof turns zeros into primes, and primes into a comparison of two sizes. If a Dirichlet L-function had a zero to the right of the critical line, then for some auxiliary prime d a smoothed count of certain primes would exceed its expected value by more than square-root size, for arbitrarily large x (Theorem 1 (§1)). To rule this out, the proof builds automorphic forms with algebraic-integer values and measures the same family twice. From above (Theorem 2 (§2)): the forms are divisible by high powers of the relevant primes, and dividing that out makes them small. From below (Theorem 4 (§4)): a height argument, through the product formula, shows that they cannot be too small. Theorem 3 (§3) supplies enough such forms. The excess in the prime count enters only the upper bound, so comparing the two bounds controls it.
+
+[Interpretation] Why this can work is easiest to see through Stepanov's proof of the Riemann Hypothesis for curves over finite fields. Stepanov builds an auxiliary polynomial that vanishes to high order at all the points being counted, and compares that with its degree. Over the integers there is nothing to differentiate, so high-order vanishing seems unavailable. Here divisibility takes its place: each theta lift is built from high derivatives of a theta function, whose factorials make it divisible by high powers of the primes that do not split in the auxiliary field (Theorem 2.3 (§2.3)). Chaining m lifts adds these up, so the excess in the prime count appears m times in the upper bound, while the error allowance it must fit into, measured per place, does not depend on m; the error bound therefore improves like 1/m. The lifts are not free, though: in the lower bound each lift gets only a 1/m share of the allowance while two of its costs grow with m (Theorem 4 (§4)), and in the upper bound the level prime costs about m² as well (Theorem 2 (§2)). On our reading (the sources do not state this; it is read off the inequalities between the parameters), these effects balance at a chain of about √x lifts, which gives square-root cancellation up to a factor x^ε, the strength the Riemann Hypothesis needs. The author's note singles out this choice, a chain of about √X lifts, each mimicking multiplicity, as the one step it offers to show what is surprising in the proof.
+
 ## The statement and the route
 
 The Main Theorem is the Riemann Hypothesis: if ζ(s) = 0 with s ≠ 1 and s not in {−2, −4, −6, …}, then Re s = 1/2. The core of the proof is the GRH step, Claim 0b in the Main Theorem's section: the generalized Riemann Hypothesis for Dirichlet L-functions, that is, for every Dirichlet character χ mod q and every ρ with Re ρ > 1/2 (ρ ≠ 1 if χ is principal), L(ρ, χ) ≠ 0. RH is the case of the trivial character mod 1, where L(s, χ) = ζ(s). Zeros with Re s > 1/2 are excluded directly, and zeros with Re s < 1/2 are reflected by the functional equation of ξ(s) = π^{−s/2}Γ(s/2)ζ(s) (Lemma 0.A6).
@@ -60,11 +66,11 @@ Proof Overview (this page): the route from the Riemann Hypothesis down the main 
 
 Navigable Explanation Graph: start at the Main Theorem and follow the "why" links down to any theorem. The left pane shows the tree of theorems in radial, outline or tree view. The right pane shows a card for the selected theorem with its statement, the key idea and why it is needed, followed by folds for its sub-theorems, propositions and lemmas, a longer explanation, and the summary used by the AI method. Icon links on the card open the theorem's section in the Detailed Proof and its Lean declaration.
 
+Full Proof (journal style): the whole proof as one paper of about 160 pages, written the way a journal prints it: new ideas proved in full, routine steps condensed. At the end of each section the corresponding part of the Detailed Proof can be expanded in place.
+
 Detailed Proof in Human Language: the precise mathematical translation of the Lean proof, with 113 theorems, one per section, and their propositions; the lemmas are in the appendices. The front matter, Statement of results and plan of the proof, states the Main Theorem and the theorems at depth 1 and 2; the list of theorems and propositions is at the end.
 
-AI Explanation Method: how the explanations and the Detailed Proof were made, in two tabs, Overview and Method details.
-
-Results: the results of the checks on the explanations and the Detailed Proof.
+AI Explanation Method: how the explanations and the Detailed Proof were made, in three tabs: Overview, Method details and Results, the results of the checks on the explanations and the Detailed Proof.
 
 Detected Issues in the Original Proof: places where a name or docstring of the original Lean code reads differently from what the code states; none of them affects correctness.
 

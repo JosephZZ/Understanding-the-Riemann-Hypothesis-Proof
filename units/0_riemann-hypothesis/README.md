@@ -14,7 +14,7 @@
 
 > **The crux** · sub-problem: **Matching covolume bounds** → [Theorem 2 · Short forms](2_short-forms/), [Theorem 4 · Integral forms are long](4_integral-forms-are-long/)
 >
-> The proof hinges on making the main height enter both bounds for the log of the squared covolume with the same coefficient. The upper bound counts the chosen lifts, so even a few missing dimensions could leave a height term that swamps the arithmetic remainder. [Theorem 2](2_short-forms/) brings the remainder into the upper bound, and [Theorem 4](4_integral-forms-are-long/) ties the same family to a lower bound at full dimension, so controlling the index and the missing dimensions lets the main height cancel.
+> The proof hinges on making the main height enter both bounds for the log of the squared covolume with the same coefficient. The upper bound counts the chosen lifts, so even a few missing dimensions could leave a height term that swamps the arithmetic remainder. [Theorem 2](2_short-forms/) brings the remainder into the upper bound, and [Theorem 4](4_integral-forms-are-long/) ties the same family to a lower bound at full dimension, so controlling the index and the missing dimensions lets the main height cancel. The remainder enters the upper bound once for each of the m lifts, while the allowance per a-place it must fit into, 𝓑/(a·#B) ≤ φ(N₀)(log b)⁴, does not grow with m (𝓑 itself grows with m through f); so the bound on the prime remainder improves like 1/m, and m ≈ √x gives the exponent −1/2 + O(ε).
 
 ### Depends on (13)
 
@@ -72,7 +72,7 @@ Also given to the AI: [Claim 0a](paper.md#l-0a)
 
 > **关键** · 子问题：**余体积的上下界** → [定理 2 · 短形式](2_short-forms/), [定理 4 · 整形式是长的](4_integral-forms-are-long/)
 >
-> 证明的关键在于让余体积平方的对数在上下界中有同样的主高度系数。上界按选出的提升个数累加，因此即使只差几个维度，残留的高度项也可能淹没算术余项。[定理 2](2_short-forms/) 把余项带入上界，[定理 4](4_integral-forms-are-long/) 则把同一族提升与按全空间维数计的下界联系起来，因此只要控制住指数和维数缺口，就能消去主高度项。
+> 证明的关键在于让余体积平方的对数在上下界中有同样的主高度系数。上界按选出的提升个数累加，因此即使只差几个维度，残留的高度项也可能淹没算术余项。[定理 2](2_short-forms/) 把余项带入上界，[定理 4](4_integral-forms-are-long/) 则把同一族提升与按全空间维数计的下界联系起来，因此只要控制住指数和维数缺口，就能消去主高度项。 余项在上界中对 m 个提升各出现一次，而它必须放进的每个 a-位的允许量 𝓑/(a·#B) ≤ φ(N₀)(log b)⁴ 不随 m 增长（𝓑 本身通过 f 随 m 增长）；因此素数余项的界按 1/m 改进，取 m ≈ √x 就得到指数 −1/2 + O(ε)。
 
 #### 依赖 (13)
 

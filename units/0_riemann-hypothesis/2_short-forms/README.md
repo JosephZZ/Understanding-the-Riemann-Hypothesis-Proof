@@ -14,7 +14,7 @@
 
 > **The crux** · sub-problem: **Divisibility with controlled index** → [Theorem 2.3 · Divisibility of the composite lift at a single prime](2.3_divisibility-composite-lift-single-prime/)
 >
-> The proof hinges on choosing one rational scale that cancels the prime gains in the size bound up to the allowed losses while keeping the index small. Divide out too little and the remaining gains can swamp the saving from the prime-sum remainder, while dividing out too much can leave denominators in the lifts. [Theorem 2.3](2.3_divisibility-composite-lift-single-prime/) lets the proof match each prime exponent to the gain it must cancel and keep the total index cost across translates within budget.
+> The proof hinges on choosing one rational scale that cancels the prime gains in the size bound up to the allowed losses while keeping the index small. Divide out too little and the remaining gains can swamp the saving from the prime-sum remainder, while dividing out too much can leave denominators in the lifts. [Theorem 2.3](2.3_divisibility-composite-lift-single-prime/) lets the proof match each prime exponent to the gain it must cancel and keep the total index cost across translates within budget. The factor m in −m·rem arises because each lift adds a top row whose size cost st(a) is offset by its prime divisibility Ask(a, τ) up to an expected amount ≈ a·(w̄ + G); the level prime N, with log N ≈ m·(w̄ + G), absorbs these expected amounts for all m stages at once, so only the deviation survives, once per lift.
 
 ### Depends on (16)
 
@@ -72,7 +72,7 @@
 
 > **关键** · 子问题：**指数可控的整除性** → [定理 2.3 · 复合提升在单个素数处的整除性](2.3_divisibility-composite-lift-single-prime/)
 >
-> 证明的难处在于选出同一个有理缩放因子，把大小上界中的各素数增益抵消到容许误差以内，同时控制指数。除得太少，残留的增益可能淹没素数和余项带来的节省，而除得太多，提升后的形式就可能带有分母。[定理 2.3](2.3_divisibility-composite-lift-single-prime/) 让证明能按需要抵消的增益选定各素数的幂次，并把所有平移合计的指数代价控制在预算内。
+> 证明的难处在于选出同一个有理缩放因子，把大小上界中的各素数增益抵消到容许误差以内，同时控制指数。除得太少，残留的增益可能淹没素数和余项带来的节省，而除得太多，提升后的形式就可能带有分母。[定理 2.3](2.3_divisibility-composite-lift-single-prime/) 让证明能按需要抵消的增益选定各素数的幂次，并把所有平移合计的指数代价控制在预算内。 −m·rem 中的因子 m 是这样来的：每个提升增加一行顶行，其大小代价 st(a) 被它的素数整除性 Ask(a, τ) 抵消，只差一个预期量 ≈ a·(w̄ + G)；水平素数 N（log N ≈ m·(w̄ + G)）一次性吸收全部 m 个阶段的这些预期量，于是只剩下偏差，每个提升一份。
 
 #### 依赖 (16)
 

@@ -14,7 +14,7 @@
 
 > **The crux** · sub-problem: **Adapted twists and the cost of one lift** → [Theorem 4.1 · Twists with few congruences](4.1_twists-few-congruences/), [Theorem 4.3 · The cost of one lift](4.3_cost-one-lift/)
 >
-> The proof hinges on getting a tight height bound for the inverse of the very determinant ratio that integrality controls. Choosing twists independently for the lifts could spoil exact cancellation, and accumulated congruence errors could bury the negative main term. [Theorem 4.1](4.1_twists-few-congruences/) supplies one twist per prime and embedding whose powers work at every stage, [Theorem 4.2](4.2_determinant-chain-lifts-target-forms-is/) ties the lift factors to the chain determinant, and [Theorem 4.3](4.3_cost-one-lift/) lets their contributions add up to the full negative main term within the error budget.
+> The proof hinges on getting a tight height bound for the inverse of the very determinant ratio that integrality controls. Choosing twists independently for the lifts could spoil exact cancellation, and accumulated congruence errors could bury the negative main term. [Theorem 4.1](4.1_twists-few-congruences/) supplies one twist per prime and embedding whose powers work at every stage, [Theorem 4.2](4.2_determinant-chain-lifts-target-forms-is/) ties the lift factors to the chain determinant, and [Theorem 4.3](4.3_cost-one-lift/) lets their contributions add up to the full negative main term within the error budget. [Theorem 4](./) splits the budget into B₀ = 𝓑/(m·k) per direction, and two per-lift costs grow with m: Lemma 4.1e needs 1.68·10⁹·m²·b·log b ≤ a(log b)³ and Claim 4.3.1d needs 704·m² ≤ x·Λ². Both are proved from m ≤ 2√x and would fail for m ≈ x. Together with a condition of the same kind at the level prime (Lemma 2.A3), they keep the chain near √x.
 
 ### Depends on (17)
 
@@ -66,7 +66,7 @@ Also given to the AI: `Data.heightLe_volume_rows`
 
 > **关键** · 子问题：**扭曲的选取与单步提升的代价** → [定理 4.1 · 同余较少的扭](4.1_twists-few-congruences/), [定理 4.3 · 单次提升的代价](4.3_cost-one-lift/)
 >
-> 证明的关键是对整性所控制的那个行列式比值的倒数给出足够精确的高度上界。若各步提升独立选取扭曲，两边相乘时就可能无法恰好抵消，累积的同余误差也可能淹没带负号的主项。[定理 4.1](4.1_twists-few-congruences/) 为每对素数和嵌入选出一个扭曲，其各次幂在相应步骤都适用，[定理 4.2](4.2_determinant-chain-lifts-target-forms-is/) 把各步提升的因子与整条链的行列式联系起来，[定理 4.3](4.3_cost-one-lift/) 则让各步的贡献相加后保留完整的负主项，并把误差控制在预算内。
+> 证明的关键是对整性所控制的那个行列式比值的倒数给出足够精确的高度上界。若各步提升独立选取扭曲，两边相乘时就可能无法恰好抵消，累积的同余误差也可能淹没带负号的主项。[定理 4.1](4.1_twists-few-congruences/) 为每对素数和嵌入选出一个扭曲，其各次幂在相应步骤都适用，[定理 4.2](4.2_determinant-chain-lifts-target-forms-is/) 把各步提升的因子与整条链的行列式联系起来，[定理 4.3](4.3_cost-one-lift/) 则让各步的贡献相加后保留完整的负主项，并把误差控制在预算内。 [定理 4](./) 把预算按方向分成 B₀ = 𝓑/(m·k)，而每个提升有两项代价随 m 增长：引理 4.1e 需要 1.68·10⁹·m²·b·log b ≤ a(log b)³，断言 4.3.1d 需要 704·m² ≤ x·Λ²。两者都由 m ≤ 2√x 证明，在 m ≈ x 时会不成立。连同水平素数处的同类条件（引理 2.A3），它们把链长限制在 √x 附近。
 
 #### 依赖 (17)
 

@@ -14,7 +14,7 @@
 
 > **The crux** · technique: **Place-by-place comparison of jet exponents with the gain**
 >
-> At small non-split primes, the jet exponents must still cover the gain up to the allowed loss after subtracting interactions between columns at paired places. A coarse bound on these subtractions can leave too few powers of p to guarantee the required divisibility of the composite lift. The place-by-place comparison expands the weighted column count as a geometric series and matches what survives subtraction to the gain at each place and exponent. This isolates collisions between unprotected tops as the only losses that may exceed the allowance.
+> At small non-split primes, the jet exponents must still cover the gain up to the allowed loss after subtracting interactions between columns at paired places. A coarse bound on these subtractions can leave too few powers of p to guarantee the required divisibility of the composite lift. The place-by-place comparison expands the weighted column count as a geometric series and matches what survives subtraction to the gain at each place and exponent. This isolates collisions between unprotected tops as the only losses that may exceed the allowance. The jet exponents of the m lifts add along the chain, so the guaranteed gain is gain(p) = m·(Σ_τ ask_p(a, τ) + k·F(p)), one copy per lift.
 
 ### Depends on (47)
 
@@ -80,7 +80,7 @@ Also given to the AI: [Claim 2.3a](paper.md#l-3-3a) · [Lemma 2.3h](paper.md#l-3
 
 > **关键** · 技巧：**逐处比较喷射指数与增益**
 >
-> 在较小的非分裂素数处，扣除配对位置之间的列相互作用后，喷射指数仍须达到增益所要求的水平，差额只能在允许损失之内。若对扣除项估计过粗，所得的 p 的幂次就可能不足以保证复合提升所需的整除性。逐位置比较法将列的加权计数展开成几何级数，再按位置和指数把扣除后的余量与增益逐项对应起来。这样便看出，只有两个未受保护的顶位发生碰撞，才可能使损失超出限额。
+> 在较小的非分裂素数处，扣除配对位置之间的列相互作用后，喷射指数仍须达到增益所要求的水平，差额只能在允许损失之内。若对扣除项估计过粗，所得的 p 的幂次就可能不足以保证复合提升所需的整除性。逐位置比较法将列的加权计数展开成几何级数，再按位置和指数把扣除后的余量与增益逐项对应起来。这样便看出，只有两个未受保护的顶位发生碰撞，才可能使损失超出限额。 m 个提升的 jet 指数沿链相加，因此保证的增益为 gain(p) = m·(Σ_τ ask_p(a, τ) + k·F(p))，每个提升一份。
 
 #### 依赖 (47)
 
