@@ -1,5 +1,7 @@
 # Understanding the Riemann Hypothesis Proof
 
+> **To see the results, [click on this site](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/).** The site is rendered from the content in this repository.
+
 A human-readable account of a Lean 4 proof whose root theorem is Mathlib's `RiemannHypothesis`.
 The proof is Levent Alpöge's, with Claude: it was released at <https://alpo.ge> with the note
 <https://alpo.ge/remark.pdf>. We work from its compact version, `grh-compact` in
@@ -12,7 +14,7 @@ background library `src/Lib` is cited, not translated or re-proved.
 
 ## How to read it
 
-1. [GUIDE.md](GUIDE.md) — the Proof Overview: the statement, the route of the proof, the key tricks.
+1. The Proof Overview ([site](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/overview.html), also [GUIDE.md](GUIDE.md)): the statement, the route of the proof, the key tricks.
 2. The Explanation Graph ([site](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/), also in [docs/](docs/)) — the tree of theorems with the
    explanation of every theorem, its propositions and the definitions at hand.
 3. The Full Proof ([HTML](docs/journal.html)) — the proof written as a concise journal-style paper.

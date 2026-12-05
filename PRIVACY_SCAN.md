@@ -1,23 +1,21 @@
 # Privacy scan
 
-Scanned 1981 files of this repository (git-ignored `.lake/`, `.local/` and tool state excluded) and 0 files of the artifact package (the release archives member by member, plus its top-level files; the unpacked `units/` tree is the archive content).
+Scanned 1983 files of this repository (git-ignored `.lake/`, `.local/` and tool state excluded) and 0 files of the artifact package (the release archives member by member, plus its top-level files; the unpacked `units/` tree is the archive content).
 
 Every remaining hit is listed for review. Expected hits: the word "user" in pipeline prompts and in mathematical prose ("users of a lemma"); identifiers should be zero.
 
 | category | hits | files |
 |---|---|---|
 | username | 1 | 1 |
-| word: user | 18 | 7 |
+| word: user | 16 | 6 |
 | word: users | 40 | 10 |
 
 ## username (1)
 
 - `product/LICENSE:3` — Zi…(6 chars) (masked)
 
-## word: user (18)
+## word: user (16)
 
-- `product/docs/index.html:57` — #graph svg{width:100%;height:100%;display:block;user-select:none}
-- `product/docs/index.html:63` — px;flex:none;color:var(--muted);text-align:center;user-select:none}
 - `product/docs/reader.html:57` — #graph svg{width:100%;height:100%;display:block;user-select:none}
 - `product/docs/reader.html:63` — px;flex:none;color:var(--muted);text-align:center;user-select:none}
 - `product/tools/artifacts/build_artifacts.py:118` — USER_PAREN = re.compile(r'\s*\((?:[^()]*?)\b(?:user\|users)\b(?:[^()]*?)\)', re.I)
