@@ -68,7 +68,7 @@ Also given to the AI: [Theorem 4.2.1.1.1.1.1.A5](../../../../../../../../long_pa
 
 ### Links
 
-- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.2.1.1.1.1.2>
+- Proof Breakdown card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.2.1.1.1.1.2>
 - Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.2.1.1.1.2)
 - Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../../../../long_paper.md#u-U0-5-2-1-1-1-1-2))
 - Lean: `exists_stdExchange_removing_planes` (see Files below)

@@ -239,7 +239,7 @@ def known_head(u, v, rec):
 
 
 def files_nav(u, v, rec, d, T, folder, L, index, unit_decls, assets, site):
-    def nav0(x):   # the site's label and title (the Explanation Graph card header)
+    def nav0(x):   # the site's label and title (the Proof Breakdown card header)
         if site and x in site.N:
             return f'{site.N[x]["label"]} · {site.N[x]["title"]}'
         return f'{L[x]["label"]}: {L[x]["title"]}'
@@ -308,7 +308,7 @@ def files_nav(u, v, rec, d, T, folder, L, index, unit_decls, assets, site):
     return out
 
 # ---------------------------------------------------------------------------------- site cards
-# The per-theorem README mirrors the theorem card of the Explanation Graph (reader/app/thmcard.js, filled by
+# The per-theorem README mirrors the theorem card of the Proof Breakdown (reader/app/thmcard.js, filled by
 # reader/app/reader.js unitHtml from the DATA that site-v1/build_site.py writes into reader.html). The data is read
 # from the built site page, so every text (statement, why, summary, crux, dependencies) is the one the site shows.
 SITE_TEXT = {
@@ -325,7 +325,7 @@ SITE_TEXT = {
                lemmaAll='Open Appendix A', cited='Cited results', citedTag='cited',
                citedNote=lambda n: f'{n} result{"" if n == 1 else "s"} cited from the background library (src/Lib), from the literature or standard; stated, not proved here.',
                tier='Novelty', tiers=dict(KEY='new idea', TECHNICAL='technical', ROUTINE='routine'),
-               links='Links', card='Explanation Graph card', journal='Full Proof (journal style)',
+               links='Links', card='Proof Breakdown card', journal='Full Proof (journal style)',
                journalT='this theorem in the Full Proof', formal='Detailed Proof', formalT='this theorem\'s section',
                lp='in the whole Detailed Proof', lean='Lean', leanT='see Files below', mainline='crux path',
                spineNote='on the crux path'),
@@ -653,10 +653,10 @@ def num_key(n):
 
 
 SITE = WORK / 'site-v1'
-GUIDE_TERMS = [   # terminology (Proof Overview / Explanation Graph / Detailed Proof ...)
+GUIDE_TERMS = [   # terminology (Proof Roadmap / Proof Breakdown / Detailed Proof ...)
     ('The proof of the Riemann Hypothesis — a reading guide',
-     'The proof of the Riemann Hypothesis — Proof Overview'),
-    ('Read is an interactive map', 'The Explanation Graph is an interactive map'),
+     'The proof of the Riemann Hypothesis — Proof Roadmap'),
+    ('Read is an interactive map', 'The Proof Breakdown is an interactive map'),
     ('The long paper is the complete rigorous proof, one section per result, with appendices for '
      'auxiliary lemmas and definitions',
      'The Detailed Proof in Human Language is a precise translation of the Lean proof into mathematics, one section per '
@@ -743,8 +743,8 @@ background library `src/Lib` is cited, not translated or re-proved.
 
 ## How to read it
 
-1. The Proof Overview ([site]({PAGES}overview.html), also [GUIDE.md](GUIDE.md)): the statement, the route of the proof, the key tricks.
-2. The Explanation Graph ([site]({PAGES}), also in [docs/](docs/)) — the tree of theorems with the
+1. The Proof Roadmap ([site]({PAGES}overview.html), also [GUIDE.md](GUIDE.md)): the statement, the route of the proof, the key tricks.
+2. The Proof Breakdown ([site]({PAGES}), also in [docs/](docs/)) — the tree of theorems with the
    explanation of every theorem, its propositions and the definitions at hand.
 3. The Full Proof ([HTML](docs/journal.html)) — the proof written as a concise journal-style paper.
 4. [long_paper.md](long_paper.md) — the Detailed Proof in Human Language, a precise translation of
@@ -800,8 +800,8 @@ a proof that its statement is equivalent to the original Lean statement (`fideli
 - `Lib/` — the background library of the original project, unchanged.
 - `library/` — the library of propositions, lemmas and cited results (Appendix A entries with their
   statements and code locations) and the definitions.
-- `long_paper.md` (the Detailed Proof in Human Language), `GUIDE.md` (the Proof Overview), `ORIGINAL_PROOF_ISSUES.md`,
-  `docs/` (the site: Proof Overview, Explanation Graph, Full Proof (journal style), Detailed Proof
+- `long_paper.md` (the Detailed Proof in Human Language), `GUIDE.md` (the Proof Roadmap), `ORIGINAL_PROOF_ISSUES.md`,
+  `docs/` (the site: Proof Roadmap, Proof Breakdown, Full Proof (journal style), Detailed Proof
   in Human Language, Detected Issues in the Original Proof, AI Explanation Method, Results).
 - `index.tsv` — every Lean declaration → its file and line here and in the original project;
   `units.tsv` — every theorem → section, label, folder.

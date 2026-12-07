@@ -55,7 +55,7 @@ Also given to the AI: [Lemma 4.3.1.3a](../4.3.1_comparison-forms/4.3.1.3_integra
 
 ### Links
 
-- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.3.2>
+- Proof Breakdown card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.5.3.2>
 - Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-4.3.2)
 - Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../long_paper.md#u-U0-5-3-2))
 - Lean: `Data.heightLe_inv_heckeValueProd_div` (see Files below)

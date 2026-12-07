@@ -78,7 +78,7 @@ Also given to the AI: [Theorem 2.1.2.A6](../../../../../long_paper.md#a-theta_ar
 
 ### Links
 
-- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.3.1.4>
+- Proof Breakdown card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.3.1.4>
 - Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-2.1.2)
 - Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../../long_paper.md#u-U0-3-1-4))
 - Lean: `ArrowPair.integral_constTermAtT_mul` (see Files below)

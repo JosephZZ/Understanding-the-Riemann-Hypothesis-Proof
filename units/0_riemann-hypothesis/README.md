@@ -49,7 +49,7 @@ Also given to the AI: [Claim 0a](paper.md#l-0a)
 
 ### Links
 
-- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0>
+- Proof Breakdown card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0>
 - Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-0)
 - Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../long_paper.md#u-U0))
 - Lean: `riemannHypothesis` (see Files below)

@@ -57,7 +57,7 @@ Also given to the AI: [Claim 2.3a](paper.md#l-3-3a) · [Lemma 2.3h](paper.md#l-3
 
 ### Links
 
-- Explanation Graph card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.3.3>
+- Proof Breakdown card: <https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/reader.html?unit=U0.3.3>
 - Full Proof (journal style): [this theorem in the Full Proof](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/journal.html#j-2.3)
 - Detailed Proof: [this theorem's section](paper.md) ([in the whole Detailed Proof](../../../../long_paper.md#u-U0-3-3))
 - Lean: `Data.exists_indexDvd_Bmu_divisible` (see Files below)
