@@ -10,7 +10,9 @@ The Main Theorem is the Riemann Hypothesis; the proof establishes the generalize
 6. Back to the count at x
 7. One-sided criterion
 
-## Background: what any reader of a proof of RH brings
+## Background
+
+### What any reader of an RH proof brings
 
 Dirichlet L-functions and GRH. For a Dirichlet character χ mod q, L(s, χ) = Σ χ(n)n^{−s} has an Euler product, continues to the whole plane (with a simple pole at s = 1 when χ is principal), satisfies a functional equation s ↔ 1 − s when χ is primitive, and has no zeros on Re s = 1. GRH says L(ρ, χ) ≠ 0 whenever Re ρ > 1/2 (ρ ≠ 1 if χ is principal). RH is the case of the trivial character, where L(s, χ) = ζ(s); non-trivial zeros with Re s < 1/2 are reflected to Re s > 1/2 by ξ(s) = ξ(1 − s), where ξ(s) = π^{−s/2}Γ(s/2)ζ(s).
 
@@ -20,7 +22,7 @@ One-sided criteria (Landau). Landau's theorem says that if a function A(v) is ev
 
 Number fields. Splitting of primes in an imaginary quadratic field K = ℚ(√−d); cyclotomic fields and their places; and the product formula: for a non-zero algebraic number α, the product of its suitably normalised absolute values over all places is 1.
 
-## Background: the existing tools this proof's idea rests on
+### The existing tools the proof rests on
 
 Stepanov's method. For a curve C of genus g over 𝔽_q, RH is equivalent to |#C(𝔽_{qⁿ}) − qⁿ − 1| ≤ 2g·q^{n/2} for all n. Stepanov's method (also in Bombieri's form) builds an auxiliary function that vanishes to high order M at every point to be counted, while its degree stays controlled. Counting zeros with multiplicity against the degree bounds the number of points; the best choice is M ≈ √q, which gives the √q error. The key resource is multiplicity, vanishing to high order: Stepanov obtained it with (Hasse) derivatives, Bombieri with p-th powers and the Frobenius.
 
@@ -38,7 +40,7 @@ Poincaré series (Godement): averaging a function over a group produces automorp
 
 Technical inputs. The proof as written also needs Hecke operators; Galois representations attached to forms on definite unitary groups with local–global compatibility; Ribet's method, which bounds congruences between forms by Bloch–Kato Selmer groups, with Taylor–Wiles auxiliary primes and Katz's p-adic L-functions for CM fields; Labesse's base change for unitary groups; and Siegel's lemma, Behrend's construction, Hadamard's inequality and Siegel–Walfisz. In our judgement these are essential to the proof as written but not to its idea.
 
-## Background: the author's account
+### The author’s account
 
 Alpöge's note describes the argument as "a descendant of Stepanov's". Multiplicity, he writes, is hard to find over the integers, "corresponding to something like differentiating whole numbers". The "simple, new, Fourier-analytic ideas" of a toy setting led them to examine chaining theta lifts, so that the same tricks would recur "in a natively automorphic manner", each lift mimicking multiplicity. His one showcase line: for a von Mangoldt sum of length X, the length of the chain that Claude suggested was √X ("And yet, what else could it be?").
 
@@ -48,19 +50,19 @@ The note's timeline, which Claude compiled and which the author says he may revi
 
 With this background the proof can be said in four steps. First, zeros to primes: a zero of a Dirichlet L-function to the right of the critical line would make a smoothed count of certain prime powers exceed its expected value by more than square-root size, for arbitrarily large x (Theorem 1 (§1)). Second, primes to forms: that excess is measured by automorphic forms with algebraic-integer values on unitary groups, built from Poincaré series and theta lifts. Third, in the author's terms Stepanov over the integers: these forms are divisible by high powers of the relevant primes, so after dividing that out they are small (Theorem 2 (§2)); being non-zero and algebraic, they cannot be too small (Theorem 4 (§4)); the excess appears only in the upper bound, so comparing the two controls it. Fourth, multiplicity: a chain of m theta lifts multiplies the divisibility by m, so the error falls like 1/m, and m ≈ √x gives square-root cancellation up to a factor x^ε, the strength RH needs.
 
-**1. Short forms.** One rational rescaling sends integral forms to target forms whose lift chains have log-size at most the main amount minus m times the remainder, with small index. Theta Taylor coefficients are divisible by factorial-sized powers of each non-split prime, once per lift; dividing this out keeps integrality and shrinks size. A level prime absorbs the expected divisibility, leaving the remainder once per lift. Why: Upper bound; brings the remainder in.
+**1. Short forms.** One rational rescaling sends integral forms to target forms whose lift chains have log-size at most the input size plus the main amount minus m times the remainder, up to a small allowance, with small index. Theta coefficients times factorials gain, once per lift, factorial-sized divisibility at each non-split prime below a cutoff; dividing it out keeps integrality on a controlled-index submodule and shrinks size. A level prime absorbs the expected net cost, leaving the remainder once per lift. Why: Upper bound; brings the remainder in.
 
-**2. Enough forms.** Few translates of Poincaré series images span all but a tiny fraction of the target forms, within the index allowance. Why: Theorem 4 needs a nearly spanning family.
+**2. Enough forms.** Few translates of Poincaré series images span all but a tiny fraction of the target forms, within the index allowance. Why: Theorem 4 needs it.
 
-**3. Integral forms are long.** A nearly spanning family of small index has log Gram determinant, plus twice its index, at least the dimension times the main amount, up to small error. Per prime, an adapted twist costs each lift its share of the main amount, since some theta Taylor coefficient is no more divisible than its factorial predicts; integrality bounds the ratio the other way; the product formula reconciles them. Why: Lower bound with the same main amount.
+**3. Integral forms are long.** For a nearly spanning family of small index, any common upper bound for its log Gram determinants over all conjugates, plus twice its index, is at least the dimension times the main amount, up to small error. Per prime, an adapted twist makes each lift cost its share (some theta coefficient is no more divisible than its factorial predicts); integrality bounds the other way; the product formula reconciles them. Why: Lower bound with the same main amount.
 
-**4. The comparison.** Theorems 2 and 3 give a nearly spanning independent family of target forms (algebraic modular forms on a definite unitary group). By Hadamard, the log Gram determinant of their lift chains is at most, per form, the main amount minus m times the forms' remainder; Theorem 4 bounds it below by the main amount per dimension. So m times the remainder is at most an allowance that, per place, is a tiny power of x. The new idea: the forms are small because highly divisible, yet not too small, being non-zero and algebraic. Why: This is where the remainder is bounded. (Analogy: Shaped like Stepanov's method)
+**4. The comparison.** Theorems 2 and 3 give a nearly spanning family of target forms. By Hadamard, the log Gram determinant of their lift chains is at most, per form, the main amount minus m times the forms' remainder, plus a small error, at every conjugate; Theorem 4 shows that such a common upper bound, plus twice the index, is at least about the main amount per dimension. So m times the remainder, divided by the normalising factor, is at most a tiny power of x. The new idea: the forms are small because highly divisible, yet not too small, being non-zero and algebraic. Why: Here the remainder is bounded. (Analogy: Shaped like Stepanov's method)
 
-**5. Number of layers: about √x.** The remainder enters once per lift but the allowance does not grow with m, so the bound improves like 1/m; m about √x gives square-root size up to a tiny power. Per-lift costs in Theorem 4 grow like m², forbidding longer chains. Why: Sets the exponent 1/2. (Analogy: As Stepanov's multiplicity about √q gives the √q error)
+**5. Number of layers: about √x.** The remainder enters once per lift but the allowance, after normalisation, does not grow with m, so the bound improves like 1/m; m about √x gives square-root size up to a tiny power. Per-lift costs in Theorem 4 grow like m², so m is kept at most about 2√x. Why: Sets the exponent 1/2. (Analogy: As Stepanov's multiplicity about √q gives the √q error)
 
-**6. Back to the count at x.** For each large x, data exist: the number m of lifts, a far larger scale, a second scale, many places of a cyclotomic field. The forms' remainder is exactly a multiple of the remainder at x plus a correction at the second scale, which a well-chosen second scale makes negligible from above. Why: Turns the comparison into the bound Theorem 1 needs.
+**6. Back to the count at x.** For each large x there are data (the number m of lifts, two scales, places of a cyclotomic field) for which the remainder at x equals the forms' remainder over a fixed multiple, plus a correction that a well-chosen second scale makes negligible from above. Why: Gives the bound Theorem 1 needs.
 
-**7. One-sided criterion.** If, for every prime d in a suitable class, the remainder at x is below 1/√x times a tiny power of x, no Dirichlet L-function of that modulus vanishes right of 1/2 plus a small margin. A zero-density estimate picks d whose quadratic twists vanish nowhere near the putative zero; remaining poles of the remainder's Laplace transform have real residues of one sign, which Landau's theorem excludes. Why: The arithmetic gives only an upper bound.
+**7. One-sided criterion.** If, for every prime d in a suitable class, the remainder at x is below 1/√x times a tiny power of x, no Dirichlet L-function of that modulus vanishes right of 1/2 plus a small margin. A zero-density estimate picks d whose twists vanish nowhere near the putative zero; the transform's real residues then have one sign, and Landau's theorem rules the zero out. Why: The arithmetic gives only an upper bound.
 
 ## What is new
 

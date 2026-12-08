@@ -1,6 +1,6 @@
 # Privacy scan
 
-Scanned 1984 files of this repository (git-ignored `.lake/`, `.local/` and tool state excluded) and 0 files of the artifact package (the release archives member by member, plus its top-level files; the unpacked `units/` tree is the archive content).
+Scanned 1987 files of this repository (git-ignored `.lake/`, `.local/` and tool state excluded) and 0 files of the artifact package (the release archives member by member, plus its top-level files; the unpacked `units/` tree is the archive content).
 
 Every remaining hit is listed for review. Expected hits: the word "user" in pipeline prompts and in mathematical prose ("users of a lemma"); identifiers should be zero.
 
@@ -40,7 +40,7 @@ Every remaining hit is listed for review. Expected hits: the word "user" in pipe
 - `product/BUILD_REPORT.md:173` — in the unit (the most specific common unit); its users import the unit's file \|
 - `product/BUILD_REPORT.md:188` — \| private declaration in the same file as all its users \|
 - `product/BUILD_REPORT.md:824` — Lib/Cohomology/ProperBaseChange/KummerLine.lean; users: ['exists_noetherian_fg_filtration'] in Lib/Cohom
-- `product/docs/method/index.html:726` — llest cluster containing this theorem and all its users; nothing outside the range is touched; other decl
+- `product/docs/method/index.html:727` — llest cluster containing this theorem and all its users; nothing outside the range is touched; other decl
 - `product/tools/artifacts/build_artifacts.py:118` — ER_PAREN = re.compile(r'\s*\((?:[^()]*?)\b(?:user\|users)\b(?:[^()]*?)\)', re.I)
 - `product/tools/artifacts/redact.py:25` — ('path', re.compile(r'/Users/(?:' + '\|'.join(_U) + r')(?=/\|\b)', re.I), '<home
 - `product/tools/build_report.py:37` — in the unit (the most specific common unit); its users import '
