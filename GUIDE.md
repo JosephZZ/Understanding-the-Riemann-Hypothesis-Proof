@@ -6,7 +6,7 @@ The Main Theorem is the Riemann Hypothesis; the proof establishes the generalize
 2. Enough forms
 3. Integral forms are long
 4. The comparison
-5. Chain length about √x
+5. Number of layers: about √x
 6. Back to the count at x
 7. One-sided criterion
 
@@ -56,7 +56,7 @@ With this background the proof can be said in four steps. First, zeros to primes
 
 **4. The comparison.** Theorems 2 and 3 give a nearly spanning independent family of target forms (algebraic modular forms on a definite unitary group). By Hadamard, the log Gram determinant of their lift chains is at most, per form, the main amount minus m times the forms' remainder; Theorem 4 bounds it below by the main amount per dimension. So m times the remainder is at most an allowance that, per place, is a tiny power of x. The new idea: the forms are small because highly divisible, yet not too small, being non-zero and algebraic. Why: This is where the remainder is bounded. (Analogy: Shaped like Stepanov's method)
 
-**5. Chain length about √x.** The remainder enters once per lift but the allowance does not grow with m, so the bound improves like 1/m; m about √x gives square-root size up to a tiny power. Per-lift costs in Theorem 4 grow like m², forbidding longer chains. Why: Sets the exponent 1/2. (Analogy: As Stepanov's multiplicity about √q gives the √q error)
+**5. Number of layers: about √x.** The remainder enters once per lift but the allowance does not grow with m, so the bound improves like 1/m; m about √x gives square-root size up to a tiny power. Per-lift costs in Theorem 4 grow like m², forbidding longer chains. Why: Sets the exponent 1/2. (Analogy: As Stepanov's multiplicity about √q gives the √q error)
 
 **6. Back to the count at x.** For each large x, data exist: the number m of lifts, a far larger scale, a second scale, many places of a cyclotomic field. The forms' remainder is exactly a multiple of the remainder at x plus a correction at the second scale, which a well-chosen second scale makes negligible from above. Why: Turns the comparison into the bound Theorem 1 needs.
 
