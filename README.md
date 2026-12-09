@@ -98,14 +98,18 @@ axioms, run `lake env lean` on a file containing `import units` and
 
 ## Method
 
-How the theorems were found and checked (the AI explanation method) is described in
-[Lean-Proofs-To-Math](https://github.com/JosephZZ/Lean-Proofs-To-Math).
+How the theorems were found and checked (the AI explanation method) is described in the paper
+[Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis](https://arxiv.org/abs/2612.13303)
+(arXiv:2612.13303); the method code is in [Lean-Proofs-To-Math](https://github.com/JosephZZ/Lean-Proofs-To-Math).
 
 ## Citation
 
-```
-@misc{rh-units,
-  title  = {Understanding the Riemann Hypothesis Proof},
-  note   = {arXiv:XXXX.XXXXX (placeholder)},
+```bibtex
+@article{zhou2026compressing,
+  title   = {Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis},
+  author  = {Zhou, Ziheng and Terzopoulos, Demetri and Wu, Ying Nian},
+  journal = {arXiv preprint arXiv:2612.13303},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2612.13303}
 }
 ```
